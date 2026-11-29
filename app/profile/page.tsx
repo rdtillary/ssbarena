@@ -9,6 +9,7 @@ import { isPhoneLogin } from '@/lib/login-id';
 import { CRITERIA } from '@/lib/lecturette-assessment';
 import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
+import { ContactCadetButton } from '@/components/ContactCadetButton';
 import { Logo } from '@/components/Logo';
 
 type Test = {
@@ -174,6 +175,8 @@ export default function ProfilePage() {
                 <LogOut className="w-4 h-4" />
               </button>
             </div>
+
+            <ContactCadetButton isPro={isPro} onUpgrade={() => setProOpen(true)} />
 
             <div className="grid grid-cols-2 gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
               {(['streak', 'tests'] as const).map((t) => (
