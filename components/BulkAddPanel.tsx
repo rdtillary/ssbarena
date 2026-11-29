@@ -107,8 +107,8 @@ function parseInput(type: BulkType, raw: string): any {
   return JSON.parse(text);
 }
 
-export function BulkAddPanel({ onDone }: { onDone?: () => void }) {
-  const [type, setType] = useState<BulkType>('ppdt');
+export function BulkAddPanel({ onDone, only }: { onDone?: () => void; only?: BulkType }) {
+  const [type, setType] = useState<BulkType>(only || 'ppdt');
   const [text, setText] = useState('');
   const [busy, setBusy] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -177,7 +177,7 @@ export function BulkAddPanel({ onDone }: { onDone?: () => void }) {
         <ListPlus className="w-4 h-4 text-amber-400" /> Bulk Add
       </h2>
 
-      <div className="flex flex-wrap gap-1.5">
+      {!only && <div className="flex flex-wrap gap-1.5">
         {TABS.map((t) => (
           <button
             key={t.id}
@@ -190,7 +190,7 @@ export function BulkAddPanel({ onDone }: { onDone?: () => void }) {
             {t.label}
           </button>
         ))}
-      </div>
+      </div>}
 
       <button
         type="button"

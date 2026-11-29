@@ -2,7 +2,6 @@
 
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { RefreshCw, ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
-import { AdminUsers } from '@/components/AdminUsers';
 import { OlqAnalysis } from '@/components/OlqAnalysis';
 import { RecommendationMeter } from '@/components/RecommendationMeter';
 
@@ -349,9 +348,8 @@ function GrowthChart({ growth }: { growth: Growth }) {
   );
 }
 
-export function AdminUserData() {
+export function AdminUserData({ view }: { view: 'analytics' | 'recordings' }) {
   const [growth, setGrowth] = useState<Growth | null>(null);
-  const [tab, setTab] = useState<'users' | 'recordings'>('users');
   const [stats, setStats] = useState<Stats | null>(null);
   const [app, setApp] = useState<{ ready: boolean; downloads: number; downloaders: number; appDevices: number } | null>(null);
   const [recs, setRecs] = useState<Item[]>([]);
@@ -361,6 +359,9 @@ export function AdminUserData() {
   const [more, setMore] = useState(false);
   const [error, setError] = useState('');
   const [q, setQ] = useState('');
+  useEffect(() => {
+    setQ(new URLSearchParams(window.location.search).get('q') || '');
+  }, []);
   const [open, setOpen] = useState<string | null>(null);
 
   const load = useCallback(async () => {
@@ -400,12 +401,6 @@ export function AdminUserData() {
 
   const onUpdated = (id: string, result: any) =>
     setRecs((list) => list.map((r) => (r.id === id ? { ...r, result } : r)));
-
-  const viewActivity = (email: string) => {
-    setQ(email);
-    setOpen(null);
-    setTab('recordings');
-  };
 
   const needle = q.trim().toLowerCase();
 
@@ -452,7 +447,7 @@ export function AdminUserData() {
   return (
     <section className="space-y-4">
       <div className="flex items-center justify-between">
-        <h2 className="text-base font-black text-white">User Data</h2>
+        <h2 className="text-base font-black text-white">{view === 'analytics' ? 'Traffic and growth' : 'Recordings, results and OLQ'}</h2>
         <button onClick={load} className="p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300" title="Refresh">
           <RefreshCw className="w-4 h-4" />
         </button>
@@ -461,10 +456,10 @@ export function AdminUserData() {
       {error && <p className="text-xs text-red-400">{error}</p>}
       {loading && <p className="text-xs text-slate-400">Loading...</p>}
 
-      {app && !app.ready && (
+      {view === 'analytics' && app && !app.ready && (
         <p className="text-xs text-amber-400">Run the app_downloads SQL in Supabase to start counting app downloads.</p>
       )}
-      {app?.ready && (
+      {view === 'analytics' && app?.ready && (
         <div className="grid grid-cols-3 gap-3">
           {([
             ['APK downloads', app.downloads],
@@ -479,7 +474,7 @@ export function AdminUserData() {
         </div>
       )}
 
-      {stats && (
+      {view === 'analytics' && stats && (
         <>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {cards.map(([l, v, c]) => (
@@ -511,27 +506,7 @@ export function AdminUserData() {
         </>
       )}
 
-      <div className="flex gap-2">
-        {([
-          ['users', 'All Users'],
-          ['recordings', 'Recordings, Results & OLQ'],
-        ] as const).map(([id, label]) => (
-          <button
-            key={id}
-            type="button"
-            onClick={() => setTab(id)}
-            className={`px-4 py-2 rounded-lg text-xs font-black ${
-              tab === id ? 'bg-amber-500 text-slate-950' : 'bg-slate-900 border border-slate-800 text-slate-300'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-
-      {tab === 'users' && <AdminUsers onViewActivity={viewActivity} />}
-
-      {tab === 'recordings' && (
+      {view === 'recordings' && (
         <div className="space-y-4">
           <div className="flex items-center gap-2">
             <h3 className="text-sm font-black text-white shrink-0">By user</h3>

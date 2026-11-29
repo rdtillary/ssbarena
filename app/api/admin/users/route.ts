@@ -35,7 +35,7 @@ export async function GET() {
   for (const a of attempts || []) {
     const cur = activity.get(a.user_id) || { ppdt: 0, oir: 0, last: null };
     if (a.attempt_type === 'PPDT') cur.ppdt++;
-    else cur.oir++;
+    else if (a.attempt_type === 'OIR') cur.oir++;
     if (!cur.last) cur.last = a.created_at; // rows are newest first
     activity.set(a.user_id, cur);
   }

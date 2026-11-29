@@ -66,7 +66,7 @@ export default function OptimizePage() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-6 space-y-4">
+    <div className="space-y-4">
       <h1 className="text-xl font-black text-white">Shrink pictures</h1>
       <p className="text-sm text-slate-300">
         Compresses every large PPDT, candidate and SSB centre picture and switches the site to the smaller copy.
