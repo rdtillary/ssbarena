@@ -328,8 +328,6 @@ export default function HomePage() {
           </p>
         </div>
 
-        {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
-
         {activeTab === 'home' && <Testimonials />}
 
         {activeTab === 'ppdt' && (
@@ -543,6 +541,9 @@ export default function HomePage() {
           </section>
         )}
       </main>
+
+      {/* Outside <main>: its entrance animation would stop the button floating on screen. */}
+      {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
       <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-8 h-14">
         {[
