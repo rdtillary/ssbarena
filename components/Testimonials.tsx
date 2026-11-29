@@ -49,7 +49,7 @@ export function Testimonials() {
         <span className="inline-block px-3 py-1 rounded-full bg-amber-500/15 text-amber-400 text-[10px] font-black tracking-[0.2em]">
           WHAT ASPIRANTS SAY
         </span>
-        <h2 className="mt-2.5 text-xl sm:text-2xl font-black text-white">Real messages from real aspirants</h2>
+        <h2 className="mt-2.5 text-xl sm:text-2xl font-black text-white">Reviews from SSB Arena users</h2>
       </div>
 
       <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-3 -mx-4 px-4 sm:mx-0 sm:px-0 sm:grid sm:grid-cols-3 sm:overflow-visible">
