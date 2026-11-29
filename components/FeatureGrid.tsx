@@ -195,9 +195,9 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
     { key: 'tat', label: 'TAT', caption: '12 slides · 5 mocks', icon: <IconTat />, onClick: onTat },
     { key: 'wat', label: 'WAT', caption: '60 words · Type or write', icon: <IconWat />, onClick: onWat },
     { key: 'srt', label: 'SRT', caption: '60 situations · 30 min', icon: <IconSrt />, onClick: onSrt },
+    { key: 'olq', label: 'OLQ Analysis', caption: 'Report on 15 OLQs', icon: <IconOlq />, href: '/olq' },
     { key: 'csss', label: 'CSSS', caption: 'Cognitive battery mocks', icon: <IconCsss />, href: '/csss' },
     { key: 'opam', label: 'OPAM', caption: 'Personality test', icon: <IconOpam />, href: '/opam' },
-    { key: 'olq', label: 'OLQ Analysis', caption: 'Report on 15 OLQs', icon: <IconOlq />, href: '/olq' },
     { key: 'lect', label: 'Lecturette', caption: 'Spin a topic · 3 min', icon: <IconLecturette />, href: '/lecturette' },
   ];
 
