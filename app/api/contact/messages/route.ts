@@ -51,12 +51,6 @@ export async function POST(req: Request) {
 
   const admin = createAdminSupabase();
 
-  // Messaging is a Pro feature.
-  const { data: p } = await admin.from('profiles').select('is_pro, pro_expires_at').eq('id', auth.user.id).maybeSingle();
-  if (!p?.is_pro || (p.pro_expires_at && new Date(p.pro_expires_at) <= new Date())) {
-    return NextResponse.json({ error: 'Contact Recommended Candidates is only for Pro users.' }, { status: 403 });
-  }
-
   // Simple spam guard: max 5 messages per minute per user.
   const since = new Date(Date.now() - 60_000).toISOString();
   const { count } = await admin

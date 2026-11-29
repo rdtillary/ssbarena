@@ -328,7 +328,7 @@ export default function HomePage() {
           </p>
         </div>
 
-        {activeTab === 'home' && <ContactCadetButton isPro={isPro} onUpgrade={() => setProOpen(true)} />}
+        {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
         {activeTab === 'home' && <Testimonials />}
 
