@@ -9,7 +9,6 @@ import { PPDTScenario, RecommendedCandidate } from '@/lib/types';
 import { SSB_CENTRES } from '@/lib/ssb-centres';
 import { BulkAddPanel } from '@/components/BulkAddPanel';
 import { BulkPhotoPanel } from '@/components/BulkPhotoPanel';
-import { AdminInbox } from '@/components/AdminInbox';
 
 interface OirRow {
   id: number;
@@ -300,8 +299,6 @@ export default function AdminDashboardPage() {
       )}
 
       <div className="space-y-6">
-        <AdminInbox />
-
         <BulkAddPanel onDone={loadAdminData} />
 
         <BulkPhotoPanel onDone={loadAdminData} />
