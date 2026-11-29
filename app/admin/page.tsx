@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ADMIN_SECTIONS } from '@/lib/admin-sections';
 import { AdminHeader } from '@/components/AdminUi';
+import { AdminUserData } from '@/components/AdminUserData';
 
 const get = async (url: string) => {
   try {
@@ -17,25 +18,22 @@ const get = async (url: string) => {
 export default function AdminDashboardPage() {
   const [unread, setUnread] = useState<number | null>(null);
   const [users, setUsers] = useState<{ total: number; pro: number } | null>(null);
-  const [visits, setVisits] = useState<number | null>(null);
 
   useEffect(() => {
     get('/api/admin/messages').then((d) => d && setUnread((d.threads || []).reduce((n: number, t: any) => n + t.unread, 0)));
     get('/api/admin/users').then((d) => d && setUsers({ total: d.users.length, pro: d.users.filter((u: any) => u.plan !== 'Free').length }));
-    get('/api/admin/user-data').then((d) => d?.stats && setVisits(d.stats.visitsToday));
   }, []);
 
   const stats = [
     { label: 'Unread messages', value: unread, href: '/admin/chats' },
     { label: 'Total users', value: users?.total, href: '/admin/users' },
     { label: 'Pro users', value: users?.pro, href: '/admin/users' },
-    { label: 'Visits today', value: visits, href: '/admin/analytics' },
   ];
 
   return (
     <div className="space-y-6">
-      <AdminHeader title="Dashboard" description="What needs you today, and shortcuts to everything." />
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <AdminHeader title="Dashboard" description="Your numbers first. Scroll down for shortcuts." />
+      <div className="grid grid-cols-3 gap-3">
         {stats.map((s) => (
           <Link key={s.label} href={s.href} className={`p-4 rounded-xl bg-slate-900 border ${s.label === 'Unread messages' && s.value ? 'border-amber-500' : 'border-slate-800'}`}>
             <p className="text-[10px] font-bold uppercase text-slate-400">{s.label}</p>
@@ -43,6 +41,7 @@ export default function AdminDashboardPage() {
           </Link>
         ))}
       </div>
+      <AdminUserData view="analytics" />
       {ADMIN_SECTIONS.map((section) => (
         <section key={section.group} className="space-y-2">
           <h2 className="text-sm font-black text-white">{section.group}</h2>
