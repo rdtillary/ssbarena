@@ -9,7 +9,8 @@ import { DEFAULT_PPDT_SCENARIOS } from '@/lib/seed-data';
 import { WAT_SETS } from '@/lib/wat-words';
 import { SRT_SETS } from '@/lib/srt';
 import { usePro } from '@/lib/use-pro';
-import { PICTURE_KEY, pickRandom, writePlan } from '@/lib/custom-test';
+import { PICTURE_KEY, PPDT_OBSERVE_SECONDS, PPDT_WRITE_SECONDS, SRT_ITEM_SECONDS, pickRandom, writePlan } from '@/lib/custom-test';
+import { WAT_SECONDS } from '@/lib/wat-words';
 
 const field = 'w-24 px-2 py-2 rounded-lg bg-slate-950 border border-slate-700 text-center text-sm font-bold text-white';
 
@@ -43,12 +44,8 @@ export default function CustomTestPage() {
   const [scenarios, setScenarios] = useState<{ id: number; is_free: boolean }[]>(DEFAULT_PPDT_SCENARIOS);
 
   const [ppdt, setPpdt] = useState(1);
-  const [observe, setObserve] = useState(30);
-  const [write, setWrite] = useState(240);
   const [words, setWords] = useState(10);
-  const [wordSeconds, setWordSeconds] = useState(15);
   const [srt, setSrt] = useState(5);
-  const [srtMinutes, setSrtMinutes] = useState(3);
 
   useEffect(() => {
     (async () => {
@@ -98,12 +95,11 @@ export default function CustomTestPage() {
     }
     const plan = {
       ppdt: pickRandom(pictures, Math.min(ppdt, maxPpdt)),
-      observe,
-      write,
+      observe: PPDT_OBSERVE_SECONDS,
+      write: PPDT_WRITE_SECONDS,
       words: pickRandom(wordPool, words),
-      wordSeconds,
+      wordSeconds: WAT_SECONDS,
       situations: pickRandom(srtPool, srt),
-      srtMinutes,
       ppdtDone: 0,
     };
     if (!plan.ppdt.length && !plan.words.length && !plan.situations.length) {
@@ -154,18 +150,17 @@ export default function CustomTestPage() {
           <div className={`${card} space-y-3`}>
             <h2 className="text-sm font-black text-white">PPDT</h2>
             <Stepper label="Pictures" value={ppdt} max={maxPpdt} onChange={setPpdt} />
-            <Stepper label="Seconds to observe" value={observe} min={10} max={120} step={5} onChange={setObserve} />
-            <Stepper label="Seconds to write" value={write} min={60} max={900} step={30} onChange={setWrite} />
+            <p className="text-xs text-slate-400">Standard PPDT timer for each picture: 30s observe, 1 min mark characters, 4 min write, 1 min narrate.</p>
           </div>
           <div className={`${card} space-y-3`}>
             <h2 className="text-sm font-black text-white">Word Association (WAT)</h2>
             <Stepper label="Words" value={words} max={Math.min(80, wordPool.length)} step={5} onChange={setWords} />
-            <Stepper label="Seconds per word" value={wordSeconds} min={5} max={60} onChange={setWordSeconds} />
+            <p className="text-xs text-slate-400">{WAT_SECONDS}s per word. Total: <b className="text-amber-400">{words * WAT_SECONDS} seconds</b></p>
           </div>
           <div className={`${card} space-y-3`}>
             <h2 className="text-sm font-black text-white">Situation Reaction (SRT)</h2>
             <Stepper label="Situations" value={srt} max={Math.min(60, srtPool.length)} onChange={setSrt} />
-            <Stepper label="Total minutes" value={srtMinutes} min={1} max={60} onChange={setSrtMinutes} />
+            <p className="text-xs text-slate-400">{SRT_ITEM_SECONDS}s per situation. Total: <b className="text-amber-400">{srt * SRT_ITEM_SECONDS} seconds</b></p>
           </div>
           <p className="text-xs text-slate-400">
             Everything is picked at random from the library.{ready && !isPro && ' Starting a custom test needs Pro.'}

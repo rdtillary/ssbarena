@@ -2,6 +2,11 @@
 export const PICTURE_KEY = 'ssb_custom_ppdt';
 const PLAN_KEY = 'ssb_custom_test';
 
+// Fixed timers. WAT uses WAT_SECONDS from lib/wat-words.
+export const PPDT_OBSERVE_SECONDS = 30;
+export const PPDT_WRITE_SECONDS = 240;
+export const SRT_ITEM_SECONDS = 30;
+
 export interface CustomPlan {
   ppdt: number[]; // scenario ids
   observe: number; // seconds
@@ -9,7 +14,6 @@ export interface CustomPlan {
   words: string[];
   wordSeconds: number;
   situations: string[];
-  srtMinutes: number;
   ppdtDone: number;
   wat?: string[]; // responses, set once that part is finished
   srt?: string[];

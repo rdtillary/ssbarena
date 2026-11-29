@@ -6,7 +6,7 @@ import { useRouter } from 'next/navigation';
 import { TestShell, card, primary } from '@/components/TestShell';
 import { ProUpsellMarker } from '@/components/ProUpsellPopup';
 import { createClient } from '@/lib/supabase/client';
-import { CustomPlan, readPlan, writePlan } from '@/lib/custom-test';
+import { CustomPlan, SRT_ITEM_SECONDS, readPlan, writePlan } from '@/lib/custom-test';
 
 const clock = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
@@ -125,13 +125,13 @@ export default function CustomRunPage() {
     return <Timed key="wat" title="Custom WAT" items={plan.words} seconds={plan.wordSeconds} perItem onDone={(a) => complete('wat', a)} />;
   }
   if (started && stage === 'srt') {
-    return <Timed key="srt" title="Custom SRT" items={plan.situations} seconds={plan.srtMinutes * 60} perItem={false} onDone={(a) => complete('srt', a)} />;
+    return <Timed key="srt" title="Custom SRT" items={plan.situations} seconds={plan.situations.length * SRT_ITEM_SECONDS} perItem={false} onDone={(a) => complete('srt', a)} />;
   }
 
   if (stage !== 'done') {
     const heading = stage === 'ppdt' ? `PPDT picture ${plan.ppdtDone + 1} of ${plan.ppdt.length}`
       : stage === 'wat' ? `${plan.words.length} words, ${plan.wordSeconds}s each`
-      : `${plan.situations.length} situations in ${plan.srtMinutes} min`;
+      : `${plan.situations.length} situations in ${plan.situations.length * SRT_ITEM_SECONDS} seconds`;
     return (
       <TestShell title="Custom Test" back="/custom">
         <div className={`${card} space-y-3`}>
