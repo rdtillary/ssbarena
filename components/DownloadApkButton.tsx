@@ -44,7 +44,7 @@ export function DownloadApkButton() {
       </div>
     )}
     <a
-      href="/downloads/ssb-arena.apk"
+      href="/api/download-apk"
       download="SSB-Arena.apk"
       className="fixed z-40 right-4 bottom-[72px] lg:bottom-6 md:right-6 h-11 px-4 rounded-full flex items-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-xs font-black border border-white/30 shadow-lg shadow-emerald-500/40 hover:scale-105 active:scale-95 transition"
     >

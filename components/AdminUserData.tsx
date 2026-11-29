@@ -353,6 +353,7 @@ export function AdminUserData() {
   const [growth, setGrowth] = useState<Growth | null>(null);
   const [tab, setTab] = useState<'users' | 'recordings'>('users');
   const [stats, setStats] = useState<Stats | null>(null);
+  const [app, setApp] = useState<{ ready: boolean; downloads: number; downloaders: number; appDevices: number } | null>(null);
   const [recs, setRecs] = useState<Item[]>([]);
   const [legacy, setLegacy] = useState<Item[]>([]);
   const [total, setTotal] = useState(0);
@@ -370,6 +371,7 @@ export function AdminUserData() {
       const d = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(d.error || 'Could not load data');
       setStats(d.stats);
+      setApp(d.app || null);
       setGrowth(d.growth || null);
       setRecs(d.recordings || []);
       setLegacy(d.legacy || []);
@@ -458,6 +460,24 @@ export function AdminUserData() {
 
       {error && <p className="text-xs text-red-400">{error}</p>}
       {loading && <p className="text-xs text-slate-400">Loading...</p>}
+
+      {app && !app.ready && (
+        <p className="text-xs text-amber-400">Run the app_downloads SQL in Supabase to start counting app downloads.</p>
+      )}
+      {app?.ready && (
+        <div className="grid grid-cols-3 gap-3">
+          {([
+            ['APK downloads', app.downloads],
+            ['People who downloaded', app.downloaders],
+            ['Devices using the app', app.appDevices],
+          ] as const).map(([label, value]) => (
+            <div key={label} className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+              <p className="text-[10px] font-bold uppercase text-slate-400">{label}</p>
+              <p className="text-2xl font-black text-emerald-400">{value}</p>
+            </div>
+          ))}
+        </div>
+      )}
 
       {stats && (
         <>

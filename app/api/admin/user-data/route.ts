@@ -166,7 +166,28 @@ export async function GET(req: Request) {
     .eq('is_pro', true)
     .or(`pro_expires_at.is.null,pro_expires_at.gt.${new Date(now).toISOString()}`);
 
+  // ---- app downloads (read in pages: Supabase returns at most 1000 rows a time) ----
+  const events: { kind: string; device_id: string }[] = [];
+  let appReady = true;
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await admin.from('app_events').select('kind, device_id').order('id').range(from, from + 999);
+    if (error) {
+      appReady = false; // the app_events SQL has not been run yet
+      break;
+    }
+    events.push(...(data || []));
+    if (!data || data.length < 1000) break;
+  }
+  const devices = (kind: string) => new Set(events.filter((e) => e.kind === kind).map((e) => e.device_id)).size;
+  const app = {
+    ready: appReady,
+    downloads: events.filter((e) => e.kind === 'download').length,
+    downloaders: devices('download'),
+    appDevices: devices('app_open'),
+  };
+
   return NextResponse.json({
+    app,
     growth: { days: growthDays, totalUsers: totalUsers || 0, activePro: activePro || 0, proReady: !proError },
     stats: {
       totalVisits: totalVisits || 0,

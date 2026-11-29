@@ -35,7 +35,7 @@ export default function DownloadPage() {
 
         {available ? (
           <a
-            href={APK_PATH}
+            href="/api/download-apk"
             download="SSB-Arena.apk"
             className="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm"
           >
