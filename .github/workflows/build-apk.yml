@@ -55,11 +55,13 @@ jobs:
           sed -i "s/versionName \"1.0\"/versionName \"1.0.${{ github.run_number }}\"/" android/app/build.gradle
           grep -n "versionCode\|versionName" android/app/build.gradle
 
-      - name: Optional custom icon (mobile/resources/icon.png, 1024x1024)
-        if: hashFiles('mobile/resources/icon.png') != ''
-        continue-on-error: true
+      - name: App icon
         working-directory: mobile
-        run: npx --yes @capacitor/assets generate --android --iconBackgroundColor '#090D16'
+        run: |
+          RES=android/app/src/main/res
+          cp -r resources/android/. "$RES"/
+          printf '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#1C2235</color>\n</resources>\n' > "$RES"/values/ic_launcher_background.xml
+          grep -r "ic_launcher" "$RES"/mipmap-anydpi-v26
 
       - name: Use fixed signing key (so every build can update the previous one)
         run: |
