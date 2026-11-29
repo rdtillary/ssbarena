@@ -66,7 +66,7 @@ export default function ProfilePage() {
     setProfile(p.data);
     setFailed(Boolean(a.error || l.error));
 
-    const unit: Record<string, string> = { WAT: ' words', SRT: ' answered' };
+    const unit: Record<string, string> = { WAT: ' words', SRT: ' answered', CSSS: ' correct', OPAM: ' answered' };
     const list: Test[] = [
       ...(a.data || []).map((r: any) => ({
         id: String(r.id),

@@ -158,6 +158,28 @@ const IconSrt = () => (
   </svg>
 );
 
+const IconCsss = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="cs" />
+    <circle cx="48" cy="50" r="42" fill="url(#cs-glow)" />
+    <rect x="12" y="18" width="72" height="50" rx="9" fill="url(#cs-steel)" />
+    <rect x="18" y="24" width="60" height="38" rx="5" fill="url(#cs-slate)" />
+    <path d="M40 76h16l4 8H36z" fill="url(#cs-steel)" />
+    <path d="M36 34l-10 9 10 9M60 34l10 9-10 9" stroke="url(#cs-gold)" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+const IconOpam = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="op" />
+    <circle cx="48" cy="50" r="42" fill="url(#op-glow)" />
+    <rect x="18" y="12" width="60" height="72" rx="11" fill="url(#op-slate)" />
+    <circle cx="48" cy="34" r="11" fill="url(#op-gold)" />
+    <path d="M30 60c0-10 8-15 18-15s18 5 18 15z" fill="url(#op-sky)" />
+    <path d="M30 70h36M30 77h22" stroke="#CBD5E1" strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
+
 interface Props {
   onSrt: () => void;
   onTat: () => void;
@@ -173,12 +195,14 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
     { key: 'tat', label: 'TAT', caption: '12 slides · 5 mocks', icon: <IconTat />, onClick: onTat },
     { key: 'wat', label: 'WAT', caption: '60 words · Type or write', icon: <IconWat />, onClick: onWat },
     { key: 'srt', label: 'SRT', caption: '60 situations · 30 min', icon: <IconSrt />, onClick: onSrt },
+    { key: 'csss', label: 'CSSS', caption: 'Cognitive battery mocks', icon: <IconCsss />, href: '/csss' },
+    { key: 'opam', label: 'OPAM', caption: 'Personality test', icon: <IconOpam />, href: '/opam' },
     { key: 'olq', label: 'OLQ Analysis', caption: 'Report on 15 OLQs', icon: <IconOlq />, href: '/olq' },
     { key: 'lect', label: 'Lecturette', caption: 'Spin a topic · 3 min', icon: <IconLecturette />, href: '/lecturette' },
   ];
 
   return (
-    <section aria-label="Features" className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 sm:gap-4">
+    <section aria-label="Features" className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
       {tiles.map((t) => {
         const inner = (
           <>

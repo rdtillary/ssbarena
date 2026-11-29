@@ -512,7 +512,8 @@ export default function HomePage() {
                       <span className="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-black">
                         {att.total_score} / {att.max_score}
                         {att.attempt_type === 'WAT' && ' words'}
-                        {att.attempt_type === 'SRT' && ' answered'}
+                        {(att.attempt_type === 'SRT' || att.attempt_type === 'OPAM') && ' answered'}
+                        {att.attempt_type === 'CSSS' && ' correct'}
                       </span>
                     </div>
 
