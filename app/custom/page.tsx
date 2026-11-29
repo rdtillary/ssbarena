@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { TestShell, card, primary } from '@/components/TestShell';
+import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { compressImage } from '@/lib/compress-image';
 import { DEFAULT_PPDT_SCENARIOS } from '@/lib/seed-data';
 import { WAT_SETS } from '@/lib/wat-words';
@@ -37,6 +38,8 @@ export default function CustomTestPage() {
   const [tab, setTab] = useState<'picture' | 'build'>('picture');
   const [picture, setPicture] = useState('');
   const [error, setError] = useState('');
+  const [proOpen, setProOpen] = useState(false);
+  const [email, setEmail] = useState<string>();
   const [scenarios, setScenarios] = useState<{ id: number; is_free: boolean }[]>(DEFAULT_PPDT_SCENARIOS);
 
   const [ppdt, setPpdt] = useState(1);
@@ -49,15 +52,17 @@ export default function CustomTestPage() {
 
   useEffect(() => {
     (async () => {
+      const { data: auth } = await supabase.auth.getUser();
+      setEmail(auth?.user?.email);
       const { data } = await supabase.from('ppdt_scenarios').select('id, is_free');
       if (data?.length) setScenarios(data);
     })();
   }, [supabase]);
 
-  // Free users draw from free material only.
-  const pictures = scenarios.filter((s) => isPro || s.is_free).map((s) => s.id);
-  const wordPool = Array.from(new Set(WAT_SETS.filter((s) => isPro || s.is_free).flatMap((s) => s.words)));
-  const srtPool = Array.from(new Set(SRT_SETS.filter((s) => isPro || s.is_free).flatMap((s) => s.situations)));
+  // The builder is Pro only, so it draws from the whole library.
+  const pictures = scenarios.map((x) => x.id);
+  const wordPool = Array.from(new Set(WAT_SETS.flatMap((x) => x.words)));
+  const srtPool = Array.from(new Set(SRT_SETS.flatMap((x) => x.situations)));
   const maxPpdt = Math.min(5, pictures.length);
 
   const choose = async (file?: File) => {
@@ -87,6 +92,10 @@ export default function CustomTestPage() {
   };
 
   const start = () => {
+    if (!isPro) {
+      setProOpen(true);
+      return;
+    }
     const plan = {
       ppdt: pickRandom(pictures, Math.min(ppdt, maxPpdt)),
       observe,
@@ -159,11 +168,20 @@ export default function CustomTestPage() {
             <Stepper label="Total minutes" value={srtMinutes} min={1} max={60} onChange={setSrtMinutes} />
           </div>
           <p className="text-xs text-slate-400">
-            Everything is picked at random from {isPro ? 'the whole library' : 'the free material (Pro opens the whole library)'}.
+            Everything is picked at random from the library.{ready && !isPro && ' Starting a custom test needs Pro.'}
           </p>
           <button type="button" disabled={!ready} className={`w-full ${primary} disabled:opacity-50`} onClick={start}>Start my test</button>
         </div>
       )}
+      <ProCheckoutModal
+        open={proOpen}
+        onClose={() => setProOpen(false)}
+        userEmail={email}
+        isPro={isPro}
+        proUntil={null}
+        onSuccess={() => window.location.reload()}
+        onRequireAuth={() => router.push('/')}
+      />
     </TestShell>
   );
 }
