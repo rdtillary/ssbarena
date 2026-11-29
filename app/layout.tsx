@@ -6,7 +6,7 @@ import { VisitTracker } from '@/components/VisitTracker';
 import { AuthGate } from '@/components/onboarding/AuthGate';
 import { ActivityTracker } from '@/components/ActivityTracker';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
-import { DownloadApkButton } from '@/components/DownloadApkButton';
+import { DownloadAppButton } from '@/components/DownloadAppButton';
 
 export const metadata: Metadata = {
   title: 'SSB Arena — SSB Simulator for PPDT, OIR & Lecturette',
@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="flex-1">
           <AuthGate>
             {children}
-            <DownloadApkButton />
+            <DownloadAppButton />
             <ProUpsellPopup />
             <ActivityTracker />
           </AuthGate>
