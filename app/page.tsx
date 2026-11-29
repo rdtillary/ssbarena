@@ -30,6 +30,7 @@ import { Carousel } from '@/components/Carousel';
 import { RecommendedSlide } from '@/components/RecommendedSlide';
 import { ReportingTimer } from '@/components/ReportingTimer';
 import { FeatureGrid } from '@/components/FeatureGrid';
+import { ContactCadetButton } from '@/components/ContactCadetButton';
 import { Testimonials } from '@/components/Testimonials';
 import { WatSection } from '@/components/WatSection';
 import { TatSection } from '@/components/TatSection';
@@ -326,6 +327,8 @@ export default function HomePage() {
             Keep a blank sheet &amp; pen ready before starting PPDT
           </p>
         </div>
+
+        {activeTab === 'home' && <ContactCadetButton isPro={isPro} onUpgrade={() => setProOpen(true)} />}
 
         {activeTab === 'home' && <Testimonials />}
 

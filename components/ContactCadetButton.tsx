@@ -29,7 +29,7 @@ export function ContactCadetButton({ isPro, onUpgrade }: { isPro: boolean; onUpg
         </div>
       )}
 
-      {/* The profile page only shows this to signed-in users. */}
+      {/* Only Pro users can open this, and they are always signed in. */}
       <ContactCadetModal open={open} onClose={() => setOpen(false)} signedIn onRequireAuth={() => {}} />
     </div>
   );
