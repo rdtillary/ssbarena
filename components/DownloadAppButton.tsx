@@ -16,7 +16,7 @@ export function DownloadAppButton() {
   }, []);
 
   // Hidden on WAT, TAT and SRT drills so it never covers the word or the Next button.
-  if (!showApk || pathname?.startsWith('/admin') || pathname?.startsWith('/wat') || pathname?.startsWith('/tat') || pathname?.startsWith('/srt')) return null;
+  if (!showApk || pathname?.startsWith('/admin') || pathname?.startsWith('/wat') || pathname?.startsWith('/tat') || pathname?.startsWith('/srt') || pathname?.startsWith('/custom')) return null;
 
   return (
     <>

@@ -14,7 +14,7 @@ import { AuthModal } from '@/components/AuthModal';
  * test/result screens, e.g. goes Home or Back. Pro users never see it.
  */
 const FLAG = 'ssb_pro_popup';
-const TEST_PATHS = ['/oir', '/ppdt', '/wat', '/srt', '/tat', '/lecturette', '/csss', '/opam'];
+const TEST_PATHS = ['/oir', '/ppdt', '/wat', '/srt', '/tat', '/lecturette', '/csss', '/opam', '/custom'];
 
 /** Render inside a test page; `done` = true once the test is finished. */
 export function ProUpsellMarker({ done }: { done: boolean }) {

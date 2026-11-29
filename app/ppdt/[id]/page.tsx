@@ -18,6 +18,9 @@ import { DEFAULT_PPDT_SCENARIOS } from '@/lib/seed-data';
 import { CharacterPin, EvaluationResult, PPDTScenario } from '@/lib/types';
 import { HazyProjectorCanvas } from '@/components/HazyProjectorCanvas';
 import { VoiceWave } from '@/components/VoiceWave';
+import { OlqAnalysis } from '@/components/OlqAnalysis';
+import { RecommendationMeter } from '@/components/RecommendationMeter';
+import { PICTURE_KEY, readPlan, writePlan } from '@/lib/custom-test';
 
 type Phase =
   | 'INTRO'
@@ -63,11 +66,41 @@ const getVisitorId = () => {
 export default function PPDTSimulatorPage() {
   const params = useParams();
   const supabase = createClient();
-  const scenarioId = Number(params.id || 1);
+  const isOwnPicture = params.id === 'custom'; // the user's uploaded picture
+  const scenarioId = isOwnPicture ? 0 : Number(params.id || 1);
 
-  const [scenario, setScenario] = useState<PPDTScenario>(
-    DEFAULT_PPDT_SCENARIOS.find((s) => s.id === scenarioId) || DEFAULT_PPDT_SCENARIOS[0]
+  const [scenario, setScenario] = useState<PPDTScenario>(() =>
+    isOwnPicture
+      ? {
+          id: 0, title: 'My Picture PPDT', difficulty: 'Standard', is_free: true, image_url: null,
+          scene_preset: 'village_panchayat', expected_characters: 0, key_cues: [], recommended_story: '', olq_highlights: [],
+        }
+      : DEFAULT_PPDT_SCENARIOS.find((s) => s.id === scenarioId) || DEFAULT_PPDT_SCENARIOS[0]
   );
+  const [timers, setTimers] = useState({ observe: 30, write: 240 });
+  const [inPlan, setInPlan] = useState(false); // part of a custom test
+  const [noPicture, setNoPicture] = useState(false);
+
+  useEffect(() => {
+    if (isOwnPicture) {
+      let url: string | null = null;
+      try { url = sessionStorage.getItem(PICTURE_KEY); } catch {}
+      if (url) setScenario((s) => ({ ...s, image_url: url }));
+      else setNoPicture(true);
+      return;
+    }
+    const plan = new URLSearchParams(window.location.search).get('custom') ? readPlan() : null;
+    if (plan && plan.ppdt[plan.ppdtDone] === scenarioId) {
+      setInPlan(true);
+      setTimers({ observe: plan.observe, write: plan.write });
+    }
+  }, []);
+
+  const continuePlan = () => {
+    const plan = readPlan();
+    if (plan && plan.ppdt[plan.ppdtDone] === scenarioId) writePlan({ ...plan, ppdtDone: plan.ppdtDone + 1 });
+    window.location.assign('/custom/run');
+  };
   const [phase, setPhase] = useState<Phase>('INTRO');
   const [secondsLeft, setSecondsLeft] = useState(30);
 
@@ -107,6 +140,7 @@ export default function PPDTSimulatorPage() {
   const liveBoxRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    if (isOwnPicture) return;
     (async () => {
       const { data } = await supabase
         .from('ppdt_scenarios')
@@ -154,10 +188,10 @@ export default function PPDTSimulatorPage() {
     playBeep(880, 0.14);
     if (next === 'OBSERVE_30S') {
       visitorIdRef.current = getVisitorId(); // anonymous ID is created the first time Start is pressed
-      setSecondsLeft(30);
+      setSecondsLeft(timers.observe);
     }
     if (next === 'CHARACTER_60S') setSecondsLeft(60);
-    if (next === 'PAPER_WRITE_240S') setSecondsLeft(240);
+    if (next === 'PAPER_WRITE_240S') setSecondsLeft(timers.write);
     setPhase(next);
   };
 
@@ -537,16 +571,22 @@ export default function PPDTSimulatorPage() {
         )}
       </div>
 
-      {phase === 'INTRO' && (
+      {noPicture && (
+        <Link href="/custom" className="block text-center py-3 rounded-xl bg-amber-500 text-slate-950 text-sm font-black">
+          Choose your picture first
+        </Link>
+      )}
+
+      {phase === 'INTRO' && !noPicture && (
         <div className="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
           <h1 className="text-xl font-black text-white">{scenario.title}</h1>
           <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs text-amber-200 space-y-1.5">
             <p className="font-bold text-amber-400 flex items-center gap-1.5">
               <PenTool className="w-4 h-4" /> Keep a blank sheet &amp; pen in front of you
             </p>
-            <p>1. <strong>00:30</strong> — Observe the picture</p>
+            <p>1. <strong>{formatTime(timers.observe)}</strong> — Observe the picture</p>
             <p>2. <strong>01:00</strong> — Mark characters &amp; main action</p>
-            <p>3. <strong>04:00</strong> — Write your story on paper</p>
+            <p>3. <strong>{formatTime(timers.write)}</strong> — Write your story on paper</p>
             <p>4. <strong>01:00</strong> — Press Start and narrate aloud</p>
           </div>
           <button
@@ -710,7 +750,7 @@ export default function PPDTSimulatorPage() {
             <h2 className="text-xl font-black text-white">Write Your Story on Paper Now</h2>
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-2.5 text-xs">
+          {timers.write === 240 && <div className="grid sm:grid-cols-3 gap-2.5 text-xs">
             <div
               className={`p-3 rounded-xl border ${
                 secondsLeft > 180
@@ -741,7 +781,7 @@ export default function PPDTSimulatorPage() {
               <p className="font-bold">01:00 – 00:00</p>
               <p className="mt-0.5">Positive Outcome</p>
             </div>
-          </div>
+          </div>}
         </div>
       )}
 
@@ -816,6 +856,11 @@ export default function PPDTSimulatorPage() {
 
       {phase === 'REPORT' && (
         <div className="space-y-5">
+          {inPlan && !evaluating && (
+            <button type="button" onClick={continuePlan} className="w-full py-3.5 rounded-xl bg-emerald-500 text-slate-950 font-black text-sm">
+              Continue custom test →
+            </button>
+          )}
           {evaluating ? (
             <div className="p-8 rounded-2xl bg-slate-900 border border-slate-800 text-center">
               <Sparkles className="w-8 h-8 text-amber-400 animate-spin mx-auto mb-2" />
@@ -941,7 +986,12 @@ export default function PPDTSimulatorPage() {
                     </div>
                   </div>
 
-                  <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+                  {(isOwnPicture || inPlan) && report.recommendation && (
+                    <RecommendationMeter totalScore={report.totalScore} maxScore={60} recommendation={report.recommendation} />
+                  )}
+                  {(isOwnPicture || inPlan) && report.olq && <OlqAnalysis olq={report.olq} />}
+
+                  {scenario.recommended_story && <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
                     <div className="flex items-center justify-between gap-2">
                       <h3 className="text-base font-black text-amber-400">
                         Recommended Candidate Response
@@ -960,7 +1010,7 @@ export default function PPDTSimulatorPage() {
                     <p className="text-sm text-slate-200 leading-relaxed">
                       {scenario.recommended_story}
                     </p>
-                  </div>
+                  </div>}
 
                   <div className="flex flex-wrap gap-2">
                     <button
@@ -969,12 +1019,12 @@ export default function PPDTSimulatorPage() {
                     >
                       <RotateCcw className="w-3.5 h-3.5" /> Retry this PPDT
                     </button>
-                    <Link
+                    {!isOwnPicture && <Link
                       href={`/ppdt/${scenario.id}/results`}
                       className="px-4 py-2 rounded-lg bg-slate-800 text-amber-400 text-xs font-bold"
                     >
                       View Results
-                    </Link>
+                    </Link>}
                     <Link
                       href="/"
                       className="px-4 py-2 rounded-lg bg-slate-800 text-slate-200 text-xs font-bold"

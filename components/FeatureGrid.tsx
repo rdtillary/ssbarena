@@ -180,6 +180,18 @@ const IconOpam = () => (
   </svg>
 );
 
+const IconCustom = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="cu" />
+    <circle cx="48" cy="50" r="42" fill="url(#cu-glow)" />
+    <rect x="16" y="16" width="64" height="64" rx="12" fill="url(#cu-slate)" />
+    <path d="M28 34h40M28 50h40M28 66h40" stroke="#94A3B8" strokeWidth="5" strokeLinecap="round" />
+    <circle cx="56" cy="34" r="7" fill="url(#cu-gold)" />
+    <circle cx="38" cy="50" r="7" fill="url(#cu-gold)" />
+    <circle cx="60" cy="66" r="7" fill="url(#cu-gold)" />
+  </svg>
+);
+
 interface Props {
   onSrt: () => void;
   onTat: () => void;
@@ -199,6 +211,7 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
     { key: 'csss', label: 'CSSS', caption: 'Cognitive battery mocks', icon: <IconCsss />, href: '/csss' },
     { key: 'opam', label: 'OPAM', caption: 'Personality test', icon: <IconOpam />, href: '/opam' },
     { key: 'lect', label: 'Lecturette', caption: 'Spin a topic · 3 min', icon: <IconLecturette />, href: '/lecturette' },
+    { key: 'custom', label: 'Custom Test', caption: 'Your picture · Your mix', icon: <IconCustom />, href: '/custom' },
   ];
 
   return (
@@ -216,9 +229,7 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
             <span className="text-[10.5px] text-slate-400 font-medium mt-0.5">{t.caption}</span>
           </>
         );
-        const cls = `feature-tile group relative flex flex-col items-center text-center pt-5 pb-4 px-2${
-          t.key === 'lect' ? ' col-span-2 sm:col-span-1' : ''
-        }`;
+        const cls = 'feature-tile group relative flex flex-col items-center text-center pt-5 pb-4 px-2';
         return t.href ? (
           <Link key={t.key} href={t.href} className={cls}>
             {inner}
