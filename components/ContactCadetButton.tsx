@@ -12,10 +12,11 @@ export function ContactCadetButton({ signedIn, onRequireAuth }: { signedIn: bool
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="w-full p-4 rounded-2xl bg-slate-900 border border-amber-500/40 hover:border-amber-400 flex items-center gap-3 text-left text-sm font-black text-white"
+        aria-label="Contact Recommended Candidates"
+        title="Contact Recommended Candidates"
+        className="fab-contact fixed z-40 right-4 bottom-[132px] lg:bottom-[84px] md:right-6 w-14 h-14 rounded-full flex items-center justify-center text-slate-950"
       >
-        <MessageCircle className="w-5 h-5 text-amber-400" />
-        <span className="flex-1">Contact Recommended Candidates</span>
+        <MessageCircle className="w-6 h-6 relative" strokeWidth={2.4} />
       </button>
 
       <ContactCadetModal open={open} onClose={() => setOpen(false)} signedIn={signedIn} onRequireAuth={onRequireAuth} />
