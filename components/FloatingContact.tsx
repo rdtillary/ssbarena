@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { MessageCircle } from 'lucide-react';
+import { Download, MessageCircle } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { AuthModal } from '@/components/AuthModal';
 import { ContactCadetModal } from '@/components/ContactCadetModal';
@@ -13,6 +13,13 @@ export function FloatingContact() {
   const [signedIn, setSignedIn] = useState(false);
   const [open, setOpen] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
+  const [showApk, setShowApk] = useState(false);
+
+  // Offer the APK only in a browser, not inside the Android app itself.
+  useEffect(() => {
+    const cap = (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor;
+    setShowApk(!cap?.isNativePlatform?.());
+  }, []);
 
   useEffect(() => {
     let alive = true;
@@ -33,6 +40,16 @@ export function FloatingContact() {
 
   return (
     <>
+      {showApk && (
+        <a
+          href="/downloads/ssb-arena.apk"
+          download="SSB-Arena.apk"
+          className="fixed z-40 right-4 bottom-[144px] lg:bottom-24 md:right-6 h-11 px-4 rounded-full flex items-center gap-2 bg-emerald-400 hover:bg-emerald-300 text-slate-950 text-xs font-black border border-white/30 shadow-lg shadow-emerald-500/40 hover:scale-105 active:scale-95 transition"
+        >
+          <Download className="w-4 h-4" strokeWidth={2.6} />
+          Download APK
+        </a>
+      )}
       <button
         type="button"
         onClick={() => setOpen(true)}
