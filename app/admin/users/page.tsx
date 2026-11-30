@@ -12,6 +12,7 @@ export default function AdminUsersPage() {
   const [statusMsg, setStatusMsg] = useState('');
   const router = useRouter();
   const [proEmail, setProEmail] = useState('');
+  const [duration, setDuration] = useState<'month' | 'year' | 'lifetime'>('month');
   const [version, setVersion] = useState(0); // reloads the user list after a Pro change
 
   const handleGrantPro = async (e: React.FormEvent) => {
@@ -20,7 +21,7 @@ export default function AdminUsersPage() {
       const res = await fetch('/api/admin/grant-pro', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: proEmail }),
+        body: JSON.stringify({ email: proEmail, duration }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) return setStatusMsg(`Error: ${data.error || 'Could not activate Pro'}`);
@@ -61,6 +62,15 @@ export default function AdminUsersPage() {
             onChange={(e) => setProEmail(e.target.value)}
             className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
           />
+          <select
+            value={duration}
+            onChange={(e) => setDuration(e.target.value as typeof duration)}
+            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          >
+            <option value="month">1 month</option>
+            <option value="year">1 year</option>
+            <option value="lifetime">Lifetime</option>
+          </select>
           <button
             type="submit"
             className="px-4 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs"
