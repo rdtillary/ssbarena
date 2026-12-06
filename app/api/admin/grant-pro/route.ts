@@ -9,8 +9,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 403 });
   }
 
-  const { email, duration = 'lifetime' } = await req.json();
-  if (!['month', 'year', 'lifetime'].includes(duration)) {
+  const { email, duration = 'lifetime', until } = await req.json();
+  if (!['month', 'year', 'lifetime', 'custom'].includes(duration)) {
     return NextResponse.json({ error: 'Invalid duration' }, { status: 400 });
   }
   const admin = createAdminSupabase();
@@ -18,7 +18,17 @@ export async function POST(req: Request) {
 
   // Month / year extend from the current expiry if Pro is still running; lifetime = no expiry.
   let expiresAt: string | null = null;
-  if (duration !== 'lifetime') {
+  if (duration === 'custom') {
+    // Exact end date picked by the admin: Pro runs through the end of that day (IST).
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(until || ''))) {
+      return NextResponse.json({ error: 'Pick a valid end date.' }, { status: 400 });
+    }
+    const end = new Date(`${until}T23:59:59+05:30`);
+    if (Number.isNaN(end.getTime()) || end.getTime() <= Date.now()) {
+      return NextResponse.json({ error: 'The end date must be in the future.' }, { status: 400 });
+    }
+    expiresAt = end.toISOString();
+  } else if (duration !== 'lifetime') {
     const { data: cur } = await admin
       .from('profiles')
       .select('is_pro, pro_expires_at')
@@ -48,6 +58,6 @@ export async function POST(req: Request) {
   const label =
     duration === 'lifetime'
       ? 'lifetime (no expiry)'
-      : `1 ${duration} (until ${new Date(expiresAt!).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })})`;
+      : `${duration === 'custom' ? 'custom date' : `1 ${duration}`} (until ${new Date(expiresAt!).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' })})`;
   return NextResponse.json({ message: `Pro activated for ${label}: ${cleanEmail}` });
 }

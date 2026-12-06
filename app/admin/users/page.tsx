@@ -12,7 +12,8 @@ export default function AdminUsersPage() {
   const [statusMsg, setStatusMsg] = useState('');
   const router = useRouter();
   const [proEmail, setProEmail] = useState('');
-  const [duration, setDuration] = useState<'month' | 'year' | 'lifetime'>('month');
+  const [duration, setDuration] = useState<'month' | 'year' | 'lifetime' | 'custom'>('month');
+  const [until, setUntil] = useState('');
   const [version, setVersion] = useState(0); // reloads the user list after a Pro change
 
   const handleGrantPro = async (e: React.FormEvent) => {
@@ -21,12 +22,13 @@ export default function AdminUsersPage() {
       const res = await fetch('/api/admin/grant-pro', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: proEmail, duration }),
+        body: JSON.stringify({ email: proEmail, duration, until }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) return setStatusMsg(`Error: ${data.error || 'Could not activate Pro'}`);
       setStatusMsg(data.message);
       setProEmail('');
+      setUntil('');
       setVersion((v) => v + 1);
     } catch {
       setStatusMsg('Error: Network problem. Try again.');
@@ -69,8 +71,21 @@ export default function AdminUsersPage() {
           >
             <option value="month">1 month</option>
             <option value="year">1 year</option>
+            <option value="custom">Custom date…</option>
             <option value="lifetime">Lifetime</option>
           </select>
+          {duration === 'custom' && (
+            <input
+              type="date"
+              required
+              value={until}
+              min={new Date(Date.now() + 86400000).toLocaleDateString('en-CA')}
+              onChange={(e) => setUntil(e.target.value)}
+              aria-label="Pro valid until"
+              title="Pro valid until (end of this day)"
+              className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white [color-scheme:dark]"
+            />
+          )}
           <button
             type="submit"
             className="px-4 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs"
