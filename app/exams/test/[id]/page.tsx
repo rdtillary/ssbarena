@@ -1,0 +1,252 @@
+'use client';
+
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { useParams } from 'next/navigation';
+
+const LETTERS = ['A', 'B', 'C', 'D'];
+
+const clock = (sec: number) => {
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  return `${h}:${String(m).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
+};
+
+export default function MockTestPage() {
+  const testId = Number(useParams().id);
+  const [view, setView] = useState<any>(null);
+  const [error, setError] = useState('');
+  const [started, setStarted] = useState(false);
+  const [idx, setIdx] = useState(0);
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [marked, setMarked] = useState<Record<number, boolean>>({});
+  const [left, setLeft] = useState<number | null>(null);
+  const [saveError, setSaveError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const answersRef = useRef<Record<number, number>>({});
+  const deadline = useRef(0);
+  const queue = useRef<Promise<unknown>>(Promise.resolve());
+  const autoSent = useRef(false);
+
+  const apply = (d: any) => {
+    // Time left is measured on the server clock, so a wrong phone clock does not matter.
+    deadline.current = Date.now() + (new Date(d.endsAt).getTime() - new Date(d.serverNow).getTime());
+    answersRef.current = d.answers;
+    setAnswers(d.answers);
+    setView(d);
+    setLeft(d.submitted ? null : Math.max(0, Math.round((deadline.current - Date.now()) / 1000)));
+  };
+
+  const start = async (retake = false) => {
+    setError('');
+    try {
+      const res = await fetch('/api/exams/start', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ testId, retake }),
+      });
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.error);
+      autoSent.current = false;
+      setIdx(0);
+      setMarked({});
+      apply(d);
+      setStarted(true);
+    } catch (e: any) {
+      setError(e.message || 'Could not start the test.');
+    }
+  };
+
+  // Saves run one after another so an older save never overwrites a newer one.
+  const send = useCallback((attemptId: number, submit: boolean) => {
+    const run = queue.current.then(async () => {
+      const res = await fetch(`/api/exams/attempt/${attemptId}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ answers: answersRef.current, submit }),
+      });
+      const d = await res.json();
+      if (!res.ok) throw new Error(d.error);
+      return d;
+    });
+    queue.current = run.catch(() => {});
+    return run;
+  }, []);
+
+  const submit = useCallback(async () => {
+    if (!view) return;
+    setSubmitting(true);
+    try {
+      const d = await send(view.attemptId, true);
+      setSaveError('');
+      apply(d);
+      window.scrollTo({ top: 0 });
+    } catch {
+      setSaveError('Submit failed. Check your internet and tap Submit again.');
+    }
+    setSubmitting(false);
+  }, [view, send]);
+
+  const running = started && view && !view.submitted;
+
+  useEffect(() => {
+    if (!running) return;
+    const t = setInterval(() => setLeft(Math.max(0, Math.round((deadline.current - Date.now()) / 1000))), 500);
+    return () => clearInterval(t);
+  }, [running]);
+
+  useEffect(() => {
+    if (running && left === 0 && !autoSent.current) {
+      autoSent.current = true;
+      submit();
+    }
+  }, [running, left, submit]);
+
+  const choose = (option: number | null) => {
+    const next = { ...answersRef.current };
+    if (option === null) delete next[idx];
+    else next[idx] = option;
+    answersRef.current = next;
+    setAnswers(next);
+    send(view.attemptId, false)
+      .then(() => setSaveError(''))
+      .catch(() => setSaveError('Answer not saved yet. Check your internet.'));
+  };
+
+  if (!started) {
+    return (
+      <main className="max-w-md mx-auto px-4 py-16 text-center space-y-4">
+        <h1 className="text-xl font-black text-white">Mock Test</h1>
+        <p className="text-xs text-slate-400">
+          The timer starts when you begin and keeps running if you leave. Wrong answers carry negative marks.
+        </p>
+        {error && <p className="text-xs font-bold text-red-300">{error}</p>}
+        <button type="button" onClick={() => start()} className="w-full py-3.5 rounded-xl bg-amber-500 text-slate-950 font-black">
+          Begin / Resume Test
+        </button>
+        <Link href="/?tab=exam" className="inline-block text-xs text-slate-400 underline">Back to exams</Link>
+      </main>
+    );
+  }
+
+  const { test, result } = view;
+
+  if (view.submitted) {
+    return (
+      <main className="max-w-3xl mx-auto px-4 py-6 pb-24 space-y-4">
+        <Link href={`/exams/${test.series_id}`} className="text-xs font-bold text-slate-400">← Back to series</Link>
+        <section className="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center space-y-2">
+          <h1 className="text-base font-black text-white">{test.title}</h1>
+          <p className="text-3xl font-black text-amber-400">{result.score} / {test.max}</p>
+          <p className="text-xs text-slate-300">
+            {result.correct} correct · {result.wrong} wrong · {result.skipped} skipped
+          </p>
+          <button type="button" onClick={() => start(true)} className="px-4 py-2 rounded-lg bg-slate-800 text-xs font-bold">
+            Retake test
+          </button>
+          {error && <p className="text-xs text-red-300">{error}</p>}
+        </section>
+        {test.questions.map((q: any, i: number) => (
+          <div key={i} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-sm">
+            <p className="font-bold text-white whitespace-pre-wrap">{i + 1}. {q.q}</p>
+            {q.image && <img src={q.image} alt="Question figure" className="max-w-full rounded-lg bg-white" />}
+            {q.options.map((o: string, k: number) => (
+              <p
+                key={k}
+                className={`px-3 py-1.5 rounded-lg text-xs ${
+                  k === q.answer ? 'bg-emerald-500/15 text-emerald-300' : k === answers[i] ? 'bg-red-500/15 text-red-300' : 'text-slate-400'
+                }`}
+              >
+                {LETTERS[k]}. {o}
+                {k === q.answer && ' ✓'}
+                {k === answers[i] && ' (your answer)'}
+              </p>
+            ))}
+            {q.explanation && <p className="text-xs text-slate-300 whitespace-pre-wrap">{q.explanation}</p>}
+          </div>
+        ))}
+      </main>
+    );
+  }
+
+  const q = test.questions[idx];
+  const total = test.questions.length;
+  const answered = Object.keys(answers).length;
+
+  return (
+    <main className="max-w-3xl mx-auto px-4 pb-24 space-y-4">
+      <div className="sticky top-0 z-30 -mx-4 px-4 py-3 bg-[#090D16] border-b border-slate-800 flex items-center justify-between gap-3">
+        <div className="min-w-0">
+          <p className="text-xs font-bold text-white truncate">{test.title}</p>
+          <p className="text-[11px] text-slate-400">
+            +{test.marks_correct} / −{Math.round(test.marks_wrong * 100) / 100} · {answered}/{total} answered
+          </p>
+        </div>
+        <span className={`text-lg font-black tabular-nums ${left !== null && left < 300 ? 'text-red-400' : 'text-amber-400'}`}>
+          {clock(left || 0)}
+        </span>
+      </div>
+
+      {saveError && <p className="text-xs font-bold text-red-300">{saveError}</p>}
+
+      <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+        <p className="text-sm font-bold text-white whitespace-pre-wrap">Q{idx + 1}. {q.q}</p>
+        {q.image && <img src={q.image} alt="Question figure" className="max-w-full rounded-lg bg-white" />}
+        {q.options.map((o: string, k: number) => (
+          <button
+            key={k}
+            type="button"
+            disabled={left === 0}
+            aria-pressed={answers[idx] === k}
+            onClick={() => choose(k)}
+            className={`block w-full text-left px-4 py-3 rounded-xl border text-sm ${
+              answers[idx] === k ? 'bg-amber-500 border-amber-500 text-slate-950 font-bold' : 'bg-slate-950 border-slate-800'
+            }`}
+          >
+            {LETTERS[k]}. {o}
+          </button>
+        ))}
+        <div className="flex gap-3 text-xs font-bold">
+          <button type="button" onClick={() => choose(null)} className="text-slate-400 underline">Clear answer</button>
+          <button type="button" onClick={() => setMarked({ ...marked, [idx]: !marked[idx] })} className="text-violet-300 underline">
+            {marked[idx] ? 'Unmark review' : 'Mark for review'}
+          </button>
+        </div>
+      </section>
+
+      <div className="flex gap-2">
+        <button type="button" disabled={idx === 0} onClick={() => setIdx(idx - 1)} className="flex-1 py-3 rounded-xl bg-slate-800 text-sm font-bold disabled:opacity-40">
+          Previous
+        </button>
+        <button type="button" disabled={idx === total - 1} onClick={() => setIdx(idx + 1)} className="flex-1 py-3 rounded-xl bg-amber-500 text-slate-950 text-sm font-black disabled:opacity-40">
+          Next
+        </button>
+      </div>
+
+      <div className="grid grid-cols-8 sm:grid-cols-12 gap-1.5">
+        {test.questions.map((_: any, i: number) => (
+          <button
+            key={i}
+            type="button"
+            onClick={() => setIdx(i)}
+            aria-label={`Question ${i + 1}`}
+            className={`h-9 rounded-lg text-xs font-bold border ${i === idx ? 'border-white' : 'border-transparent'} ${
+              marked[i] ? 'bg-violet-500 text-white' : answers[i] !== undefined ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-300'
+            }`}
+          >
+            {i + 1}
+          </button>
+        ))}
+      </div>
+
+      <button
+        type="button"
+        disabled={submitting}
+        onClick={() => confirm(`Submit the test? ${total - answered} unanswered.`) && submit()}
+        className="w-full py-3 rounded-xl border border-red-500/50 text-red-300 text-sm font-black disabled:opacity-50"
+      >
+        {submitting ? 'Submitting…' : 'Submit Test'}
+      </button>
+    </main>
+  );
+}

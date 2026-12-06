@@ -1,0 +1,130 @@
+import { createServerSupabase } from '@/lib/supabase/server';
+import { setProUntil } from '@/lib/pro';
+import { getSeries } from '@/lib/exams';
+
+export async function currentUser() {
+  const { data } = await createServerSupabase().auth.getUser();
+  return data?.user || null;
+}
+
+export const isAdminUser = (email?: string | null) =>
+  Boolean(email && process.env.ADMIN_EMAIL && email.toLowerCase() === process.env.ADMIN_EMAIL.toLowerCase());
+
+export async function ownsSeries(admin: any, userId: string, seriesId: string) {
+  const { data, error } = await admin
+    .from('exam_purchases')
+    .select('expires_at')
+    .eq('user_id', userId)
+    .eq('series_id', seriesId)
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  return Boolean(data && new Date(data.expires_at) > new Date());
+}
+
+/**
+ * Unlocks a paid test series and the free SSB Pack (Pro) until the exam.
+ * Safe to call again: the verify route and the webhook both call it.
+ */
+export async function grantExam(admin: any, userId: string, orderId: string, seriesId: string) {
+  const series = getSeries(seriesId);
+  if (!series) throw new Error(`Unknown exam series: ${seriesId}`);
+
+  const { data: order, error: orderErr } = await admin
+    .from('payment_orders')
+    .select('granted_at, amount_paise')
+    .eq('razorpay_order_id', orderId)
+    .single();
+  if (orderErr) throw new Error(orderErr.message);
+  if (order.granted_at) return;
+
+  const { error } = await admin.from('exam_purchases').upsert(
+    {
+      user_id: userId,
+      series_id: seriesId,
+      razorpay_order_id: orderId,
+      amount_paise: order.amount_paise,
+      expires_at: series.endsAt,
+    },
+    { onConflict: 'user_id,series_id' }
+  );
+  if (error) throw new Error(error.message);
+
+  // Never shortens longer access, and leaves a lifetime pass alone.
+  const until = new Date(series.endsAt);
+  await setProUntil(admin, userId, until);
+  const { data: p, error: pErr } = await admin
+    .from('profiles')
+    .select('is_pro, pro_expires_at')
+    .eq('id', userId)
+    .single();
+  if (pErr) throw new Error(pErr.message);
+  if (!p.is_pro || (p.pro_expires_at && new Date(p.pro_expires_at) < until)) {
+    throw new Error('SSB Pack could not be activated yet');
+  }
+
+  await admin.from('payment_orders').update({ granted_at: new Date().toISOString() }).eq('razorpay_order_id', orderId);
+}
+
+/** Marks an open attempt as submitted and scores it. Does nothing if already submitted. */
+export async function finishAttempt(admin: any, attempt: any, test: any) {
+  if (attempt.submitted_at) return attempt;
+  const answers = attempt.answers || {};
+  let correct = 0;
+  let wrong = 0;
+  test.questions.forEach((q: any, i: number) => {
+    const a = answers[i];
+    if (a === undefined || a === null) return;
+    if (a === q.answer) correct++;
+    else wrong++;
+  });
+  const score = Math.round((correct * Number(test.marks_correct) - wrong * Number(test.marks_wrong)) * 100) / 100;
+
+  const { data, error } = await admin
+    .from('mock_attempts')
+    .update({
+      submitted_at: new Date().toISOString(),
+      answers,
+      score,
+      correct,
+      wrong,
+      skipped: test.questions.length - correct - wrong,
+    })
+    .eq('id', attempt.id)
+    .is('submitted_at', null)
+    .select('*')
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  if (data) return data;
+  const { data: done } = await admin.from('mock_attempts').select('*').eq('id', attempt.id).single();
+  return done;
+}
+
+/** What the browser is allowed to see. Answers are included only after submission. */
+export function attemptView(attempt: any, test: any) {
+  const done = Boolean(attempt.submitted_at);
+  return {
+    attemptId: attempt.id,
+    submitted: done,
+    endsAt: attempt.ends_at,
+    serverNow: new Date().toISOString(),
+    answers: attempt.answers || {},
+    test: {
+      id: test.id,
+      series_id: test.series_id,
+      title: test.title,
+      paper: test.paper,
+      marks_correct: Number(test.marks_correct),
+      marks_wrong: Number(test.marks_wrong),
+      max: Math.round(test.questions.length * Number(test.marks_correct) * 100) / 100,
+      questions: test.questions.map((q: any) => ({
+        q: q.q,
+        options: q.options,
+        image: q.image || null,
+        ...(done ? { answer: q.answer, explanation: q.explanation || '' } : {}),
+      })),
+    },
+    result: done
+      ? { score: Number(attempt.score), correct: attempt.correct, wrong: attempt.wrong, skipped: attempt.skipped }
+      : null,
+  };
+}
