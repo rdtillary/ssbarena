@@ -2,79 +2,179 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { GraduationCap, Languages, Zap } from 'lucide-react';
+import { GraduationCap, Languages, Zap, ShieldCheck } from 'lucide-react';
 import { SeriesInfo, seriesOpen } from '@/lib/exams';
+import { createClient } from '@/lib/supabase/client';
+import { isPhoneLogin } from '@/lib/login-id';
 
 const examDay = (d: string) =>
   new Date(`${d}T00:00:00+05:30`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
 
-export function SeriesCard({ s, detail = true }: { s: SeriesInfo; detail?: boolean }) {
+const loadRazorpay = () =>
+  new Promise<boolean>((resolve) => {
+    if (window.Razorpay) return resolve(true);
+    const script = document.createElement('script');
+    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+    script.onload = () => resolve(true);
+    script.onerror = () => resolve(false);
+    document.body.appendChild(script);
+  });
+
+/** Opens Razorpay checkout for a test series. Used by the home card and the series page. */
+export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>) {
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState('');
+
+  const buy = async () => {
+    setBusy(true);
+    setMessage('');
+    try {
+      if (!(await loadRazorpay())) throw new Error('Could not load Razorpay checkout. Check your connection.');
+      const res = await fetch('/api/exams/order', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ seriesId: s.id }),
+      });
+      const order = await res.json();
+      if (!res.ok) throw new Error(order.error || 'Could not start the payment');
+      const email = (await createClient().auth.getUser()).data.user?.email;
+      const checkout = new window.Razorpay({
+        key: order.keyId,
+        order_id: order.orderId,
+        amount: order.amount,
+        currency: order.currency,
+        name: 'SSB Arena',
+        description: `${s.short} Test Series + SSB Pack till exam`,
+        prefill: !email ? {} : isPhoneLogin(email) ? { contact: email.split('@')[0] } : { email },
+        theme: { color: '#F59E0B' },
+        modal: { ondismiss: () => setBusy(false) },
+        handler: async (response: any) => {
+          const v = await fetch('/api/razorpay/verify', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(response),
+          });
+          setMessage(
+            v.ok
+              ? 'Payment successful. Your tests and SSB Pack are unlocked.'
+              : 'Payment received but not confirmed yet. Refresh in a minute; contact us if it stays locked.'
+          );
+          await onBought();
+          setBusy(false);
+        },
+      });
+      checkout.open();
+    } catch (e: any) {
+      setMessage(e.message || 'Could not start the payment');
+      setBusy(false);
+    }
+  };
+
+  return { buy, busy, message };
+}
+
+export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; detail?: boolean; onBought?: () => void | Promise<void> }) {
   const [more, setMore] = useState(false);
+  const { buy, busy, message } = useBuySeries(s, onBought || (() => {}));
   const papers = Array.from(new Set(s.tests.map((t) => t.paper)));
   const free = s.tests.filter((t) => t.is_free).length;
+  const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
 
   return (
-    <article className="flex flex-col rounded-2xl overflow-hidden bg-white text-slate-900 border border-slate-200 shadow-lg">
-      <div className="p-4 pb-3 bg-gradient-to-b from-violet-200 to-white">
+    <article className="flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800">
+      <div className="p-4 pb-3 bg-gradient-to-b from-amber-500/15 to-transparent">
         <div className="flex items-start justify-between gap-2">
-          <span className="w-12 h-12 rounded-full bg-white shadow flex items-center justify-center">
-            <GraduationCap className="w-6 h-6 text-slate-700" />
+          <span className="w-12 h-12 rounded-full bg-slate-950 border border-amber-500/30 flex items-center justify-center">
+            <GraduationCap className="w-6 h-6 text-amber-400" />
           </span>
-          <span className="px-2.5 py-1 rounded-full bg-white text-[11px] font-bold text-slate-600 shadow-sm flex items-center gap-1">
-            <Zap className="w-3.5 h-3.5 text-amber-500 fill-amber-400" /> SSB Pack FREE
+          <span className="px-2.5 py-1 rounded-full bg-emerald-500/15 text-[11px] font-bold text-emerald-400 flex items-center gap-1">
+            <Zap className="w-3.5 h-3.5 fill-emerald-400" /> SSB Pack FREE
           </span>
         </div>
-        <h3 className="mt-3 text-base font-bold leading-snug">{s.title}</h3>
-        <p className="mt-1 text-xs font-semibold">
+        <h3 className="mt-3 text-base font-black text-white leading-snug">{s.title}</h3>
+        <p className="mt-1 text-xs font-semibold text-slate-400">
           {s.tests.length} Total Tests · Exam {examDay(s.examDate)}
         </p>
       </div>
 
       <div className="px-4 pb-4 flex-1 flex flex-col">
-        <p className="py-2.5 border-y border-slate-200 text-xs font-semibold text-cyan-600 flex items-center gap-2">
+        <p className="py-2.5 border-y border-slate-800 text-xs font-semibold text-sky-400 flex items-center gap-2">
           <Languages className="w-4 h-4" /> {s.language}
         </p>
-        <ul className="py-3 space-y-1.5 text-xs text-slate-600 list-disc pl-4">
+        <ul className="py-3 space-y-1.5 text-xs text-slate-300 list-disc pl-4">
           {papers.map((p) => (
             <li key={p}>
               {s.tests.filter((t) => t.paper === p).length} {p} Mock Tests
             </li>
           ))}
-          {free > 0 && <li className="text-emerald-600 font-semibold">{free} free tests to try</li>}
+          {free > 0 && <li className="text-emerald-400 font-semibold">{free} free tests to try</li>}
           {!s.tests.length && <li>Tests are being added</li>}
           {more && s.tests.map((t) => <li key={t.id}>{t.title}</li>)}
         </ul>
 
-        <div className="mt-auto rounded-xl bg-slate-50 border border-slate-200 p-3 text-xs space-y-1.5">
-          <p className="flex justify-between gap-2">
+        <div className="mt-auto rounded-xl bg-slate-950 border border-slate-800 p-3 text-xs space-y-1.5">
+          <p className="flex justify-between gap-2 text-slate-300">
             <span>Written test series (till exam)</span>
-            <span className="font-black">₹{s.priceInr}</span>
+            <span className="font-black text-white">₹{s.priceInr}</span>
           </p>
-          <p className="flex justify-between gap-2">
+          <p className="flex justify-between gap-2 text-slate-300">
             <span>SSB Arena SSB Pack ({s.ssbMonths} months)</span>
             <span className="whitespace-nowrap">
-              <s className="text-slate-400 mr-1.5">₹{s.ssbValueInr}</s>
-              <span className="font-black text-emerald-600">₹0 FREE</span>
+              <s className="text-slate-500 mr-1.5">₹{s.ssbValueInr}</s>
+              <span className="font-black text-emerald-400">₹0 FREE</span>
             </span>
           </p>
         </div>
 
-        {detail && (
-          <div className="mt-3 flex gap-2">
-            <Link href={`/exams/${s.id}`} className="flex-1 text-center py-2.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-white text-sm font-bold">
-              {s.owned ? 'Open Test Series' : 'View Test Series'}
-            </Link>
+        {message && (
+          <p role="status" className="mt-3 p-2.5 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold text-amber-300">
+            {message}
+          </p>
+        )}
+
+        <div className="mt-3 space-y-2">
+          {canBuy && (
             <button
               type="button"
-              onClick={() => setMore(!more)}
-              aria-expanded={more}
-              aria-label={more ? 'Hide test list' : 'Show test list'}
-              className="w-11 rounded-lg border border-cyan-500 text-cyan-600 font-bold"
+              onClick={buy}
+              disabled={busy}
+              className="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-black disabled:opacity-50"
             >
-              {more ? '−' : '+'}
+              {busy ? 'Opening Razorpay...' : `Buy Now ₹${s.priceInr}`}
             </button>
-          </div>
-        )}
+          )}
+          {!s.owned && !canBuy && (
+            <p className="text-center text-xs font-bold text-slate-400">
+              {seriesOpen(s) ? 'Full tests coming soon' : 'Sales closed'}
+            </p>
+          )}
+          {detail && (
+            <div className="flex gap-2">
+              <Link
+                href={`/exams/${s.id}`}
+                className={`flex-1 text-center py-2.5 rounded-xl text-sm font-black ${
+                  s.owned ? 'bg-amber-500 hover:bg-amber-400 text-slate-950' : 'bg-slate-800 hover:bg-slate-700 text-white'
+                }`}
+              >
+                {s.owned ? 'Open Test Series' : 'View Test Series'}
+              </Link>
+              <button
+                type="button"
+                onClick={() => setMore(!more)}
+                aria-expanded={more}
+                aria-label={more ? 'Hide test list' : 'Show test list'}
+                className="w-11 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 font-black"
+              >
+                {more ? '−' : '+'}
+              </button>
+            </div>
+          )}
+          {canBuy && (
+            <p className="text-[11px] text-slate-500 text-center flex items-center justify-center gap-1">
+              <ShieldCheck className="w-3.5 h-3.5" /> Secured by Razorpay • One-time payment, no auto-renewal
+            </p>
+          )}
+        </div>
       </div>
     </article>
   );
@@ -115,7 +215,7 @@ export function ExamSection() {
       {series && !visible.length && <p className="text-xs text-slate-400">New test series coming soon.</p>}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {visible.map((s) => (
-          <SeriesCard key={s.id} s={s} />
+          <SeriesCard key={s.id} s={s} onBought={reload} />
         ))}
       </div>
     </section>
