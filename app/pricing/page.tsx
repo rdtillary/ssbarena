@@ -1,4 +1,5 @@
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
+import { EXAM_SERIES } from '@/lib/exams';
 
 export default function PricingPage() {
   return (
@@ -26,6 +27,15 @@ export default function PricingPage() {
             recommended candidate, till you become an officer. Selection is not guaranteed.
           </p>
         </div>
+        {EXAM_SERIES.map((s) => (
+          <div key={s.id} className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">
+            <h2 className="text-lg font-bold text-amber-400">{s.short} Test Series — ₹{s.priceInr} one-time</h2>
+            <p className="text-xs text-slate-300">
+              Timed written mock tests plus the SSB Pack (Pro features) at no extra cost, both until the end
+              of the exam day, {s.examDate}. No auto-renewal. The Lifetime Pass mentor is not included.
+            </p>
+          </div>
+        ))}
       </div>
     </main>
   );

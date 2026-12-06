@@ -11,6 +11,7 @@ export const ADMIN_SECTIONS = [
   ] },
   { group: 'Content', items: [
     { href: '/admin/ppdt', label: 'PPDT Pictures', hint: 'Add pictures and stories' },
+    { href: '/admin/exams', label: 'Exam Mocks', hint: 'Import and publish timed tests' },
     { href: '/admin/oir', label: 'OIR Sets', hint: 'Import question sets' },
     { href: '/admin/homepage', label: 'Home Page', hint: 'Candidates and centre images' },
   ] },

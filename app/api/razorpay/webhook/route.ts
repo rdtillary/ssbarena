@@ -3,6 +3,7 @@ import crypto from 'crypto';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { grantLifetime, grantProPeriod, paidUntil, setProUntil } from '@/lib/pro';
 import { recordCommission } from '@/lib/referral';
+import { grantExam } from '@/lib/exam-server';
 
 export const runtime = 'nodejs';
 
@@ -54,6 +55,9 @@ export async function POST(req: Request) {
 
     if (order?.plan === 'lifetime' && order.user_id) {
       await grantLifetime(admin, order.user_id, payment.order_id);
+      await recordCommission(admin, order.user_id, payment.id, payment.amount);
+    } else if (order?.plan?.startsWith('exam:') && order.user_id) {
+      await grantExam(admin, order.user_id, payment.order_id, order.plan.slice(5));
       await recordCommission(admin, order.user_id, payment.id, payment.amount);
     } else if (claimed && claimed.length > 0 && claimed[0].user_id) {
       await grantProPeriod(admin, claimed[0].user_id);

@@ -3,6 +3,7 @@ import crypto from 'crypto';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { grantLifetime, grantProPeriod } from '@/lib/pro';
+import { grantExam } from '@/lib/exam-server';
 import { recordCommission } from '@/lib/referral';
 
 export async function POST(req: Request) {
@@ -69,6 +70,9 @@ export async function POST(req: Request) {
 
   if (order.plan === 'lifetime') {
     await grantLifetime(admin, auth.user.id, razorpay_order_id);
+    await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
+  } else if (order.plan?.startsWith('exam:')) {
+    await grantExam(admin, auth.user.id, razorpay_order_id, order.plan.slice(5));
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
   } else if (claimed && claimed.length > 0) {
     await grantProPeriod(admin, auth.user.id);

@@ -192,15 +192,26 @@ const IconCustom = () => (
   </svg>
 );
 
+const IconVault = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="va" />
+    <circle cx="48" cy="50" r="42" fill="url(#va-glow)" />
+    <rect x="14" y="20" width="68" height="18" rx="6" fill="url(#va-gold)" />
+    <rect x="18" y="38" width="60" height="44" rx="8" fill="url(#va-steel)" />
+    <rect x="36" y="48" width="24" height="9" rx="4.5" fill="#E2E8F0" />
+  </svg>
+);
+
 interface Props {
   onSrt: () => void;
   onTat: () => void;
   onWat: () => void;
   onPpdt: () => void;
   onOir: () => void;
+  onVault: () => void;
 }
 
-export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
+export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir, onVault }: Props) {
   const tiles: Tile[] = [
     { key: 'ppdt', label: 'PPDT', caption: 'Picture · Story · Voice', icon: <IconPpdt />, onClick: onPpdt },
     { key: 'oir', label: 'OIR', caption: '10-min speed drills', icon: <IconOir />, onClick: onOir },
@@ -212,6 +223,7 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir }: Props) {
     { key: 'opam', label: 'OPAM', caption: 'Personality test', icon: <IconOpam />, href: '/opam' },
     { key: 'lect', label: 'Lecturette', caption: 'Spin a topic · 3 min', icon: <IconLecturette />, href: '/lecturette' },
     { key: 'custom', label: 'Custom Test', caption: 'Your picture · Your mix', icon: <IconCustom />, href: '/custom' },
+    { key: 'vault', label: 'Vault', caption: 'Saved audio & reports', icon: <IconVault />, onClick: onVault },
   ];
 
   return (

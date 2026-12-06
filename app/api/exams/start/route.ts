@@ -1,0 +1,53 @@
+import { NextResponse } from 'next/server';
+import { createAdminSupabase } from '@/lib/supabase/admin';
+import { attemptView, currentUser, finishAttempt, isAdminUser, ownsSeries } from '@/lib/exam-server';
+
+// Starts a test, resumes the running one, or (without `retake`) shows the last result.
+export async function POST(req: Request) {
+  const user = await currentUser();
+  if (!user) return NextResponse.json({ error: 'Please sign in first' }, { status: 401 });
+  const { testId, retake } = await req.json().catch(() => ({}));
+
+  try {
+    const admin = createAdminSupabase();
+    const { data: test } = await admin.from('mock_tests').select('*').eq('id', Number(testId) || 0).maybeSingle();
+    const adminUser = isAdminUser(user.email);
+    if (!test || (!test.is_published && !adminUser)) {
+      return NextResponse.json({ error: 'Test not found.' }, { status: 404 });
+    }
+    if (!test.is_free && !adminUser && !(await ownsSeries(admin, user.id, test.series_id))) {
+      return NextResponse.json({ error: 'Buy the test series to open this test.', seriesId: test.series_id }, { status: 402 });
+    }
+
+    const { data: last, error: lastErr } = await admin
+      .from('mock_attempts')
+      .select('*')
+      .eq('user_id', user.id)
+      .eq('test_id', test.id)
+      .order('id', { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    if (lastErr) throw new Error(lastErr.message);
+
+    if (last && !last.submitted_at) {
+      const over = Date.now() > new Date(last.ends_at).getTime();
+      return NextResponse.json(attemptView(over ? await finishAttempt(admin, last, test) : last, test));
+    }
+    if (last && !retake) return NextResponse.json(attemptView(last, test));
+
+    const { data: created, error } = await admin
+      .from('mock_attempts')
+      .insert({
+        user_id: user.id,
+        test_id: test.id,
+        ends_at: new Date(Date.now() + test.duration_minutes * 60000).toISOString(),
+      })
+      .select('*')
+      .single();
+    if (error) throw new Error(error.message);
+    return NextResponse.json(attemptView(created, test));
+  } catch (e: any) {
+    console.error('Starting mock test failed', e?.message);
+    return NextResponse.json({ error: 'Could not start the test. Please try again.' }, { status: 500 });
+  }
+}

@@ -1,0 +1,32 @@
+// Exam test series. Add a new object here to launch another exam.
+export const EXAM_SERIES = [
+  {
+    id: 'nda-1-2027',
+    title: 'UPSC NDA 1 2027 Mock Test Series',
+    short: 'NDA 1 2027',
+    examDate: '2027-04-11',
+    // Series access and the free SSB Pack both end when the exam day ends (IST).
+    endsAt: '2027-04-11T23:59:59+05:30',
+    priceInr: 199,
+    // Struck-through value of the SSB Pack that is included free (4 months).
+    ssbValueInr: 399,
+    ssbMonths: 4,
+    language: 'English',
+  },
+];
+
+export type ExamSeries = (typeof EXAM_SERIES)[number];
+export const getSeries = (id: string) => EXAM_SERIES.find((s) => s.id === id);
+export const seriesOpen = (s: ExamSeries) => Date.now() < new Date(s.endsAt).getTime();
+
+export interface MockTestInfo {
+  id: number;
+  title: string;
+  paper: string;
+  duration_minutes: number;
+  question_count: number;
+  is_free: boolean;
+  attempt: { id: number; submitted: boolean; score: number | null } | null;
+}
+
+export type SeriesInfo = ExamSeries & { owned: boolean; tests: MockTestInfo[] };

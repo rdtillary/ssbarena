@@ -6,13 +6,10 @@ import {
   Play,
   Lock,
   Mic,
-  Mic2,
   Timer,
-  PenTool,
-  Images,
-  ListChecks,
-  Archive,
   Shield,
+  GraduationCap,
+  ArrowLeft,
   CheckCircle2,
   Sparkles,
   RotateCcw,
@@ -35,12 +32,22 @@ import { Testimonials } from '@/components/Testimonials';
 import { WatSection } from '@/components/WatSection';
 import { TatSection } from '@/components/TatSection';
 import { SrtSection } from '@/components/SrtSection';
+import { ExamSection } from '@/components/ExamCards';
 
-type Tab = 'home' | 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
+type Tab = 'home' | 'exam' | 'ssb';
+type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
+
+const TABS = [
+  { id: 'home', label: 'Home', icon: Shield },
+  { id: 'exam', label: 'Exam', icon: GraduationCap },
+  { id: 'ssb', label: 'SSB', icon: Mic },
+] as const;
 
 export default function HomePage() {
   const supabase = createClient();
   const [activeTab, setActiveTab] = useState<Tab>('home');
+  // Which drill list is open inside the SSB tab (null = the drill tiles).
+  const [drill, setDrill] = useState<Drill | null>(null);
   const [scenarios, setScenarios] = useState<PPDTScenario[]>(DEFAULT_PPDT_SCENARIOS);
   const [attempts, setAttempts] = useState<UserAttempt[]>([]);
   const [user, setUser] = useState<any>(null);
@@ -132,6 +139,8 @@ export default function HomePage() {
         setReportingDate(saved.date || '');
       }
     } catch {}
+    const wanted = new URLSearchParams(window.location.search).get('tab');
+    if (wanted === 'exam' || wanted === 'ssb') setActiveTab(wanted);
     loadData();
   }, []);
 
@@ -153,6 +162,45 @@ export default function HomePage() {
         .eq('id', user.id);
     }
   };
+
+  const openTab = (tab: Tab) => {
+    setActiveTab(tab);
+    setDrill(null);
+    window.history.replaceState(null, '', tab === 'home' ? '/' : `/?tab=${tab}`);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const openDrill = (d: Drill) => {
+    setActiveTab('ssb');
+    setDrill(d);
+    window.history.replaceState(null, '', '/?tab=ssb');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const drillGrid = (
+    <FeatureGrid
+      onPpdt={() => openDrill('ppdt')}
+      onTat={() => openDrill('tat')}
+      onSrt={() => openDrill('srt')}
+      onWat={() => openDrill('wat')}
+      onOir={() => openDrill('oir')}
+      onVault={() => openDrill('vault')}
+    />
+  );
+
+  const reporting = (
+    <div className="space-y-3">
+      <ReportingTimer
+        centreCode={centre}
+        reportingDate={reportingDate}
+        imageUrl={centreImages[centre]}
+        onSave={handleSaveTarget}
+      />
+      <p className="text-[11px] text-slate-500 text-center">
+        Keep a blank sheet &amp; pen ready before starting PPDT
+      </p>
+    </div>
+  );
 
   const heroSlide = (
     <section className="relative isolate overflow-hidden h-full flex flex-col justify-center p-6 sm:p-8 pb-10 sm:pb-12 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 border border-slate-800">
@@ -217,26 +265,17 @@ export default function HomePage() {
           <Logo />
 
           <nav className="hidden lg:flex items-center gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
-            {(['home', 'ppdt', 'tat', 'wat', 'srt', 'oir', 'vault'] as const).map((tab) => (
+            {TABS.map((tab) => (
               <button
-                key={tab}
-                onClick={() => setActiveTab(tab)}
-                className={`px-4 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition ${
-                  activeTab === tab
-                    ? 'bg-amber-500 text-slate-950'
-                    : 'text-slate-400 hover:text-white'
+                key={tab.id}
+                onClick={() => openTab(tab.id)}
+                className={`px-6 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition ${
+                  activeTab === tab.id ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-white'
                 }`}
               >
-                {tab}
+                {tab.label}
               </button>
             ))}
-            <Link
-              href="/lecturette"
-              className="px-4 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition text-slate-400 hover:text-white"
-            >
-              Lecturette
-            </Link>
-            {/* Download APK link hidden for now (the /download page still exists). */}
           </nav>
 
           <div className="flex items-center gap-2">
@@ -289,48 +328,42 @@ export default function HomePage() {
       </header>
 
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
-        <div className="space-y-3">
-          {activeTab === 'home' && <Carousel slides={slides} />}
+        {activeTab === 'home' && (
+          <>
+            <ExamSection />
+            <section className="space-y-3">
+              <h2 className="text-lg font-black text-white">SSB Drills</h2>
+              {drillGrid}
+            </section>
+            <Carousel slides={slides} />
+            {reporting}
+            <Testimonials />
+          </>
+        )}
 
-          {activeTab === 'home' && (
-            <FeatureGrid
-              onPpdt={() => {
-                setActiveTab('ppdt');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              onTat={() => {
-                setActiveTab('tat');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              onSrt={() => {
-                setActiveTab('srt');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              onWat={() => {
-                setActiveTab('wat');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              onOir={() => {
-                setActiveTab('oir');
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-            />
-          )}
+        {activeTab === 'exam' && <ExamSection />}
 
-          <ReportingTimer
-            centreCode={centre}
-            reportingDate={reportingDate}
-            imageUrl={centreImages[centre]}
-            onSave={handleSaveTarget}
-          />
-          <p className="text-[11px] text-slate-500 text-center">
-            Keep a blank sheet &amp; pen ready before starting PPDT
-          </p>
-        </div>
+        {activeTab === 'ssb' && !drill && (
+          <>
+            <section className="space-y-3">
+              <h2 className="text-lg font-black text-white">SSB Drills</h2>
+              {drillGrid}
+            </section>
+            {reporting}
+          </>
+        )}
 
-        {activeTab === 'home' && <Testimonials />}
+        {activeTab === 'ssb' && drill && (
+          <button
+            type="button"
+            onClick={() => setDrill(null)}
+            className="inline-flex items-center gap-1 text-xs font-bold text-slate-400 hover:text-white"
+          >
+            <ArrowLeft className="w-4 h-4" /> All SSB drills
+          </button>
+        )}
 
-        {activeTab === 'ppdt' && (
+        {activeTab === 'ssb' && drill === 'ppdt' && (
           <section className="space-y-3">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-black text-white">
@@ -423,13 +456,13 @@ export default function HomePage() {
           </section>
         )}
 
-        {activeTab === 'tat' && <TatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'tat' && <TatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
 
-        {activeTab === 'wat' && <WatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'wat' && <WatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
 
-        {activeTab === 'srt' && <SrtSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'srt' && <SrtSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
 
-        {activeTab === 'oir' && (
+        {activeTab === 'ssb' && drill === 'oir' && (
           <section className="space-y-3">
             <h2 className="text-lg font-black text-white">OIR Speed Drills (10-Min Timer)</h2>
             <div className="grid sm:grid-cols-2 gap-3.5">
@@ -474,7 +507,7 @@ export default function HomePage() {
           </section>
         )}
 
-        {activeTab === 'vault' && (
+        {activeTab === 'ssb' && drill === 'vault' && (
           <section className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-black text-white">
@@ -546,38 +579,22 @@ export default function HomePage() {
       {/* Outside <main>: its entrance animation would stop the button floating on screen. */}
       {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-8 h-14">
-        {[
-          { id: 'home', label: 'Home', icon: Shield },
-          { id: 'ppdt', label: 'PPDT', icon: Play },
-          { id: 'tat', label: 'TAT', icon: Images },
-          { id: 'wat', label: 'WAT', icon: PenTool },
-          { id: 'srt', label: 'SRT', icon: ListChecks },
-          { id: 'oir', label: 'OIR', icon: Timer },
-          { id: 'vault', label: 'Vault', icon: Archive },
-        ].map((item) => {
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-3 h-14">
+        {TABS.map((item) => {
           const Icon = item.icon;
-          const active = activeTab === item.id;
           return (
             <button
               key={item.id}
-              onClick={() => setActiveTab(item.id as Tab)}
-              className={`flex flex-col items-center justify-center gap-0.5 text-[9px] font-bold ${
-                active ? 'text-amber-400' : 'text-slate-400'
+              onClick={() => openTab(item.id)}
+              className={`flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold ${
+                activeTab === item.id ? 'text-amber-400' : 'text-slate-400'
               }`}
             >
-              <Icon className="w-4 h-4" />
+              <Icon className="w-5 h-5" />
               {item.label}
             </button>
           );
         })}
-        <Link
-          href="/lecturette"
-          className="flex flex-col items-center justify-center gap-0.5 text-[9px] font-bold text-slate-400"
-        >
-          <Mic2 className="w-4 h-4" />
-          Lecturette
-        </Link>
       </nav>
 
       <AuthModal open={authOpen} onClose={() => setAuthOpen(false)} onAuthenticated={loadData} />
