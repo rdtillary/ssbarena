@@ -60,18 +60,16 @@ CHAPTER CODES (use only these):
 ${list}
 
 RULES
-1. Classify EVERY question of every test listed below. Each question number gets exactly one code.
+1. Classify EVERY question listed below, and only those. Each question number gets exactly one code.
 2. Maths papers use only A codes. GAT papers use only B to J codes.
 3. Judge by the question's content, not by its position in the paper.
 4. Maths: if nothing fits, use A11. GAT: choose the closest chapter (general knowledge / defence / sports / awards = J1).
-5. Question numbers start at 1 and follow the order of the test. Never invent, renumber or skip.
+5. Use the question numbers exactly as shown. Never invent, renumber or skip. "…" means the text was shortened.
 6. Copy each test's title and id exactly as given.
 7. If you do not have the actual questions of a test, do NOT guess: leave that test out and tell me its name.
 
 OUTPUT: only one JSON code block, nothing else, in exactly this shape:
 {"ssb_chapters":1,"tests":[{"id":12,"title":"Exact test title","map":{"A1":"1-5,9","A4":"6-8,10"}}]}
-
-If the answer would be too long, finish whole tests only, and continue with the rest when I say "next".
 
 TESTS
 ${body}`;

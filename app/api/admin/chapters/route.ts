@@ -33,7 +33,7 @@ export async function GET() {
         title: t.title,
         paper: t.paper,
         tagged: t.questions.filter((q: any) => q.chapter).length,
-        questions: t.questions.map((q: any) => ({ q: q.q, options: q.options })),
+        questions: t.questions.map((q: any) => ({ q: q.q, options: q.options, chapter: q.chapter || null })),
       })),
     });
   } catch (e: any) {

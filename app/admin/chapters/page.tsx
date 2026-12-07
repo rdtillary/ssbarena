@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { AdminHeader, Status } from '@/components/AdminUi';
 import { geminiPrompt } from '@/lib/chapters';
 
+const BATCH = 60;
 const btn = 'px-4 py-2 rounded-lg text-xs font-black disabled:opacity-50';
 
 export default function AdminChaptersPage() {
@@ -25,22 +26,31 @@ export default function AdminChaptersPage() {
   };
   useEffect(() => { load(); }, []);
 
+  // One small batch of questions that have no chapter yet (from the ticked tests, or from all).
   const chosen = tests.filter((t) => picked[t.id]);
+  const pending = (chosen.length ? chosen : tests).flatMap((t) =>
+    t.questions.map((q: any, i: number) => ({ t, q, n: i + 1 })).filter((x: any) => !x.q.chapter)
+  );
+  const batch = pending.slice(0, BATCH);
 
-  const copyPrompt = async (withQuestions: boolean) => {
-    const list = chosen.length ? chosen : tests;
-    const body = list
-      .map((t) => {
-        const head = `### id ${t.id} | title: ${t.title} | paper: ${t.paper} | ${t.questions.length} questions`;
-        if (!withQuestions) return head;
-        return `${head}\n${t.questions.map((q: any, i: number) => `${i + 1}. ${q.q.replace(/\s+/g, ' ')} [${q.options.join(' / ')}]`).join('\n')}`;
+  const copyPrompt = async () => {
+    let last = 0;
+    const body = batch
+      .map(({ t, q, n }: any) => {
+        const head = t.id === last ? '' : `\n### id ${t.id} | title: ${t.title} | paper: ${t.paper}\n`;
+        last = t.id;
+        const text = q.q.replace(/\s+/g, ' ');
+        // Long questions keep their start and end; options are only needed when the question says little.
+        const short = text.length > 200 ? `${text.slice(0, 70)} … ${text.slice(-120)}` : text;
+        const options = text.length < 90 ? ` [${q.options.map((o: string) => o.slice(0, 30)).join(' / ')}]` : '';
+        return `${head}${n}. ${short}${options}`;
       })
-      .join('\n\n');
+      .join('\n');
     const text = geminiPrompt(body);
     try {
       await navigator.clipboard.writeText(text);
       setShown('');
-      setMessage(`Prompt copied for ${list.length} test(s). Paste it into Gemini.`);
+      setMessage(`Copied ${batch.length} questions. Paste into Gemini, then paste its code below.`);
     } catch {
       setShown(text);
       setMessage('Copy the prompt from the box below.');
@@ -70,7 +80,7 @@ export default function AdminChaptersPage() {
       <section className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
         <h2 className="text-sm font-black text-white">1. Get the code from Gemini</h2>
         <p className="text-xs text-slate-400">
-          Tick a few tests (3 to 5 at a time is most accurate), or none for all. “With questions” is the safer choice: Gemini reads the real questions instead of relying on memory.
+          Each copy holds up to {BATCH} unsorted questions. Copy, paste into Gemini, paste its code below and segregate. Then copy the next batch. Tick tests to do those first.
         </p>
         <div className="max-h-64 overflow-y-auto divide-y divide-slate-800 rounded-lg border border-slate-800">
           {tests.map((t) => (
@@ -81,10 +91,9 @@ export default function AdminChaptersPage() {
             </label>
           ))}
         </div>
-        <div className="flex flex-wrap gap-2">
-          <button type="button" disabled={!tests.length} onClick={() => copyPrompt(true)} className={`${btn} bg-amber-500 text-slate-950`}>Copy prompt with questions</button>
-          <button type="button" disabled={!tests.length} onClick={() => copyPrompt(false)} className={`${btn} bg-slate-800`}>Copy prompt (test names only)</button>
-        </div>
+        <button type="button" disabled={!batch.length} onClick={copyPrompt} className={`${btn} bg-amber-500 text-slate-950`}>
+          {batch.length ? `Copy next batch (${batch.length} of ${pending.length} left)` : 'All questions are sorted'}
+        </button>
         {shown && <textarea readOnly value={shown} rows={8} onFocus={(e) => e.target.select()} className="w-full p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs font-mono text-slate-200" />}
       </section>
 
