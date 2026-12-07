@@ -7,8 +7,13 @@ import { ArrowLeft, Lock } from 'lucide-react';
 import { SeriesCard, useSeries } from '@/components/ExamCards';
 import { MockTestInfo } from '@/lib/exams';
 
-// A test counts as a Mock PYQ when its title or paper mentions PYQ / previous year; everything else is a mini test.
-const isPyq = (t: MockTestInfo) => /pyq|previous\s*year|past\s*paper/i.test(`${t.title} ${t.paper}`);
+// The type is read from the test name. PYQ: "PYQ", "previous year", "past paper", "NDA 2023 (I)" style names. Everything else is a mini mock.
+const isPyq = (t: MockTestInfo) => /pyq|previous[\s-]*year|past[\s-]*paper|\b(19|20)\d{2}\b/i.test(`${t.title} ${t.paper}`) && !/mini/i.test(t.title);
+
+// Natural order inside a tab: "Mock 2" before "Mock 10"; the newest year first for PYQs.
+const byName = (a: MockTestInfo, b: MockTestInfo) => a.title.localeCompare(b.title, undefined, { numeric: true, sensitivity: 'base' });
+const yearOf = (t: MockTestInfo) => Number(/\b(19|20)\d{2}\b/.exec(t.title)?.[0] || 0);
+const byYearDesc = (a: MockTestInfo, b: MockTestInfo) => yearOf(b) - yearOf(a) || byName(a, b);
 
 export default function SeriesPage() {
   const id = String(useParams().series);
@@ -57,8 +62,8 @@ export default function SeriesPage() {
           <SeriesCard s={s} detail={false} onBought={reload} />
           {s.owned && <p className="text-xs font-bold text-emerald-400">Unlocked till your exam day.</p>}
           {(() => {
-            const mini = s.tests.filter((t) => !isPyq(t));
-            const pyq = s.tests.filter(isPyq);
+            const mini = s.tests.filter((t) => !isPyq(t)).sort(byName);
+            const pyq = s.tests.filter(isPyq).sort(byYearDesc);
             const tabs = [
               { key: 'mini' as const, label: 'Mini Mocks', list: mini },
               { key: 'pyq' as const, label: 'Previous Year Questions', list: pyq },
