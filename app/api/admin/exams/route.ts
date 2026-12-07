@@ -95,7 +95,25 @@ export async function POST(req: Request) {
 
 export async function PATCH(req: Request) {
   if (!(await verifyAdmin())) return denied();
-  const { id, is_free, is_published } = await req.json().catch(() => ({}));
+  const { id, is_free, is_published, images } = await req.json().catch(() => ({}));
+
+  // Bulk question images: { id, images: { "3": "https://...", "7": "https://..." } } (keys are 1-based question numbers).
+  if (images && typeof images === 'object') {
+    const admin = createAdminSupabase();
+    const { data: test, error: readErr } = await admin.from('mock_tests').select('questions').eq('id', Number(id) || 0).single();
+    if (readErr || !test) return bad(readErr?.message || 'Test not found.');
+    const questions = Array.isArray(test.questions) ? [...test.questions] : [];
+    let applied = 0;
+    for (const [num, url] of Object.entries(images as Record<string, unknown>)) {
+      const i = Number(num) - 1;
+      if (!Number.isInteger(i) || i < 0 || i >= questions.length || typeof url !== 'string') continue;
+      questions[i] = { ...questions[i], image: url };
+      applied++;
+    }
+    const { error: upErr } = await admin.from('mock_tests').update({ questions }).eq('id', Number(id));
+    if (upErr) return bad(upErr.message);
+    return NextResponse.json({ success: true, applied, total: questions.length });
+  }
   const patch: Record<string, boolean> = {};
   if (typeof is_free === 'boolean') patch.is_free = is_free;
   if (typeof is_published === 'boolean') patch.is_published = is_published;

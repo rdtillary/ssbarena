@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { AdminHeader, Status } from '@/components/AdminUi';
 import { EXAM_SERIES } from '@/lib/exams';
+import { ExamImagePanel } from '@/components/ExamImagePanel';
 
 const SAMPLE = {
   series_id: EXAM_SERIES[0].id,
@@ -121,6 +122,8 @@ export default function AdminExamsPage() {
           </button>
         </div>
       </div>
+
+      <ExamImagePanel tests={tests} onDone={load} />
 
       {tests.map((t) => (
         <div key={t.id} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
