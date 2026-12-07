@@ -1,5 +1,5 @@
 import React from 'react';
-import { SUBJECTS, PaperKind, Subject } from '@/lib/chapters';
+import { SUBJECTS, PaperKind, Chapter } from '@/lib/chapters';
 
 export interface ChapterStats { bank: Record<string, number>; pyqAvg: Record<string, number>; papers: Record<PaperKind, number> }
 
@@ -9,113 +9,103 @@ const TONES: Record<string, string> = {
 };
 const range = (min: number, max: number) => (min === max ? `${min}` : `${min}–${max}`);
 const mid = (c: { min: number; max: number }) => (c.min + c.max) / 2;
+const round = (n: number) => Math.round(n * 10) / 10;
 
-/** Paper blueprint: expected weightage band per chapter against the real previous year average. */
+interface Point { name: string; expected: number; avg: number | null }
+
+/** Spider graph: expected questions (amber) against the previous year average (white). */
+function Spider({ points }: { points: Point[] }) {
+  const R = 90;
+  const top = Math.ceil(Math.max(...points.map((p) => Math.max(p.expected, p.avg || 0))) / 5) * 5;
+  const at = (i: number, r: number) => {
+    const t = (i / points.length) * 2 * Math.PI - Math.PI / 2;
+    return [Math.cos(t) * r, Math.sin(t) * r];
+  };
+  const shape = (values: number[]) => values.map((v, i) => at(i, (v / top) * R).map((n) => n.toFixed(1)).join(',')).join(' ');
+  const hasAvg = points.every((p) => p.avg !== null);
+  return (
+    <svg viewBox="-170 -125 340 250" className="w-full max-w-lg mx-auto" role="img" aria-label="Spider graph of chapter weightage. The same numbers are listed below.">
+      {[0.25, 0.5, 0.75, 1].map((g) => <polygon key={g} points={shape(points.map(() => top * g))} fill="none" stroke="#ffffff1f" />)}
+      {points.map((p, i) => {
+        const [x, y] = at(i, R);
+        const [lx, ly] = at(i, R + 10);
+        const anchor = Math.abs(lx) < 10 ? 'middle' : lx > 0 ? 'start' : 'end';
+        // Long names go on two lines so they fit on a phone.
+        const words = p.name.split(' ');
+        const lines = p.name.length > 12 && words.length > 1 ? [words[0], words.slice(1).join(' ')] : [p.name];
+        return (
+          <g key={p.name}>
+            <line x1={0} y1={0} x2={x} y2={y} stroke="#ffffff1f" />
+            <text textAnchor={anchor} fontSize="9.5" fontWeight="700" fill="#e2e8f0">
+              {lines.map((l, j) => <tspan key={l} x={lx} y={ly + 3 + (j - (lines.length - 1) / 2) * 11}>{l}</tspan>)}
+            </text>
+          </g>
+        );
+      })}
+      <polygon points={shape(points.map((p) => p.expected))} fill="#fbbf2433" stroke="#fbbf24" strokeWidth="2" />
+      {hasAvg && <polygon points={shape(points.map((p) => p.avg!))} fill="none" stroke="#ffffff" strokeWidth="2" />}
+      {[0.5, 1].map((g) => <text key={g} x={3} y={-R * g + 9} fontSize="8" fill="#94a3b8">{top * g}</text>)}
+    </svg>
+  );
+}
+
+/** Chapter weightage: a spider graph, then one bar per chapter, biggest first. */
 export function WeightageChart({ paper, stats }: { paper: PaperKind; stats: ChapterStats | null }) {
   const subjects = SUBJECTS.filter((s) => s.paper === paper);
   const chapters = subjects.flatMap((s) => s.chapters);
   const papers = stats?.papers[paper] || 0;
   const avg = (code: string) => (papers ? stats!.pyqAvg[code] || 0 : null);
-  const scale = Math.ceil(Math.max(...chapters.map((c) => Math.max(c.max, avg(c.code) || 0))) / 5) * 5;
-  const pct = (n: number) => `${(n / scale) * 100}%`;
-  const bank = chapters.reduce((a, c) => a + (stats?.bank[c.code] || 0), 0);
+  // Real previous year numbers when we have them, otherwise the middle of the expected range.
+  const value = (c: Chapter) => avg(c.code) ?? mid(c);
+  const scale = Math.max(...chapters.map(value));
 
-  // Composition ribbon: chapters for Maths, subjects for GAT (midpoint of each range).
-  const parts = paper === 'maths'
-    ? [...chapters].sort((a, b) => mid(b) - mid(a)).map((c, i) => ({ name: c.name, value: mid(c), color: '#fbbf24', opacity: 1 - i * 0.075 }))
-    : subjects.map((s: Subject) => ({ name: s.name, value: mid(s), color: TONES[s.name], opacity: 1 }));
-  const total = parts.reduce((a, p) => a + p.value, 0);
+  // Maths has one point per chapter; GAT has too many chapters, so one point per subject.
+  const points: Point[] = paper === 'maths'
+    ? chapters.map((c) => ({ name: c.name.replace('Matrices & Determinants', 'Matrices & Det.'), expected: mid(c), avg: avg(c.code) }))
+    : subjects.map((s) => ({ name: s.name, expected: mid(s), avg: papers ? round(s.chapters.reduce((a, c) => a + avg(c.code)!, 0)) : null }));
 
   return (
-    <figure className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-[#111a2e] to-[#0a0f1d] shadow-2xl shadow-black/50">
-      <div aria-hidden className="absolute -top-24 -right-16 w-72 h-72 rounded-full bg-amber-500/10 blur-3xl" />
-      <figcaption className="relative p-5 sm:p-7 pb-4">
-        <p className="text-[10px] font-black uppercase tracking-[0.28em] text-amber-400">Paper blueprint</p>
-        <h2 className="mt-1.5 text-xl sm:text-2xl font-black tracking-tight text-white">
-          {paper === 'maths' ? 'Mathematics weightage' : 'GAT weightage'}
-        </h2>
-        <div className="mt-4 grid grid-cols-3 divide-x divide-white/10 rounded-2xl border border-white/10 bg-white/[0.03]">
-          {[
-            [paper === 'maths' ? '120' : '150', 'Questions per paper'],
-            [bank ? bank.toLocaleString('en-IN') : '—', 'In chapter bank'],
-            [papers || '—', 'PYQ papers analysed'],
-          ].map(([v, l]) => (
-            <div key={l} className="px-3 py-3 text-center">
-              <p className="text-xl sm:text-2xl font-black text-white tabular-nums">{v}</p>
-              <p className="text-[9px] sm:text-[10px] font-semibold uppercase tracking-wider text-slate-400">{l}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-5 flex h-3 gap-[2px] overflow-hidden rounded-full" role="img" aria-label="Share of the paper">
-          {parts.map((p) => (
-            <div key={p.name} title={`${p.name}: about ${Math.round((p.value / total) * 100)}%`} style={{ width: `${(p.value / total) * 100}%`, background: p.color, opacity: p.opacity }} />
-          ))}
-        </div>
-        <ul className="mt-2.5 flex flex-wrap gap-x-3 gap-y-1 text-[10px] text-slate-400">
-          {parts.slice(0, paper === 'maths' ? 4 : parts.length).map((p) => (
-            <li key={p.name} className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-sm" style={{ background: p.color, opacity: p.opacity }} />
-              {p.name} <b className="text-slate-200">{Math.round((p.value / total) * 100)}%</b>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-1.5 border-t border-white/10 pt-4 text-[11px] text-slate-300">
-          <span className="flex items-center gap-2"><span className="w-6 h-2.5 rounded-full bg-amber-400/30 ring-1 ring-amber-400/70" /> Expected range</span>
-          <span className="flex items-center gap-2"><span className="w-3 h-3 rounded-full bg-white ring-2 ring-slate-900" /> Previous year average</span>
+    <figure className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#111a2e] to-[#0a0f1d] p-4 sm:p-6">
+      <figcaption>
+        <h2 className="text-lg sm:text-xl font-black text-white">{paper === 'maths' ? 'Mathematics' : 'GAT'} chapter weightage</h2>
+        <p className="mt-1 text-xs text-slate-400">
+          Paper has {paper === 'maths' ? 120 : 150} questions. {papers ? `Based on ${papers} previous year paper${papers === 1 ? '' : 's'}.` : 'Showing expected numbers for now.'}
+        </p>
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-300">
+          <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-amber-400" /> Expected</span>
+          {papers > 0 && <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-white" /> Previous year average</span>}
         </div>
       </figcaption>
 
-      <div className="relative px-5 sm:px-7 pb-5 space-y-5">
-        {subjects.map((s) => (
-          <section key={s.name}>
-            {paper === 'gat' && (
-              <h3 className="mb-1 flex items-center gap-2 text-[11px] font-black uppercase tracking-[0.18em] text-white">
-                <span className="w-1 h-3.5 rounded-full" style={{ background: TONES[s.name] }} />
-                {s.name}
-                <span className="ml-auto font-bold normal-case tracking-normal text-slate-400">{range(s.min, s.max)} Qs</span>
-              </h3>
-            )}
-            <ul>
-              {s.chapters.map((c) => {
-                const a = avg(c.code);
-                const tone = TONES[s.name];
-                return (
-                  <li key={c.code} className="grid grid-cols-[minmax(0,1fr)_auto] sm:grid-cols-[190px_minmax(0,1fr)_112px] items-center gap-x-4 gap-y-1.5 py-2.5 border-b border-white/[0.06] last:border-0">
-                    <div className="min-w-0">
-                      <p className="text-xs font-bold text-slate-100 leading-tight">{c.name}</p>
-                      <p className="text-[10px] text-slate-500">{stats?.bank[c.code] || 0} to practise</p>
-                    </div>
-                    <div className="order-3 col-span-2 sm:order-none sm:col-span-1 relative h-3">
-                      <div className="absolute inset-x-0 top-1/2 h-px bg-white/10" />
-                      {[0.25, 0.5, 0.75, 1].map((g) => <div key={g} className="absolute top-0 h-full w-px bg-white/[0.07]" style={{ left: `${g * 100}%` }} />)}
-                      <div
-                        className="absolute top-0 h-full rounded-full border"
-                        style={{ left: pct(c.min), width: `max(12px, ${pct(c.max - c.min)})`, background: `${tone}40`, borderColor: `${tone}b3` }}
-                      />
-                      {a !== null && <span className="absolute top-1/2 w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white ring-2 ring-[#0a0f1d] shadow-[0_0_10px_rgba(255,255,255,0.55)]" style={{ left: pct(a) }} />}
-                    </div>
-                    <p className="text-right text-xs tabular-nums">
-                      <span className="font-black" style={{ color: tone }}>{range(c.min, c.max)}</span>
-                      <span className="ml-2 inline-block w-9 font-black text-white">{a === null ? '—' : a}</span>
-                    </p>
-                  </li>
-                );
-              })}
-            </ul>
-          </section>
-        ))}
-        <div className="hidden sm:grid grid-cols-[190px_minmax(0,1fr)_112px] gap-x-4 text-[9px] text-slate-500 tabular-nums">
-          <span />
-          <div className="flex justify-between"><span>0</span><span>{scale / 2}</span><span>{scale} Qs</span></div>
-          <span />
-        </div>
-        <p className="text-[10px] leading-relaxed text-slate-500">
-          Expected ranges are approximate coaching estimates, not an official UPSC split.
-          {papers ? ` Averages come from ${papers} previous year paper${papers === 1 ? '' : 's'} in this series.` : ' Previous year averages appear once those papers are sorted into chapters.'}
-        </p>
-      </div>
+      <div className="mt-2"><Spider points={points} /></div>
+
+      <h3 className="mt-4 text-sm font-black text-white">Study the top chapters first</h3>
+      {subjects.map((s) => (
+        <section key={s.name} className="mt-3">
+          {paper === 'gat' && (
+            <h4 className="mb-1 flex justify-between text-[11px] font-black uppercase tracking-wider" style={{ color: TONES[s.name] }}>
+              <span>{s.name}</span><span className="text-slate-400">{range(s.min, s.max)} Qs</span>
+            </h4>
+          )}
+          <ol>
+            {[...s.chapters].sort((a, b) => value(b) - value(a)).map((c) => (
+              <li key={c.code} className="py-2 border-b border-white/[0.06] last:border-0">
+                <div className="flex items-baseline justify-between gap-3">
+                  <span className="text-xs font-bold text-slate-100">{c.name}</span>
+                  <span className="shrink-0 text-sm font-black text-white tabular-nums">{avg(c.code) ?? range(c.min, c.max)} <span className="text-[10px] font-semibold text-slate-400">Qs</span></span>
+                </div>
+                <div className="mt-1 h-2 rounded-full bg-white/[0.07]">
+                  <div className="h-full rounded-full" style={{ width: `${(value(c) / scale) * 100}%`, background: TONES[s.name] }} />
+                </div>
+                <p className="mt-1 text-[10px] text-slate-500">
+                  {papers > 0 && `Expected ${range(c.min, c.max)} · `}{stats?.bank[c.code] || 0} to practise
+                </p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+      <p className="mt-3 text-[10px] leading-relaxed text-slate-500">Expected numbers are approximate coaching estimates, not an official UPSC split.</p>
     </figure>
   );
 }

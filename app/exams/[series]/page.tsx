@@ -18,7 +18,7 @@ export default function SeriesPage() {
   const id = String(useParams().series);
   const { series, error, reload } = useSeries();
   const s = series?.find((x) => x.id === id);
-  const [tab, setTab] = useState<'mini' | 'pyq' | 'chapter'>('mini');
+  const [tab, setTab] = useState<'chapter' | 'pyq' | 'mini'>('chapter');
 
   const row = (t: MockTestInfo) => {
     const open = t.is_free || s!.owned;
@@ -66,14 +66,14 @@ export default function SeriesPage() {
             const mini = full.filter((t) => !isPyqTest(t)).sort(byName);
             const pyq = full.filter(isPyqTest).sort(byYearDesc);
             const tabs = [
-              { key: 'mini' as const, label: 'Mini Mocks', list: mini },
-              { key: 'pyq' as const, label: 'Previous Year Questions', list: pyq },
-              { key: 'chapter' as const, label: 'Chapter-wise Tests', list: chapter },
+              { key: 'chapter' as const, label: 'Check Chapterwise Weightage', list: chapter },
+              { key: 'pyq' as const, label: `PYQ (${pyq.length})`, list: pyq },
+              { key: 'mini' as const, label: `Mini Test (${mini.length})`, list: mini },
             ];
             const cur = tabs.find((x) => x.key === tab)!;
             return (
               <section className="space-y-3 pt-2">
-                <div role="tablist" className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-slate-900 border border-slate-800">
+                <div role="tablist" className="grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-900 border border-slate-800">
                   {tabs.map((x) => (
                     <button
                       key={x.key}
@@ -81,9 +81,9 @@ export default function SeriesPage() {
                       role="tab"
                       aria-selected={tab === x.key}
                       onClick={() => setTab(x.key)}
-                      className={`py-2.5 px-1 rounded-lg text-[11px] sm:text-xs leading-tight font-black ${tab === x.key ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:bg-slate-800'}`}
+                      className={`${x.key === 'chapter' ? 'col-span-2 py-3.5 text-sm border border-amber-500/50' : 'py-2.5 text-xs'} px-1 rounded-lg leading-tight font-black ${tab === x.key ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:bg-slate-800'}`}
                     >
-                      {x.label} ({x.list.length})
+                      {x.label}
                     </button>
                   ))}
                 </div>
