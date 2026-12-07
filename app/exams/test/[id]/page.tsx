@@ -135,19 +135,122 @@ export default function MockTestPage() {
     return (
       <main className="max-w-3xl mx-auto px-4 py-6 pb-24 space-y-4">
         <Link href={`/exams/${test.series_id}`} className="text-xs font-bold text-slate-400">← Back to series</Link>
-        <section className="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center space-y-2">
-          <h1 className="text-base font-black text-white">{test.title}</h1>
-          <p className="text-3xl font-black text-amber-400">{result.score} / {test.max}</p>
-          <p className="text-xs text-slate-300">
-            {result.correct} correct · {result.wrong} wrong · {result.skipped} skipped
-          </p>
-          <button type="button" onClick={() => start(true)} className="px-4 py-2 rounded-lg bg-slate-800 text-xs font-bold">
-            Retake test
-          </button>
-          {error && <p className="text-xs text-red-300">{error}</p>}
-        </section>
+        {(() => {
+          const stats = view.stats;
+          const total = test.questions.length;
+          const attempted = result.correct + result.wrong;
+          const accuracy = attempted ? Math.round((result.correct / attempted) * 100) : 0;
+          const gained = Math.round(result.correct * test.marks_correct * 100) / 100;
+          const lost = Math.round(result.wrong * test.marks_wrong * 100) / 100;
+          const pct = test.max ? Math.round((result.score / test.max) * 100) : 0;
+          // Guessing only pays when accuracy is above this line.
+          const breakEven = Math.round((test.marks_wrong / (test.marks_correct + test.marks_wrong)) * 100);
+          const tips: string[] = [];
+          if (!attempted) tips.push('You did not attempt any question. Start with the ones you are sure of.');
+          else {
+            if (accuracy >= 80) tips.push(`Strong accuracy (${accuracy}%). You can safely attempt a few more questions to push the score up.`);
+            else if (accuracy >= 60) tips.push(`Decent accuracy (${accuracy}%). Revise the wrong ones below to turn them into marks.`);
+            else tips.push(`Accuracy is ${accuracy}%. Attempt only the questions you can reason out; wrong answers cost ${Math.round(test.marks_wrong * 100) / 100} marks each.`);
+            if (accuracy < breakEven + 10 && result.wrong > 0) tips.push(`Guessing is risky here: you need over ${breakEven}% accuracy for an extra attempt to be worth it.`);
+            if (lost > gained * 0.4) tips.push(`Negative marking cost you ${lost} marks. Skipping the doubtful questions would have saved most of it.`);
+            if (attempted / total < 0.6) tips.push(`You attempted ${attempted} of ${total}. Work on speed so more questions get a fair try.`);
+          }
+          if (stats) {
+            if (result.score >= stats.avgScore) tips.push(`You scored ${Math.round((result.score - stats.avgScore) * 100) / 100} above the average of ${stats.avgScore}.`);
+            else tips.push(`You are ${Math.round((stats.avgScore - result.score) * 100) / 100} marks below the average of ${stats.avgScore}. The review below shows where to gain.`);
+          }
+          const box = (label: string, value: React.ReactNode, tone = 'text-white') => (
+            <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 text-center">
+              <p className={`text-lg font-black ${tone}`}>{value}</p>
+              <p className="text-[10px] font-bold text-slate-400 uppercase tracking-wide">{label}</p>
+            </div>
+          );
+          const cmp = (label: string, mine: number, other: number | null | undefined, unit = '') => {
+            if (other === null || other === undefined) return null;
+            const max = Math.max(Math.abs(mine), Math.abs(other), 1);
+            return (
+              <div className="space-y-1">
+                <p className="text-[11px] font-bold text-slate-300">{label}</p>
+                {[['You', mine, 'bg-amber-500'], ['Average', other, 'bg-slate-500']].map(([n, v, c]: any) => (
+                  <div key={n} className="flex items-center gap-2 text-[11px] text-slate-400">
+                    <span className="w-14">{n}</span>
+                    <div className="flex-1 h-2 rounded-full bg-slate-800 overflow-hidden">
+                      <div className={`h-full ${c}`} style={{ width: `${Math.max(0, (v / max) * 100)}%` }} />
+                    </div>
+                    <span className="w-14 text-right font-bold text-slate-200">{v}{unit}</span>
+                  </div>
+                ))}
+              </div>
+            );
+          };
+          return (
+            <>
+              <section className="p-5 rounded-2xl bg-slate-900 border border-slate-800 text-center space-y-2">
+                <h1 className="text-base font-black text-white">{test.title}</h1>
+                <p className="text-4xl font-black text-amber-400">{result.score} <span className="text-lg text-slate-400">/ {test.max}</span></p>
+                <p className="text-xs text-slate-300">{pct}% of the full marks</p>
+                {stats && stats.rank && (
+                  <p className="text-xs font-bold text-emerald-400">
+                    Rank {stats.rank} of {stats.people} · ahead of {stats.beat}% of candidates
+                  </p>
+                )}
+                <button type="button" onClick={() => start(true)} className="px-4 py-2 rounded-lg bg-slate-800 text-xs font-bold">
+                  Retake test
+                </button>
+                {error && <p className="text-xs text-red-300">{error}</p>}
+              </section>
+
+              <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                <h2 className="text-sm font-black text-white">Your performance</h2>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  {box('Attempted', `${attempted}/${total}`)}
+                  {box('Correct', result.correct, 'text-emerald-400')}
+                  {box('Wrong', result.wrong, 'text-red-400')}
+                  {box('Skipped', result.skipped, 'text-slate-300')}
+                </div>
+                <div className="grid grid-cols-3 gap-2">
+                  {box('Accuracy', `${accuracy}%`)}
+                  {box('Marks gained', `+${gained}`, 'text-emerald-400')}
+                  {box('Lost to negatives', `−${lost}`, 'text-red-400')}
+                </div>
+                <div className="flex h-3 rounded-full overflow-hidden bg-slate-800">
+                  <div className="bg-emerald-500" style={{ width: `${(result.correct / total) * 100}%` }} />
+                  <div className="bg-red-500" style={{ width: `${(result.wrong / total) * 100}%` }} />
+                </div>
+              </section>
+
+              {stats && (
+                <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+                  <h2 className="text-sm font-black text-white">Average performance · {stats.people} candidate{stats.people === 1 ? '' : 's'}</h2>
+                  {cmp('Score', result.score, stats.avgScore)}
+                  {cmp('Questions attempted', attempted, stats.avgAttempted)}
+                  {cmp('Accuracy', accuracy, stats.avgAccuracy, '%')}
+                  <p className="text-[11px] text-slate-400">Topper scored {stats.topScore}. Each candidate is counted once, with their latest submitted attempt.</p>
+                </section>
+              )}
+
+              <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+                <h2 className="text-sm font-black text-white">Analysis</h2>
+                <ul className="space-y-1.5 text-xs text-slate-300 list-disc pl-4">
+                  {tips.map((t, i) => <li key={i}>{t}</li>)}
+                </ul>
+                <p className="text-[11px] font-bold text-slate-400 pt-1">Question map (tap to jump)</p>
+                <div className="grid gap-1" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(30px, 1fr))' }}>
+                  {test.questions.map((q: any, i: number) => {
+                    const a = answers[i];
+                    const tone = a === undefined || a === null ? 'bg-slate-800 text-slate-400' : q.answer < 0 ? 'bg-slate-700 text-slate-200' : a === q.answer ? 'bg-emerald-500 text-slate-950' : 'bg-red-500 text-white';
+                    return (
+                      <a key={i} href={`#q${i + 1}`} className={`h-8 rounded-md text-[11px] font-bold flex items-center justify-center ${tone}`}>{i + 1}</a>
+                    );
+                  })}
+                </div>
+                <p className="text-[10px] text-slate-500">Green correct · Red wrong · Grey skipped</p>
+              </section>
+            </>
+          );
+        })()}
         {test.questions.map((q: any, i: number) => (
-          <div key={i} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-sm">
+          <div key={i} id={`q${i + 1}`} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-sm scroll-mt-4">
             <p className="font-bold text-white whitespace-pre-wrap">{i + 1}. {q.q}</p>
             {q.image && <img src={q.image} alt="Question figure" className="max-w-full rounded-lg bg-white" />}
             {q.options.map((o: string, k: number) => (

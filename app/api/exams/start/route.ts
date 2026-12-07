@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { attemptView, currentUser, finishAttempt, isAdminUser, ownsSeries } from '@/lib/exam-server';
+import { attemptViewWithStats, currentUser, finishAttempt, isAdminUser, ownsSeries } from '@/lib/exam-server';
 
 // Starts a test, resumes the running one, or (without `retake`) shows the last result.
 export async function POST(req: Request) {
@@ -31,9 +31,9 @@ export async function POST(req: Request) {
 
     if (last && !last.submitted_at) {
       const over = Date.now() > new Date(last.ends_at).getTime();
-      return NextResponse.json(attemptView(over ? await finishAttempt(admin, last, test) : last, test));
+      return NextResponse.json(await attemptViewWithStats(admin, over ? await finishAttempt(admin, last, test) : last, test));
     }
-    if (last && !retake) return NextResponse.json(attemptView(last, test));
+    if (last && !retake) return NextResponse.json(await attemptViewWithStats(admin, last, test));
 
     const { data: created, error } = await admin
       .from('mock_attempts')
@@ -45,7 +45,7 @@ export async function POST(req: Request) {
       .select('*')
       .single();
     if (error) throw new Error(error.message);
-    return NextResponse.json(attemptView(created, test));
+    return NextResponse.json(await attemptViewWithStats(admin, created, test));
   } catch (e: any) {
     console.error('Starting mock test failed', e?.message);
     return NextResponse.json({ error: 'Could not start the test. Please try again.' }, { status: 500 });

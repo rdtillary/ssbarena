@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { attemptView, currentUser, finishAttempt } from '@/lib/exam-server';
+import { attemptViewWithStats, currentUser, finishAttempt } from '@/lib/exam-server';
 
 // Network delay allowed after the timer ends.
 const GRACE_MS = 60_000;
@@ -36,7 +36,7 @@ export async function POST(req: Request, { params }: { params: { id: string } })
       attempt.answers = clean;
     }
 
-    if (body.submit || late) return NextResponse.json(attemptView(await finishAttempt(admin, attempt, test), test));
+    if (body.submit || late) return NextResponse.json(await attemptViewWithStats(admin, await finishAttempt(admin, attempt, test), test));
     return NextResponse.json({ saved: true });
   } catch (e: any) {
     console.error('Saving mock attempt failed', e?.message);

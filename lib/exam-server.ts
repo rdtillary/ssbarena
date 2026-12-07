@@ -141,3 +141,48 @@ export function attemptView(attempt: any, test: any) {
       : null,
   };
 }
+
+/** How everyone did on a test: one (latest submitted) attempt per person. */
+export async function testStats(admin: any, testId: number, myScore: number | null) {
+  const { data } = await admin
+    .from('mock_attempts')
+    .select('user_id, score, correct, wrong')
+    .eq('test_id', testId)
+    .not('submitted_at', 'is', null)
+    .order('id', { ascending: false })
+    .limit(5000);
+  const seen = new Set<string>();
+  const rows: { score: number; correct: number; wrong: number }[] = [];
+  for (const r of data || []) {
+    if (seen.has(r.user_id)) continue;
+    seen.add(r.user_id);
+    rows.push({ score: Number(r.score), correct: r.correct, wrong: r.wrong });
+  }
+  const n = rows.length;
+  if (!n) return null;
+  const avg = (f: (r: (typeof rows)[number]) => number) => rows.reduce((a, r) => a + f(r), 0) / n;
+  const attempted = rows.filter((r) => r.correct + r.wrong > 0);
+  const round = (x: number) => Math.round(x * 100) / 100;
+  return {
+    people: n,
+    avgScore: round(avg((r) => r.score)),
+    topScore: round(Math.max(...rows.map((r) => r.score))),
+    avgAccuracy: attempted.length ? Math.round((attempted.reduce((a, r) => a + r.correct / (r.correct + r.wrong), 0) / attempted.length) * 100) : null,
+    avgAttempted: Math.round(avg((r) => r.correct + r.wrong)),
+    rank: myScore === null ? null : rows.filter((r) => r.score > myScore).length + 1,
+    beat: myScore === null ? null : Math.round((rows.filter((r) => r.score < myScore).length / n) * 100),
+  };
+}
+
+/** attemptView plus, for a submitted attempt, how the rest of the candidates did. */
+export async function attemptViewWithStats(admin: any, attempt: any, test: any) {
+  const view: any = attemptView(attempt, test);
+  if (view.submitted) {
+    try {
+      view.stats = await testStats(admin, test.id, Number(attempt.score));
+    } catch {
+      view.stats = null;
+    }
+  }
+  return view;
+}
