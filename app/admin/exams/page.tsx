@@ -57,7 +57,7 @@ export default function AdminExamsPage() {
       const res = await fetch('/api/admin/exams', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: f.text });
       const d = await res.json().catch(() => ({}));
       if (res.ok) okCount++;
-      out.push(res.ok ? `✓ ${f.name}: ${d.count} questions, published` : `✗ ${f.name}: ${d.error || 'Failed'}`);
+      out.push(res.ok ? (d.skipped ? `✓ ${f.name}: already uploaded, skipped` : `✓ ${f.name}: ${d.count} questions, published`) : `✗ ${f.name}: ${d.error || 'Failed'}`);
       setLog([...out]);
     }
     setMessage(`Imported ${okCount} of ${files.length} files and published them.`);

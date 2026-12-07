@@ -62,10 +62,13 @@ export async function POST(req: Request) {
     else if (/^[1-4]$/.test(raw)) answer = Number(raw) - 1;
     else if (raw) answer = options.findIndex((o) => o.toLowerCase() === raw.toLowerCase());
 
-    if (options.length !== 4 || answer < 0) {
+    // An answer of * (or ?, none, bonus) means the key gives no single answer: stored as -1 and left out of the marking.
+    if (/^[*?]$|^(none|dropped|bonus)$/i.test(raw)) answer = -1;
+    else if (answer < 0) answer = -2;
+    if (options.length !== 4 || answer === -2) {
       const why = [
         options.length !== 4 ? `${options.length} options found (need 4)` : '',
-        answer < 0 ? `answer "${raw}" is not A, B, C or D` : '',
+        answer === -2 ? `answer "${raw}" is not A, B, C or D` : '',
       ].filter(Boolean).join('; ');
       return bad(`Question ${i + 1}: ${why}.`);
     }
@@ -90,6 +93,7 @@ export async function POST(req: Request) {
     sort_order: Number(t.sort_order) || 100,
     questions,
   });
+  if (error?.code === '23505') return NextResponse.json({ success: true, skipped: true, count: questions.length });
   if (error) return bad(error.message);
   return NextResponse.json({ success: true, count: questions.length });
 }

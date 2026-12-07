@@ -86,6 +86,7 @@ export async function finishAttempt(admin: any, attempt: any, test: any) {
   test.questions.forEach((q: any, i: number) => {
     const a = answers[i];
     if (a === undefined || a === null) return;
+    if (q.answer < 0) return; // no single answer key: not marked
     if (a === q.answer) correct++;
     else wrong++;
   });
