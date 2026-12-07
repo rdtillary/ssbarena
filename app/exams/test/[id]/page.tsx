@@ -173,9 +173,16 @@ export default function MockTestPage() {
   const total = test.questions.length;
   const answered = Object.keys(answers).length;
 
+  const stat = (label: string, cls: string, n: number) => (
+    <span className="flex items-center gap-1.5 text-[11px] text-slate-400">
+      <span className={`w-3 h-3 rounded ${cls}`} /> {label} {n}
+    </span>
+  );
+  const markedCount = Object.keys(marked).filter((k) => marked[Number(k)]).length;
+
   return (
-    <main className="max-w-3xl mx-auto px-4 pb-24 space-y-4">
-      <div className="sticky top-0 z-30 -mx-4 px-4 py-3 bg-[#090D16] border-b border-slate-800 flex items-center justify-between gap-3">
+    <main className="max-w-6xl mx-auto px-4 pb-28">
+      <div className="sticky top-0 z-30 -mx-4 px-4 py-3 mb-4 bg-[#090D16] border-b border-slate-800 flex items-center justify-between gap-3">
         <div className="min-w-0">
           <p className="text-xs font-bold text-white truncate">{test.title}</p>
           <p className="text-[11px] text-slate-400">
@@ -187,66 +194,90 @@ export default function MockTestPage() {
         </span>
       </div>
 
-      {saveError && <p className="text-xs font-bold text-red-300">{saveError}</p>}
+      {saveError && <p className="mb-3 text-xs font-bold text-red-300">{saveError}</p>}
 
-      <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
-        <p className="text-sm font-bold text-white whitespace-pre-wrap">Q{idx + 1}. {q.q}</p>
-        {q.image && <img src={q.image} alt="Question figure" className="max-w-full rounded-lg bg-white" />}
-        {q.options.map((o: string, k: number) => (
+      <div className="grid lg:grid-cols-[minmax(0,1fr)_300px] gap-4 items-start">
+        {/* Question: text, then the picture, then the four answers */}
+        <section className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+          <p className="text-sm sm:text-base font-bold text-white whitespace-pre-wrap">Q{idx + 1}. {q.q}</p>
+          {q.image && (
+            <div className="rounded-xl bg-white p-2 flex justify-center">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={q.image} alt={`Figure for question ${idx + 1}`} className="max-w-full max-h-[420px] object-contain" />
+            </div>
+          )}
+          <div className="space-y-2.5">
+            {q.options.map((o: string, k: number) => (
+              <button
+                key={k}
+                type="button"
+                disabled={left === 0}
+                aria-pressed={answers[idx] === k}
+                onClick={() => choose(k)}
+                className={`block w-full text-left px-4 py-3 rounded-xl border text-sm ${
+                  answers[idx] === k ? 'bg-amber-500 border-amber-500 text-slate-950 font-bold' : 'bg-slate-950 border-slate-800 hover:border-slate-600'
+                }`}
+              >
+                {LETTERS[k]}. {o}
+              </button>
+            ))}
+          </div>
+          <div className="flex gap-4 text-xs font-bold">
+            <button type="button" onClick={() => choose(null)} className="text-slate-400 underline">Clear answer</button>
+            <button type="button" onClick={() => setMarked({ ...marked, [idx]: !marked[idx] })} className="text-violet-300 underline">
+              {marked[idx] ? 'Unmark review' : 'Mark for review'}
+            </button>
+          </div>
+        </section>
+
+        {/* Progress: all question boxes on the right */}
+        <aside className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-3 lg:sticky lg:top-[76px]">
+          <p className="text-xs font-black text-white">Progress · {answered}/{total}</p>
+          <div className="h-1.5 rounded-full bg-slate-800 overflow-hidden">
+            <div className="h-full bg-emerald-500" style={{ width: `${total ? (answered / total) * 100 : 0}%` }} />
+          </div>
+          <div className="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 max-h-[50vh] overflow-y-auto pr-1">
+            {test.questions.map((_: any, i: number) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setIdx(i)}
+                aria-label={`Question ${i + 1}`}
+                className={`h-9 rounded-lg text-xs font-bold border-2 ${i === idx ? 'border-white' : 'border-transparent'} ${
+                  marked[i] ? 'bg-violet-500 text-white' : answers[i] !== undefined ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-300'
+                }`}
+              >
+                {i + 1}
+              </button>
+            ))}
+          </div>
+          <div className="flex flex-wrap gap-x-4 gap-y-1">
+            {stat('Answered', 'bg-emerald-500', answered)}
+            {stat('Review', 'bg-violet-500', markedCount)}
+            {stat('Left', 'bg-slate-700', total - answered)}
+          </div>
           <button
-            key={k}
             type="button"
-            disabled={left === 0}
-            aria-pressed={answers[idx] === k}
-            onClick={() => choose(k)}
-            className={`block w-full text-left px-4 py-3 rounded-xl border text-sm ${
-              answers[idx] === k ? 'bg-amber-500 border-amber-500 text-slate-950 font-bold' : 'bg-slate-950 border-slate-800'
-            }`}
+            disabled={submitting}
+            onClick={() => confirm(`Submit the test? ${total - answered} unanswered.`) && submit()}
+            className="w-full py-3 rounded-xl border border-red-500/50 text-red-300 text-sm font-black disabled:opacity-50"
           >
-            {LETTERS[k]}. {o}
+            {submitting ? 'Submitting…' : 'Submit Test'}
           </button>
-        ))}
-        <div className="flex gap-3 text-xs font-bold">
-          <button type="button" onClick={() => choose(null)} className="text-slate-400 underline">Clear answer</button>
-          <button type="button" onClick={() => setMarked({ ...marked, [idx]: !marked[idx] })} className="text-violet-300 underline">
-            {marked[idx] ? 'Unmark review' : 'Mark for review'}
+        </aside>
+      </div>
+
+      {/* Previous / Next stay in one fixed place at the bottom */}
+      <div className="fixed bottom-0 inset-x-0 z-30 bg-[#090D16]/95 backdrop-blur border-t border-slate-800">
+        <div className="max-w-6xl mx-auto px-4 py-3 lg:pr-[320px] flex gap-3">
+          <button type="button" disabled={idx === 0} onClick={() => setIdx(idx - 1)} className="flex-1 py-3 rounded-xl bg-slate-800 text-sm font-bold disabled:opacity-40">
+            ← Previous
+          </button>
+          <button type="button" disabled={idx === total - 1} onClick={() => setIdx(idx + 1)} className="flex-1 py-3 rounded-xl bg-amber-500 text-slate-950 text-sm font-black disabled:opacity-40">
+            Next →
           </button>
         </div>
-      </section>
-
-      <div className="flex gap-2">
-        <button type="button" disabled={idx === 0} onClick={() => setIdx(idx - 1)} className="flex-1 py-3 rounded-xl bg-slate-800 text-sm font-bold disabled:opacity-40">
-          Previous
-        </button>
-        <button type="button" disabled={idx === total - 1} onClick={() => setIdx(idx + 1)} className="flex-1 py-3 rounded-xl bg-amber-500 text-slate-950 text-sm font-black disabled:opacity-40">
-          Next
-        </button>
       </div>
-
-      <div className="grid grid-cols-8 sm:grid-cols-12 gap-1.5">
-        {test.questions.map((_: any, i: number) => (
-          <button
-            key={i}
-            type="button"
-            onClick={() => setIdx(i)}
-            aria-label={`Question ${i + 1}`}
-            className={`h-9 rounded-lg text-xs font-bold border ${i === idx ? 'border-white' : 'border-transparent'} ${
-              marked[i] ? 'bg-violet-500 text-white' : answers[i] !== undefined ? 'bg-emerald-500 text-slate-950' : 'bg-slate-800 text-slate-300'
-            }`}
-          >
-            {i + 1}
-          </button>
-        ))}
-      </div>
-
-      <button
-        type="button"
-        disabled={submitting}
-        onClick={() => confirm(`Submit the test? ${total - answered} unanswered.`) && submit()}
-        className="w-full py-3 rounded-xl border border-red-500/50 text-red-300 text-sm font-black disabled:opacity-50"
-      >
-        {submitting ? 'Submitting…' : 'Submit Test'}
-      </button>
     </main>
   );
 }
