@@ -7,6 +7,9 @@ import { ArrowLeft, Lock } from 'lucide-react';
 import { SeriesCard, useSeries } from '@/components/ExamCards';
 import { MockTestInfo } from '@/lib/exams';
 
+// A test counts as a Mock PYQ when its title or paper mentions PYQ / previous year; everything else is a mini test.
+const isPyq = (t: MockTestInfo) => /pyq|previous\s*year|past\s*paper/i.test(`${t.title} ${t.paper}`);
+
 export default function SeriesPage() {
   const id = String(useParams().series);
   const { series, error, reload } = useSeries();
@@ -52,7 +55,24 @@ export default function SeriesPage() {
         <>
           <SeriesCard s={s} detail={false} onBought={reload} />
           {s.owned && <p className="text-xs font-bold text-emerald-400">Unlocked till your exam day.</p>}
-          <div className="space-y-3">{s.tests.map(row)}</div>
+          {[
+            { key: 'mini', heading: 'Mini Tests', hint: 'Short timed tests to practise a paper quickly', list: s.tests.filter((t) => !isPyq(t)) },
+            { key: 'pyq', heading: 'Mock PYQs', hint: 'Full-length mocks based on previous year papers', list: s.tests.filter(isPyq) },
+          ].map((sec) => (
+            <section key={sec.key} className="space-y-3 pt-2">
+              <div className="flex items-end justify-between gap-3">
+                <div>
+                  <h2 className="text-base font-black text-white">{sec.heading} ({sec.list.length})</h2>
+                  <p className="text-[11px] text-slate-500">{sec.hint}</p>
+                </div>
+              </div>
+              {sec.list.length === 0 ? (
+                <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">Coming soon.</p>
+              ) : (
+                sec.list.map(row)
+              )}
+            </section>
+          ))}
         </>
       )}
     </main>
