@@ -57,7 +57,7 @@ export function ExamImagePanel({ tests, onDone }: { tests: TestRow[]; onDone?: (
         setLog((l) => [...l, { ok: false, text: `${r.file.name}: ${e?.message || 'failed'}` }]);
       }
     }
-    for (const [id, g] of byTest) {
+    for (const [id, g] of Array.from(byTest.entries())) {
       const res = await fetch('/api/admin/exams', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
