@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { AdminHeader, Status } from '@/components/AdminUi';
 import { EXAM_SERIES } from '@/lib/exams';
+import { isChapterTest } from '@/lib/chapters';
 import { ExamImagePanel } from '@/components/ExamImagePanel';
 
 const SAMPLE = {
@@ -25,6 +26,7 @@ export default function AdminExamsPage() {
   const [busy, setBusy] = useState(false);
   const [files, setFiles] = useState<{ name: string; text: string }[]>([]);
   const [log, setLog] = useState<string[]>([]);
+  const [showSets, setShowSets] = useState(false);
 
   const load = async () => {
     const res = await fetch('/api/admin/exams', { cache: 'no-store' });
@@ -123,9 +125,15 @@ export default function AdminExamsPage() {
         </div>
       </div>
 
-      <ExamImagePanel tests={tests} onDone={load} />
+      <ExamImagePanel tests={tests.filter((t) => !isChapterTest(t))} onDone={load} />
 
-      {tests.map((t) => (
+      {tests.some(isChapterTest) && (
+        <button type="button" onClick={() => setShowSets(!showSets)} className="px-3 py-1.5 rounded-lg bg-slate-800 text-xs font-bold">
+          {showSets ? 'Hide' : 'Show'} chapter-wise sets ({tests.filter(isChapterTest).length})
+        </button>
+      )}
+
+      {tests.filter((t) => !isChapterTest(t) || showSets).map((t) => (
         <div key={t.id} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
           <p className="text-sm font-bold text-white">{t.title}</p>
           <p className="text-xs text-slate-400">

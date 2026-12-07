@@ -29,4 +29,8 @@ export interface MockTestInfo {
   attempt: { id: number; submitted: boolean; score: number | null } | null;
 }
 
+// PYQ: "PYQ", "previous year", "past paper", or a year in the name. Everything else is a mini mock.
+export const isPyqTest = (t: { title: string; paper: string }) =>
+  /pyq|previous[\s-]*year|past[\s-]*paper|\b(19|20)\d{2}\b/i.test(`${t.title} ${t.paper}`) && !/mini/i.test(t.title);
+
 export type SeriesInfo = ExamSeries & { owned: boolean; tests: MockTestInfo[] };
