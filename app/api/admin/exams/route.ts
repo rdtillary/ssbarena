@@ -50,7 +50,9 @@ export async function POST(req: Request) {
       const pick = (k: string, n: number) => o[k] ?? o[k.toLowerCase()] ?? o[String(n)];
       opts = ['A', 'B', 'C', 'D'].map((k, n) => pick(k, n + 1));
     }
-    const options = opts.map((o) => String(o ?? '').trim());
+    // Figure questions may have empty or missing options/text: pad them so the test still imports, and the picture can be added later.
+    if (opts.length <= 4) while (opts.length < 4) opts.push('');
+    const options = opts.map((o, k) => String(o ?? '').trim() || 'ABCD'[k] || '');
 
     // Answer: A-D in any common spelling ("b", "(B)", "Option B", "B)"), 1-4, 0-3, or the option's own text.
     const raw = String(q?.answer ?? q?.correct ?? q?.correct_answer ?? '').trim();
@@ -60,16 +62,15 @@ export async function POST(req: Request) {
     else if (/^[1-4]$/.test(raw)) answer = Number(raw) - 1;
     else if (raw) answer = options.findIndex((o) => o.toLowerCase() === raw.toLowerCase());
 
-    if ((!text && !q?.image) || options.length !== 4 || answer < 0) {
+    if (options.length !== 4 || answer < 0) {
       const why = [
-        !text && !q?.image ? 'no question text' : '',
         options.length !== 4 ? `${options.length} options found (need 4)` : '',
         answer < 0 ? `answer "${raw}" is not A, B, C or D` : '',
       ].filter(Boolean).join('; ');
       return bad(`Question ${i + 1}: ${why}.`);
     }
     questions.push({
-      q: text,
+      q: text || '(Figure-based question: see the picture)',
       options,
       answer,
       explanation: String(q.explanation || ''),
