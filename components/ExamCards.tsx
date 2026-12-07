@@ -81,23 +81,35 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
   const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
 
   return (
-    <article className="flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800">
-      <div className="p-4 pb-3 bg-gradient-to-b from-amber-500/15 to-transparent">
-        <div className="flex items-start justify-between gap-2">
-          <span className="w-12 h-12 rounded-full bg-slate-950 border border-amber-500/30 flex items-center justify-center">
-            <GraduationCap className="w-6 h-6 text-amber-400" />
+    <article className="flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl shadow-black/30 hover:border-amber-500/40 transition-colors">
+      <div className="relative h-52 sm:h-56 overflow-hidden group">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/exams/nda-academy.jpg"
+          alt="National Defence Academy, Khadakwasla"
+          className="absolute inset-0 w-full h-full object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-700"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/55 to-slate-950/20" />
+        <div className="absolute inset-0 bg-gradient-to-br from-amber-500/20 via-transparent to-transparent mix-blend-soft-light" />
+        <div className="absolute top-3 left-3 right-3 flex items-start justify-between gap-2">
+          <span className="w-11 h-11 rounded-full bg-slate-950/70 backdrop-blur-md border border-amber-400/40 flex items-center justify-center shadow-lg shadow-black/40">
+            <GraduationCap className="w-5 h-5 text-amber-400" />
           </span>
-          <span className="px-2.5 py-1 rounded-full bg-emerald-500/15 text-[11px] font-bold text-emerald-400 flex items-center gap-1">
+          <span className="px-2.5 py-1 rounded-full bg-slate-950/70 backdrop-blur-md border border-emerald-400/30 text-[11px] font-bold text-emerald-400 flex items-center gap-1">
             <Zap className="w-3.5 h-3.5 fill-emerald-400" /> SSB Pack FREE
           </span>
         </div>
-        <h3 className="mt-3 text-base font-black text-white leading-snug">{s.title}</h3>
-        <p className="mt-1 text-xs font-semibold text-slate-400">
-          {s.tests.length} Total Tests · Exam {examDay(s.examDate)}
-        </p>
+        <div className="absolute bottom-0 inset-x-0 p-4">
+          <p className="text-[10px] font-black tracking-[0.2em] text-amber-400 uppercase">Written Exam • Mock Series</p>
+          <h3 className="mt-1 text-lg font-black text-white leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">{s.title}</h3>
+          <p className="mt-1 text-xs font-semibold text-slate-300">
+            {s.tests.length} Total Tests · Exam {examDay(s.examDate)}
+          </p>
+        </div>
+        <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent" />
       </div>
 
-      <div className="px-4 pb-4 flex-1 flex flex-col">
+      <div className="px-4 pb-4 pt-1 flex-1 flex flex-col">
         <p className="py-2.5 border-y border-slate-800 text-xs font-semibold text-sky-400 flex items-center gap-2">
           <Languages className="w-4 h-4" /> {s.language}
         </p>
