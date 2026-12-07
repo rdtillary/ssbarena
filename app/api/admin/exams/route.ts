@@ -22,7 +22,7 @@ export async function GET() {
   return NextResponse.json({ tests: data, sales: count || 0 });
 }
 
-// Imports one test from JSON.
+// Imports one test from JSON. Imported tests are published immediately.
 export async function POST(req: Request) {
   if (!(await verifyAdmin())) return denied();
   const t = await req.json().catch(() => null);
@@ -61,7 +61,7 @@ export async function POST(req: Request) {
     marks_correct: right,
     marks_wrong: wrong,
     is_free: Boolean(t.is_free),
-    is_published: false,
+    is_published: true,
     sort_order: Number(t.sort_order) || 100,
     questions,
   });

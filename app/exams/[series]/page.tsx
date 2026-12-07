@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { ArrowLeft, Lock } from 'lucide-react';
@@ -14,6 +14,7 @@ export default function SeriesPage() {
   const id = String(useParams().series);
   const { series, error, reload } = useSeries();
   const s = series?.find((x) => x.id === id);
+  const [tab, setTab] = useState<'mini' | 'pyq'>('mini');
 
   const row = (t: MockTestInfo) => {
     const open = t.is_free || s!.owned;
@@ -55,24 +56,38 @@ export default function SeriesPage() {
         <>
           <SeriesCard s={s} detail={false} onBought={reload} />
           {s.owned && <p className="text-xs font-bold text-emerald-400">Unlocked till your exam day.</p>}
-          {[
-            { key: 'mini', heading: 'Mini Tests', hint: 'Short timed tests to practise a paper quickly', list: s.tests.filter((t) => !isPyq(t)) },
-            { key: 'pyq', heading: 'Mock PYQs', hint: 'Full-length mocks based on previous year papers', list: s.tests.filter(isPyq) },
-          ].map((sec) => (
-            <section key={sec.key} className="space-y-3 pt-2">
-              <div className="flex items-end justify-between gap-3">
-                <div>
-                  <h2 className="text-base font-black text-white">{sec.heading} ({sec.list.length})</h2>
-                  <p className="text-[11px] text-slate-500">{sec.hint}</p>
+          {(() => {
+            const mini = s.tests.filter((t) => !isPyq(t));
+            const pyq = s.tests.filter(isPyq);
+            const tabs = [
+              { key: 'mini' as const, label: 'Mini Mocks', list: mini },
+              { key: 'pyq' as const, label: 'Previous Year Questions', list: pyq },
+            ];
+            const cur = tabs.find((x) => x.key === tab)!;
+            return (
+              <section className="space-y-3 pt-2">
+                <div role="tablist" className="grid grid-cols-2 gap-1 p-1 rounded-xl bg-slate-900 border border-slate-800">
+                  {tabs.map((x) => (
+                    <button
+                      key={x.key}
+                      type="button"
+                      role="tab"
+                      aria-selected={tab === x.key}
+                      onClick={() => setTab(x.key)}
+                      className={`py-2.5 rounded-lg text-xs font-black ${tab === x.key ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:bg-slate-800'}`}
+                    >
+                      {x.label} ({x.list.length})
+                    </button>
+                  ))}
                 </div>
-              </div>
-              {sec.list.length === 0 ? (
-                <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">Coming soon.</p>
-              ) : (
-                sec.list.map(row)
-              )}
-            </section>
-          ))}
+                {cur.list.length === 0 ? (
+                  <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">Coming soon.</p>
+                ) : (
+                  cur.list.map(row)
+                )}
+              </section>
+            );
+          })()}
         </>
       )}
     </main>

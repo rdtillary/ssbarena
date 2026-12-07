@@ -22,6 +22,8 @@ export default function AdminExamsPage() {
   const [json, setJson] = useState('');
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
+  const [files, setFiles] = useState<{ name: string; text: string }[]>([]);
+  const [log, setLog] = useState<string[]>([]);
 
   const load = async () => {
     const res = await fetch('/api/admin/exams', { cache: 'no-store' });
@@ -45,9 +47,27 @@ export default function AdminExamsPage() {
     return res.ok;
   };
 
+  const importFiles = async () => {
+    setBusy(true);
+    setMessage('');
+    const out: string[] = [];
+    let okCount = 0;
+    for (const f of files) {
+      const res = await fetch('/api/admin/exams', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: f.text });
+      const d = await res.json().catch(() => ({}));
+      if (res.ok) okCount++;
+      out.push(res.ok ? `✓ ${f.name}: ${d.count} questions, published` : `✗ ${f.name}: ${d.error || 'Failed'}`);
+      setLog([...out]);
+    }
+    setMessage(`Imported ${okCount} of ${files.length} files and published them.`);
+    setFiles([]);
+    setBusy(false);
+    await load();
+  };
+
   return (
     <div className="space-y-4">
-      <AdminHeader title="Exam Mock Tests" description={`Import timed tests. New tests stay hidden until you publish them. Series sold: ${sales}`} />
+      <AdminHeader title="Exam Mock Tests" description={`Import timed tests. Imported tests are published automatically. Series sold: ${sales}`} />
       <Status message={message} />
 
       <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
@@ -56,13 +76,28 @@ export default function AdminExamsPage() {
         </p>
         <input
           type="file"
+          multiple
           accept=".json,application/json"
           onChange={async (e) => {
-            const f = e.target.files?.[0];
-            if (f) setJson(await f.text());
+            const list = Array.from(e.target.files || []);
+            setLog([]);
+            setFiles(await Promise.all(list.map(async (f) => ({ name: f.name, text: await f.text() }))));
           }}
           className="block text-xs text-slate-300"
         />
+        {files.length > 0 && (
+          <div className="space-y-2">
+            <p className="text-xs text-slate-300">{files.length} file(s) selected: {files.map((f) => f.name).join(', ')}</p>
+            <button type="button" disabled={busy} onClick={importFiles} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black disabled:opacity-50">
+              Import {files.length} file(s)
+            </button>
+          </div>
+        )}
+        {log.length > 0 && (
+          <ul className="text-xs font-mono text-slate-300 space-y-0.5">
+            {log.map((l, i) => <li key={i}>{l}</li>)}
+          </ul>
+        )}
         <textarea
           value={json}
           onChange={(e) => setJson(e.target.value)}
@@ -75,7 +110,7 @@ export default function AdminExamsPage() {
             type="button"
             disabled={busy || !json.trim()}
             onClick={async () => {
-              if (await call('POST', json, 'Imported. Check it, then tap Publish.')) setJson('');
+              if (await call('POST', json, 'Imported and published.')) setJson('');
             }}
             className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black disabled:opacity-50"
           >
