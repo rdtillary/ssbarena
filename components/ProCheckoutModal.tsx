@@ -345,6 +345,10 @@ export function ProCheckoutModal({
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
                 Lifetime access, no renewals
               </li>
+              <li className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                Every exam mock test &amp; test series unlocked, nothing locked, ever
+              </li>
             </>
           )}
         </ul>

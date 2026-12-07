@@ -10,7 +10,19 @@ export async function currentUser() {
 export const isAdminUser = (email?: string | null) =>
   Boolean(email && process.env.ADMIN_EMAIL && email.toLowerCase() === process.env.ADMIN_EMAIL.toLowerCase());
 
+/** The ₹999 Lifetime Pass (or a lifetime grant from the admin) opens every exam series and mock test, with no expiry. */
+export async function hasLifetime(admin: any, userId: string) {
+  const { data, error } = await admin
+    .from('profiles')
+    .select('is_pro, pro_expires_at, lifetime_pass_at')
+    .eq('id', userId)
+    .maybeSingle();
+  if (error) throw new Error(error.message);
+  return Boolean(data && (data.lifetime_pass_at || (data.is_pro && !data.pro_expires_at)));
+}
+
 export async function ownsSeries(admin: any, userId: string, seriesId: string) {
+  if (await hasLifetime(admin, userId)) return true;
   const { data, error } = await admin
     .from('exam_purchases')
     .select('expires_at')
