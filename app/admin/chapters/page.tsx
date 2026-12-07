@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { AdminHeader, Status } from '@/components/AdminUi';
-import { geminiPrompt } from '@/lib/chapters';
+import { geminiPrompt, promptBody } from '@/lib/chapters';
 
 const BATCH = 60;
 const btn = 'px-4 py-2 rounded-lg text-xs font-black disabled:opacity-50';
@@ -34,18 +34,7 @@ export default function AdminChaptersPage() {
   const batch = pending.slice(0, BATCH);
 
   const copyPrompt = async () => {
-    let last = 0;
-    const body = batch
-      .map(({ t, q, n }: any) => {
-        const head = t.id === last ? '' : `\n### id ${t.id} | title: ${t.title} | paper: ${t.paper}\n`;
-        last = t.id;
-        const text = q.q.replace(/\s+/g, ' ');
-        // Long questions keep their start and end; options are only needed when the question says little.
-        const short = text.length > 200 ? `${text.slice(0, 70)} … ${text.slice(-120)}` : text;
-        const options = text.length < 90 ? ` [${q.options.map((o: string) => o.slice(0, 30)).join(' / ')}]` : '';
-        return `${head}${n}. ${short}${options}`;
-      })
-      .join('\n');
+    const body = promptBody(batch);
     const text = geminiPrompt(body);
     try {
       await navigator.clipboard.writeText(text);
@@ -55,6 +44,55 @@ export default function AdminChaptersPage() {
       setShown(text);
       setMessage('Copy the prompt from the box below.');
     }
+  };
+
+  const [auto, setAuto] = useState('');
+  const stop = useRef(false);
+
+  const post = async (body: object) => {
+    const res = await fetch('/api/admin/chapters', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await res.json().catch(() => ({}));
+    return { ok: res.ok, status: res.status, d };
+  };
+
+  // Sorts batch after batch with the server's AI key, then builds the chapter sets once.
+  const sortAll = async () => {
+    setBusy(true);
+    setMessage('');
+    setPreview(null);
+    stop.current = false;
+    const ids = chosen.map((t) => t.id);
+    let sorted = 0;
+    let waits = 0;
+    let problem = '';
+    const skip: number[] = [];
+    setAuto('Starting…');
+    try {
+      while (!stop.current) {
+        const { ok, status, d } = await post({ auto: true, ids, skip });
+        if (status === 429 && waits < 10) {
+          waits++;
+          setAuto(`${sorted} sorted. AI limit reached, waiting 30 seconds…`);
+          await new Promise((r) => setTimeout(r, 30000));
+          continue;
+        }
+        if (!ok) { problem = d.error || 'Request failed'; break; }
+        waits = 0;
+        sorted += d.tagged;
+        if (d.skip) skip.push(d.skip);
+        if (!d.left) break;
+        setAuto(`${sorted} sorted, ${d.left} to go. Keep this page open.`);
+      }
+      setAuto('Building chapter tests…');
+      const built = await post({ build: true });
+      if (!built.ok) problem = built.d.error || 'Could not build the chapter tests';
+      setMessage(problem ? `Error: ${problem} (${sorted} questions were sorted and saved. Press the button again to continue.)` : `Done. ${sorted} questions sorted into ${built.d.sets} chapter sets.${skip.length ? ` Some questions in ${skip.length} test(s) could not be placed; use the manual option for those.` : ''}`);
+    } catch {
+      setMessage('Error: connection lost. Press the button again to continue.');
+    }
+    setAuto('');
+    setBusy(false);
+    await load();
   };
 
   const run = async (apply: boolean) => {
@@ -77,8 +115,20 @@ export default function AdminChaptersPage() {
       <AdminHeader title="Chapter-wise Segregation" description={`Sort mini mock and PYQ questions into chapters. Chapter sets live: ${sets}`} />
       <Status message={message} />
 
+      <section className="p-4 rounded-xl bg-slate-900 border border-amber-500/40 space-y-3">
+        <h2 className="text-sm font-black text-white">Automatic</h2>
+        <p className="text-xs text-slate-400">One tap sorts every unsorted question (or only the ticked tests below) and builds the chapter tests. Nothing to copy.</p>
+        <div className="flex gap-2">
+          <button type="button" disabled={busy || !tests.length} onClick={sortAll} className={`${btn} bg-amber-500 text-slate-950`}>
+            {auto ? 'Sorting…' : `Sort ${pending.length} questions automatically`}
+          </button>
+          {auto && <button type="button" onClick={() => { stop.current = true; }} className={`${btn} bg-slate-800`}>Stop</button>}
+        </div>
+        {auto && <p className="text-xs font-bold text-amber-300">{auto}</p>}
+      </section>
+
       <section className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
-        <h2 className="text-sm font-black text-white">1. Get the code from Gemini</h2>
+        <h2 className="text-sm font-black text-white">Manual: 1. Get the code from Gemini</h2>
         <p className="text-xs text-slate-400">
           Each copy holds up to {BATCH} unsorted questions. Copy, paste into Gemini, paste its code below and segregate. Then copy the next batch. Tick tests to do those first.
         </p>

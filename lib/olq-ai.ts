@@ -114,18 +114,22 @@ function extractJson(text: string): any {
   return JSON.parse(cleaned.slice(start, end + 1));
 }
 
+/** Sends one request to whichever provider has a key set. */
+export async function askAI(system: string, user: string): Promise<string> {
+  if (process.env.GROQ_API_KEY) return callGroq(system, user);
+  if (process.env.ANTHROPIC_API_KEY) return callAnthropic(system, user);
+  if (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) return callGemini(system, user);
+  if (process.env.OPENAI_API_KEY) return callOpenAI(system, user);
+  throw new Error('No assessment key configured on the server.');
+}
+
 export async function generateOlqReport(input: {
   scenarioTitle?: string; // not sent to the AI: titles suggest an expected theme
   transcript: string;
 }): Promise<OlqReport> {
   const user = `Candidate's narration (transcript):\n"""\n${input.transcript.slice(0, 6000)}\n"""`;
 
-  let raw: string;
-  if (process.env.GROQ_API_KEY) raw = await callGroq(SYSTEM_PROMPT, user);
-  else if (process.env.ANTHROPIC_API_KEY) raw = await callAnthropic(SYSTEM_PROMPT, user);
-  else if (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) raw = await callGemini(SYSTEM_PROMPT, user);
-  else if (process.env.OPENAI_API_KEY) raw = await callOpenAI(SYSTEM_PROMPT, user);
-  else throw new Error('No assessment key configured on the server.');
+  const raw = await askAI(SYSTEM_PROMPT, user);
 
   const parsed = extractJson(raw);
 

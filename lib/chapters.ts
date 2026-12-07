@@ -51,6 +51,22 @@ export const parseSetTitle = (title: string) => {
   return c ? { chapter: c, set: Number(m[2]) } : null;
 };
 
+/** The question list inside the prompt, with long questions shortened. */
+export function promptBody(items: { t: { id: number; title: string; paper: string }; q: { q: string; options: string[] }; n: number }[]) {
+  let last = 0;
+  return items
+    .map(({ t, q, n }) => {
+      const head = t.id === last ? '' : `\n### id ${t.id} | title: ${t.title} | paper: ${t.paper}\n`;
+      last = t.id;
+      const text = q.q.replace(/\s+/g, ' ');
+      // Long questions keep their start and end; options are only needed when the question says little.
+      const short = text.length > 200 ? `${text.slice(0, 70)} … ${text.slice(-120)}` : text;
+      const options = text.length < 90 ? ` [${q.options.map((o) => o.slice(0, 30)).join(' / ')}]` : '';
+      return `${head}${n}. ${short}${options}`;
+    })
+    .join('\n');
+}
+
 /** The prompt pasted into Gemini. `body` is the list of tests (with questions, if exported). */
 export function geminiPrompt(body: string) {
   const list = SUBJECTS.map((s) => `${s.name}: ${s.chapters.map((c) => `${c.code}=${c.name}`).join('; ')}`).join('\n');
