@@ -38,8 +38,7 @@ export const EXAM_SERIES = [
     ssbValueInr: 399,
     ssbMonths: 4,
     language: 'English',
-    // Upload this picture to public/exams/ (until then the NDA picture is shown).
-    image: '/exams/cds-1-academy.jpg',
+    image: '/exams/cds-1-academy.png',
   },
   {
     id: 'cds-2-2027',
@@ -51,7 +50,7 @@ export const EXAM_SERIES = [
     ssbValueInr: 899,
     ssbMonths: 9,
     language: 'English',
-    image: '/exams/cds-2-academy.jpg',
+    image: '/exams/cds-2-academy.png',
   },
 ];
 

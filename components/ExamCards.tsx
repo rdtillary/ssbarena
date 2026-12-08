@@ -1,8 +1,8 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { GraduationCap, Languages, Zap, ShieldCheck } from 'lucide-react';
+import { GraduationCap, Languages, Zap, ShieldCheck, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FALLBACK_EXAM_IMAGE, SeriesInfo, seriesOpen } from '@/lib/exams';
 import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
@@ -85,7 +85,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
   const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
 
   return (
-    <article className="flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl shadow-black/30 hover:border-amber-500/40 transition-colors">
+    <article className="w-full flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl shadow-black/30 hover:border-amber-500/40 transition-colors">
       <div className="relative h-52 sm:h-56 overflow-hidden group">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
@@ -223,9 +223,43 @@ export function useSeries() {
 export function ExamSection() {
   const { series, error, reload } = useSeries();
   const visible = (series || []).filter((s) => s.owned || seriesOpen(s));
+  const track = useRef<HTMLDivElement>(null);
+  const [edge, setEdge] = useState({ start: true, end: false });
+
+  // Which arrows to show: none at the start or end of the row.
+  const update = () => {
+    const el = track.current;
+    if (!el) return;
+    setEdge({ start: el.scrollLeft < 8, end: el.scrollLeft + el.clientWidth >= el.scrollWidth - 8 });
+  };
+  useEffect(update, [visible.length]);
+  const move = (dir: 1 | -1) => {
+    const el = track.current;
+    const card = el?.firstElementChild as HTMLElement | null;
+    if (el) el.scrollBy({ left: dir * ((card?.offsetWidth || el.clientWidth) + 16), behavior: 'smooth' });
+  };
+
   return (
     <section className="space-y-3">
-      <h2 className="text-lg font-black text-white">Exam Capsules</h2>
+      <div className="flex items-end justify-between gap-3">
+        <h2 className="text-lg font-black text-white">Exam Capsules</h2>
+        {visible.length > 1 && (
+          <div className="flex gap-2">
+            {([[-1, ChevronLeft, 'Previous capsule', edge.start], [1, ChevronRight, 'Next capsule', edge.end]] as const).map(([dir, Icon, label, off]) => (
+              <button
+                key={dir}
+                type="button"
+                onClick={() => move(dir)}
+                disabled={off}
+                aria-label={label}
+                className="w-9 h-9 rounded-full bg-slate-900 border border-slate-700 text-amber-400 flex items-center justify-center hover:border-amber-400 disabled:opacity-30"
+              >
+                <Icon className="w-5 h-5" />
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
       {error && (
         <p className="text-xs text-red-300">
           {error} <button type="button" onClick={reload} className="underline font-bold">Retry</button>
@@ -233,11 +267,19 @@ export function ExamSection() {
       )}
       {!series && !error && <p className="text-xs text-slate-400">Loading capsules…</p>}
       {series && !visible.length && <p className="text-xs text-slate-400">New capsules coming soon.</p>}
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {/* A swipeable row: one card and a peek of the next on phones, more on wider screens. */}
+      <div
+        ref={track}
+        onScroll={update}
+        className="-mx-4 px-4 flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
         {visible.map((s) => (
-          <SeriesCard key={s.id} s={s} onBought={reload} />
+          <div key={s.id} className="snap-start shrink-0 w-[85%] sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)] flex">
+            <SeriesCard s={s} onBought={reload} />
+          </div>
         ))}
       </div>
+      {visible.length > 1 && <p className="text-center text-[11px] text-slate-500 sm:hidden">Swipe to see all {visible.length} capsules</p>}
     </section>
   );
 }
