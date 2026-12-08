@@ -1,0 +1,1452 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS II 2023 · English (PYQ)",
+ "paper": "English",
+ "duration_minutes": 120,
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "is_free": false,
+ "sort_order": 160,
+ "questions": [
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe artist <u>pranced</u> around the stage singing enthusiastically.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Verb"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nPut the fork and knife <u>in</u> the cutlery box.",
+   "options": [
+    "Preposition",
+    "Verb",
+    "Conjunction",
+    "Determiner"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nShe came <u>slowly</u> up to the main door.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Verb",
+    "Pronoun"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\n<u>Oh no!</u> I am getting late for the function.",
+   "options": [
+    "Preposition",
+    "Article",
+    "Noun",
+    "Interjection"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\n<u>They</u> are all going to attend the function.",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Pronoun",
+    "Conjunction"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe sun shone through the <u>dull</u> grey clouds.",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Verb",
+    "Adjective"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe Principal is presiding <u>over</u> the meeting.",
+   "options": [
+    "Verb",
+    "Noun",
+    "Adjective",
+    "Preposition"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nCash machines <u>permit</u> people to withdraw money at any time.",
+   "options": [
+    "Verb",
+    "Noun",
+    "Pronoun",
+    "Adverb"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe novel is <u>loosely</u> based on his childhood in England.",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Noun",
+    "Adjective"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nSince children have so much homework to do their <u>playtime</u> is very limited.",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Pronoun",
+    "Noun"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nAnother version of the play based on the text was re-enacted successfully after the prosecution and eventual ________ of enacting the play in public theatre by the Government.",
+   "options": [
+    "prescription",
+    "proscription",
+    "proscribing",
+    "screening"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nRavi remembers the year when there was a ________ flood.",
+   "options": [
+    "ravage",
+    "devastating",
+    "salubrious",
+    "ameliorative"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nDavis is not sure whether he should ________ the forest guest house after dark.",
+   "options": [
+    "stay",
+    "leave",
+    "left",
+    "leaves"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThey ________ as responsible people do during the difficult situation.",
+   "options": [
+    "behaves",
+    "behaved",
+    "behaving",
+    "belief"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nCriminal law has taken long ________ in facilitating access to justice for women by making various provisions.",
+   "options": [
+    "stand",
+    "strides",
+    "aside",
+    "walk"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nMany laws have been made to deal with the problems of ________ against women.",
+   "options": [
+    "offences",
+    "terror",
+    "criminals",
+    "difficulties"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nA person purchasing goods and services for commercial purposes will also not come under the ________ of this act.",
+   "options": [
+    "review",
+    "view",
+    "limits",
+    "purview"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThe emergence of a sovereign Indian nation was ________ on the notion of equality.",
+   "options": [
+    "promised",
+    "looked",
+    "premised",
+    "depend"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nIn Manipur, the most important piece of literary work that continues to ________ a sense of patriotism is 'Khongjom Parva'.",
+   "options": [
+    "instil",
+    "install",
+    "installs",
+    "installed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nWomen's autobiographies in the post-Independence period can be seen as ________ of their literary interest.",
+   "options": [
+    "subsistence",
+    "insistence",
+    "evidence",
+    "dependence"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : was gradually engulfing the society with its concomitant\nQ : one could not overlook the diminishing religiosity which\nR : while plays with mythological content continued to be in vogue\nS : implication for the stage from the third decade of the twentieth century",
+   "options": [
+    "P Q R S",
+    "R Q P S",
+    "Q P S R",
+    "Q R P S"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : defends private property, emphasizes the virtues of competition\nQ : but also as an ideology in its own right, specifically one that\nR : and suggests that general prosperity will result from the pursuit of self-interest\nS : capitalism, for instance, is sometimes treated not merely as an economic system",
+   "options": [
+    "P Q R S",
+    "S R Q P",
+    "S Q P R",
+    "Q R S P"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the equality provisions in the Constitution\nQ : nor are they confined to individuals as bearers of rights\nR : are not merely anti-discriminatory, based on the assumption of neutrality\nS : of the state towards all citizens",
+   "options": [
+    "P R S Q",
+    "S Q R P",
+    "P R Q S",
+    "R Q S P"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : learning-teaching process continued seamlessly\nQ : but it took it in its stride, pulling through enough\nR : innovations to ensure that the\nS : the pandemic year was a challenge for the university",
+   "options": [
+    "P Q R S",
+    "Q P R S",
+    "S Q R P",
+    "S P Q R"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : proscribed at the slightest hint of any seditious intent\nQ : the Dramatic Performances Act effectively marked the end of direct\nR : political activism what little had been demonstrated\nS : in the Bengali public theatre although some plays continued to be",
+   "options": [
+    "S P R Q",
+    "S R Q P",
+    "Q S P R",
+    "Q R S P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : moderation and compromise may mean that multiparty\nQ : a final problem is that the tendency towards\nR : are unable to offer clear ideological alternatives\nS : systems are so dominated by the political centre that they",
+   "options": [
+    "P Q R S",
+    "Q P S R",
+    "S P Q R",
+    "S Q R P"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : even after an offence has been committed\nQ : provisions for women still is dependent on the observations\nR : of the rules of procedure and evidence by the implementing agencies\nS : the criminal justice administration with all its favourable",
+   "options": [
+    "P S Q R",
+    "P Q S R",
+    "P R S Q",
+    "S Q R P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : similar contents to earn more revenues\nQ : the theatre management appreciated\nR : the popularity of such themes\nS : and emphasised staging plays with",
+   "options": [
+    "Q R S P",
+    "Q R P S",
+    "P Q R S",
+    "P S Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the supreme court in its majesty\nQ : Article 21 which deals with the right to life\nR : and magnanimity has expounded\nS : profoundly the semantic sweep of",
+   "options": [
+    "P S R Q",
+    "S P Q R",
+    "S Q R P",
+    "P R S Q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : of unpopular policies or a discredited leader or government\nQ : one of these is that in focussing on the legitimacy of a political\nR : in which political authority is challenged as a result\nS : regime or system of rule tells us little about the circumstances",
+   "options": [
+    "P Q R S",
+    "S P Q R",
+    "Q R P S",
+    "Q S R P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nI always preferred to study Physics and Mathematics, now choosing Economics and Literature for further studies is another <u>kettle of fish</u>.",
+   "options": [
+    "Completely different matter",
+    "Slightly different matter",
+    "Completely difficult matter",
+    "Doing things in a hurry"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe criticised the participants for <u>sitting on the fence</u> and not contributing in finalising the report.",
+   "options": [
+    "Not following the rules",
+    "Taking sides",
+    "Not taking a decision",
+    "Showing no respect to the Chair"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe <u>strained every nerve</u> to understand the discourse on Philosophy.",
+   "options": [
+    "Tried hard",
+    "Criticized",
+    "Tried half heartedly",
+    "Raised questions"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nWhen it comes to using technology, she is completely <u>at sea</u>.",
+   "options": [
+    "Relaxed",
+    "Confused",
+    "Comfortable",
+    "Prepared"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe is not a great scholar but he has the <u>gift of the gab</u>.",
+   "options": [
+    "Ability to write creatively",
+    "Ability to read fluently",
+    "Ability to convince",
+    "Ability to speak confidently"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nThis car belonged to Ravi, but recently it <u>changed hands</u>.",
+   "options": [
+    "Change of ownership",
+    "Change of driver",
+    "Change of mechanic",
+    "Change of machinery"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe turned down the new assignment; he felt that he already had too many <u>irons in the fire</u>.",
+   "options": [
+    "Having involvement in illegal activities",
+    "Having problems in completing tasks",
+    "Having financial hurdles",
+    "Having multiple tasks to complete"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nSomething should be done to stop <u>the brain drain</u> of Indian scientists to other countries.",
+   "options": [
+    "Movement of professionals to another country for higher studies",
+    "Movement of professionals to another country for better prospect",
+    "Movement of professionals to another country for security",
+    "Movement of professionals to another country for excursion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nI just need to take rest and then I'll be <u>as right as rain</u>.",
+   "options": [
+    "To be in good mental and physical state",
+    "To be physically active",
+    "To be able to recall the past events",
+    "To be able to work for long-hours"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\n<u>It is all Greek to me.</u>",
+   "options": [
+    "Something which I don't believe",
+    "Something which I don't accept",
+    "Something which I don't recognize",
+    "Something which I don't understand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) You should / (b) read the newspaper regularly / (c) to be update with current affairs. / (d) No error",
+   "options": [
+    "You should",
+    "read the newspaper regularly",
+    "to be update with current affairs.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Our grandparents / (b) will be visited / (c) by us this weekend. / (d) No error",
+   "options": [
+    "Our grandparents",
+    "will be visited",
+    "by us this weekend.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) However, the task is from done, / (b) particularly in ensuring equity in / (c) the distribution of quality education. / (d) No error",
+   "options": [
+    "However, the task is from done,",
+    "particularly in ensuring equity in",
+    "the distribution of quality education.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Looking ahead, the university / (b) is expunging revenue generation / (c) opportunities to add more facilities for students and staff. / (d) No error",
+   "options": [
+    "Looking ahead, the university",
+    "is expunging revenue generation",
+    "opportunities to add more facilities for students and staff.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) If you are interested in / (b) applying for the job, your application / (c) must received by Friday. / (d) No error",
+   "options": [
+    "If you are interested in",
+    "applying for the job, your application",
+    "must received by Friday.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Perhaps the biggest threat today / (b) is the impact of climate change on food / (c) systems and livelihoods of poor farmers. / (d) No error",
+   "options": [
+    "Perhaps the biggest threat today",
+    "is the impact of climate change on food",
+    "systems and livelihoods of poor farmers.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) In such a volatile global environment, / (b) it is heartening that India / (c) demonstrated admirable resilence and achieved robust recovery. / (d) No error",
+   "options": [
+    "In such a volatile global environment,",
+    "it is heartening that India",
+    "demonstrated admirable resilence and achieved robust recovery.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Write an email to your friend / (b) expressing you regret for not being able / (c) to attend his birthday party. / (d) No error",
+   "options": [
+    "Write an email to your friend",
+    "expressing you regret for not being able",
+    "to attend his birthday party.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Migrating elephant herds appear like / (b) West Bengal so much that they spend more / (c) time here than in the neighbouring states from where they cross over. / (d) No error",
+   "options": [
+    "Migrating elephant herds appear like",
+    "West Bengal so much that they spend more",
+    "time here than in the neighbouring states from where they cross over.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Trucked neatly under the pile of clothes / (b) in the cupboard are the letters written / (c) by my mother to my father thirty years ago. / (d) No error",
+   "options": [
+    "Trucked neatly under the pile of clothes",
+    "in the cupboard are the letters written",
+    "by my mother to my father thirty years ago.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHis views on the matter are <u>utopian</u>.",
+   "options": [
+    "realistic",
+    "ideal",
+    "practicable",
+    "materialistic"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe shortage of funds will render <u>nugatory</u> the implementation of reform policies.",
+   "options": [
+    "explicit",
+    "implicit",
+    "ineffectual",
+    "composite"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHe first <u>convulsed</u> and then collapsed on the floor.",
+   "options": [
+    "shivered",
+    "crouched",
+    "shouted",
+    "cried"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nWe must not become <u>complacent</u> about the progress of the technology.",
+   "options": [
+    "discontented",
+    "contented",
+    "ignorant",
+    "unsure"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe employees rejected the <u>derisory</u> pay offer.",
+   "options": [
+    "partial",
+    "full",
+    "derogatory",
+    "inadequate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThey successfully <u>defused</u> the situation.",
+   "options": [
+    "mitigated",
+    "mediated",
+    "activated",
+    "narrated"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe business <u>floundered</u> during the pandemic.",
+   "options": [
+    "faced many problems",
+    "glided through",
+    "floated through",
+    "succeeded"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHis speeches were models of <u>brevity</u>.",
+   "options": [
+    "lengthiness",
+    "concision",
+    "permanence",
+    "exemplary"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHe was too <u>obtuse</u> to understand the merits of the case.",
+   "options": [
+    "sensitive",
+    "careful",
+    "quick witted",
+    "dull"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nNo one knew what <u>transpired</u> during the meeting.",
+   "options": [
+    "emerged",
+    "exchanged",
+    "was spoken",
+    "merged"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Mutations are random changes to the base sequence of genes.\nS6 : Several mutations must occur in the same cell for it to become a tumour cell.\nP : This is why mutations in them can result in uncontrolled cell division and therefore tumour formation.\nQ : The few genes that can become cancer-causing after mutating are known as oncogenes.\nR : Most genes do not cause cancer if they mutate.\nS : In a normal cell oncogenes are involved in the control of cell cycle and cell division.",
+   "options": [
+    "R Q S P",
+    "Q R S P",
+    "Q S R P",
+    "R P Q S"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : For most people, writing is an everyday occurrence.\nS6 : Nearly all the document types that we use in our daily lives can be created in a word processor.\nP : A word processing software provides a general set of tools for entering, editing and formatting text.\nQ : Many application programs have been developed to make writing easier and smooth operation.\nR : One such most popular program is Word Processor.\nS : When computers have affected our life styles and work patterns, this activity is also not left out.",
+   "options": [
+    "S R Q P",
+    "S P Q R",
+    "S Q R P",
+    "S P R Q"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Social networking is the grouping of individuals into specific groups, like small rural communities or a neighbourhood subdivision etc.\nS6 : Depending on the social networking website, many of these online community members share a common interest such as hobbies, religion, or politics.\nP : Although social networking is possible in person, especially in universities, high schools or in the workplace, it is most popular online.\nQ : When it comes to online social networking, websites are commonly used.\nR : These websites are known as social sites.\nS : Social networking websites function like an online community of Internet users.",
+   "options": [
+    "P Q R S",
+    "P R Q S",
+    "P R S Q",
+    "S P Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The principles of enterprise capitalism have been extended far beyond the USA through the impact of economic globalisation.\nS6 : Such pressures have helped to shape what is sometimes called the 'new' political economy.\nP : Strong downward pressure has also been exerted on public spending, and particularly welfare budgets.\nQ : Moreover the need to promote product and labour flexibility has often led to trade union activity.\nR : Globalisation has promoted marketisation in a variety of ways.\nS : Governments reduce tax levels in the hope of attracting 'inward' investment.",
+   "options": [
+    "P Q S R",
+    "S P Q R",
+    "R P Q S",
+    "R S P Q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Traditional songs and music form the identity of the tribal culture.\nS6 : These tribal songs, on one hand, glorified their hero and on the other, inspired their fellow tribesman to participate in the freedom struggle.\nP : The tribal area of Chhatisgarh always resonated with the sound of traditional tribal songs and music.\nQ : They reflect tribals' natural spirit, unconditional love, and innate energy at every stage of their life.\nR : Initially, the tribal songs in their dialects, reverberated with the rebellion of their area, and then with the movement that was prevalent in the country.\nS : The forest areas and tribal settlements of Chhatisgarh, began the revolt against the British at the very beginning of the freedom struggle, much before the urban areas.",
+   "options": [
+    "Q P S R",
+    "Q R S P",
+    "S P R Q",
+    "S P Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The social group wider than the family in the social structure of the Gond community is the clan.\nS6 : It is only the male who automatically takes the patronymic on birth, preserves it till death and it is carried forward by his children.\nP : The members of the clan believed that they have been descended from a common ancestor.\nQ : The clan among the Gonds is a unilateral group consisted of family members of which bear the same clan-name.\nR : The clan being patrilineal – a man passes on his clan name to his children\nS : The Gonds use the term '<i>Pari</i>' to express their group.",
+   "options": [
+    "R P Q S",
+    "S Q P R",
+    "S P Q R",
+    "R Q S P"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The equatorial zone is generally an area of abundant precipitation (over 200 centimetres annually).\nS6 : It is to be noted that a larger part of the precipitation in this region falls as heavy intermittent convective showers accompanied by thunder and lightning.\nP : The ascending air currents become intensified locally in the tropical storms that produce abundant precipitation in the Caribbean, the southwest Pacific Ocean, the Indian Ocean and the China Sea.\nQ : Over the land areas, most of the precipitation occurs from the thunderstorms that are very frequent and active in the equatorial regions.\nR : This high level of precipitation is due to the equatorial belt's high temperature, high humidity and highly unstable air.\nS : The trade winds from both the hemispheres converge and give rise to a general upward motion of air.",
+   "options": [
+    "R Q P S",
+    "R S P Q",
+    "S P Q R",
+    "P S R Q"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The period branded as the era of the Industrial Revolution was essentially a period of transformation.\nS6 : This wage was however, not enough to keep the worker properly clothed or fed and thus, the Industrial Revolution could not solve the problem of distribution.\nP : A definite polarisation of industrial society between two main classes – capitalists and workers – was visible.\nQ : It marked the beginning of the final phase of the broader transformation from feudalism to capitalism and capitalism made its presence felt all over the Europe.\nR : Actual production in the factories was done by the workers but the workers had very little and so for survival, they were required to continuously sell this labour power for wages.\nS : In the capitalist mode of production the factories and heavy machineries were owned and controlled by the capitalist class.",
+   "options": [
+    "Q R S P",
+    "P R S Q",
+    "Q S P R",
+    "P S Q R"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : There exists a close relationship between meteorology and climatology.\nS6 : First, the meteorological aspect of this discipline examines the process of gain and loss of heat energy by the air layer near the ground, keeping in view the fact that the basic principles apply at any place on the globe. Second, climatological aspect of the discipline examines the global pattern of thermal environment.\nP : In other words, it is concerned with the study of the characteristics and behaviour of the atmosphere.\nQ : The function of climatology is two-fold.\nR : Climatology, on the other hand, is concerned with the discussion of the component elements of climate as well as the factors which determine and control its distribution.\nS : Meteorology, the physics of the lower atmosphere, studies the individual phenomenon of the atmosphere.",
+   "options": [
+    "S P R Q",
+    "S Q P R",
+    "R S Q P",
+    "R S P Q"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Europe was going through a political, social, economic, and cultural transformation in the eighteenth century.\nS6 : Great Britain emerged victorious in the contest for colonial supremacy in Europe and from that moment Britain concentrated more on her colonial possessions.\nP : Thereafter, the European continent had been free from bloody conflicts for about three decades.\nQ : This century saw far reaching changes which were to leave behind an enduring legacy.\nR : However, the Treaty of Paris could not bring peace to Europe forever.\nS : The Treaty of Paris (1763) brought an end to the Seven Years War.",
+   "options": [
+    "Q R S P",
+    "Q S P R",
+    "S P Q R",
+    "S Q P R"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nAmerican Independence was a great blow to the <u>invincible</u> image of Great Britain.",
+   "options": [
+    "vulnerable",
+    "impregnable",
+    "unbeatable",
+    "insurmountable"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe first step in precipitation is <u>condensation</u>.",
+   "options": [
+    "constriction",
+    "abridgement",
+    "recapitulation",
+    "evaporation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThis <u>ushered in</u> a large-scale social, economic, and political transformation.",
+   "options": [
+    "led",
+    "conducted",
+    "obstructed",
+    "directed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe writer <u>obfuscated</u> the real issue with small details.",
+   "options": [
+    "mystified",
+    "obscured",
+    "illuminated",
+    "muddled"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe horror and <u>abomination</u> of the system of Sati in India was condemned thoroughly.",
+   "options": [
+    "abhorrence",
+    "termination",
+    "adoration",
+    "detestation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe was rebuked for his <u>infraction</u> of the discipline.",
+   "options": [
+    "transgression",
+    "observance",
+    "breach",
+    "acceptance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nIt is the general reaction of some people to <u>denounce</u> any new proposal by enthusiastic professionals.",
+   "options": [
+    "criticise",
+    "censure",
+    "comment",
+    "appreciate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe emperor as a centralised entity indisputably went beyond regional conflicts and <u>fostered</u> a certain mode of elite culture.",
+   "options": [
+    "cultivated",
+    "endorsed",
+    "suppressed",
+    "incubated"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nFor the aspiring East India Company that looked at every opportunity for expansion and <u>self-aggrandisement</u>, the century had to be projected as one of instability.",
+   "options": [
+    "humility",
+    "exaggeration",
+    "upliftment",
+    "elevation"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThere was a combination of agrarian colonising tendencies with the <u>assertion</u> of local landlord power that was able to assimilate pioneer peasants.",
+   "options": [
+    "insistence",
+    "averment",
+    "statement",
+    "denial"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (81).",
+   "options": [
+    "constituent",
+    "components",
+    "pieces",
+    "ingredient"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (82).",
+   "options": [
+    "opposing",
+    "effecting",
+    "familiarising",
+    "influencing"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (83).",
+   "options": [
+    "wide",
+    "scanty",
+    "narrow",
+    "confine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (84).",
+   "options": [
+    "for",
+    "by",
+    "with",
+    "and"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (85).",
+   "options": [
+    "turns into",
+    "turn out",
+    "bogged down",
+    "bogged out"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (86).",
+   "options": [
+    "went",
+    "proceeds",
+    "precedes",
+    "undergoes"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (87).",
+   "options": [
+    "mobilised",
+    "mobilise",
+    "make",
+    "matured"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (88).",
+   "options": [
+    "threaten",
+    "bluster",
+    "blow",
+    "sustain"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (89).",
+   "options": [
+    "where",
+    "which",
+    "how",
+    "more"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (90).",
+   "options": [
+    "supersedes",
+    "assumption",
+    "articulating",
+    "supposition"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe persevered ________ difficulties.",
+   "options": [
+    "despite of",
+    "because of",
+    "although",
+    "in spite of"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe walked slowly ________ his bandaged leg.",
+   "options": [
+    "though",
+    "because of",
+    "although",
+    "in spite of"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe accepted the car ________ his claim for ₹50,000.",
+   "options": [
+    "in spite of",
+    "in lieu of",
+    "despite of",
+    "in front of"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nI'll phone you sometime ________ the afternoon.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "into"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe raised several questions ________ the future of the organisation.",
+   "options": [
+    "concern to",
+    "concerned for",
+    "concerning",
+    "concerned with"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe is the gentleman whose name is written ________ the board.",
+   "options": [
+    "that",
+    "with",
+    "in",
+    "on"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ his negligence the company suffered a heavy loss.",
+   "options": [
+    "In accordance with",
+    "Instead of",
+    "On account of",
+    "In front of"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ the resistance offered by the culprit, he was arrested by the police.",
+   "options": [
+    "Regarding",
+    "Respecting",
+    "Notwithstanding",
+    "Considering"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ his illness, he could not finish the work on time.",
+   "options": [
+    "Subsequent for",
+    "As a consequence of",
+    "In consequence to",
+    "On account"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ rope ladders they scaled the wall.",
+   "options": [
+    "By means of",
+    "Throughout the",
+    "For the sake of",
+    "By way"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nHe is diligent; therefore ________.",
+   "options": [
+    "he will not succeed",
+    "he can't succeed",
+    "he will succeed",
+    "he succeed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nA bomb went off in the city centre, but fortunately ________.",
+   "options": [
+    "only few hurt",
+    "somebody was hurt",
+    "nobody was hurt",
+    "everybody was hurt"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nEach of the scholars ________.",
+   "options": [
+    "have done well",
+    "has done well",
+    "shall done well",
+    "will done well"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nHe asked whether either of the brothers ________.",
+   "options": [
+    "were at home",
+    "are at home",
+    "was at home",
+    "have come home"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nOne cannot be too careful of ________.",
+   "options": [
+    "his good name",
+    "their good name",
+    "whether good name",
+    "one's good name"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nThe applicant is the native of this country, so he has the right ________.",
+   "options": [
+    "to have vote",
+    "to vote",
+    "of vote",
+    "at vote"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nNo sooner had he returned ________.",
+   "options": [
+    "than he was off again",
+    "but he was off again",
+    "therefore went away",
+    "thence went away"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nFortunately the news ________.",
+   "options": [
+    "wasn't as bad as we expected",
+    "weren't as bad as we expected",
+    "couldn't as bad as we expected",
+    "happened with as bad as we expected"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nWhen I was on holiday, ________.",
+   "options": [
+    "my whole luggage were stolen",
+    "my part luggage was stolen",
+    "all my luggage was stolen",
+    "my some luggage was stolen"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nI got up very early, ________.",
+   "options": [
+    "but Jack got up much before",
+    "but Jack got up even before",
+    "but Jack got up earlier to me",
+    "but Jack got up even earlier"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat is the writers' idea of 'truth' in the paragraph?",
+   "options": [
+    "Truth and divinity go hand-in-hand",
+    "Truth can be told and avoided conveniently",
+    "Truth is a compulsion sometimes",
+    "Truth may be a choice of ancient Grecians"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhy do men love lies?",
+   "options": [
+    "For advantage",
+    "For the love of lying",
+    "For the sake of lies",
+    "A lie is imaginative"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhich metaphor is used in the passage to compare the value of truth and lies?",
+   "options": [
+    "Pearls versus diamonds",
+    "Beauty versus plain unadorned truth",
+    "Ease versus difficulty",
+    "Deception versus sincerity"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat literary device does the author use when he says, \"truth is naked\"?",
+   "options": [
+    "symbolism",
+    "personification",
+    "allegory",
+    "paradox"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat would happen if truths were not mixed with lies?",
+   "options": [
+    "There would not be any pleasure in the pursuit of truth",
+    "Truth would be clear and undiluted",
+    "Lies would no longer be necessary",
+    "The beauty of truth would shine forth"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAccording to the author, legal literacy",
+   "options": [
+    "needs to be interpreted and understood in consonance with elements of social custom and justice",
+    "needs to be interpreted and understood in consonance with elements of economic and psychological factors and law",
+    "needs to be interpreted and understood in terms of unjust existence of human being and justice",
+    "needs to be interpreted and understood in consonance with elements of environmental conservation and law"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAs a citizen one is supposed to",
+   "options": [
+    "make a balance between the legal aspects and cultural existence",
+    "give a priority to our cultural existence.",
+    "give a priority to constitutional provisions.",
+    "know that knowledge about constitutional regulation is an impediment to cultural existence."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nThe above passage deals in",
+   "options": [
+    "Law and Justice",
+    "Legal Literacy",
+    "Literacy and Education",
+    "Constitutional Law"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAccording to the writer 'diverse combinatory prowess' means",
+   "options": [
+    "A process of evolving a legal and constitutional system of cohesive elements.",
+    "A provision of evolving a law of customary practices by avoiding constitutional provisions",
+    "A provision of evolving constitutional laws by neglecting customary practices",
+    "A process of combining contrasting elements into a competent legal mechanism"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nWhich among the following is closest in meaning to the word 'resistance'?",
+   "options": [
+    "conforming",
+    "promotion",
+    "defiance",
+    "liberating"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  }
+ ]
+}
