@@ -1,0 +1,1452 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS II 2024 · General Knowledge (PYQ)",
+ "paper": "General Knowledge",
+ "duration_minutes": 120,
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "is_free": false,
+ "sort_order": 155,
+ "questions": [
+  {
+   "q": "Which one among the following is <b>not</b> a micronutrient for plants ?",
+   "options": [
+    "Iron",
+    "Manganese",
+    "Magnesium",
+    "Chlorine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Xylem in the plants are responsible for the transport of :",
+   "options": [
+    "Water",
+    "Water and dissolved minerals",
+    "Gases",
+    "Food"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following hormones inhibits the growth activity in plants ?",
+   "options": [
+    "Auxins",
+    "Cytokinins",
+    "Abscisic acid",
+    "Gibberellins"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following category of biomolecules does Starch belong to ?",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Lipid",
+    "Nucleic acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a feature of Xerophytes ?",
+   "options": [
+    "Smaller leaves",
+    "Large number of stomata",
+    "Waxy cuticle",
+    "Stomata in pits"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Halophytes are the plants that grow on which one, among the following categories of soil ?",
+   "options": [
+    "Acidic soil",
+    "Saline soil",
+    "Black soil",
+    "Sandy soil"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a part of vascular bundle in plants ?",
+   "options": [
+    "Phloem",
+    "Xylem",
+    "Cambium",
+    "Endodermis"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In which one among the following mediums would the speed of sound be maximum ?",
+   "options": [
+    "Distilled water",
+    "Sea water",
+    "Drinking water",
+    "Methanol"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which organelle in animal cells can digest foreign materials ?",
+   "options": [
+    "Endoplasmic reticulum",
+    "Lysosome",
+    "Golgi body",
+    "Mitochondria"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Photosynthesis that converts light energy into chemical energy by the plants, involves the use of green pigments of leaves called chlorophyll. The only structure in a leaf that hosts chlorophyll is :",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Chloroplast",
+    "Chromosome"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In which of the following colloids is the dispersing medium a liquid ?",
+   "options": [
+    "Mist",
+    "Foam",
+    "Jelly",
+    "Shaving cream"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The two isotopes of elemental chlorine are :",
+   "options": [
+    "³⁵₁₇Cl and ³⁶₁₇Cl",
+    "³⁴₁₇Cl and ³⁶₁₈Cl",
+    "³⁵₁₇Cl and ³⁷₁₈Cl",
+    "³⁵₁₇Cl and ³⁷₁₇Cl"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following metals is <b>not</b> stored under oil ?",
+   "options": [
+    "Sodium",
+    "Rubidium",
+    "Potassium",
+    "Lithium"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Potassium nitrate is <b>not</b> used :",
+   "options": [
+    "as a fertilizer",
+    "in medicine",
+    "in making gunpowder",
+    "as a preservative of meat products"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The surface of the concrete structure of a new construction is covered with straw/gunny bags by wetting. This is done to :",
+   "options": [
+    "prevent fast evaporation, until hydration has proceeded well",
+    "protect the concrete structure from contamination by dust particles",
+    "prevent development of any fungus on the surface",
+    "give smoother and cleaner surface over cement structure"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements for the gases mentioned below is <b>not</b> correct ?",
+   "options": [
+    "Hydrogen has 3 isotopes.",
+    "Helium is a commonly used gas in electric bulbs.",
+    "Oxygen is used to burn fuel in rocket engines in spacecraft.",
+    "Nitrogen can be used in gaseous form to replace air in food packaging."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Match List-I (Trade Name) with List-II (Chemical Name) and select the correct answer using the code given below the Lists :\nList-I : A. Bleaching powder, B. Baking soda, C. Washing soda, D. Plaster of Paris\nList-II : 1. Sodium bicarbonate, 2. Sodium carbonate, 10 water, 3. Calcium oxychloride, 4. Calcium sulphate, ½ water",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements is <b>not</b> true for glass ?",
+   "options": [
+    "Sodium silicate is known as water glass.",
+    "Glass is also called super cooled liquid.",
+    "Crystallinity develops on cooling of the molten mass of the glass.",
+    "Coloured glasses can be made by adding different colouring materials."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following is responsible for determining the chemical properties of an element ?",
+   "options": [
+    "Protons",
+    "Electrons",
+    "Neutrons",
+    "Nucleus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following is used in bleaching of paper ?",
+   "options": [
+    "Chloride",
+    "Chlorobenzene",
+    "Ammonium chloride",
+    "Hydrochloric acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "X-rays can be used to :\n1. inspect welded joints between two metal parts of a machine.\n2. study structure of crystals.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following heat transfers is an example of convection ?",
+   "options": [
+    "Heating of food in a microwave oven",
+    "Boiling water in a pot on a gas stove",
+    "Feeling the warmth in sun",
+    "Heating a brass rod at one end and observing the temperature rise at the other end"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The phenomenon of rainbow formation by water droplets involves :",
+   "options": [
+    "single refraction of sunlight",
+    "one internal reflection of sunlight",
+    "two internal reflections of sunlight",
+    "both refraction and internal reflection of sunlight"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Ozone hole is a region over :",
+   "options": [
+    "the Antarctic caused mainly by CFC gases.",
+    "the Antarctic caused mainly by carbon dioxide gas.",
+    "the Arctic caused mainly by CFC gases.",
+    "the Arctic caused mainly by carbon dioxide gas."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following are the major missions of Indian Space Research Organization in 2023 ?\n1. Chandrayaan-3\n2. Solar Mission Aditya-L1\n3. Liquid fuel powered rockets\n4. Solar powered rockets\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is the most appropriate reason for aircraft being equipped with conducting tyres ?",
+   "options": [
+    "They can transfer the charge accumulated on their surfaces during lightning",
+    "They can transfer the charge accumulated on their surfaces being rubbed by air particles",
+    "They can transfer the charge accumulated on their surfaces due to inflight operation of several gadgets",
+    "For preventing sparks while they land on the ground"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which of the following statements for persons suffering from presbyopia is/are correct ?\n1. They cannot distinguish colours.\n2. It usually develops with ageing.\n3. They wear either bi-focal lenses consisting of both concave and convex lenses or progressive lenses.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3",
+    "2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A sound wave having frequency of 300 Hz is travelling in an unknown medium. Its wavelength is not known. It travels a distance equal to 150 times its wavelength in time t. The value of t is :",
+   "options": [
+    "0·5 s",
+    "1 s",
+    "1·5 s",
+    "2 s"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "<i>Mission Shakti</i> (DRDO) of India is related to which one among the following ?",
+   "options": [
+    "Launch of multiple satellites using single rocket",
+    "Launch of heavy satellites",
+    "Use of high power rockets in launching of satellites",
+    "Use of rocket to destroy an orbiting satellite"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "In Sun-Earth system, the Sun, the Earth and the Lagrange point L4 form :",
+   "options": [
+    "an isosceles triangle",
+    "an equilateral triangle",
+    "a straight line",
+    "a scalene triangle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Match List-I (Training Institute) with List-II (Location) and select the correct answer using the code given below the Lists :\nList-I : A. National Academy of Customs, Indirect Taxes and Narcotics, B. LBS National Academy of Administration, C. National Academy of Audit and Accounts, D. All India Institute of Local Self Government\nList-II : 1. Mussoorie, 2. Shimla, 3. Mumbai, 4. Palasamudram",
+   "options": [
+    "A-3, B-2, C-1, D-4",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-4, B-2, C-1, D-3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements :\n1. The Flag Code of India superseded the 'Flag Code-India'.\n2. The state emblem of India is an adaptation of the Lion Capital of Ashoka at Sarnath.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> among the thematic areas of National Mission on Sustainable Habitat ?",
+   "options": [
+    "Energy and Green Building",
+    "Mobility and Air Quality",
+    "Waste Management",
+    "Rural Planning, Green cover and Biodiversity"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following are the components of the Indian Legal System ?\n1. Basic values and principles enshrined in the Constitution\n2. Rights and obligations conferred by ordinary statutes\n3. Organizational set-up to enforce rights and obligations within the constitutional norms\n4. Legal and judicial persons\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2, 3 and 4",
+    "1, 2 and 4 only",
+    "1, 2 and 3 only",
+    "3 and 4 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following statements about the objectives of Vibrant Village Programme is correct ?",
+   "options": [
+    "It is a Centrally sponsored scheme.",
+    "This programme was launched in 2021.",
+    "Arunachal Pradesh, Sikkim and Manipur are the states selected under this scheme.",
+    "Villages of Uttar Pradesh along the Nepal border are selected as flagship villages under this scheme."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following UN organizations has <b>not</b> been awarded the Nobel Prize ?",
+   "options": [
+    "WFP",
+    "ILO",
+    "UNESCO",
+    "UNHCR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following areas has been exempted from the purview of the Citizenship (Amendment) Act, 2019 ?",
+   "options": [
+    "Ladakh",
+    "Jammu and Kashmir",
+    "The Sixth Schedule Areas",
+    "The Fifth Schedule Areas"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following stated that 'A just society is that society in which ascending sense of reverence and descending sense of contempt is dissolved into the creation of a compassionate society' ?",
+   "options": [
+    "Vinoba Bhave",
+    "Bhimrao Ramji Ambedkar",
+    "Rammanohar Lohia",
+    "Jayaprakash Narayan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. Criminal law is exclusively a subject under the State List of the Constitution of India.\n2. Code of Civil Procedure falls under the Concurrent List of the Constitution of India.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Arrange the following agreements between India and Pakistan in chronological order :\n1. Tashkent Declaration\n2. Indus Water Treaty\n3. Agreement on the Prohibition of Attack Against Each Other's Nuclear Installations and Facilities\n4. Agreement on Reducing the Risk from Accidents Relating to Nuclear Weapons\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "1, 4, 2, 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements with regard to the Shanghai Cooperation Organization (SCO) is/are correct ?\n1. The official languages of the SCO are Russian and Chinese.\n2. The SCO enjoys observer status in the UN General Assembly.\n3. The SCO consists of 13 member states.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "1 and 2",
+    "2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Financial Action Task Force is :",
+   "options": [
+    "A wing under the Central Economic Intelligence Bureau",
+    "A division of Enforcement Directorate",
+    "A global money laundering and terrorist financing watchdog",
+    "A UN Anti-Corruption Agency"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "In which of the following matters placed before the UN General Assembly, a resolution by two-thirds majority of the members present and voting is required ?\n1. Admission of new members to the UN\n2. Election of the non-permanent members of the Security Council\n3. Election of members of the Economic and Social Council\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "'Bharat Parv' was organized by the Government of India during which of the following programmes ?\n1. Republic Day 2024\n2. National Film Festival 2024\n3. Cannes Film Festival 2024\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following organizations challenged the constitutionality of Section 377 of the Indian Penal Code in the Supreme Court of India ?",
+   "options": [
+    "Naz Foundation (India) Trust",
+    "Bachpan Bachao Andolan",
+    "Sambhav Foundation India",
+    "ActionAid India"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "As per Article 371G of the Constitution of India, special provisions have been made with respect to the state of Mizoram. Accordingly, no Act of Parliament shall apply on certain matters unless the Legislative Assembly of Mizoram so decides by a resolution. Which one of the following matters is <b>not</b> covered under this Article ?",
+   "options": [
+    "Religious or social practices of the Mizos",
+    "Mizo customary law and procedure",
+    "Administration of civil and criminal justice involving decisions according to Mizo customary law",
+    "Ownership and transfer of natural resources"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements, as per the Information Technology Act, 2000, is/are correct ?\n1. This Act provides that electronic signature is legally valid in the same manner as the handwritten signature.\n2. Both the Central Government and State Governments have been given the power to make rules with respect to electronic signature.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about National Recruitment Agency is correct ?",
+   "options": [
+    "It is a body to conduct Common Eligibility Test (CET) to shortlist the candidates for vacancies under 'Group B' and 'Group C' of the Government.",
+    "Employment in private sector is facilitated in all the districts, particularly 117 aspirational districts.",
+    "It was set up in 2014.",
+    "It has been accorded Constitutional status in 2021."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Research Design and Standards Organization is the R&D wing of which one of the following organizations ?",
+   "options": [
+    "Bhabha Atomic Research Centre",
+    "Indian Space Research Organization",
+    "Indian Railways",
+    "Defence Research and Development Organization"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Match List-I (Speaker of Lok Sabha) with List-II (Tenure) and select the correct answer using the code given below the Lists :\nList-I : A. Manohar Gajanan Joshi, B. Somnath Chatterjee, C. Meira Kumar, D. Sumitra Mahajan\nList-II : 1. 14th Lok Sabha, 2. 13th Lok Sabha, 3. 16th Lok Sabha, 4. 15th Lok Sabha",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements about the Vedanta philosophy :\n1. Shankara was the founder of Advaita Vedanta.\n2. The philosophy of Dvaita was elaborated by Madhva.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The distribution of <i>charkhas</i> on a wide scale among the people was decided by :",
+   "options": [
+    "Congress Working Committee in 1919",
+    "All India Congress Committee in 1921",
+    "Mahatma Gandhi at the start of Dandi March",
+    "All India Congress Committee in 1947"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The terms used for cereals in the Rig Veda are :",
+   "options": [
+    "<i>Godhuma</i> and <i>Vrihi</i>",
+    "<i>Yava</i> and <i>Dhanya</i>",
+    "<i>Tila</i> and <i>Khala</i>",
+    "<i>Priyangu</i> and <i>Shyamaka</i>"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the condition of widows in the 18th century India :\n1. Raja Sawai Jai Singh of Amber promoted widow remarriage.\n2. Maratha General Parshuram Bhau promoted widow remarriage.\n3. Raja Ram Mohan Roy opposed Sati.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about the administrative measures of Shivaji :\n1. The scheme of <i>Ashta Pradhan</i> (eight ministers) was completed and announced at the time of Shivaji's coronation with regulations and duties properly defined.\n2. Shivaji introduced Marathi in place of Persian and coined Sanskrit technical terms for administrative purposes.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "With reference to the Mesolithic art in India, consider the following statements :\n1. Alexander Burns discovered the first rock paintings in India at Sohagighat in Uttar Pradesh.\n2. Bhimbetka rock paintings were discovered when archaeologist V.S. Wakankar noticed the rocks out of a train window while travelling from Bhopal to Itarsi and got off at the nearest railway station to explore the site.\n3. The paintings and engravings do not exist in the same shelter in the rock art of Orissa.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3",
+    "1 and 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "In the decoration of Stupas, what does the term '<i>Kinjalkini</i>' refer to ?",
+   "options": [
+    "Creepers showing ornaments and textiles",
+    "Scarves and saris",
+    "Mango shaped pendants",
+    "A garland of thousand lotus flowers"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following is/are the correct components of the \"Lion Capital\" at Sarnath ?\n1. The shaft (stambha-yashti) or the tall tapering column\n2. An elliptical top part – the abacus, devoid of any carvings\n3. Overflowing inverted petals below the abacus\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following events leading to the Indian Independence :\n1. Lucknow Pact\n2. Return of Subhash Chandra Bose to India\n3. Cripps Mission\n4. Naval Mutiny in Bombay\nSelect the chronological sequence of these events (earliest to latest) from the code given below :",
+   "options": [
+    "4, 3, 2, 1",
+    "3, 4, 2, 1",
+    "1, 2, 3, 4",
+    "2, 1, 3, 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following were famous for their metal-casting skills and used to cast excellent matchlocks during the medieval period ?",
+   "options": [
+    "Marathas",
+    "Rajputs",
+    "Ahoms",
+    "Gonds"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Consider the following statements about the Ancient Hindu metal images in India :\n1. The Chola period is well known for the aesthetic and technical finesse of its metal sculpture.\n2. The iconography and style of Chola metal images were similar to those of their stone counterparts.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following terms was used for the States in the Draft Constitution presented by Dr. B.R. Ambedkar on 4th November, 1948 ?",
+   "options": [
+    "Union of States",
+    "Federation of States",
+    "Autonomous States",
+    "Subsidiary States"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The <i>antariya</i> was a garment worn by people during the Mauryan period. It was :",
+   "options": [
+    "an unstitched length of cloth draped around the body.",
+    "a sewn garment consisting of a sleeved tunic.",
+    "a head covering used exclusively by women.",
+    "made of strips sewn together tied at the waist with a cord."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements with reference to the Utpala dynasty of Kashmir :\n1. Avantivarman, the founder, devoted his energies to the economic upliftment of his subjects.\n2. Avantivarman's period in Kashmir is known for the engineering operations under his minister Suyya, resulting in the enormous increase of grains and fall in prices.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Consider the following pairs of High Offices and concerned Departments in the Mauryan Administration :\n1. <i>Samahartri</i> : Chief Collector of Revenue\n2. <i>Dauvarika</i> : Chief of Army\n3. <i>Akshapatala</i> : Records-cum-Audit Officer\n4. <i>Samnidhatri</i> : Treasurer\nWhich of the pairs given above are correctly matched ?",
+   "options": [
+    "1 and 2 only",
+    "1, 3 and 4 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which kingdom was described by Governor-General Lord Dalhousie as \"A cherry that will drop into our mouth one day\" ?",
+   "options": [
+    "Delhi",
+    "Awadh",
+    "Jhansi",
+    "Gwalior"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements with reference to Census in India :\n1. The first All India Census was attempted in 1872.\n2. From 1881, decennial censuses became a regular feature.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. During the Second Round Table Conference held in London in 1931, the British Government refused to accept the basic nationalist demand for freedom.\n2. India was granted dominion status in 1932.\n3. Viceroy Lord Willingdon adopted a policy of reconciliation with Congress.\n4. The Civil Disobedience Movement was started with the breaking of salt laws.\nSelect the answer using the code given below :",
+   "options": [
+    "2 and 3 only",
+    "4 only",
+    "1 and 4 only",
+    "1, 2 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements about Cabinet Mission are correct ?\n1. It was sent to India in 1946 to negotiate the transfer of power with the Indian leaders.\n2. It proposed a two-tiered federal plan while conceding the largest measure of regional autonomy.\n3. There was to be a federation of provinces and states, alongside a federal centre.\n4. The individual provinces were allowed to form regional unions to which they could surrender some of their powers by mutual agreement.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "1, 2 and 4 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following pairs :\n1. <i>Gajapati</i> – Name of a powerful Dynasty in Orissa\n2. <i>Ashvapati</i> – Deccan Sultans\n3. <i>Narapati</i> – <i>Rayas</i> of Vijayanagara\nWhich of the above pairs is/are correctly matched ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "None of the above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following pairs of Himalayan Glaciers and their location is/are correctly matched ?\n1. Siachen – Nubra Valley Region\n2. Chungphar – Kumaon-Garhwal Region\n3. Zemu – Central Nepal Region\n4. Gasherbrum – Pir Panjal Range\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding the rivers of India :\n1. The Barak River, the head stream of the Meghna, rises in the hills of Meghalaya.\n2. The Ghaggar River does not drain out to the sea and gets lost in the Rajasthan desert.\n3. Puthimari and Manas are important tributaries of the Brahmaputra.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2",
+    "2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding transportation functions associated with important ports :\n1. Singapore functions both as a port of call and an entrepot.\n2. Karwar in India is an example of a naval port.\n3. Dover in England is an example of an outport.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3",
+    "1 and 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Cumulonimbus clouds develop from which among the following clouds ?",
+   "options": [
+    "Cumulus congestus clouds",
+    "Cumulus and Nimbostratus clouds",
+    "Cumulus and Altostratus clouds",
+    "Cirrocumulus clouds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following Ramsar Wetland sites is <b>not</b> situated in any of the Union Territories of India ?",
+   "options": [
+    "Hokera Wetland",
+    "Point Calimere Wildlife and Bird Sanctuary",
+    "Tsomoriri Lake",
+    "Wular Lake"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Eratosthenes, a Greek philosopher measured the Earth's circumference based on the angle of Sun rays at two different points. Which cities were they ?",
+   "options": [
+    "Alexandria and Syene",
+    "Syene and Troy",
+    "Alexandria and Troy",
+    "Alexandria and Thebes"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which kind of mass wasting processes are commonly associated with creep ?",
+   "options": [
+    "Fast speed with soil",
+    "Slow speed with rock",
+    "Slow speed with ice",
+    "Slow speed with soil"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements :\n1. Hadley cells are key to understanding the wind patterns of Earth.\n2. Hadley cells are formed because the Equator is heated more strongly by the Sun than other places, creating thermal circulations.\nWith regard to the statements given above, which of the following is correct ?",
+   "options": [
+    "Both the statements are correct and statement 2 is the correct explanation of statement 1.",
+    "Both the statements are correct, but statement 2 is not the correct explanation of statement 1.",
+    "Statement 1 is correct, but statement 2 is false.",
+    "Statement 1 is false, but statement 2 is correct."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements :\n1. Ocean currents are dominated by huge surface gyres that are driven by the global surface wind pattern.\n2. Equatorial currents move cold water westward and then poleward along the east coasts of continents.\nWith regard to the statements given above, which of the following is correct ?",
+   "options": [
+    "Both the statements are correct and statement 2 is the correct explanation of statement 1.",
+    "Both the statements are correct, but statement 2 is not the correct explanation of statement 1.",
+    "Statement 1 is correct, but statement 2 is false.",
+    "Statement 1 is false, but statement 2 is correct."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "As per India State of Forest Report 2021, which one of the following states is <b>not</b> among the top three with reference to maximum area under forest ?",
+   "options": [
+    "Arunachal Pradesh",
+    "Chhattisgarh",
+    "Madhya Pradesh",
+    "Maharashtra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "How is strong pressure gradient represented on a weather map ?",
+   "options": [
+    "Closely spaced isobars",
+    "Widely spaced isobars",
+    "Closely spaced isobars at the periphery",
+    "A set of two widely spaced isobars followed by two closely spaced isobars"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> an example of chemical weathering ?",
+   "options": [
+    "Acid action",
+    "Hydrolysis",
+    "Salt Crystal Growth",
+    "Oxidation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding Arc Volcanoes is/are correct ?\n1. Arc volcanoes are found near divergent plate boundaries.\n2. Some of the world's classical examples of cone-shaped stratovolcanoes, such as Mount Fuji in Japan, Mayon in the Philippines are Arc volcanoes.\n3. Some of the highest volcanoes on Earth are of the Arc type, notably Nevado Ojos del Salado in the Chilean Andes.\nSelect the answer using the code given below :",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following statements regarding S-waves is <b>not</b> correct ?",
+   "options": [
+    "S-waves are slower than P-waves.",
+    "During an earthquake S-waves are less destructive to structures like buildings and highway overpasses.",
+    "S-waves can travel only through solids and cannot travel through the Earth's outer core.",
+    "Seismologists have concluded that the Earth's outer core must be liquid or fluid."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following states is/are part of the Ganga Basin ?\n1. Chhattisgarh\n2. Himachal Pradesh\n3. Rajasthan\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which peninsular river has a tributary named 'Kabini' ?",
+   "options": [
+    "Godavari",
+    "Krishna",
+    "Mahanadi",
+    "Kaveri"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Bajra is predominantly grown in states like Rajasthan, Uttar Pradesh and Gujarat, while Ragi is mainly cultivated in Karnataka and Tamil Nadu.\n2. Bajra grows well in sandy and shallow black soils, whereas red and shallow black soil is suited for Ragi.\nWith regard to the statements given above, which of the following is correct ?",
+   "options": [
+    "Both the statements are correct and statement 2 is the correct explanation of statement 1.",
+    "Both the statements are correct, but statement 2 is not the correct explanation of statement 1.",
+    "Statement 1 is correct, but statement 2 is false.",
+    "Statement 1 is false, but statement 2 is correct."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following peaks are situated in India ?\n1. Dhaulagiri\n2. Namcha Barwa\n3. Kamet\n4. Makalu\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "1 and 3 only",
+    "2 and 3 only",
+    "2 and 4 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements regarding River Rhine is/are correct ?\n1. Rhine River is an important pathway for industrial activity in northern Germany.\n2. Port of Rotterdam is located at the mouth of the Rhine River.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "With reference to the continent of 'Antarctica' which of the following statements are correct ?\n1. It is larger than Europe in terms of area.\n2. It has the highest average elevation as compared to all other continents.\n3. Mt. Ross is the highest peak of this continent.\n4. Waters of the Southern Ocean (West Wind Drift) move in an anticlockwise direction around it.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements :\n1. A rupee Vostro account is an account that an Indian bank holds for a foreign bank in the domestic currency (rupee) to enable domestic banks to provide international banking services.\n2. Insurance density, i.e., average insurance premium per capita does not fully capture the financing gap in the event of a premature death because most of the insurance products sold in India are savings-linked with a small component of protection.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements :\n1. An additional spending by the Government of ₹ X is likely to have less impact on income than an additional transfer of ₹ X to households.\n2. An additional spending by the Government of ₹ X is likely to have less impact on income if it is not accompanied by an expansion in money supply.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Long-Term Low Emissions Development Strategy envisions :\n1. a transition from fossil fuels in a just, smooth, sustainable manner.\n2. increased use of bio-fuels.\n3. climate resistant urban development.\n4. financing of sustainable development through Green Bonds.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 4 only",
+    "1, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following was the focus of the Twelfth Five-Year Plan ?",
+   "options": [
+    "Sustainable and Inclusive Growth",
+    "Social Justice and Equality",
+    "Food, Work and Productivity",
+    "Attainment of Self-reliance"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is <b>not</b> included in the Capital Account of the Balance of Payments of a country ?",
+   "options": [
+    "Foreign Direct Investment",
+    "Commercial Borrowing",
+    "Invisibles",
+    "External Assistance"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Atmanirbhar Bharat Scheme announced by the Government helps in :\n1. Enhancing India's manufacturing capabilities and exports across the industries\n2. Incentivizing foreign investments for domestic production\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements for a firm's equilibrium in Perfect Competition is <b>not</b> correct ?",
+   "options": [
+    "The market price must be greater or equal to average variable cost in the short run.",
+    "The market price must be equal to marginal cost.",
+    "The market price must be equal to average cost in the long run.",
+    "The marginal cost decreases at the equilibrium output."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following taxes is <b>not</b> included in the Central Pool to be shared with the States according to the recommendations of Finance Commission of India ?",
+   "options": [
+    "Personal Income Tax",
+    "Corporate Profit Tax",
+    "Surcharge and Cess",
+    "Excise Duties"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following dimensions is <b>not</b> included in Human Development Index ?",
+   "options": [
+    "Life Expectancy at birth",
+    "Mean years of schooling",
+    "Expected years of schooling",
+    "Mortality rate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Suppose there are only two normal goods in the economy, X and Y. If price of good X increases, which would be the correct statement from below ?",
+   "options": [
+    "Demand for good X decreases and demand for Y is indeterminate.",
+    "Demand for good X decreases and demand for Y decreases.",
+    "Demand for good X increases and demand for Y is indeterminate.",
+    "Demand for good X increases and demand for Y decreases."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "If the price index increased from 100 in 2021 to 110 in 2022 to 132 in 2023, then the rate of inflation is :",
+   "options": [
+    "10%",
+    "32%",
+    "20%",
+    "Cannot be determined"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Rangarajan Committee methodology for determining the poverty line incorporated which of the following ?\n1. A food component\n2. A normative level of expenditure for essential non-food items\n3. A behaviourally determined expenditure for other non-food items\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a fund managed by NIIFL (National Investment and Infrastructure Fund Limited) ?",
+   "options": [
+    "Master Fund",
+    "Fund of Funds",
+    "Strategic Opportunities Fund",
+    "Global Investment Fund"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Pandit Deendayal Upadhyay National Welfare Fund was established with the view to help which one of the following groups ?",
+   "options": [
+    "Medical Practitioners",
+    "Farmers",
+    "Sportspersons",
+    "War Widows"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following items comprises the major portion of revenue expenditure of the Union Government of India ?",
+   "options": [
+    "Salaries",
+    "Interest Payments",
+    "Road Transport and Highways",
+    "Defence Services"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "India's women's badminton team recently won the Badminton Asia Team Championship, 2024. Who among the following players was <b>not</b> a part of the team ?",
+   "options": [
+    "P.V. Sindhu",
+    "Treesa Jolly",
+    "Anmol Kharb",
+    "Saina Nehwal"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements related to Indian medicine system is <b>not</b> correct ?",
+   "options": [
+    "The Siddha system is a holistic system of medicine.",
+    "Sowa-Rigpa has been in practice in the Himalayan regions of India.",
+    "Unani system of medicine has been dissociated from the Ministry of Ayush.",
+    "Sushruta Samhita is a major source of Ayurveda."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements is correct about NISHTHA, a Government of India initiative ?",
+   "options": [
+    "It is a training module recently introduced in LBSNAA for civil servants.",
+    "It is a teacher-training programme.",
+    "It is a training programme for the new recruits in Delhi Police to inculcate integrity of service among them.",
+    "It is a workshop for newly elected Members of Parliament organized routinely by the Lok Sabha Secretariat."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Arrange the BRICS countries in ascending order of their rank in the Human Development Report 2023-24, released by the UNDP :\n1. China\n2. India\n3. Russia\n4. Brazil\n5. South Africa\nSelect the answer using the code given below :",
+   "options": [
+    "2, 5, 4, 1, 3",
+    "2, 4, 5, 3, 1",
+    "5, 4, 2, 3, 1",
+    "4, 5, 2, 1, 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "India has signed a Trade and Economic Partnership Agreement (TEPA) with EFTA, which is a regional group consisting of four countries. Which one of the following countries is <b>not</b> a member of this group ?",
+   "options": [
+    "Switzerland",
+    "Norway",
+    "Iceland",
+    "England"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following countries shares the territorial boundary with both Russia and Ukraine ?",
+   "options": [
+    "Estonia",
+    "Latvia",
+    "Belarus",
+    "Poland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "In June 2024, India signed a Memorandum of Understanding (MoU) with USA for supporting Indian Railways to achieve Mission Net Zero Carbon Emission by the year :",
+   "options": [
+    "2030",
+    "2040",
+    "2050",
+    "2070"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements is correct about the PM-JANMAN scheme ?",
+   "options": [
+    "It is a scheme of the Government of India to impart electoral literacy to voters.",
+    "It is a scheme of the Government of India for deepening of democracy in the functioning of Panchayati Raj institutions.",
+    "It is a scheme of the Government of India for benefitting every member of the tribal community from Government schemes.",
+    "It is a scheme of the Government of India for benefitting migrants workers in the unorganized sector."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements is <b>not</b> correct ?",
+   "options": [
+    "SAGAR-SETU is a mobile app, which aims to improve the Ease of Doing Business.",
+    "Harit Sagar aims at achieving Zero Carbon Emission Goal.",
+    "Sagar Manthan is a mission launched by Ministry of Ports, Shipping and Waterways, Government of India, to increase fish production.",
+    "Costa Serena is the first international cruise liner in India."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "ISRO, in its studies, has revealed that there is a 178% increase in the size of the Ghepang Ghat Glacial Lake. In which of the following States/UTs is this lake located ?",
+   "options": [
+    "Jammu & Kashmir",
+    "Ladakh",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following State/s is/are common to Bru-Reang Agreement, NLFT (SD) Agreement and Tripartite Agreement with TIPRA ?",
+   "options": [
+    "Tripura",
+    "Assam and Tripura",
+    "Tripura and Mizoram",
+    "Manipur and Mizoram"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following movies won the 96th Academy Award 2024 in the Best Picture category ?",
+   "options": [
+    "Anatomy of a Fall",
+    "Oppenheimer",
+    "Barbie",
+    "Killers of the Flower Moon"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "India's first dedicated OPD for the Transgenders was opened at which one among the following hospitals ?",
+   "options": [
+    "AIIMS, New Delhi",
+    "PGIMER, Chandigarh",
+    "KGMU, Lucknow",
+    "RML Hospital, New Delhi"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements about 'INS Tarmugli' is <b>not</b> correct ?",
+   "options": [
+    "It is a fast attack craft commissioned by the Indian Navy.",
+    "It was commissioned at Naval Dockyard, Visakhapatnam.",
+    "It was given by the Government of India to Sri Lankan Naval Force in 2006 and returned to the Indian Navy in May 2023.",
+    "It is supposed to be used for coastal surveillance."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following resolutions in the final agreement reached at COP28 is associated with the target of achieving 'Net Zero by 2050' ?",
+   "options": [
+    "Fossil fuel phase-out",
+    "Methane emission cuts",
+    "Global goal on adaptation",
+    "Climate resilience"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}
