@@ -1,0 +1,1452 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS I 2023 · General Knowledge (PYQ)",
+ "paper": "General Knowledge",
+ "duration_minutes": 120,
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "is_free": false,
+ "sort_order": 164,
+ "questions": [
+  {
+   "q": "A sprinter feels cramps and pain in the thigh muscles after a run. This is due to accumulation of",
+   "options": [
+    "lactic acid",
+    "CO₂",
+    "pyruvic acid",
+    "ethanol"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A leaf was plucked from a plant on a sunny day and kept for 2 minutes in boiling water. It was subsequently immersed in boiling alcohol and treated with iodine solution. What will be the final colour of the leaf after the test?",
+   "options": [
+    "Colourless",
+    "Green",
+    "Blue",
+    "White"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "If the red blood cells (RBCs) of human blood are isolated and are diluted in normal saline (an isotonic solution to blood), what will happen to the RBCs?",
+   "options": [
+    "The RBCs will swell",
+    "The RBCs will swell and burst",
+    "The RBCs will shrink",
+    "No change in the diameters of the RBCs"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following statements regarding bile secreted by liver is <b>not</b> correct?",
+   "options": [
+    "Bile contains enzymes for digestion of lipids.",
+    "Bile facilitates emulsification of fats.",
+    "Bile neutralizes the acidic pH of the food coming from stomach.",
+    "Bile makes the pH of the food alkaline and facilitates action of pancreatic enzymes."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The blood pressure of a normal human being is found to be 120/80 mmHg. These 'numbers' represent the blood pressure at",
+   "options": [
+    "ventricular contraction and ventricular relaxation, respectively",
+    "ventricular relaxation and ventricular contraction, respectively",
+    "auricular contraction and auricular relaxation, respectively",
+    "ventricular contraction and auricular contraction, respectively"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A person burned a firecracker in front of a cliff and heard its echo 5 s after it burst. The distance of the cliff from the person, if the speed of the sound is 340 m/s, is close to",
+   "options": [
+    "1700 m",
+    "170 m",
+    "85 m",
+    "850 m"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements about the microphone and the speaker of a mobile phone :\n1. The microphone converts sound to a mechanical signal.\n2. The microphone converts sound to an electrical signal.\n3. The speaker converts a mechanical signal to sound.\n4. The speaker converts an electrical signal to sound.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 3",
+    "1 and 4",
+    "2 and 3",
+    "2 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A 100 W electric bulb is used for 10 hours a day. How many units of electrical energy are consumed by the bulb in 3 days? (1 unit = 1 kWh)",
+   "options": [
+    "3·00",
+    "1·08",
+    "2·16",
+    "0·33"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The area under the velocity-time graph for a particle moving in a straight line with uniform acceleration gives",
+   "options": [
+    "its average velocity",
+    "its net displacement",
+    "the distance travelled by it",
+    "its average speed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The power of a lens of focal length 10 cm is",
+   "options": [
+    "0·1 dioptre",
+    "1 dioptre",
+    "10 dioptre",
+    "100 dioptre"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements regarding burning of magnesium ribbon in air :\n1. White powder of MgO is formed.\n2. It is an example of combustion reaction.\n3. Heat and light are produced.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements with regard to the reaction given below are correct?\nCaO(s) + H₂O(l) → Ca(OH)₂ (aq) + Heat\n1. Quicklime is used for white-washing of walls.\n2. The solution of slaked lime is used for whitewashing of walls.\n3. CaO reacts slowly with CO₂ in air to form a thin layer of CaCO₃ on walls.\n4. Calcium hydroxide called 'slaked lime' is an inorganic compound.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "2 and 4",
+    "2 and 3",
+    "1, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements with regard to heating of lead nitrate powder over a flame are correct?\n1. Brown fumes of NO are released.\n2. Colourless O₂ gas is released.\n3. It is an example of oxidation reaction.\n4. It is an example of thermal decomposition used for the production of NO₂ gas.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2",
+    "2, 3 and 4",
+    "1, 3 and 4",
+    "2 and 4 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> an oxidation reaction?",
+   "options": [
+    "Rusting of iron",
+    "Opening of soda bottle",
+    "Rancidity",
+    "Combustion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following clues about a State of India :\n1. It is known as 'land of red river and blue hills'.\n2. It contains three of the six physiographic divisions of India.\n3. It covers about 2·39 percent of total areas of the country.\nIdentify the State on the basis of the given clues.",
+   "options": [
+    "Karnataka",
+    "Andhra Pradesh",
+    "Assam",
+    "Chhattisgarh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following sets of States shares boundary with Telangana?",
+   "options": [
+    "Odisha, Andhra Pradesh, Karnataka, Maharashtra",
+    "Chhattisgarh, Andhra Pradesh, Karnataka, Madhya Pradesh",
+    "Odisha, Andhra Pradesh, Karnataka, Madhya Pradesh",
+    "Chhattisgarh, Andhra Pradesh, Karnataka, Maharashtra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Rani told her friends that last year she did boating in four different lakes, namely, Loktak, Barapani, Kolleru and Pulicat. Which of the following States did she visit?",
+   "options": [
+    "Manipur, Meghalaya, Kerala, Tamil Nadu",
+    "Manipur, Meghalaya, Andhra Pradesh, Tamil Nadu",
+    "Mizoram, Assam, Kerala, Tamil Nadu",
+    "Mizoram, Assam, Andhra Pradesh, Tamil Nadu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "According to the Census 2011, which of the following statements is/are correct?\n1. A person who can only read but cannot write, is not literate.\n2. A person aged seven years and above, who can both read and write with understanding in any language is treated as literate.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Tropic of Cancer passes through how many coastal and landlocked States of India, respectively?",
+   "options": [
+    "1 and 7",
+    "2 and 6",
+    "2 and 5",
+    "3 and 5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following situations can lead to inflation?",
+   "options": [
+    "Rapid growth of aggregate demand outweighing supply",
+    "Sluggish growth of aggregate demand",
+    "Reduction in the money supply",
+    "Higher levels of unemployment"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following policies help to raise interest rate unambiguously and thereby lead to appreciation of currency?",
+   "options": [
+    "Expansionary fiscal and monetary policy",
+    "Contractionary fiscal and monetary policy",
+    "Contractionary fiscal policy and expansionary monetary policy",
+    "Contractionary monetary policy and expansionary fiscal policy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The contraction of private investment spending due to deficit spending by the Government is called",
+   "options": [
+    "crowding out",
+    "crowding in",
+    "pump priming",
+    "dumping"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which among the following is/are the objective/objectives of the NITI Aayog?\n1. Imposing policies on the States/UTs\n2. Allocation of funds at National and State levels\n3. Design strategies and long-term policies and programme frameworks\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The computation of poverty in terms of Monthly Per Capita Consumption Expenditure (MPCE) based on the Mixed Reference Period was recommended by the",
+   "options": [
+    "Lakdawala Committee",
+    "Tendulkar Committee",
+    "Dandekar Committee",
+    "Alagh Committee"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is/are the sub-mission/sub-missions of the National Skill Development Mission (NSDM)?\n1. Institutional training\n2. Overseas employment\n3. Leveraging of public infrastructure\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "2 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following strategies is/are adopted for implementing the POSHAN Abhiyaan?\n1. Inter-sectoral convergence for better service delivery\n2. Use of technology (ICT) for real-time growth monitoring of women and children\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following conditions is/are necessary for the issue of a writ of certiorari in India?\n1. There should be a tribunal or an officer having legal authority to determine questions affecting rights of subjects and having a duty to act judicially.\n2. Such tribunal or officer has acted without jurisdiction.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following Chief Justices of India ordered the constitution of a Special Bench called 'Social Justice Bench'?",
+   "options": [
+    "Justice H. L. Dattu",
+    "Justice K. G. Balakrishnan",
+    "Justice R. M. Lodha",
+    "Justice Y. K. Sabharwal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following is the author of the book, <i>Bandi Jivan</i>?",
+   "options": [
+    "Rash Behari Bose",
+    "Veer Savarkar",
+    "Aruna Asaf Ali",
+    "Sachindranath Sanyal"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "In the election held in 1937, in which two provinces was the Indian National Congress <b>not</b> able to emerge as the single largest party?",
+   "options": [
+    "Punjab and Sind",
+    "Assam and North-West Frontier Province",
+    "Punjab and Assam",
+    "Assam and Madras"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements :\nAfter forming the Indian National Army, Subhas Chandra Bose\n1. recruited a large number of soldiers from the Indian Prisoners of War in Japanese camp\n2. introduced a women's detachment named after the Rani of Jhansi\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following pairs denoting various forms of 'Bhakti' is <b>not</b> correctly matched?",
+   "options": [
+    "Saguna : Belief in Gods with attributes",
+    "Nirguna : Belief in Gods without attributes",
+    "Alvars : Believed in devotion of Shakti",
+    "Nayanars : Believed in devotion of Shiva"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which two rivers flow in the region between Gulbarga and Vijayanagara Hampi?",
+   "options": [
+    "Narmada and Godavari",
+    "Mahanadi and Godavari",
+    "Kaveri and Periyar",
+    "Krishna and Tungabhadra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following is the only paramilitary force with a dual control structure?",
+   "options": [
+    "Central Reserve Police Force",
+    "Assam Rifles",
+    "Indo-Tibetan Border Police",
+    "Central Industrial Security Force"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is an ethnic community of Assam?",
+   "options": [
+    "Bhil",
+    "Gond",
+    "Ahom",
+    "Adi"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Chevrons is the name of the cricket team of which one of the following countries?",
+   "options": [
+    "Australia",
+    "The Netherlands",
+    "Ireland",
+    "Zimbabwe"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Cheetahs, brought from Namibia, were introduced in India to which one of the following National Parks?",
+   "options": [
+    "Kaziranga National Park",
+    "Keoladeo Ghana National Park",
+    "Keibul Lamjao National Park",
+    "Kuno National Park"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is <b>not</b> a recipient of the Nobel Prize in Physics in 2022?",
+   "options": [
+    "Alain Aspect",
+    "John F. Clauser",
+    "Klaus Hasselmann",
+    "Anton Zeilinger"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Reflex arcs are evolved in animals for quick and efficient responses. Which one of the following sequences correctly represents a reflex arc?",
+   "options": [
+    "Receptor—Sensory neuron—Relay neuron in spinal cord—Brain—Motor neuron—Effector",
+    "Receptor—Sensory neuron—Brain—Relay neuron in spinal cord—Motor neuron—Effector",
+    "Receptor—Motor neuron—Relay neuron in spinal cord—Sensory neuron—Effector",
+    "Receptor—Motor neuron—Brain—Sensory neuron—Effector"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is essential for thyroid gland to make thyroxin?",
+   "options": [
+    "NaCl",
+    "KCl",
+    "Cholesterol",
+    "Iodine"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In plant cells, RNA is present in",
+   "options": [
+    "cytoplasm only",
+    "nuclei and cytoplasm only",
+    "nuclei, cytoplasm, mitochondria, chloroplast and endoplasmic reticulum",
+    "nuclei, cytoplasm, mitochondria, chloroplast and ribosomes"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In grasses, intercalary meristem is usually located at",
+   "options": [
+    "root tip",
+    "lateral sides of stem",
+    "base of leaves",
+    "shoot tip"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Xylem is a type of complex tissue in plants for upward conduction of water. Which one of the following xylem tissues consists of living cells?",
+   "options": [
+    "Tracheid",
+    "Vessel",
+    "Xylem parenchyma",
+    "Xylem fibre"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Three resistors of resistances 11 Ω, 22 Ω and 33 Ω are connected in parallel. Their equivalent resistance is equal to",
+   "options": [
+    "66 Ω",
+    "22 Ω",
+    "12 Ω",
+    "6 Ω"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The r.m.s. potential difference between the red live wire and black neutral wire in Indian domestic electric supply is",
+   "options": [
+    "160 V",
+    "220 V",
+    "300 V",
+    "410 V"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The hydrogen bomb and the uranium bomb are based, respectively on",
+   "options": [
+    "nuclear fusion and fission",
+    "fission and thermonuclear fusion",
+    "geothermal fission and fusion",
+    "geothermal fusion and fission"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Sound and light waves are",
+   "options": [
+    "respectively longitudinal and transverse in air",
+    "respectively transverse and longitudinal in air",
+    "both longitudinal in air",
+    "both transverse in air"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A car moving with a speed of 12 m/s is subjected to brakes which produces a deceleration of 6 m/s². The car takes 2 s to stop after the application of brakes. What is the distance covered by the car after the application of brakes?",
+   "options": [
+    "12 m",
+    "24 m",
+    "36 m",
+    "48 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "What is the chemical composition of a soda-acid type fire extinguisher?",
+   "options": [
+    "Solution of sodium hydrogen carbonate and sulfuric acid",
+    "Solution of sodium carbonate and sulfuric acid",
+    "Solution of carbon dioxide and sulfuric acid",
+    "Solution of sodium chloride and sulfuric acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\nWhile diluting concentrated nitric acid solution\n1. the concentration of [H₃O⁺] ions/volume increases\n2. water must be added slowly to concentrated acid\n3. acid must be added slowly to water\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is the correct order of pH for the given substances?",
+   "options": [
+    "Coffee < Lemon juice < Milk of magnesia < Blood",
+    "Milk of magnesia < Blood < Coffee < Lemon juice",
+    "Lemon juice < Blood < Coffee < Milk of magnesia",
+    "Lemon juice < Coffee < Blood < Milk of magnesia"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> true for anodizing process?",
+   "options": [
+    "It makes aluminium corrosion resistant.",
+    "Metals like aluminium, titanium and magnesium can be anodized.",
+    "Clean aluminium article is the anode and oxygen gas is evolved at the cathode.",
+    "It is used in aircraft industry."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Naphthalene burns with a yellow sooty flame. This is because",
+   "options": [
+    "carbon to hydrogen ratio is low",
+    "there is incomplete combustion",
+    "there is excess supply of air",
+    "of presence of impurities of nitrogen and sulfur"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements are true for the reaction of Fe₂O₃ with aluminium?\n1. It is known as the 'thermite reaction'.\n2. The heat evolved is used for welding purpose.\n3. Aluminium metal acts as an oxidizing agent.\n4. Molten Fe and Al are formed at the end of the reaction.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 4",
+    "1 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Vicky told his friends about his visit to Stewart Island, Bay of Plenty and Hawke Bay. Which country did Vicky visit?",
+   "options": [
+    "Canada",
+    "Australia",
+    "New Zealand",
+    "Ireland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Manav is planning to visit all UNESCO World Heritage Sites in Delhi. He will be visiting",
+   "options": [
+    "Red Fort, Qutab Minar, Jama Masjid",
+    "Red Fort, India Gate, Qutab Minar",
+    "Red Fort, Qutab Minar, Humayun Tomb",
+    "Red Fort, Humayun Tomb, India Gate"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "What will be the correct sequence of cities on the bank of river Ganga if someone moves from west to east?",
+   "options": [
+    "Prayagraj, Kanpur, Bhagalpur, Patna",
+    "Prayagraj, Kanpur, Patna, Bhagalpur",
+    "Kanpur, Prayagraj, Bhagalpur, Patna",
+    "Kanpur, Prayagraj, Patna, Bhagalpur"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one among the following States has the longest extension in north-south direction?",
+   "options": [
+    "Jharkhand",
+    "Telangana",
+    "Odisha",
+    "Chhattisgarh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Match List I (Day) with List II (Date) and select the correct answer using the code given below.\nList I : A. World Wetlands Day, B. International Tiger Day, C. World Water Day, D. International Mother Earth Day\nList II : 1. 29 July, 2. 22 April, 3. 2 February, 4. 22 March",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following States/UTs is <b>not</b> among the top five in the Performance Grading Index (PGI), published by the Ministry of Education for the year 2020–2021?",
+   "options": [
+    "Kerala",
+    "Punjab",
+    "NCT of Delhi",
+    "Chandigarh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements and identify the actress :\n<i>She is a renowned film actress, director and producer, and an accomplished Indian classical dancer. She was conferred the Padma Shri in 1992 and has served as the Head of Central Board for Film Certification from 1998 to 2001. In recognition to her exemplary lifetime contribution to Indian Cinema, she was honoured with the prestigious Dadasaheb Phalke Award.</i>",
+   "options": [
+    "Vyjayanthimala",
+    "Waheeda Rehman",
+    "Mala Sinha",
+    "Asha Parekh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is the venue of the UN 2023 Water Conference?",
+   "options": [
+    "Washington, DC",
+    "New York",
+    "San Diego",
+    "New Delhi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. <i>Tomb of Sand</i>, written by Geetanjali Shree, is the first book originally written in any Indian language to win the International Booker Prize.\n2. <i>Tomb of Sand</i> is the first novel translated from Hindi to be given the International Booker Prize.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The eighth edition of the Exercise Garuda Shakti, a bilateral military-to-military exercise, was conducted recently between the special forces of India and",
+   "options": [
+    "Japan",
+    "Indonesia",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is a measure that can be used by the Government for combatting inflation?",
+   "options": [
+    "Increasing the non-planned expenditure on defence, police, etc.",
+    "Providing more subsidies on exports",
+    "Increasing the rate of interest on savings and fixed deposits",
+    "Reduction in the cash reserve ratio (CRR)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The sustained decrease in the general price level is called as",
+   "options": [
+    "deflation",
+    "stagflation",
+    "devaluation",
+    "recession"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following indicators is included in the National Multidimensional Poverty Index (MPI)?",
+   "options": [
+    "Years of schooling",
+    "Literacy rate",
+    "Life expectancy",
+    "Per capita income"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The unemployment that occurs due to changes in the technology or in the demand for particular products is called",
+   "options": [
+    "frictional unemployment",
+    "structural unemployment",
+    "cyclical unemployment",
+    "disguised unemployment"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is/are the objective/objectives of the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)?\n1. Correcting regional imbalances in the availability of tertiary health care services\n2. Providing universal access to public health services and universal immunization\n3. Augmenting facilities for quality medical education in the country\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following political leaders suggested the dissolution of the Indian National Congress as a political organization and its replacement by a Lok Sevak Sangh?",
+   "options": [
+    "Vallabhbhai Patel",
+    "Dr. B. R. Ambedkar",
+    "M. K. Gandhi",
+    "Jawaharlal Nehru"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "India is the first country in the world to deploy an all-woman contingent to a UN Peacekeeping Mission. In which country did this mission operate?",
+   "options": [
+    "Liberia",
+    "Sudan",
+    "Burundi",
+    "Croatia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a part of the SWAYAM programme?",
+   "options": [
+    "Video lectures",
+    "Classroom lectures",
+    "Online discussion forum for clearing doubts",
+    "Specially prepared material that can be downloaded/printed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following Departments/Authorities is <b>not</b> under the Ministry of Home Affairs?",
+   "options": [
+    "The Department of States",
+    "The Department of Official Language",
+    "The National Authority Chemical Weapons Convention",
+    "The Department of Jammu, Kashmir and Ladakh Affairs"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following is given discretionary powers under the Fifth Schedule of the Constitution of India to set up a Tribes Advisory Council in a State which has Scheduled Tribes but not Scheduled Areas?",
+   "options": [
+    "The Governor of the concerned State",
+    "The President of India",
+    "The Inter-State Council",
+    "The Parliament of India"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following States/UTs are included in the Northern Zonal Council?",
+   "options": [
+    "Uttarakhand, Uttar Pradesh, Haryana, Punjab, Jammu and Kashmir",
+    "Haryana, Punjab, Himachal Pradesh, Rajasthan and NCT of Delhi",
+    "Uttar Pradesh, Uttarakhand, Punjab, Haryana and Rajasthan",
+    "Uttarakhand, Uttar Pradesh, Himachal Pradesh, Punjab and Haryana"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The notion of kinship projected by the Kushana rulers is best evidenced through which of the following?",
+   "options": [
+    "Their identification with deities",
+    "Grants to religious institutions",
+    "Inscriptional panegyrics",
+    "Coins and sculpture"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following were referred to as the 'Theris' in ancient India?",
+   "options": [
+    "Respected women",
+    "Elder nuns in Buddhism",
+    "Women denied the Bhikkhuni status",
+    "Women expelled from the Buddhist Sangha"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which member of the Servants of India Society founded the Seva Samiti at Allahabad in 1914?",
+   "options": [
+    "Shri Ram Bajpai",
+    "Hriday Nath Kunzru",
+    "S. G. Vaze",
+    "Srinivas Shastri"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The First Anglo-Maratha War was concluded by which one of the following?",
+   "options": [
+    "The Treaty of Surat",
+    "The Treaty of Purandar",
+    "The Convention of Wadgaon",
+    "The Treaty of Salbai"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Name the battle in which the Travancore King defeated the Dutch in 1741.",
+   "options": [
+    "The Battle of Porto Novo",
+    "The Battle of Colachel",
+    "The Battle of Pollilore",
+    "The Battle of Changanassery"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "In which one of the following revolts did the Koya and Konda tribal chiefs rise against the local overlord from a Mansabdar family?",
+   "options": [
+    "The Rampa Rebellion, 1879–1880",
+    "The Gudem Uprising, 1886",
+    "The Rampa Rebellion, 1922–1924",
+    "The Telangana Armed Struggle, 1946–1951"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which country won the FIFA World Cup (Men) for maximum number of times?",
+   "options": [
+    "Argentina",
+    "Brazil",
+    "France",
+    "Spain"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is the author of the famous novel, <i>City of Joy</i>?",
+   "options": [
+    "Larry Collins",
+    "Dominique Lapierre",
+    "Rudyard Kipling",
+    "Mark Tully"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is honoured with the UN Environment Programme's 2022 Champions of the Earth Award in the Entrepreneurial Vision category?",
+   "options": [
+    "Ela Bhatt",
+    "Amit Dasgupta",
+    "Purnima Devi Barman",
+    "Vanshika Parmar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The theme of India's G20 Presidency 'Vasudhaiva Kutumbakam' or 'One Earth-One Family-One Future' is drawn from the",
+   "options": [
+    "<i>Maha Purana</i>",
+    "<i>Maha Upanishad</i>",
+    "<i>Rig Veda</i>",
+    "<i>Smriti</i>"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The 16th edition of Indo-Nepal annual joint training exercise in jungle warfare and counterterrorism operations was held in December 2022 at Nepal Army Battle School, Saljhandi. What is the name of this exercise?",
+   "options": [
+    "Sampriti",
+    "Mitra Shakti",
+    "Yudh Abhyas",
+    "Surya Kiran"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "If it is 10:00 a.m. at Greenwich Mean Time (GMT), then what will be the time at 90° E longitude?",
+   "options": [
+    "5:00 a.m.",
+    "4:00 a.m.",
+    "3:00 p.m.",
+    "4:00 p.m."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following groups of planets is termed as 'gas planets' as they are composed primarily of lighter ices, liquids and gases?",
+   "options": [
+    "Mars, Jupiter, Neptune, Uranus",
+    "Jupiter, Uranus, Neptune, Saturn",
+    "Saturn, Mars, Jupiter, Neptune",
+    "Neptune, Saturn, Mars, Uranus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following characteristics of a soil type :\n1. These soils consist of various proportions of sand, silt and clay.\n2. These soils contain adequate proportions of potash, phosphoric acid and lime.\n3. These soils can be further classified on the basis of their age.\nIdentify the type of soil on the basis of the given characteristics.",
+   "options": [
+    "Alluvial",
+    "Laterite",
+    "Arid",
+    "Black"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements and identify the correct answer using the code given below :\n1. In a thermal power station, fuels such as oil, coal or natural gas are used to generate electricity.\n2. Fuels are burned to heat water and turn it into steam, which goes through a turbine, which spins and turns, generating electricity.",
+   "options": [
+    "Statement 1 is correct but statement 2 is not correct",
+    "Statement 2 is correct but statement 1 is not correct",
+    "Both the statements are correct and statement 2 explains statement 1",
+    "Both the statements are correct but statement 2 does not explain statement 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Indus river basin is extended up to",
+   "options": [
+    "Ladakh, Jammu and Kashmir, Himachal Pradesh, Punjab",
+    "Ladakh, Jammu and Kashmir, Punjab, Haryana",
+    "Ladakh, Jammu and Kashmir, Punjab, Haryana, Rajasthan",
+    "Ladakh, Jammu and Kashmir, Himachal Pradesh, Punjab, Haryana, Rajasthan"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following statements about the Solicitor General of India (SGI) is <b>not</b> correct?",
+   "options": [
+    "The SGI is the Government's chief legal advisor.",
+    "The SGI is the secondary law officer of the country.",
+    "The post of the SGI is a constitutional post.",
+    "The SGI is appointed by the Appointments Committee of the Cabinet."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following committees does <b>not</b> have members from the Rajya Sabha?",
+   "options": [
+    "The Public Accounts Committee",
+    "The Committee on Public Undertakings",
+    "The Estimates Committee",
+    "The Committee on the Welfare of Scheduled Castes and Scheduled Tribes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following statements about the election of the President of India is <b>not</b> correct?",
+   "options": [
+    "A Union Minister shall not be eligible for election as the President.",
+    "The President is elected by the elected members of the Parliament and the Legislative Assemblies of States and Union Territories.",
+    "The Electoral College does not include elected members of the Legislative Councils.",
+    "The system of proportional representation by means of single transferable vote is followed."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The Citizenship Act, 1955 deals with the determination of citizenship on or after",
+   "options": [
+    "26th January, 1950",
+    "26th November, 1949",
+    "15th August, 1947",
+    "14th August, 1947"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "According to the National Multidimensional Poverty Index (MPI) constructed by the NITI Aayog, a household is considered deprived if\n1. a single member of the household is identified as under-nourished\n2. the body mass index of a woman member, between 15 years and 49 years of age, is below 18·5 kg/m²\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The titles of 'Rayagajakesari' and 'Dayagajakesari' were associated with which one of the following dynasties?",
+   "options": [
+    "Kakatiya",
+    "Vijayanagara",
+    "Gajapati",
+    "Rashtrakuta"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Name the location of the musical inscription containing groups of musical notes arranged for the benefit of his pupils by a king in the seventh or eighth century CE.",
+   "options": [
+    "Ennayiram",
+    "Uttaramerur",
+    "Siyyamangalam",
+    "Kudumiyamalai"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "In the context of eighteenth century India, what was 'Dastak'?",
+   "options": [
+    "Signature",
+    "Land document",
+    "Trade permit",
+    "Tax on textiles"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following was primarily associated with 'Dadni' system?",
+   "options": [
+    "Textile production",
+    "Warfare",
+    "Payment to officials",
+    "Revenue collection"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about Kanaganahalli archaeological site :\n1. It is situated on the bank of Bhima river.\n2. The remains of the Kanaganahalli Stupa can be dated between 1st and 3rd centuries CE.\n3. Emperor Ashoka's image was found at the site.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following statements about volcanoes are correct?\n1. The strength of a volcano is measured by the Volcanic Explosive Index.\n2. Iceland and Philippines were created by volcanic activity.\n3. Volcanic soils are rich, deep and fertile and allow intensive agriculture to take place.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following characteristics of a cloud type :\n1. They are born through convection.\n2. Only cloud type that can produce hail, thunder and lightning.\n3. They are large cauliflower-shaped towers, often 'anvil tops'.\nIdentify the type of cloud on the basis of the given characteristics.",
+   "options": [
+    "Stratocumulus",
+    "Cumulonimbus",
+    "Cirrocumulus",
+    "Nimbostratus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Meena wants to show diagrammatically how two sets of data, namely, population size and number of services are related to each other. Which one of the following will be the most suitable for the presentation?",
+   "options": [
+    "Pie chart",
+    "Scatter graph",
+    "Bar chart",
+    "Triangular graph"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following Indian States has the longest coastline?",
+   "options": [
+    "Tamil Nadu",
+    "Gujarat",
+    "Maharashtra",
+    "Andhra Pradesh"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Visakhapatnam Port is a landlocked harbour.\n2. Deendayal Port is a tidal port.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "There is an increase in forest cover area of India between 2011 and 2021. However, there is a decrease in forest cover area of India during the same period in",
+   "options": [
+    "very dense forest (canopy density of more than 70 percent)",
+    "moderately dense forest (canopy density between 40–70 percent)",
+    "open forest (canopy density between 10–20 percent)",
+    "Both (b) and (c)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements concerning the National Education Policy, 2020 :\n1. At least 50 percent of the learners through school and higher education system to get exposure to vocational education by 2025.\n2. Secondary schools should collaborate with ITIs, Polytechnics and local industries.\n3. Vocational education to be exclusively provided by NGOs.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following sets of States is at the bottom of the Composite SDG India Index, 2020–2021 as per the NITI Aayog?",
+   "options": [
+    "Assam, Jharkhand, Bihar",
+    "Uttar Pradesh, Jharkhand, Bihar",
+    "Uttar Pradesh, Bihar, Assam",
+    "Odisha, Bihar, Jharkhand"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a part of Article 51 of the Constitution of India?",
+   "options": [
+    "Promote international peace and security",
+    "Maintain just and honourable relations between nations",
+    "Use of UN peacekeeping force for resolution of international disputes",
+    "Encourage settlement of international disputes by arbitration"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following was <b>not</b> in the core leadership of the Non-Aligned Movement (NAM) in its formative phase?",
+   "options": [
+    "Kwame Nkrumah",
+    "Gamal Abdel Nasser",
+    "Jawaharlal Nehru",
+    "Fidel Castro"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "In respect to Balutedars, which of the statements given below are correct?\n1. They were village servants and artisans.\n2. They were employed by individual peasant family.\n3. They existed in the Medieval Deccan and Maharashtra.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following Viceroys was the first to officially shift his Council to Simla in summer season?",
+   "options": [
+    "John Lawrence",
+    "Lord Dalhousie",
+    "Lord Mayo",
+    "William Bentinck"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following is the author of <i>Maze Vidyapeeth</i>, the famous poem about the life of working class of Bombay?",
+   "options": [
+    "Narayan Surve",
+    "Amol Palekar",
+    "Bhalchandra Nemade",
+    "Narendra Jadhav"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following founded the Hindu Dharma Sabha in the 19th century?",
+   "options": [
+    "Radhakanta Deb",
+    "Ram Mohan Roy",
+    "Dwarkanath Tagore",
+    "Keshab Chandra Sen"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The resolution adopted by the United Nations General Assembly on 3 March, 2021 decided to celebrate the year 2023 as the International Year of",
+   "options": [
+    "Basic Sciences for Sustainable Development",
+    "Glass",
+    "Millets",
+    "Camelids"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Karthik Meiyappan, who secured hat-trick in the ICC Men's T20 World Cup, 2022, represents",
+   "options": [
+    "Zimbabwe",
+    "United Arab Emirates",
+    "Sri Lanka",
+    "Namibia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements about the Wassenaar Arrangement is <b>not</b> correct?",
+   "options": [
+    "There are 42 participating nations in the Arrangement.",
+    "It is formed primarily as a nuclear weapon overseer.",
+    "India is the current Chairman of the Arrangement.",
+    "India joined the Arrangement in the year 2017."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is known as 'Payyoli Express'?",
+   "options": [
+    "Hima Das",
+    "Dutee Chand",
+    "P. T. Usha",
+    "Shiny Abraham"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (Title and Genre, Sahitya Akademi Award 2022) with List II (Author) and select the correct answer using the code given below.\nList I : A. <i>Bhool Satya</i> (Short Stories), B. <i>Tumadi Ke Shabd</i> (Poetry), C. <i>Chhe Roopak</i> (Drama), D. <i>Alekhun Amba</i> (Play)\nList II : 1. Kamal Ranga, 2. Veena Gupta, 3. Badri Narayan, 4. Manoj Kumar Goswami",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}
