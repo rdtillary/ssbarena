@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 28",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1128,
+ "questions": [
+  {
+   "q": "Indus river basin is extended up to",
+   "options": [
+    "Ladakh, Jammu and Kashmir, Himachal Pradesh, Punjab",
+    "Ladakh, Jammu and Kashmir, Punjab, Haryana",
+    "Ladakh, Jammu and Kashmir, Punjab, Haryana, Rajasthan",
+    "Ladakh, Jammu and Kashmir, Himachal Pradesh, Punjab, Haryana, Rajasthan"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following statements about the Solicitor General of India (SGI) is <b>not</b> correct?",
+   "options": [
+    "The SGI is the Government's chief legal advisor.",
+    "The SGI is the secondary law officer of the country.",
+    "The post of the SGI is a constitutional post.",
+    "The SGI is appointed by the Appointments Committee of the Cabinet."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following committees does <b>not</b> have members from the Rajya Sabha?",
+   "options": [
+    "The Public Accounts Committee",
+    "The Committee on Public Undertakings",
+    "The Estimates Committee",
+    "The Committee on the Welfare of Scheduled Castes and Scheduled Tribes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following statements about the election of the President of India is <b>not</b> correct?",
+   "options": [
+    "A Union Minister shall not be eligible for election as the President.",
+    "The President is elected by the elected members of the Parliament and the Legislative Assemblies of States and Union Territories.",
+    "The Electoral College does not include elected members of the Legislative Councils.",
+    "The system of proportional representation by means of single transferable vote is followed."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The Citizenship Act, 1955 deals with the determination of citizenship on or after",
+   "options": [
+    "26th January, 1950",
+    "26th November, 1949",
+    "15th August, 1947",
+    "14th August, 1947"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "According to the National Multidimensional Poverty Index (MPI) constructed by the NITI Aayog, a household is considered deprived if\n1. a single member of the household is identified as under-nourished\n2. the body mass index of a woman member, between 15 years and 49 years of age, is below 18·5 kg/m²\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The titles of 'Rayagajakesari' and 'Dayagajakesari' were associated with which one of the following dynasties?",
+   "options": [
+    "Kakatiya",
+    "Vijayanagara",
+    "Gajapati",
+    "Rashtrakuta"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Name the location of the musical inscription containing groups of musical notes arranged for the benefit of his pupils by a king in the seventh or eighth century CE.",
+   "options": [
+    "Ennayiram",
+    "Uttaramerur",
+    "Siyyamangalam",
+    "Kudumiyamalai"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "In the context of eighteenth century India, what was 'Dastak'?",
+   "options": [
+    "Signature",
+    "Land document",
+    "Trade permit",
+    "Tax on textiles"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following was primarily associated with 'Dadni' system?",
+   "options": [
+    "Textile production",
+    "Warfare",
+    "Payment to officials",
+    "Revenue collection"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about Kanaganahalli archaeological site :\n1. It is situated on the bank of Bhima river.\n2. The remains of the Kanaganahalli Stupa can be dated between 1st and 3rd centuries CE.\n3. Emperor Ashoka's image was found at the site.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following statements about volcanoes are correct?\n1. The strength of a volcano is measured by the Volcanic Explosive Index.\n2. Iceland and Philippines were created by volcanic activity.\n3. Volcanic soils are rich, deep and fertile and allow intensive agriculture to take place.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following characteristics of a cloud type :\n1. They are born through convection.\n2. Only cloud type that can produce hail, thunder and lightning.\n3. They are large cauliflower-shaped towers, often 'anvil tops'.\nIdentify the type of cloud on the basis of the given characteristics.",
+   "options": [
+    "Stratocumulus",
+    "Cumulonimbus",
+    "Cirrocumulus",
+    "Nimbostratus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Meena wants to show diagrammatically how two sets of data, namely, population size and number of services are related to each other. Which one of the following will be the most suitable for the presentation?",
+   "options": [
+    "Pie chart",
+    "Scatter graph",
+    "Bar chart",
+    "Triangular graph"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following Indian States has the longest coastline?",
+   "options": [
+    "Tamil Nadu",
+    "Gujarat",
+    "Maharashtra",
+    "Andhra Pradesh"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Visakhapatnam Port is a landlocked harbour.\n2. Deendayal Port is a tidal port.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "There is an increase in forest cover area of India between 2011 and 2021. However, there is a decrease in forest cover area of India during the same period in",
+   "options": [
+    "very dense forest (canopy density of more than 70 percent)",
+    "moderately dense forest (canopy density between 40–70 percent)",
+    "open forest (canopy density between 10–20 percent)",
+    "Both (b) and (c)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements concerning the National Education Policy, 2020 :\n1. At least 50 percent of the learners through school and higher education system to get exposure to vocational education by 2025.\n2. Secondary schools should collaborate with ITIs, Polytechnics and local industries.\n3. Vocational education to be exclusively provided by NGOs.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following sets of States is at the bottom of the Composite SDG India Index, 2020–2021 as per the NITI Aayog?",
+   "options": [
+    "Assam, Jharkhand, Bihar",
+    "Uttar Pradesh, Jharkhand, Bihar",
+    "Uttar Pradesh, Bihar, Assam",
+    "Odisha, Bihar, Jharkhand"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a part of Article 51 of the Constitution of India?",
+   "options": [
+    "Promote international peace and security",
+    "Maintain just and honourable relations between nations",
+    "Use of UN peacekeeping force for resolution of international disputes",
+    "Encourage settlement of international disputes by arbitration"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following was <b>not</b> in the core leadership of the Non-Aligned Movement (NAM) in its formative phase?",
+   "options": [
+    "Kwame Nkrumah",
+    "Gamal Abdel Nasser",
+    "Jawaharlal Nehru",
+    "Fidel Castro"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "In respect to Balutedars, which of the statements given below are correct?\n1. They were village servants and artisans.\n2. They were employed by individual peasant family.\n3. They existed in the Medieval Deccan and Maharashtra.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following Viceroys was the first to officially shift his Council to Simla in summer season?",
+   "options": [
+    "John Lawrence",
+    "Lord Dalhousie",
+    "Lord Mayo",
+    "William Bentinck"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following is the author of <i>Maze Vidyapeeth</i>, the famous poem about the life of working class of Bombay?",
+   "options": [
+    "Narayan Surve",
+    "Amol Palekar",
+    "Bhalchandra Nemade",
+    "Narendra Jadhav"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following founded the Hindu Dharma Sabha in the 19th century?",
+   "options": [
+    "Radhakanta Deb",
+    "Ram Mohan Roy",
+    "Dwarkanath Tagore",
+    "Keshab Chandra Sen"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The resolution adopted by the United Nations General Assembly on 3 March, 2021 decided to celebrate the year 2023 as the International Year of",
+   "options": [
+    "Basic Sciences for Sustainable Development",
+    "Glass",
+    "Millets",
+    "Camelids"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Karthik Meiyappan, who secured hat-trick in the ICC Men's T20 World Cup, 2022, represents",
+   "options": [
+    "Zimbabwe",
+    "United Arab Emirates",
+    "Sri Lanka",
+    "Namibia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements about the Wassenaar Arrangement is <b>not</b> correct?",
+   "options": [
+    "There are 42 participating nations in the Arrangement.",
+    "It is formed primarily as a nuclear weapon overseer.",
+    "India is the current Chairman of the Arrangement.",
+    "India joined the Arrangement in the year 2017."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is known as 'Payyoli Express'?",
+   "options": [
+    "Hima Das",
+    "Dutee Chand",
+    "P. T. Usha",
+    "Shiny Abraham"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (Title and Genre, Sahitya Akademi Award 2022) with List II (Author) and select the correct answer using the code given below.\nList I : A. <i>Bhool Satya</i> (Short Stories), B. <i>Tumadi Ke Shabd</i> (Poetry), C. <i>Chhe Roopak</i> (Drama), D. <i>Alekhun Amba</i> (Play)\nList II : 1. Kamal Ranga, 2. Veena Gupta, 3. Badri Narayan, 4. Manoj Kumar Goswami",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 23",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1123,
+ "questions": [
+  {
+   "q": "Which one among the following State capitals is closest to the Equator ?",
+   "options": [
+    "Hyderabad",
+    "Bhubaneswar",
+    "Panaji",
+    "Mumbai"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which is the only country in the world to officially proclaim the Gross National Happiness (GNH) as the measure of the country's progress ?",
+   "options": [
+    "Finland",
+    "Bhutan",
+    "Nepal",
+    "Switzerland"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about clouds :\n1. Two major forms of clouds are stratiform and cumuliform.\n2. According to the altitude, clouds are classified as high clouds, middle clouds and low clouds.\n3. Stratus, nimbostratus and stratocumulus are types of high clouds.\n4. Clouds having nimbo attached to their name produce precipitation.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 4",
+    "2 and 4 only",
+    "1, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following expenditures is subtracted from Fiscal Deficit to arrive at Primary Deficit ?",
+   "options": [
+    "Defence expenditure",
+    "Expenditure on subsidies",
+    "Interest payments",
+    "Pension"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Wholesale Price Inflation has increased in India during 2021 – 2022 due to which of the following factors ?\n1. Sharp increase in international prices of crude oil\n2. Decrease in economic activity post-Covid\n3. Disruption of global supply chain\n4. High freight cost\nSelect the correct answer using the code given below :",
+   "options": [
+    "2 and 3 only",
+    "1, 3 and 4",
+    "1 and 2 only",
+    "1 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "What would be the impact on the economy if people start holding more currency in hand and less in deposits ?",
+   "options": [
+    "Money demand will increase",
+    "Money multiplier will decrease",
+    "Money multiplier will increase",
+    "Money demand will decrease"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "SDG India Index, developed by NITI Aayog, includes 17 SDGs for each State. Which one of the following is <b>not</b> included in that index ?",
+   "options": [
+    "Zero hunger",
+    "Reduced unemployment",
+    "Life below water",
+    "Responsible consumption and production"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Other things remaining constant, the market supply for a good increases if :\n1. its price increases.\n2. price of its factors of production decreases.\n3. price of other goods decreases.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements regarding poverty in India :\n1. While determining poverty line in India, a minimum level of food requirement, clothing, footwear, fuel and light, educational and medical requirements, etc. are determined for subsistence.\n2. The accepted average calorie requirement in India is 2400 calories per person per day in rural areas and 2100 calories per person per day in urban areas.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. Shivaji sent an ambassador to Bombay to negotiate an agreement with the English.\n2. His chief motive was to secure English aid against the Siddis of Danda-Rajpuri.\n3. He wanted a supply of grenades, mortars and other ammunition.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The famous Hathigumpha inscription of Kharavela mentions that in the eleventh year of his reign, Kharavela destroyed a confederacy of Tamil States, \"Tramiradesa Sanghatam\", which had long been a source of danger. How old was this confederacy of Tamil States at that time ?",
+   "options": [
+    "110 years old",
+    "111 years old",
+    "112 years old",
+    "113 years old"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following statements about the Vaishnava saint of Assam, Shankardeva, is/are correct ?\n1. His teachings are often known as the Bhagavati dharma.\n2. He encouraged the establishment of satras or monasteries and namghars or prayer halls for the transmission of spiritual knowledge.\n3. His major compositions include the Kirtana-ghosha.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Abdur Razzaq, an ambassador of the ruler of Persia, was sent to Calicut in the fifteenth century. He was greatly impressed by the :",
+   "options": [
+    "Fortifications of Calicut",
+    "Climatic conditions of the coastal town",
+    "High quality spices of the place",
+    "Musical traditions of the place"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following statements about the 'Race to Zero Campaign' is/are correct ?\n1. One of the main objectives of the Race to Zero Campaign is to build momentum around the shift to a decarbonized economy.\n2. It is related to the theory of Zero-Sum Game.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about National Action Plan on Climate Change (NAPCC) with reference to India is/are correct ?\n1. It emphasises that maintaining a high growth rate is essential for raising the living standards of the vast majority of the people of India and reducing their vulnerability to the impact of climate change.\n2. It was released in 2014.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "What does India's \"Blue growth\" refer to ?",
+   "options": [
+    "Upgradation of Indian Air Force",
+    "Discouraging farmers from using pesticides",
+    "A long-term strategy to support sustainable growth in the marine and maritime sectors",
+    "Socio-economic empowerment of India's blue collar workers in the unorganized sector"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about 'Operation Sadbhavana' in Ladakh is/are correct ?\n1. Indian Army undertakes welfare activities, such as running of Army Goodwill Schools in remote areas of Ladakh.\n2. It aims at building harmonious relationships between religious communities in Ladakh.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a permanent member of the UN Security Council ?",
+   "options": [
+    "France",
+    "China",
+    "Japan",
+    "United Kingdom"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements about some planets in the solar system :\n1. Mercury has no atmosphere.\n2. Venus has two moons.\n3. There is no land on Jupiter.\n4. Rings of Saturn are composed of lumps of ice and dust.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "1, 2 and 3",
+    "1, 3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following passes is <b>not</b> located in Indian Himalayan region ?",
+   "options": [
+    "Zojila",
+    "Bolan",
+    "Shipkila",
+    "Lipulekh"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following set of trees does <b>not</b> belong to Temperate Floral Zone of Himalaya ?",
+   "options": [
+    "Cashewnut and Magnolia",
+    "Oak and Maple",
+    "Rhododendrons",
+    "Birch and Laurels"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following statements about plantation agriculture is <b>not</b> correct ?",
+   "options": [
+    "Plantation farm estates are scientifically managed.",
+    "Plantation farming requires heavy capital outlay.",
+    "Plantation farm lands have mainly foreign ownership and local labour.",
+    "Plantation farmers rear the animals for sale."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List I (Name of Shifting Cultivation) with List II (Country) and select the correct answer using the code given below.\nList I : A. Roca, B. Chena, C. Masole, D. Tamarai\nList II : 1. Sri Lanka, 2. Thailand, 3. Brazil, 4. Zaire",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements with reference to Paleolithic tools :\n1. Isampur was a well-known center of stone tool manufacture located in Gulbarga district of Karnataka and was situated along a small seasonal stream known as Kamta Halla.\n2. A Paleolithic blade is a flake tool, the length of which is more than twice its width.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about science in medieval South India :\n1. The Katapayadi system of numerals, which was invented by Vararuchi of Kerala, the author of Chandra Vakyas, was used for calculating the position of Moon on any day of the year.\n2. Achyuta Pisharati (1550 – 1621) wrote Uparagakriyakrama, a text on eclipses.\n3. Ravi Varma of Mahodayapuram set up an observatory and is also said to have inaugurated the Kollam era.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 3 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following dynasties of South India issued their documents first in Prakrit and later in Sanskrit ?",
+   "options": [
+    "The Cholas of Tamil Nadu",
+    "The Pandyas of the post-Sangam Age",
+    "The Pallavas of Tondaimandalam",
+    "The Gangas of Kalinganagara"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who was the author of the Gwalior Prashasti of Mihira Bhoja ?",
+   "options": [
+    "Nagabhata",
+    "Vatsaraja",
+    "Baladitya",
+    "Kakkuka"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Sahajiya Cult, which can be traced back to 10th and 11th centuries, is usually associated with :",
+   "options": [
+    "early Bhakti traditions",
+    "a kind of early Sufism",
+    "early Upanishadic philosophy",
+    "Buddhism"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The landmark Supreme Court judgment in the case <i>Subhash Sharma v. Union of India</i> (1991) refers to which one of the following basic features of the Constitution of India ?",
+   "options": [
+    "Judicial Review",
+    "Rule of Law",
+    "Free and fair elections",
+    "Fundamental Rights"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about the Panchayats in India, as per the Constitution of India is/are correct ?\n1. There is a provision for reservation of seats for the Scheduled Castes and Scheduled Tribes.\n2. Panchayats are not authorised to collect taxes.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  }
+ ]
+}

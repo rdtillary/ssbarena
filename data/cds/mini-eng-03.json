@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1003,
+ "questions": [
+  {
+   "q": "Determine which word class the underlined word belongs to.\nWho came <u>first</u> in the race ?",
+   "options": [
+    "Preposition",
+    "Adjective",
+    "Adverb",
+    "Article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nIt is <u>obligatory</u> for all employees to wear protective clothing.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Participle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nTurn <u>right</u> at the end of the street.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Noun",
+    "Preposition"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\n<u>Swimming</u> is good for health.",
+   "options": [
+    "Participle",
+    "Verb",
+    "Noun",
+    "Gerund"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nMy arms are aching <u>terribly</u>.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Participle"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nThe local council could not <u>finance</u> the project as planned.",
+   "options": [
+    "Noun",
+    "Verb",
+    "Adverb",
+    "Participle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nWe met a lot of interesting people <u>during</u> our winter holidays.",
+   "options": [
+    "Conjunction",
+    "Preposition",
+    "Article",
+    "Participle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nVicky refused to join the trek to the hills because he is afraid of <u>heights</u>.",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Noun",
+    "Adjective"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nThe number of boxes sold <u>leapt</u> from 19,400 to 33,542.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Verb"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Determine which word class the underlined word belongs to.\nAmar ensured the <u>timely</u> delivery of the products.",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Noun",
+    "Preposition"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the preposition or determiner most appropriate for the blank space.\nThe information is available ______ the Internet.",
+   "options": [
+    "with",
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the preposition or determiner most appropriate for the blank space.\nI don't want ______ more vegetables.",
+   "options": [
+    "one",
+    "much",
+    "many",
+    "any"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the preposition or determiner most appropriate for the blank space.\nWhat other sport do you play ______ hockey ?",
+   "options": [
+    "beside",
+    "besides",
+    "instead",
+    "expect"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the preposition or determiner most appropriate for the blank space.\nI called the office two or three times, but ______ time no one responded.",
+   "options": [
+    "all",
+    "some",
+    "any",
+    "each"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the preposition or determiner most appropriate for the blank space.\nYou can park on ______ side of the street.",
+   "options": [
+    "all",
+    "no",
+    "either",
+    "both"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option for the blank space.\nI'm not speaking to Ravi. I've fallen ______ with him.",
+   "options": [
+    "away",
+    "back",
+    "out",
+    "through"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option for the blank space.\nDr. Kumar is very busy with her practice. She has ______ time for other things.",
+   "options": [
+    "few",
+    "a few",
+    "little",
+    "a little"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option for the blank space.\nHarish wanted to report on the war ______ the danger involved.",
+   "options": [
+    "though",
+    "in spite of",
+    "although",
+    "even though"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option for the blank space.\n______ student could tell you where the college library is located.",
+   "options": [
+    "All",
+    "Some",
+    "Few",
+    "Any"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option for the blank space.\nThe two groups entered ______ an agreement after a protracted discussion.",
+   "options": [
+    "unto",
+    "at",
+    "in",
+    "into"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\ncrops, corps, corpse\n1. What are the benefits of growing GM <u>crops</u> ?\n2. The volunteer <u>corps</u> was organising a blood donation camp.\n3. He was sleeping like a <u>corpse</u>.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "2 and 3 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\ncenser, censor, censure\n1. The news reports have been heavily <u>censored</u>.\n2. The <u>censure</u> board must regulate the cinematic content.\n3. Incense was wafting out of the <u>censer</u> carried by the priest.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\npair, pear, pare\n1. My last <u>pair</u> of jeans don't fit any more.\n2. Dessert was a delicious <u>pear</u> custard.\n3. They had to <u>pare</u> the novel down to make it into a two-hour film.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\nfate, fete, faith\n1. The working committee will meet to discuss the <u>fete</u> of the erring employee.\n2. The students organized a <u>fate</u> to felicitate the winners.\n3. The accused person has lost <u>faith</u> in the fairness of the judgement.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\nbear, bare, bier\n1. She could not <u>bare</u> the extreme heat of Delhi in the month of May.\n2. The walls of the store looked <u>bear</u> after the oil paintings had been sold.\n3. The body was placed on a <u>bier</u> before the funeral service.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "2 only",
+    "2 and 3",
+    "1 and 3",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\ntire, tier, tyre\n1. The headmaster appealed to the students not to <u>tier</u> the new school master unnecessarily.\n2. Our guest could not visit us yesterday as his car's <u>tyre</u> got damaged.\n3. My uncle lives on the third <u>tire</u> of the building.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\ncite, sight, site\n1. The officer has left for her weekly inspection of the <u>cite</u>.\n2. The fresh flowers at the desk made for a pretty <u>sight</u>.\n3. Journalists should <u>site</u> their sources accurately.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\nraze, raise, rays\n1. It is expected that the young executives will ask for a <u>raze</u> pretty soon.\n2. The plan proposes to <u>raise</u> the colonial building and construct a new memorial.\n3. The heat <u>rays</u> emanated from the infrared device.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\nidyll, idle, idol\n1. The writer's words conjure up the <u>idol</u> of a bountiful and peaceful land.\n2. An <u>idle</u> mind is the Devil's workshop.\n3. An immense <u>idyll</u> was found at the archaeological site yesterday.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 3 only",
+    "1, 2 and 3",
+    "2 and 3 only",
+    "2 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Similar sounding words are used in the sentences below. Select the sentences in which these words have been used most appropriately.\ninsure, ensure, unsure\n1. One should be wary of visiting websites they are <u>unsure</u> of.\n2. Meena says she always tries to <u>insure</u> that she has some loose cash in her handbag.\n3. Kewal was <u>ensure</u> of the possible consequences of his decision.\nIn which of the sentences given above has / have the word(s) been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  }
+ ]
+}

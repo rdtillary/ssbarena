@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 18",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1218,
+ "questions": [
+  {
+   "q": "Travelling at 3/5th of his usual speed, a man is late by 20 minutes. What is the usual time if he travels with his usual speed ?",
+   "options": [
+    "25 minutes",
+    "30 minutes",
+    "32 minutes",
+    "35 minutes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "What is the remainder when 2ᵖ − 1 is divided by p, where p > 5 is a prime number ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the number of factors of 24³ − 16³ − 8³ ?",
+   "options": [
+    "33",
+    "30",
+    "28",
+    "24"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the least number of complete years in which a sum of money put out at 20% compound interest (compounded annually) will be more than doubled ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A train of certain length takes time t to pass completely through a station of length x. The same train with same speed takes time 2t to pass completely through another station of length y. What is the time taken by the train to pass completely through a station of length (x + y) ?",
+   "options": [
+    "(2yt + xt)/(y − x)",
+    "(yt + xt)/(y − x)",
+    "(3yt − xt)/(2y − x)",
+    "(2yt − xt)/(y − x)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A frustum of a right cone has a top of diameter 2k, bottom of diameter 2·5k and height k.\nWhat is the whole surface area of the frustum ?",
+   "options": [
+    "39πk²/8",
+    "41πk²/8",
+    "43πk²/8",
+    "45πk²/8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A frustum of a right cone has a top of diameter 2k, bottom of diameter 2·5k and height k.\nWhat is the volume of the frustum ?",
+   "options": [
+    "61πk³/48",
+    "59πk³/48",
+    "57πk³/48",
+    "53πk³/48"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. The perimeter of the triangle is 24 cm and the difference between the sum of the perpendicular sides and the hypotenuse is 4 cm.\nWhat is the area of the triangle ABC ?",
+   "options": [
+    "18 square cm",
+    "24 square cm",
+    "36 square cm",
+    "48 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. The perimeter of the triangle is 24 cm and the difference between the sum of the perpendicular sides and the hypotenuse is 4 cm.\nA circle is inscribed in the triangle. What is its radius ?",
+   "options": [
+    "1 cm",
+    "1·5 cm",
+    "2 cm",
+    "2·5 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A circle M of radius 8 cm touches externally with another circle N of radius 16 cm. Let P, Q be the points where the common tangent touches the circles M and N respectively.\nWhat is the length of the common tangent PQ ?",
+   "options": [
+    "16 cm",
+    "16√2 cm",
+    "24 cm",
+    "24√2 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A circle M of radius 8 cm touches externally with another circle N of radius 16 cm. Let P, Q be the points where the common tangent touches the circles M and N respectively.\nIf U, V are the centres of the circles M and N respectively, then what is the area of the quadrilateral formed by the points P, Q, V and U ?",
+   "options": [
+    "192√2 square cm",
+    "192 square cm",
+    "96√2 square cm",
+    "96 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The perimeter of a triangle ABC is 105 cm. The altitudes AD, BE and CF are in the ratio 3 : 5 : 6.\nWhat is AB : BC : CA equal to ?",
+   "options": [
+    "10 : 6 : 5",
+    "5 : 10 : 6",
+    "6 : 5 : 3",
+    "3 : 5 : 6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The perimeter of a triangle ABC is 105 cm. The altitudes AD, BE and CF are in the ratio 3 : 5 : 6.\nWhat is the approximate area of the triangle ABC ?",
+   "options": [
+    "175 square cm",
+    "190 square cm",
+    "205 square cm",
+    "285 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A pot is made from a hollow sphere of inner radius 20 cm by cutting its upper portion horizontally. The height of the pot is 30 cm.\nWhat is the inner radius of the circular opening of the pot so formed ?",
+   "options": [
+    "10√2 cm",
+    "15 cm",
+    "10√3 cm",
+    "12 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A pot is made from a hollow sphere of inner radius 20 cm by cutting its upper portion horizontally. The height of the pot is 30 cm.\nWhat is the angle made by the line joining the centre of the sphere and any point on the rim of the circular opening with a vertical line passing through the centre ?",
+   "options": [
+    "π/3",
+    "π/4",
+    "π/6",
+    "π/12"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

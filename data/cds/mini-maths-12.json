@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 12",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1212,
+ "questions": [
+  {
+   "q": "Let AD be the altitude of a triangle ABC. If (AB + AC) = p, (AB − AC) = q and (BD − CD) = r, then what is BC equal to?",
+   "options": [
+    "qr/p",
+    "pr/q",
+    "pq/r",
+    "p + q − r"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The sum of the height and the radius of a right circular cylinder is 21 cm, and the radius is less than the height. If the curved surface area of the cylinder is 616 cm², then what is the volume of the cylinder? (Take π = 22/7)",
+   "options": [
+    "1078 cm³",
+    "1617 cm³",
+    "1927 cm³",
+    "2156 cm³"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle right angled at B. P is the midpoint of AB and Q is the midpoint of BC. Consider the following :\nI. AQ = √73 units\nII. CP = √52 units\nWhich of the above is/are required to determine the area of the triangle?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "More information is needed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The length, breadth and height of a cuboid are consecutive integers. If the volume of the cuboid is 336 cubic units, then what is the total surface area of the cuboid?",
+   "options": [
+    "288 square units",
+    "292 square units",
+    "296 square units",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a circle of radius 14 cm, APB is a shorter arc and P is the midpoint of the arc. Let C be the midpoint of the chord AB and PC = 7 cm. What is the length of the chord AP?",
+   "options": [
+    "3·5 cm",
+    "7 cm",
+    "10·5 cm",
+    "14 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Two poles of heights 10 m and 15 m are 25 m apart. What is the height of the point of intersection of the lines joining the tip of each pole to the foot of the other pole?",
+   "options": [
+    "4·8 m",
+    "5 m",
+    "6 m",
+    "6·4 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right angled at B. Further, (AB + BC) exceeds AC by 10 units. If the perimeter of the triangle is 60 units, then what is the area of the triangle?",
+   "options": [
+    "75 square units",
+    "100 square units",
+    "125 square units",
+    "150 square units"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Two poles are situated 24 m apart and their heights differ by 10 m. What is the distance between their tips?",
+   "options": [
+    "25 m",
+    "26 m",
+    "30 m",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let X, Y and Z be the midpoints of the sides BC, CA and AB of a triangle ABC respectively. Consider the following statements :\nI. The quadrilateral AZXY is a parallelogram.\nII. The area of the quadrilateral AZXY is half of the area of the triangle ABC.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Consider the following angles :\nI. 4°\nII. 5°\nIII. 6°\nIV. 8°\nHow many of the above can be the exterior angle of a regular polygon?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a triangle ABC, ∠A = 30°, AB = 7 cm and AC = 12 cm. What is the area of the triangle ABC?",
+   "options": [
+    "21 cm²",
+    "21√3 cm²",
+    "42 cm²",
+    "42√3 cm²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle right angled at B. D is a point on AC such that BD is perpendicular to AC. If AB = p and BC = √3p, then what is BD equal to?",
+   "options": [
+    "p/3",
+    "p/2",
+    "√3p/2",
+    "√3p/4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The difference between an interior angle and an exterior angle of a regular polygon is 120°. What is the number of sides of the polygon?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "An angle θ is exactly one-fourth of its complementary angle. What is the value of angle θ?",
+   "options": [
+    "12°",
+    "15°",
+    "18°",
+    "20°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The sides of a triangle are 11 cm, 60 cm and 61 cm. What is the area of the triangle formed by joining the mid-points of the sides of the triangle?",
+   "options": [
+    "165 cm²",
+    "110 cm²",
+    "82·5 cm²",
+    "72·5 cm²"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

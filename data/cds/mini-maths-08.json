@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 8",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1208,
+ "questions": [
+  {
+   "q": "Let p(x) be a polynomial. When p(x) is divided by (x − 1), it leaves 2 as the remainder. When p(x) is divided by (x − 2), it leaves 1 as the remainder. What is the remainder when p(x) is divided by (x − 1)(x − 2) ?",
+   "options": [
+    "3",
+    "−3",
+    "3 − x",
+    "3 − 2x"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider the following in respect of a positive real number x :\nI. x + 1/x > 1\nII. (x + 1/x)² > 2\nIII. (x + 1/x)⁴ > 9\nWhich of the above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let p and q be natural numbers such that q > p. What is the largest value of p such that q² − 5p − 4 is negative?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let x and y be natural numbers, each less than 20, such that x, y, x + y and x − y are prime numbers. How many such combinations of (x, y, x + y, x − y) are possible?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If (x + 1)(x + p)(x² + p²) = x⁴ − 1, then what is the value of p?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "Cannot be determined"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If (2 + √3)ˣ + (2 − √3)ˣ = 2, then what is (2 + √3)ˣ − (2 − √3)ˣ equal to?",
+   "options": [
+    "0",
+    "0·5",
+    "1",
+    "1·5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 1/a + 1/b = 5/6 and 1/a² + 1/b² = 13/36, then what is 1/a³ + 1/b³ equal to?",
+   "options": [
+    "31/216",
+    "35/216",
+    "37/216",
+    "41/216"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the remainder when x⁶ is divided by x² + 1?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "x + 1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "(x + 2) is a factor of which one of the following?",
+   "options": [
+    "x⁵ − 4x⁴ − 3x³ + 8x² − 14x + 12",
+    "x⁵ + 4x⁴ − 3x³ + 8x² − 14x + 12",
+    "x⁵ − 4x⁴ + 3x³ + 8x² − 14x + 12",
+    "x⁵ − 4x⁴ − 3x³ + 8x² + 14x + 12"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If log₁₀2 = 0·301 and log₁₀3 = 0·477, then what is the number of digits in the expansion of 60⁶⁰ ?",
+   "options": [
+    "105",
+    "106",
+    "107",
+    "108"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the remainder when (17²⁵ + 19²⁵) is divided by 18?",
+   "options": [
+    "0",
+    "1",
+    "3",
+    "9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The HCF of x and y is H. Consider the following statements in respect of the HCF of p = (x³ + y³)/(x² − xy + y²) and q = (x³ − y³)/(x² + xy + y²) :\nI. The HCF of p and q can be H.\nII. The HCF of p and q can be 2H.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "If x⁴ = x² + 1, where x > 0, then what is 2x⁴ equal to?",
+   "options": [
+    "2 + √3",
+    "3 + √5",
+    "5 − 2√3",
+    "3 − √5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If (p + q)/(q + r) = (r + s)/(s + p); (q + r) ≠ 0, (s + p) ≠ 0, then which one of the following is correct?",
+   "options": [
+    "p + q + r + s = 0",
+    "p = r",
+    "Either p + q + r + s = 0 or p = r",
+    "None of the above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If n is natural number less than 7, then what is the number of values of n for which (12n + 2) and (8n + 1) are relatively prime?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 13",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1213,
+ "questions": [
+  {
+   "q": "A pendulum swings through an angle of 30° and its end describes an arc of length 55 cm. What is the length of the pendulum? (Take π = 22/7)",
+   "options": [
+    "90 cm",
+    "100 cm",
+    "105 cm",
+    "110 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A conical tent has an angle of 60° at the vertex. If the curved surface area is 100 m², then what is the volume of the tent?",
+   "options": [
+    "250√2/√(3π) m³",
+    "500√3/√π m³",
+    "1000√3/√(2π) m³",
+    "1000√3/√π m³"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A right circular cone and a hemisphere have equal base and equal volume. What is the ratio of the height of the cone to the radius of the hemisphere?",
+   "options": [
+    "1 : 1",
+    "1 : 2",
+    "2 : 1",
+    "3 : 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A wire is in the form of an equilateral triangle with an area of 36√3 cm². If it is changed into a semicircle, then what is its radius?",
+   "options": [
+    "9/π cm",
+    "18/(π + 2) cm",
+    "18/π cm",
+    "None of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let the area of the largest possible square inscribed in a circle of unit radius be x. Let the area of the largest possible circle inscribed in a square of unit side length be y. What is the relation between x and y?",
+   "options": [
+    "πx = 2y",
+    "2πx = y",
+    "πx = 4y",
+    "πx = 8y"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : What is the remainder when x²ⁿ − y²ⁿ + 1 is divided by xⁿ + yⁿ, where n is a natural number?\nStatement-I : n is odd.\nStatement-II : n is even.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : The product of a natural number N and the number M written by the same digits of N in the reverse order is 252. What is the number N?\nStatement-I : N + M = 33\nStatement-II : N > M\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : The last digit in the expansion of the number (54D)¹⁰⁰ is 1. What is the value of the digit D?\nStatement-I : D > 5\nStatement-II : D is a multiple of 3.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : In a triangle ABC, ∠A = ∠B − ∠C. Is angle A acute?\nStatement-I : ABC is not an obtuse-angled triangle.\nStatement-II : Angle C is acute.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : In a triangle ABC right angled at B, AC = 20 cm. What is the circumradius of the triangle?\nStatement-I : AB = 12 cm\nStatement-II : BC = 16 cm\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : ABCD is a parallelogram with ∠ABC = 60°. If the area of the parallelogram is 7√3 square units, then what is the perimeter of the parallelogram?\nStatement-I : The lengths of the sides AB and DA are prime numbers.\nStatement-II : The lengths of the sides are natural numbers each greater than 1 unit.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : AB and CD are chords of a circle intersecting at P. If AP × PB = 48 square units, then what is CP × PD equal to?\nStatement-I : AP = 8 units\nStatement-II : CP = 10 units\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : In a quadrilateral ABCD, AB = 6 units, BC = 18 units, CD = 6 units, DA = 9 units. What is the length of diagonal BD?\nStatement-I : The length of BD is an integer greater than 13.\nStatement-II : The length of BD is an even integer.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : ABC is an isosceles triangle with AB = AC = 10 units. If the area of the triangle is 48 square units, then what is the length of the base BC?\nStatement-I : The length of BC is an even integer.\nStatement-II : The height of the triangle is greater than the length of half of the base.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements.\nQuestion : The diagonals of a rhombus ABCD are in the ratio 5 : 12. Is one of the diagonals equal to side of the rhombus?\nStatement-I : The sum of the diagonals = 34 cm.\nStatement-II : The length of a side = 13 cm.\nWhich one of the following is correct in respect of the above Question and the Statements?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using any of the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  }
+ ]
+}

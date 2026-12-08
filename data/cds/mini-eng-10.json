@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 10",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1010,
+ "questions": [
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nListen with half an ear",
+   "options": [
+    "Not pay full attention",
+    "Being impartial",
+    "Being imperious",
+    "Listening with ironic distaste"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nDyed in the wool",
+   "options": [
+    "Changing notions because of a fluffy mind",
+    "Assuming a different colour",
+    "Adapting to conditions",
+    "Unchanging and firm in belief and conviction"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nLet sleeping dogs lie",
+   "options": [
+    "Let things remain as they are because of laziness",
+    "Not interfere in situations where interference may exacerbate matters",
+    "Not stoke a dangerous situation",
+    "Lie about the past"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nA stitch in time saves nine",
+   "options": [
+    "Tying up complex matters with clever manoeuvres",
+    "Poking at something repeatedly to rescue a situation",
+    "Making unlikely connections among disparate subjects",
+    "Timely addressal of a problem prevents future exacerbation of the same"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nFight fire with fire",
+   "options": [
+    "Use the same force or strategy of one's opponent to counter them",
+    "Use incendiary tactics to destroy by fire",
+    "Add fuel to further escalate a fiery situation",
+    "Scorch one's opponent with a barrage of firing"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nStraight and narrow",
+   "options": [
+    "Be excessively careful",
+    "Honest and morally acceptable way of being",
+    "Follow the straight path defined by society",
+    "To not deviate from one's goal"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nSomeone's ears are burning",
+   "options": [
+    "The feeling when someone thinks others are talking about them",
+    "Being excessively jealous of others",
+    "Being angry due to unfair criticism",
+    "Itching to enter into an argument"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nTurn one's stomach",
+   "options": [
+    "Being nauseated by something or someone",
+    "Being plagued by a stomach upset",
+    "Unable to cope with the changes",
+    "Switch sides while asleep"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nThe world is your oyster",
+   "options": [
+    "You have all the opportunity to obtain what you wish from life",
+    "Life is a precious gift",
+    "Life is a puzzle you cannot ever unravel",
+    "The world will dazzle you if you are not careful"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that correctly describes the meaning of the idiom or proverb.\nCast one's bread upon the waters",
+   "options": [
+    "To dilute one's intentions",
+    "To do good without seeking reward",
+    "To while away one's time in unfruitful activity",
+    "To misdirect one's efforts in life"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : The snowy albatross is among the largest birds that fly in the world.\nS2 : It has the widest wingspan among all birds, with lengths reaching up to 12 feet.\nThe second statement :",
+   "options": [
+    "contradicts the first",
+    "contrasts with the first",
+    "confirms the first",
+    "reinforces the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : A scientific theory is first proposed as a hypothesis.\nS2 : After it is subjected to inquiry and is proven, it becomes a thesis.\nThe second statement :",
+   "options": [
+    "proves the first",
+    "hypothesises the first",
+    "challenges the burden of proof",
+    "extends the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : The manhunt for the perpetrator of the crime spread across the entire state.\nS2 : There was deep public anger triggered by the enormity of the crime.\nThe second statement :",
+   "options": [
+    "is a precursor to the first",
+    "follows the first",
+    "contradicts the first",
+    "alters the premise of the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : Awareness about one's own personality type is very important.\nS2 : Self-awareness is a difficult goal for most people.\nThe second statement :",
+   "options": [
+    "contradicts the first",
+    "is contrapuntal vis-a-vis the first",
+    "confirms the first",
+    "contrasts the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : Liberalisation changed the contours of India's economy.\nS2 : India is today poised to become one of the top economies of the world.\nThe second statement :",
+   "options": [
+    "contradicts the first",
+    "contrasts with the first",
+    "correlates to the first",
+    "coincides with the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : The final outcome can never be predicted incontrovertibly.\nS2 : All outcomes are based on variables that cannot always be fully understood.\nThe second statement :",
+   "options": [
+    "fully reinforces the first",
+    "reinforces the first to an extent",
+    "definitely follows the first",
+    "definitely does not follow the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : Mastery over any art form requires years of dedication and perseverance.\nS2 : It takes 10,000 hours of practice to become an expert in a field.\nThe second statement :",
+   "options": [
+    "is not consistent with the first",
+    "is fully consistent with the first",
+    "is marginally consistent with the first",
+    "is the only possible explanation for the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : The beauty of India's democracy rests in the greatness of its Constitution.\nS2 : The Constitution of India upholds the collective values of the country's civilizational ethos.\nThe second statement :",
+   "options": [
+    "connects with the mention of Indian democracy in the first",
+    "provides a reason for the assertion regarding the Constitution in the first",
+    "contradicts the assertion about democracy in the first",
+    "has no connection with the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : Roseate is an adjective for the rose flower.\nS2 : The rose is a powerful poetic symbol in many languages.\nThe second statement :",
+   "options": [
+    "expands the first",
+    "explicates the first",
+    "contrasts the first",
+    "coincides with the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second statement (S2) to the first (S1).\nS1 : The early bird gets the worm.\nS2 : To go about one's tasks expeditiously is to achieve one's goals.\nThe second statement :",
+   "options": [
+    "makes assertions about the first",
+    "provides a metaphorical reassertion of the first",
+    "reinforces the assumption of the first",
+    "contrasts with the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : considered to be paradigmatic\nQ : sociological study of peasant movements in India\nR : the Telangana peasant revolt against the Nizam of Hyderabad in the 1940s is often\nS : and the only instance worthy of attention in a comparative",
+   "options": [
+    "RQSP",
+    "RQPS",
+    "RPSQ",
+    "RSPQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : social movements, nonetheless\nQ : their political institutions, process and parties\nR : one of the major attributes of and with\nS : is their coexistence with national states and",
+   "options": [
+    "RQSP",
+    "RPSQ",
+    "RSPQ",
+    "QSRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : most of the minerals are nationalised\nQ : is possible only after the\nR : government grants permission as\nS : extraction of minerals in India",
+   "options": [
+    "SQRP",
+    "SQPR",
+    "PQRS",
+    "RQPS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : radical or limited change and whether they focus on\nQ : along two axes, whether they seek\nR : the entire society or on specific individuals\nS : sociological theories distinguish social movements",
+   "options": [
+    "PRSQ",
+    "QSRP",
+    "RPSQ",
+    "SQPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : are more defensive than offensive and\nQ : although most social movements\nR : tend to be temporary, they\nS : are important agents of social transformation",
+   "options": [
+    "PQSR",
+    "QPRS",
+    "SPQR",
+    "RSPQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : in India, the automobile industry\nQ : one of the largest industries\nR : growth during the last two decades\nS : has witnessed impressive",
+   "options": [
+    "QPSR",
+    "SPRQ",
+    "RQSP",
+    "PQSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : was formed in 1870 to give voice to the demands\nQ : in western India, the Sarvajanik Sabha\nR : and all classes of people were its members\nS : and needs of the people",
+   "options": [
+    "QPRS",
+    "PQSR",
+    "QPSR",
+    "RPSQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the opportunities to the greater triumphs\nQ : today are but a step towards\nR : the achievements we celebrate\nS : and achievements that await us",
+   "options": [
+    "QRPS",
+    "SPRQ",
+    "PSQR",
+    "RQPS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : and the vision to carry out a full-scale revolution\nQ : part in revolts against taxes and food\nR : scarcity but they lacked the means, programmes\nS : during British rule peasants often took",
+   "options": [
+    "SQRP",
+    "QPSR",
+    "RPQS",
+    "PQSR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : its policy and announced reforms\nQ : that the mounting tension was heading\nR : the colonial Government, now seeing\nS : towards a crisis, wisely decided to change",
+   "options": [
+    "PQRS",
+    "RQSP",
+    "SPRQ",
+    "SQRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  }
+ ]
+}

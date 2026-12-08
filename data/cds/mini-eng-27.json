@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 27",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1027,
+ "questions": [
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Like many of its tropical counterparts, India was a colony of Britain, which ruled out any move to adjust the exchange rate.\nS6 : Banks were left with unrecoverable assets.\nP : Indebted business failed.\nQ : With devaluation made politically impossible, fall in export demand led to sustained and deep deflation.\nR : Indebted households liquidated a variety of assets to repay loans when they could.\nS : Real interest rates rose.",
+   "options": [
+    "RSPQ",
+    "QSRP",
+    "SQPR",
+    "PSRQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Consider the potential effect of just a small increase in the earth's atmospheric temperature.\nS6 : If the sea level rose only a few feet, dozens of coastal cities would be destroyed and life would change utterly.\nP : Some deserts might anyway bloom.\nQ : But lands now fertile might turn to deserts, and many hot climates could become uninhabitable.\nR : A rise of only a few degrees could melt the polar ice caps and submerge the planet in a short time.\nS : Rainfall patterns would change.",
+   "options": [
+    "SQPR",
+    "RQSP",
+    "RSPQ",
+    "QRSP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : In the ancient times, the kings and the royal families had their own banner and seal.\nS6 : So the high officials commanded great respect because of the descent, ability and character.\nP : All the members of the royal family shared in the administration as far as possible.\nQ : The royal palace was maintained in a great state.\nR : The king was in theory an autocrat.\nS : There were opportunities to influence the king in the formulation of policies.",
+   "options": [
+    "RSPQ",
+    "QRPS",
+    "PQSR",
+    "QPSR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The rise of East Asia in the late twentieth century may ultimately prove to be a more important world-historical event than the collapse of communism.\nS6 : Translated into political terms, this means that industrial capitalism is always accompanied by liberal democracy.\nP : In the final two decades of the twentieth century, economic growth rates on the western rim of the Pacific Basin were between two and four times higher than those in the 'developed' economies of Europe and North America.\nQ : The widespread assumption has been that modernization means westernization.\nR : Certainly, the balance of the world's economy shifted markedly from the West to the East in this period.\nS : However, the notion that there is distinctively East Asian political form is less familiar one.",
+   "options": [
+    "RSPQ",
+    "PQSR",
+    "SPQR",
+    "RPSQ"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Manipur has a long and glorious history from before the beginning of the Christian Era.\nS6 : Manipur regained its independence in 1947 and merged into Indian Union in 1949.\nP : Then, Manipur came under the British rule in 1891.\nQ : The independence and sovereignty remained uninterrupted until the Burmese invasion and occupation for around seven years in the first quarter of the 19th century (1819–1826).\nR : The political history of Manipur could be traced back to 33 AD with the coronation of Nongda Lairen Pakhangba.\nS : After Pakhangba, a number of kings ruled over the Kingdom of Manipur.",
+   "options": [
+    "RSPQ",
+    "PQRS",
+    "RSQP",
+    "QPRS"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : In agriculture, water is mainly used for irrigation.\nS6 : Hence, it is difficult to practice agriculture without assured irrigation during dry seasons.\nP : The large tracts of the country are deficient in rainfall and are drought prone.\nQ : Winter and summer seasons are more or less dry in most part of the country.\nR : Irrigation is needed because of spatio-temporal variability in rainfall in the country.\nS : North-Western India and Deccan Plateau constitute such areas.",
+   "options": [
+    "RPSQ",
+    "RSPQ",
+    "SPQR",
+    "QPRS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Vijayanagara or 'city of victory' was the name of both a city and an empire.\nS6 : They remembered it as Hampi, a name derived from that of the local Mother Goddess, Pampadevi.\nP : In its heyday, it stretched from the river Krishna in the North to the extreme South of the peninsula.\nQ : The empire was founded in the fourteenth century.\nR : In 1565, the city was destroyed and subsequently deserted.\nS : Although it fell into ruin in the seventeenth-eighteenth centuries, it lived on in the memories of people living in the Krishna-Tungabhadra Doab.",
+   "options": [
+    "PRQS",
+    "SPRQ",
+    "QPRS",
+    "RSPQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : During the past two decades, many organizations in both the manufacturing and service sectors have faced dramatic changes in their business environment.\nS6 : These changes have had a significant influence on management accounting systems.\nP : To succeed in today's highly competitive environment, companies have made customer satisfaction an overriding priority.\nQ : They have also adopted new management approaches and manufacturing companies have changed their manufacturing systems and invested in new technologies.\nR : Deregulation and extensive competition from overseas companies in domestic markets have resulted in a situation in which most companies now operate in a highly competitive global market.\nS : At the same time there has been a significant reduction in product life cycles arising from technological innovations and the need to meet increasingly discriminating customer demands.",
+   "options": [
+    "PQRS",
+    "RSPQ",
+    "SRQP",
+    "QPRS"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Gregor Johann Mendel was born on July 22, 1822 in Austria.\nS6 : Based on his experiments on a total of seven characteristics in garden pea, he established Law of Segregation and Law of Independent Assortment.\nP : His pioneering work laid the foundation of science of genetics and therefore, he is known as the 'Father of Genetics'.\nQ : There he was exposed to the lab facilities and got interested in research and teaching.\nR : In 1843, Mendel began studying even while being a monk at St. Thomas Monastery in Brno.\nS : His experiments focussed on cross-breeding of pea plants and gathering data on the variations of several generations.",
+   "options": [
+    "RSPQ",
+    "PQSR",
+    "PRQS",
+    "SPQR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Mahatma Gandhi found in salt a powerful symbol that could unite the nation.\nS6 : The tax on salt and the government monopoly over its production, Mahatma Gandhi declared, revealed the most oppressive face of the British rule.\nP : On 31 January, 1930, he sent a letter to Viceroy Irwin stating eleven demands.\nQ : The idea was to make the demands wide-ranging, so that all classes within Indian society could identify with them and everyone could be brought together in a united campaign.\nR : Salt was something consumed by the rich and the poor alike, and it was one of the most essential items of food.\nS : The most stirring of all was the demand to abolish the salt tax.",
+   "options": [
+    "PQSR",
+    "SRQP",
+    "RPQS",
+    "QPRS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\n<u>Brevity</u> is the soul of wit.",
+   "options": [
+    "concision",
+    "economy",
+    "terseness",
+    "verbosity"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\n<u>Blend</u> the grains to make a smooth paste.",
+   "options": [
+    "separate",
+    "mingle",
+    "coalesce",
+    "amalgamate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe project wasted a <u>considerable</u> amount of time and money.",
+   "options": [
+    "substantial",
+    "trifling",
+    "plentiful",
+    "abundant"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nShe has always been <u>disdainful</u> of people who haven't been to college.",
+   "options": [
+    "contemptuous",
+    "dismissive",
+    "scornful",
+    "respectful"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe had a <u>frugal</u> lunch.",
+   "options": [
+    "sparing",
+    "extravagant",
+    "meagre",
+    "delicious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe is forced to lead an <u>itinerant</u> life.",
+   "options": [
+    "vagrant",
+    "roving",
+    "settled",
+    "nomadic"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHis <u>malicious</u> intentions were aborted.",
+   "options": [
+    "pernicious",
+    "spiteful",
+    "benevolent",
+    "vindictive"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nComics tend to <u>perpetuate</u> several myths.",
+   "options": [
+    "cease",
+    "conserve",
+    "sustain",
+    "maintain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nKrishna is a <u>redoubtable</u> person.",
+   "options": [
+    "formidable",
+    "fearsome",
+    "awe inspiring",
+    "unimpressive"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe movie is about <u>fusion</u> of old and contemporary ideas.",
+   "options": [
+    "joining",
+    "bonding",
+    "separation",
+    "blending"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (81).",
+   "options": [
+    "in regard to",
+    "connecting",
+    "describing",
+    "linking"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (82).",
+   "options": [
+    "and",
+    "until",
+    "but",
+    "unless"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (83).",
+   "options": [
+    "disloyalty,",
+    "patriotism,",
+    "infidelity,",
+    "falseness,"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (84).",
+   "options": [
+    "nationally",
+    "individually",
+    "autonomously",
+    "both"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (85).",
+   "options": [
+    "is held",
+    "has been withheld",
+    "was held",
+    "had been withheld"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (86).",
+   "options": [
+    "unpleasant.",
+    "unlikely.",
+    "desirable.",
+    "malignant."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (87).",
+   "options": [
+    "becoming",
+    "become",
+    "had become",
+    "have been becoming"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (88).",
+   "options": [
+    "successful.",
+    "thriving.",
+    "victorious.",
+    "failing."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (89).",
+   "options": [
+    "to judge",
+    "to be judged",
+    "to judging",
+    "having judged"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is necessary, (81) ____ any war, to consider, not its proper justification in past agreements, (82) ____ its real justification in the balance of good which it is to bring to mankind. At the beginning of a war, each nation, under the influence of what is called (83) ____, believes that its own victory is (84) ____ certain and of great importance to mankind. The praiseworthiness of this belief has become an accepted maxim of common sense : even when war is actually in progress it (85) ____ to be natural and right that a citizen of an enemy country should regard the victory of his side as assured and highly (86) ____. By concentrating attention upon the supposed advantages of the victory of our own side, we (87) ____ more or less blind to the evils inseparable from war and equally certain whichever side may ultimately prove (88) ____. Yet so long as these are not fully realized, it is impossible (89) ____ justly (90) ____ a war is or is not likely to be beneficial to the human race. Although the theme is trite, it is necessary therefore briefly to remind ourselves what the evils of war really are.\n\nChoose the word for blank (90).",
+   "options": [
+    "whether",
+    "therefore",
+    "however",
+    "since"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  }
+ ]
+}

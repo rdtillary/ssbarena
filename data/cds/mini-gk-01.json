@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": true,
+ "sort_order": 1101,
+ "questions": [
+  {
+   "q": "The central cytoplasmic region of a prokaryotic cell containing nucleic acids is called :",
+   "options": [
+    "Nucleus",
+    "Nucleoid",
+    "Nucleolus",
+    "Plastid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Nearly all infants benefit from milk, but most adults cannot properly digest milk. If an elderly person can still digest milk, his body is producing enough of which enzyme ?",
+   "options": [
+    "Cellulase",
+    "Amylase",
+    "Pectase",
+    "Lactase"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The antibiotic penicillin can kill invading bacteria without harming human cells because it targets bacterial :",
+   "options": [
+    "Cell wall",
+    "Plasma membrane",
+    "Ribosome",
+    "Chromosome"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A researcher is studying different types of cells. In which cell type will he/she encounter the highest number of lysosomes ?",
+   "options": [
+    "Pancreatic cell",
+    "Ovarian cell",
+    "Muscle cell in the thigh of a runner",
+    "White blood cell"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a function of the pigment carotenoid ?",
+   "options": [
+    "Responsible for yellow-orange hues of autumnal leaves",
+    "Protecting chlorophyll from photo-oxidation",
+    "Photoprotective role in our eyes",
+    "Reaction centre in the pigment system"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A world chess champion has curly hair, attached earlobes and freckles. Which one of the following traits is <b>not</b> likely to be passed on to his/her offsprings ?",
+   "options": [
+    "Chess skills",
+    "Curly hair",
+    "Attached earlobes",
+    "Freckles"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In humans, which chamber of the heart receives oxygen-rich blood from the lungs first ?",
+   "options": [
+    "Left atrium",
+    "Right atrium",
+    "Left ventricle",
+    "Right ventricle"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Consider the following statements with reference to manure and organic farming :\n1. Vermicompost is rich in organic matter and nutrients.\n2. Biofertilizers and bio-pesticides are not used in organic farming.\n3. Crop rotation is beneficial in controlling insects, pests and weeds.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Match List-I (Structure / Organelle) with List-II (Function) and select the answer using the codes given below the Lists :\nList-I: A. Mitochondria  B. Cytoskeleton  C. Smooth ER  D. Vacuoles\nList-II: 1. Maintenance of cell shape  2. Detoxification in liver cells  3. Storage of chemicals and cell enlargement  4. Cellular respiration\nCode (A B C D):",
+   "options": [
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 1 2 4",
+    "3 2 1 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following pairs of diseases and their types is <b>not</b> correctly matched ?",
+   "options": [
+    "Polio – Viral disease",
+    "Athlete's foot – Fungal disease",
+    "Dengue fever – Non-viral disease",
+    "Whooping cough – Bacterial disease"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following statements qualitatively explains the second law of motion ?",
+   "options": [
+    "The rate of change of angular momentum of a body is equal to the applied force.",
+    "The rate of change of displacement of a body is directly proportional to the applied force.",
+    "The rate of change of acceleration of a body is directly proportional to the applied force.",
+    "The rate of change of momentum of a body is equal to the applied force."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following gives the triple point of water ?",
+   "options": [
+    "Temperature 273·16 K and Pressure 1 Pa",
+    "Temperature 273·16 K and Pressure 6·11 × 10⁻³ Pa",
+    "Temperature 0 K and Pressure 10³ Pa",
+    "Temperature 373 K and Pressure 6·11 × 10⁻³ Pa"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following has the least coefficient of thermal conductivity ?",
+   "options": [
+    "H₂",
+    "H₂O",
+    "Cu",
+    "Al"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following generation computers used microprocessors in their hardware technology ?",
+   "options": [
+    "Second Generation",
+    "Third Generation",
+    "Fourth Generation",
+    "Fifth Generation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An X-ray beam can be deflected by :",
+   "options": [
+    "An electric field",
+    "A magnetic field",
+    "An electric as well as a magnetic field",
+    "Neither an electric field nor a magnetic field"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An object is placed at a distance of 15 cm in front of a concave mirror with a radius of curvature of 20 cm. Which one among the following statements is correct for the image formed ?",
+   "options": [
+    "The image is 30 cm from the mirror on the same side as the object.",
+    "The image is formed at a distance of 30 cm behind the mirror.",
+    "The image is 60 cm from the mirror on the same side as the object.",
+    "The image is formed at a distance of 60 cm behind the mirror."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following statements regarding the electrical resistivity of a conducting wire is correct ?",
+   "options": [
+    "The resistivity of the conductor increases if the length of the wire is increased.",
+    "The resistivity of the conductor decreases if the length of the wire is increased.",
+    "The resistivity of the conductor remains the same if the length of the wire is changed.",
+    "The resistivity of the conductor increases if the cross-sectional area of the wire is increased."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following statements related to electric cells is correct ?",
+   "options": [
+    "A primary cell is rechargeable.",
+    "A secondary cell can be used only once.",
+    "The emf of a battery is the power provided by the battery per unit current.",
+    "The unit of emf is Joule."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An object is launched horizontally from a height of 45 m above the ground with a speed of 10 m/s. The time at which the object will hit the ground is : (Take g = 10 m/s²)",
+   "options": [
+    "6 s",
+    "4 s",
+    "3 s",
+    "2 s"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements regarding waves :\n1. If the particles of a medium move along the direction of motion of the wave, the wave is called a longitudinal wave.\n2. If the particles of a medium move perpendicular to the direction of motion of the wave, the wave is called a transverse wave.\n3. Transverse waves may involve change in the shape of the medium, whereas longitudinal waves involve change in the density of the medium.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Match List-I (Symbol of Element) with List-II (Group of Element) and select the answer using the codes given below the Lists :\nList-I: A. Sm  B. Cs  C. Os  D. Np\nList-II: 1. Transition Elements  2. Alkali Metals  3. Actinoid Elements  4. Lanthanoid Elements\nCode (A B C D):",
+   "options": [
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 1 2 4",
+    "3 2 1 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements regarding matter :\n1. Elements cannot be broken down into simpler substances.\n2. A compound has variable composition and can be broken down into elements.\n3. The solution of sulphur in carbon disulphide is an example of a homogeneous mixture.\nWhich of the statements given above is/are <b>not</b> correct ?",
+   "options": [
+    "2 only",
+    "1 and 3",
+    "3 only",
+    "1 and 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Concentrated H₂SO₄ is used as a dehydrating agent in esterification reaction.\n2. The hydrophilic part of soap is oil and it dissolves in water.\n3. Nickel is used as a catalyst in converting vegetable oil into fat.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following pairs is <b>not</b> correctly matched ?",
+   "options": [
+    "Nitrogen : Three unpaired electrons",
+    "Carbon : Tetravalent",
+    "Chlorine : Two stable isotopic forms",
+    "Helium : Diatomic gas"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Packaged foods are purged with nitrogen gas in order to prevent their oxidation.\n2. Tooth decay starts when pH of the mouth is lower than 5·5.\n3. The reactivity of metals decreases in the order : Mg > Fe > Zn.\nWhich of the statements given above is/are <b>not</b> correct ?",
+   "options": [
+    "2 and 3",
+    "1 and 3",
+    "1 and 2",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following pairs of compound and chemical formula is <b>not</b> correctly matched ?",
+   "options": [
+    "Bleaching powder : CaOCl₂",
+    "Soda ash : Na₂CO₃",
+    "Baking powder : NaHCl₂",
+    "Plaster of Paris : 2CaSO₄·H₂O"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. The temporary hardness in water is due to the presence of bicarbonates of calcium.\n2. The permanent hardness in water is due to the presence of soluble chlorides and sulphates of calcium and magnesium.\n3. The permanent hardness in water is removed by adding Na₂CO₃ to water.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements regarding micelles is <b>not</b> correct ?",
+   "options": [
+    "Soap molecules are sodium or potassium salts of long-chain carboxylic acids.",
+    "Micelles precipitate out of solution because of ion-ion repulsion.",
+    "Grease gets collected in the centre of the micelle.",
+    "Soap micelles scatter light."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements regarding bases and alkalis :\n1. All bases dissolve in water.\n2. Bases which are soluble in water are called alkalis.\n3. An alkali is soapy to touch, bitter and corrosive.\n4. Addition of water to an alkali generates heat.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4",
+    "2, 3 and 4 only",
+    "1 and 2 only",
+    "3 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements relating to the Modern Periodic Table is/are correct ?\n1. The atomic radius increases on moving from left to right across a period.\n2. Germanium, Tellurium, and Copper are transition metals.\n3. The two isotopes of Chlorine occupy the same position in the periodic table.\n4. The metallic property of Ca, Ba, Be and Sr follows the order : Be < Ca < Sr < Ba.\nSelect the answer using the codes given below :",
+   "options": [
+    "3 only",
+    "1 and 4",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  }
+ ]
+}

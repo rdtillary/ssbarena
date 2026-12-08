@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 26",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1126,
+ "questions": [
+  {
+   "q": "Consider the following statements :\nAfter forming the Indian National Army, Subhas Chandra Bose\n1. recruited a large number of soldiers from the Indian Prisoners of War in Japanese camp\n2. introduced a women's detachment named after the Rani of Jhansi\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following pairs denoting various forms of 'Bhakti' is <b>not</b> correctly matched?",
+   "options": [
+    "Saguna : Belief in Gods with attributes",
+    "Nirguna : Belief in Gods without attributes",
+    "Alvars : Believed in devotion of Shakti",
+    "Nayanars : Believed in devotion of Shiva"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which two rivers flow in the region between Gulbarga and Vijayanagara Hampi?",
+   "options": [
+    "Narmada and Godavari",
+    "Mahanadi and Godavari",
+    "Kaveri and Periyar",
+    "Krishna and Tungabhadra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following is the only paramilitary force with a dual control structure?",
+   "options": [
+    "Central Reserve Police Force",
+    "Assam Rifles",
+    "Indo-Tibetan Border Police",
+    "Central Industrial Security Force"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is an ethnic community of Assam?",
+   "options": [
+    "Bhil",
+    "Gond",
+    "Ahom",
+    "Adi"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Chevrons is the name of the cricket team of which one of the following countries?",
+   "options": [
+    "Australia",
+    "The Netherlands",
+    "Ireland",
+    "Zimbabwe"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Cheetahs, brought from Namibia, were introduced in India to which one of the following National Parks?",
+   "options": [
+    "Kaziranga National Park",
+    "Keoladeo Ghana National Park",
+    "Keibul Lamjao National Park",
+    "Kuno National Park"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is <b>not</b> a recipient of the Nobel Prize in Physics in 2022?",
+   "options": [
+    "Alain Aspect",
+    "John F. Clauser",
+    "Klaus Hasselmann",
+    "Anton Zeilinger"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Reflex arcs are evolved in animals for quick and efficient responses. Which one of the following sequences correctly represents a reflex arc?",
+   "options": [
+    "Receptor—Sensory neuron—Relay neuron in spinal cord—Brain—Motor neuron—Effector",
+    "Receptor—Sensory neuron—Brain—Relay neuron in spinal cord—Motor neuron—Effector",
+    "Receptor—Motor neuron—Relay neuron in spinal cord—Sensory neuron—Effector",
+    "Receptor—Motor neuron—Brain—Sensory neuron—Effector"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is essential for thyroid gland to make thyroxin?",
+   "options": [
+    "NaCl",
+    "KCl",
+    "Cholesterol",
+    "Iodine"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In plant cells, RNA is present in",
+   "options": [
+    "cytoplasm only",
+    "nuclei and cytoplasm only",
+    "nuclei, cytoplasm, mitochondria, chloroplast and endoplasmic reticulum",
+    "nuclei, cytoplasm, mitochondria, chloroplast and ribosomes"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In grasses, intercalary meristem is usually located at",
+   "options": [
+    "root tip",
+    "lateral sides of stem",
+    "base of leaves",
+    "shoot tip"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Xylem is a type of complex tissue in plants for upward conduction of water. Which one of the following xylem tissues consists of living cells?",
+   "options": [
+    "Tracheid",
+    "Vessel",
+    "Xylem parenchyma",
+    "Xylem fibre"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Three resistors of resistances 11 Ω, 22 Ω and 33 Ω are connected in parallel. Their equivalent resistance is equal to",
+   "options": [
+    "66 Ω",
+    "22 Ω",
+    "12 Ω",
+    "6 Ω"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The r.m.s. potential difference between the red live wire and black neutral wire in Indian domestic electric supply is",
+   "options": [
+    "160 V",
+    "220 V",
+    "300 V",
+    "410 V"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The hydrogen bomb and the uranium bomb are based, respectively on",
+   "options": [
+    "nuclear fusion and fission",
+    "fission and thermonuclear fusion",
+    "geothermal fission and fusion",
+    "geothermal fusion and fission"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Sound and light waves are",
+   "options": [
+    "respectively longitudinal and transverse in air",
+    "respectively transverse and longitudinal in air",
+    "both longitudinal in air",
+    "both transverse in air"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A car moving with a speed of 12 m/s is subjected to brakes which produces a deceleration of 6 m/s². The car takes 2 s to stop after the application of brakes. What is the distance covered by the car after the application of brakes?",
+   "options": [
+    "12 m",
+    "24 m",
+    "36 m",
+    "48 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "What is the chemical composition of a soda-acid type fire extinguisher?",
+   "options": [
+    "Solution of sodium hydrogen carbonate and sulfuric acid",
+    "Solution of sodium carbonate and sulfuric acid",
+    "Solution of carbon dioxide and sulfuric acid",
+    "Solution of sodium chloride and sulfuric acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\nWhile diluting concentrated nitric acid solution\n1. the concentration of [H₃O⁺] ions/volume increases\n2. water must be added slowly to concentrated acid\n3. acid must be added slowly to water\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is the correct order of pH for the given substances?",
+   "options": [
+    "Coffee < Lemon juice < Milk of magnesia < Blood",
+    "Milk of magnesia < Blood < Coffee < Lemon juice",
+    "Lemon juice < Blood < Coffee < Milk of magnesia",
+    "Lemon juice < Coffee < Blood < Milk of magnesia"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> true for anodizing process?",
+   "options": [
+    "It makes aluminium corrosion resistant.",
+    "Metals like aluminium, titanium and magnesium can be anodized.",
+    "Clean aluminium article is the anode and oxygen gas is evolved at the cathode.",
+    "It is used in aircraft industry."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Naphthalene burns with a yellow sooty flame. This is because",
+   "options": [
+    "carbon to hydrogen ratio is low",
+    "there is incomplete combustion",
+    "there is excess supply of air",
+    "of presence of impurities of nitrogen and sulfur"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements are true for the reaction of Fe₂O₃ with aluminium?\n1. It is known as the 'thermite reaction'.\n2. The heat evolved is used for welding purpose.\n3. Aluminium metal acts as an oxidizing agent.\n4. Molten Fe and Al are formed at the end of the reaction.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 4",
+    "1 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Vicky told his friends about his visit to Stewart Island, Bay of Plenty and Hawke Bay. Which country did Vicky visit?",
+   "options": [
+    "Canada",
+    "Australia",
+    "New Zealand",
+    "Ireland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Manav is planning to visit all UNESCO World Heritage Sites in Delhi. He will be visiting",
+   "options": [
+    "Red Fort, Qutab Minar, Jama Masjid",
+    "Red Fort, India Gate, Qutab Minar",
+    "Red Fort, Qutab Minar, Humayun Tomb",
+    "Red Fort, Humayun Tomb, India Gate"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "What will be the correct sequence of cities on the bank of river Ganga if someone moves from west to east?",
+   "options": [
+    "Prayagraj, Kanpur, Bhagalpur, Patna",
+    "Prayagraj, Kanpur, Patna, Bhagalpur",
+    "Kanpur, Prayagraj, Bhagalpur, Patna",
+    "Kanpur, Prayagraj, Patna, Bhagalpur"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one among the following States has the longest extension in north-south direction?",
+   "options": [
+    "Jharkhand",
+    "Telangana",
+    "Odisha",
+    "Chhattisgarh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Match List I (Day) with List II (Date) and select the correct answer using the code given below.\nList I : A. World Wetlands Day, B. International Tiger Day, C. World Water Day, D. International Mother Earth Day\nList II : 1. 29 July, 2. 22 April, 3. 2 February, 4. 22 March",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following States/UTs is <b>not</b> among the top five in the Performance Grading Index (PGI), published by the Ministry of Education for the year 2020–2021?",
+   "options": [
+    "Kerala",
+    "Punjab",
+    "NCT of Delhi",
+    "Chandigarh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}

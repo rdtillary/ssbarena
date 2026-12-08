@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 16",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1216,
+ "questions": [
+  {
+   "q": "In a triangle ABC, AB + BC = 7·1 cm, BC + CA = 12·1 cm and CA + AB = 7·2 cm. What is the area of the triangle ?",
+   "options": [
+    "3 square cm",
+    "32 square cm",
+    "33 square cm",
+    "3·3 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The adjacent sides of a parallelogram are 10 cm and 8 cm and the angle between them is 150°. What is the area of the parallelogram ?",
+   "options": [
+    "40√3 square cm",
+    "40 square cm",
+    "20√3 square cm",
+    "20 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The measure of an angle formed by the bisectors of the angles A and C of the triangle ABC is 130°. What is the measure of the angle B ?",
+   "options": [
+    "65°",
+    "75°",
+    "80°",
+    "85°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is log₁₀2000 + log₁₀400 + 4 log₁₀25 + 5 log₁₀20 equal to ?",
+   "options": [
+    "10",
+    "16",
+    "18",
+    "20"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If log₁₀(100001 − 4ˣ)/(5 − x) = 1, then what is x equal to ?",
+   "options": [
+    "0",
+    "1",
+    "10",
+    "100"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 2 sin⁴α + 2 cos⁴α − 1 = 0, where 0 ≤ α < π/2, then what is sin 2α + cos 2α equal to ?",
+   "options": [
+    "0",
+    "1",
+    "(√3 + 1)/2",
+    "(√3 − 1)/2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following :\nI. 1 − sin⁶α = cos²α (cos⁴α − 3 cos²α + 3)\nII. cos⁸α − sin⁸α = 2 sin²α (1 − cos⁴α + sin²α cos²α)\nWhich of the above is/are identities ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If p = 1/(cosec θ + cot θ) and q = cosec θ, then what is p² − 2pq equal to ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following statements :\nI. (cosec α − sec α) is always positive in the first quadrant.\nII. (tan α − cot α) is always negative in the first quadrant.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "A tower subtends an angle 60° at a point A on the same level as the foot of the tower. B is a point vertically above A and AB = h. The angle of depression of the foot of the tower, measured from B is 30°. What is the height of the tower ?",
+   "options": [
+    "2h",
+    "2·5h",
+    "3h",
+    "3·5h"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is sinθ/(1 − cotθ) + cosθ/(1 − tanθ) (θ ≠ π/4) equal to ?",
+   "options": [
+    "sinθ + cosθ",
+    "sinθ − cosθ",
+    "cosθ − sinθ",
+    "−(sinθ + cosθ)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The length of an arc of a circle of radius 4 cm is π cm. What is the magnitude of the angle subtended by the arc at the centre ?",
+   "options": [
+    "π",
+    "π/2",
+    "π/3",
+    "π/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If cot²θ − 3√3 cot θ + 6 = 0, where π/6 ≤ θ < π/2, then what is a value of sin θ + cos 2θ ?",
+   "options": [
+    "0",
+    "1",
+    "√3",
+    "1 + √2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Which of the following equations is/are possible ?\nI. sin²θ = (x + y)²/(4xy), where x, y are positive unequal real quantities.\nII. sin θ + cos θ = x + 1/x, where x is a positive real quantity.\nSelect the correct answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If m²(sin θ − 1) + n²(sin θ + 1) = 0, where 0 < θ < π/2, then what is (m² + n²) cos θ − (m² − n²) cot θ equal to ?",
+   "options": [
+    "4mn",
+    "2mn",
+    "1",
+    "0"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

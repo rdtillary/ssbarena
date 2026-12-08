@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1004,
+ "questions": [
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Summer in Delhi is extremely hot.\nS2 : Summer in Shimla is quite cold.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Bananas are a good source of potassium.\nS2 : Doctors often recommend bananas to maintain healthy levels of potassium.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Electric cars produce no exhaust emissions.\nS2 : However, the electricity to charge them may come from fossil fuel sources.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Mount Everest is the tallest peak in the world.\nS2 : K2 in the Karakoram Range is taller than Mount Everest.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : True knowledge is true power.\nS2 : A little knowledge however is a dangerous thing.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Slow and steady wins the race.\nS2 : Haste makes waste.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Many hands make light work.\nS2 : Too many cooks spoil the broth.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : The new laptop model is very desirable.\nS2 : The battery life of the laptop could be better.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Research shows exercise improves mood.\nS2 : A 2022 study links daily walks to reduced depression.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate co-relationship of the second sentence (S2) to the first (S1).\nS1 : Some people doubt that God exists.\nS2 : Belief in the existence of God is universal.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion of the first",
+    "contrasts the assertion of the first",
+    "confirms the assertion of the first",
+    "qualifies the assertion of the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Fortuitous  B. Fortitudinous  C. Formidable  D. Forlorn\nList II: 1. Exhibiting exceptional bravery  2. Daunting  3. Sad and solitary  4. Happening by chance\nCode (A B C D):",
+   "options": [
+    "3 2 1 4",
+    "4 1 2 3",
+    "4 2 1 3",
+    "3 1 2 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Tautological  B. Ontological  C. Epistemological  D. Epidemiological\nList II: 1. Related to knowledge  2. Repetitious  3. Related to diseases  4. Related to existence\nCode (A B C D):",
+   "options": [
+    "3 1 4 2",
+    "3 4 1 2",
+    "2 4 1 3",
+    "2 1 4 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Epitaph  B. Epistle  C. Epithet  D. Epigram\nList II: 1. Words written about a dead person  2. An adjective to describe character or characteristic  3. A short phrase expressing an idea in a clever way  4. A formal letter\nCode (A B C D):",
+   "options": [
+    "1 4 2 3",
+    "1 2 4 3",
+    "3 4 2 1",
+    "3 2 4 1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Nihilism  B. Fatalism  C. Hedonism  D. Egoism\nList II: 1. The belief that pleasure is the most important thing in life  2. The fact of accepting that you cannot prevent something from happening  3. The fact of thinking that you are better or more important than anyone else  4. The denial of all reality\nCode (A B C D):",
+   "options": [
+    "3 1 2 4",
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 2 1 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Blizzard  B. Tornado  C. Thunderstorm  D. Typhoons\nList II: 1. Tropical cyclones over the western Pacific Ocean  2. A storm with thunder and lightning, and usually heavy rain  3. Severe snowstorm with strong winds  4. A violently rotating destructive column of air that extends from a thunderstorm to the ground\nCode (A B C D):",
+   "options": [
+    "3 4 2 1",
+    "1 2 4 3",
+    "3 2 4 1",
+    "1 4 2 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Implication  B. Complication  C. Supplication  D. Application\nList II: 1. The act of communicating with / praying to a deity  2. A verbal or written request for an official purpose  3. A meaning not clearly stated but which can be inferred  4. A situation or condition that is complex or confused\nCode (A B C D):",
+   "options": [
+    "3 1 4 2",
+    "2 4 1 3",
+    "3 4 1 2",
+    "2 1 4 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Ascribe  B. Prescribe  C. Proscribe  D. Inscribe\nList II: 1. Associate ownership or authorship with  2. Carve, cut or etch into a material or surface  3. Lay down a rule  4. Officially forbid\nCode (A B C D):",
+   "options": [
+    "1 3 4 2",
+    "2 4 3 1",
+    "1 4 3 2",
+    "2 3 4 1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Pragmatist  B. Promethean  C. Promontory  D. Prolix\nList II: 1. Using too many words  2. Daringly original and creative  3. A headland that juts into a large water body  4. A person concerned with practical matters\nCode (A B C D):",
+   "options": [
+    "4 2 3 1",
+    "4 3 2 1",
+    "1 3 2 4",
+    "1 2 3 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Bequeath  B. Mortgage  C. Endowment  D. Lease\nList II: 1. To pledge property as a security  2. To leave property for beneficiary via a will  3. Agreement for use of property against rent  4. To grant funds for running a socially-beneficial institution\nCode (A B C D):",
+   "options": [
+    "2 4 1 3",
+    "2 1 4 3",
+    "3 1 4 2",
+    "3 4 1 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word / Expression / Specialised term) with List II (Meaning) and select the answer using the code given below the Lists.\nList I: A. Incensed  B. Incendiary  C. Incautious  D. Incandescent\nList II: 1. Designed to cause fires  2. Unmindful of potential risks  3. Giving out light when heated  4. Enraged\nCode (A B C D):",
+   "options": [
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 2 1 4",
+    "3 1 2 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Find the part of the sentence that has an error. If there is no error, choose (d).\n(a) Today she was an accomplished / (b) singer because she had trained / (c) under an acclaimed guru in her youth. / (d) No error",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Find the part of the sentence that has an error. If there is no error, choose (d).\n(a) Either my brothers / (b) or my friend / (c) are coming to receive me at the airport. / (d) No error",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Find the part of the sentence that has an error. If there is no error, choose (d).\n(a) The pair of trousers / (b) you bought for me / (c) do not fit me. / (d) No error",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Find the part of the sentence that has an error. If there is no error, choose (d).\n(a) Paridhi knew she still had to buy the groceries / (b) pick up dry-cleaning / (c) and prepare the presentation for the next day's meeting. / (d) No error",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Find the part of the sentence that has an error. If there is no error, choose (d).\n(a) The spectators / (b) thronged the stadium to watch / (c) favourite star perform. / (d) No error",
+   "options": [
+    "(a)",
+    "(b)",
+    "(c)",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage: As the new century begins, it is becoming evident to urban dwellers, whether in industrial or developing countries, that there is an immanent conflict between the automobile and the city. Urban air pollution, often from automobiles, claims millions of lives. Congestion also takes a direct economic toll in rising costs in time and the use of petrol.\nAnother cost of cities that are devoted to cars is a psychological one, a deprivation of contact with the natural world — an \"asphalt complex\". There is a growing body of evidence that there is an innate human need for contact with nature. Both ecologists and psychologists have been aware of this for some time. Ecologists, led by Harvard University biologist E.O. Wilson, have formulated the \"biophilia hypothesis\", which argues that those who are deprived of contact with nature suffer psychologically and that this deprivation leads to a measurable decline in well-being.\nMeanwhile psychologists have coined their own term — ecopsychology — in which they make the same argument. Theodore Roszak, a leader in this field, cites a study that documents humans' dependence on nature by looking at the rate of recovery of patients in a hospital in Pennsylvania. Those whose rooms overlooked gardens with grass, trees, flowers, and birds recovered from illnesses more quickly than those who were in rooms overlooking the parking lot.\n\nThe \"asphalt complex\" refers to :",
+   "options": [
+    "The inability of city dwellers to connect with nature",
+    "The complexity of urban life and air pollution",
+    "The causality between urban pollution and automobiles",
+    "The air pollution that results from the construction of asphalt roads"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage: As the new century begins, it is becoming evident to urban dwellers, whether in industrial or developing countries, that there is an immanent conflict between the automobile and the city. Urban air pollution, often from automobiles, claims millions of lives. Congestion also takes a direct economic toll in rising costs in time and the use of petrol.\nAnother cost of cities that are devoted to cars is a psychological one, a deprivation of contact with the natural world — an \"asphalt complex\". There is a growing body of evidence that there is an innate human need for contact with nature. Both ecologists and psychologists have been aware of this for some time. Ecologists, led by Harvard University biologist E.O. Wilson, have formulated the \"biophilia hypothesis\", which argues that those who are deprived of contact with nature suffer psychologically and that this deprivation leads to a measurable decline in well-being.\nMeanwhile psychologists have coined their own term — ecopsychology — in which they make the same argument. Theodore Roszak, a leader in this field, cites a study that documents humans' dependence on nature by looking at the rate of recovery of patients in a hospital in Pennsylvania. Those whose rooms overlooked gardens with grass, trees, flowers, and birds recovered from illnesses more quickly than those who were in rooms overlooking the parking lot.\n\nThe passage draws attention to which one among the following ?",
+   "options": [
+    "The need to build more and better roads",
+    "The need for ecologists to learn from psychologists",
+    "The need to ban cars in cities",
+    "The need to remain close to nature even within our cities"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage: As the new century begins, it is becoming evident to urban dwellers, whether in industrial or developing countries, that there is an immanent conflict between the automobile and the city. Urban air pollution, often from automobiles, claims millions of lives. Congestion also takes a direct economic toll in rising costs in time and the use of petrol.\nAnother cost of cities that are devoted to cars is a psychological one, a deprivation of contact with the natural world — an \"asphalt complex\". There is a growing body of evidence that there is an innate human need for contact with nature. Both ecologists and psychologists have been aware of this for some time. Ecologists, led by Harvard University biologist E.O. Wilson, have formulated the \"biophilia hypothesis\", which argues that those who are deprived of contact with nature suffer psychologically and that this deprivation leads to a measurable decline in well-being.\nMeanwhile psychologists have coined their own term — ecopsychology — in which they make the same argument. Theodore Roszak, a leader in this field, cites a study that documents humans' dependence on nature by looking at the rate of recovery of patients in a hospital in Pennsylvania. Those whose rooms overlooked gardens with grass, trees, flowers, and birds recovered from illnesses more quickly than those who were in rooms overlooking the parking lot.\n\nThe \"biophilia hypothesis\" :",
+   "options": [
+    "Argues that psychological disorders are caused by biological organisms",
+    "Is the design of a biological experiment which studies families that live in cities",
+    "Formulates that separation from nature leads to infelicitous mental states",
+    "Describes a philosophy that studies humans in relation to natural phenomena"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage: As the new century begins, it is becoming evident to urban dwellers, whether in industrial or developing countries, that there is an immanent conflict between the automobile and the city. Urban air pollution, often from automobiles, claims millions of lives. Congestion also takes a direct economic toll in rising costs in time and the use of petrol.\nAnother cost of cities that are devoted to cars is a psychological one, a deprivation of contact with the natural world — an \"asphalt complex\". There is a growing body of evidence that there is an innate human need for contact with nature. Both ecologists and psychologists have been aware of this for some time. Ecologists, led by Harvard University biologist E.O. Wilson, have formulated the \"biophilia hypothesis\", which argues that those who are deprived of contact with nature suffer psychologically and that this deprivation leads to a measurable decline in well-being.\nMeanwhile psychologists have coined their own term — ecopsychology — in which they make the same argument. Theodore Roszak, a leader in this field, cites a study that documents humans' dependence on nature by looking at the rate of recovery of patients in a hospital in Pennsylvania. Those whose rooms overlooked gardens with grass, trees, flowers, and birds recovered from illnesses more quickly than those who were in rooms overlooking the parking lot.\n\nWhich one of the following includes the most appropriate and relevant set of keywords that match the concept of 'ecopsychology', as given in the passage ?",
+   "options": [
+    "Wilson, automobile and city, deprivation of nature",
+    "Urban dwellers, ecologists, trees and flowers",
+    "Roszak, Pennsylvania, nature-induced recovery of patients",
+    "Well-being denial, human need, \"asphalt complex\""
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage: As the new century begins, it is becoming evident to urban dwellers, whether in industrial or developing countries, that there is an immanent conflict between the automobile and the city. Urban air pollution, often from automobiles, claims millions of lives. Congestion also takes a direct economic toll in rising costs in time and the use of petrol.\nAnother cost of cities that are devoted to cars is a psychological one, a deprivation of contact with the natural world — an \"asphalt complex\". There is a growing body of evidence that there is an innate human need for contact with nature. Both ecologists and psychologists have been aware of this for some time. Ecologists, led by Harvard University biologist E.O. Wilson, have formulated the \"biophilia hypothesis\", which argues that those who are deprived of contact with nature suffer psychologically and that this deprivation leads to a measurable decline in well-being.\nMeanwhile psychologists have coined their own term — ecopsychology — in which they make the same argument. Theodore Roszak, a leader in this field, cites a study that documents humans' dependence on nature by looking at the rate of recovery of patients in a hospital in Pennsylvania. Those whose rooms overlooked gardens with grass, trees, flowers, and birds recovered from illnesses more quickly than those who were in rooms overlooking the parking lot.\n\nIn this passage, the word 'immanent' is closest in meaning to :",
+   "options": [
+    "Inevitable",
+    "Intentional",
+    "Serendipitous",
+    "Inherent"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 6",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1106,
+ "questions": [
+  {
+   "q": "Which one of the following metals is widely extracted by the electrolysis of its molten compound ?",
+   "options": [
+    "Cu",
+    "Au",
+    "Sn",
+    "Na"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a property of 'graphene' ?",
+   "options": [
+    "It is the thinnest material known so far.",
+    "It is almost completely transparent.",
+    "It is highly conducting.",
+    "It is a wide band-gap semiconductor."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Why do plastics <b>not</b> degrade easily ?",
+   "options": [
+    "They have strong ionic bonds.",
+    "They have strong covalent bonds.",
+    "They have strong metallic bonds.",
+    "They have very high melting points (> 500°C)."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is the correct chemical formula of carboxylic acid ?",
+   "options": [
+    "C₃H₇OH",
+    "C₃H₈",
+    "C₂H₅COOH",
+    "CH₃COCH₃"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct for benzene ?",
+   "options": [
+    "Each carbon atom forms sigma bonds with two other carbon atoms with a bond angle of 120°.",
+    "Delocalized electrons create a symmetrical 'cloud' of electrons above and below the plane.",
+    "The length of C – C bonds is intermediate between single and double bonds.",
+    "It has six isomers."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a nitrogen fertilizer ?",
+   "options": [
+    "(NH₄)₂SO₄",
+    "NH₄NO₃",
+    "N₂",
+    "(NH₂)₂CO"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following general electronic configurations correctly represent a transition metal element ?",
+   "options": [
+    "(n – 2) d¹⁻¹⁰ ns²",
+    "(n – 2) f¹⁻¹⁴ (n – 1) d⁰⁻¹ ns²",
+    "ns² np⁶ nd¹⁻¹⁰",
+    "(n – 1) d¹⁻¹⁰ ns⁰⁻²"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Variable oxidation numbers are possible for :",
+   "options": [
+    "Sodium",
+    "Calcium",
+    "Iron",
+    "Lithium"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following gas smells like a rotten egg ?",
+   "options": [
+    "Ammonia",
+    "Hydrogen sulphide",
+    "Acetylene",
+    "Sulphur dioxide"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The chemical reaction\nK₂SO₄ (aq.) + BaCl₂ (aq.) → 2KCl (aq.) + BaSO₄↓ (solid)\nis an example of :",
+   "options": [
+    "Addition reaction",
+    "Displacement reaction",
+    "Decomposition reaction",
+    "Double displacement reaction"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following is the correct scheme followed for classification of animals ?",
+   "options": [
+    "Class → Phylum → Order → Genus → Family → Species",
+    "Phylum → Class → Family → Genus → Order → Species",
+    "Order → Class → Phylum → Family → Species → Genus",
+    "Phylum → Class → Order → Family → Genus → Species"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is an example of airborne disease ?",
+   "options": [
+    "Tuberculosis",
+    "Malaria",
+    "Dengue",
+    "Cholera"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "What are the four human blood types in ABO blood group typing ?",
+   "options": [
+    "AO, BO, A and B",
+    "A, B, AB and O",
+    "A, AB, BO and O",
+    "AB, AO, B and O"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a part of the male reproductive system in human beings ?",
+   "options": [
+    "Prostate gland",
+    "Testis",
+    "Cervix",
+    "Scrotum"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following are the different parts of a human brain ?",
+   "options": [
+    "Forefront brain, Standard brain and Hind brain",
+    "Fore brain, Median brain and Rear brain",
+    "Fore brain, Mid brain and Hind brain",
+    "Precursor brain, Mean brain and Hind brain"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Tooth enamel of humans is made up of :",
+   "options": [
+    "Calcium phosphate",
+    "Sodium hydrogen carbonate",
+    "Sodium hydroxide",
+    "Lactic acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The inner lining of the human small intestine has numerous finger-like projections called :",
+   "options": [
+    "Sphincter",
+    "Villi",
+    "Enzymes",
+    "Plaques"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following represent disaccharides ?",
+   "options": [
+    "Starch and glycogen",
+    "Glucose and galactose",
+    "Maltose and lactose",
+    "Ribose and xylose"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following organelles can be seen in a prokaryotic cell ?",
+   "options": [
+    "Mitochondria",
+    "Definitive nucleus",
+    "Ribosomes",
+    "Golgi bodies"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A solution with a pH value less than 7 is a/an :",
+   "options": [
+    "Neutral solution",
+    "Basic solution",
+    "Acidic solution",
+    "Hypotonic solution"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements about the Bengal countryside at the time of the Permanent Settlement :\n1. The zamindars' troops were disbanded.\n2. Within the villages, the power of <i>jotedars</i> was more effective than that of zamindars.\n3. The East India Company made a rule that the property of women would not be taken over.\n4. <i>Adhiyars</i> were sharecroppers on the land owned by <i>bargadars</i>.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2 and 4",
+    "1, 2 and 3",
+    "2, 3 and 4",
+    "1 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Match List-I (Journal/Newspaper/Pamphlet) with List-II (Founder/Editor/Author) and select the answer using the code given below the Lists :\nList-I : A. Kudi Arasu, B. Kisan Bulletin, C. Bombay Chronicle, D. Bhawani Mandir\nList-II : 1. Aurobindo Ghosh, 2. Pherozeshah Mehta, 3. Indulal Yagnik, 4. E.V. Ramaswami Naicker",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements about the Ghadar Movement is/are correct ?\n1. The Ghadar Movement began in 1913 in San Francisco.\n2. The movement was founded by Sohan Singh Bhakna.\n3. The Ghadar Movement took its name from the weekly Ghadar brought out in several Indian languages.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Chronologically arrange the formation of the following political associations, beginning from the earliest :\n1. Poona Sarvajanik Sabha\n2. Indian Association\n3. Madras Mahajan Sabha\n4. Bombay Presidency Association\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2, 3, 4",
+    "4, 3, 2, 1",
+    "1, 2, 4, 3",
+    "3, 4, 1, 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following periods has provided the evidence of a ploughed field at Kalibangan in Rajasthan ?",
+   "options": [
+    "Early Harappan",
+    "Mature Harappan",
+    "Late Harappan",
+    "Chalcolithic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following events :\n1. Muslim League Resolution for Pakistan\n2. Gandhi-Irwin Pact\n3. Dandi March\n4. Second Round Table Conference\nWhich one of the following is the correct chronological order of the given events (earliest to latest) ?",
+   "options": [
+    "2, 3, 1, 4",
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "2, 3, 4, 1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following pairs :\n(Historical Place) : (Well-known for)\nI. Girnar : Sudarshana Lake\nII. Cholistan : Terracotta model of Plough\nIII. Mant (near Mathura) : Headless standing figure of Kanishka\nIV. Sannati : Asokan Pillar Edict in Odisha\nHow many pairs given above is/are correctly matched ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "With reference to the \"Amara-Nayaka system\", which one of the following statements is <b>not</b> correct ?",
+   "options": [
+    "It was a major political innovation of the Vijayanagara Empire.",
+    "They were military commanders, who were given territories to govern and collect taxes and other dues from peasants, craftspersons and traders in the area.",
+    "They retained part of the revenue for personal use and to maintain a stipulated contingent of horses and elephants.",
+    "They were not allowed to use their share of revenue for the maintenance of temples."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The popular poem \"Khoob ladi mardani woh to Jhansi wali rani thi\" (Like a man she fought, she was the Rani of Jhansi) was written by :",
+   "options": [
+    "Mahadevi Varma",
+    "Subhadra Kumari Chauhan",
+    "Amrita Pritam",
+    "Balamani Amma"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about Ellora :\n1. This art-historical site is associated exclusively with Buddhism.\n2. The Kailasa temple at Ellora has been built of dressed stone and kiln fired bricks.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  }
+ ]
+}

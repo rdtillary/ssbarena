@@ -1,0 +1,132 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 21",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1221,
+ "questions": [
+  {
+   "q": "The frequency distribution of marks obtained by students in an English examination is given below :\nBelow 40 : 50\nBelow 50 : 125\nBelow 60 : 210\nBelow 70 : 315\nBelow 80 : 350\nWhat is the number of students who scored between 60 and 70 marks ?",
+   "options": [
+    "105",
+    "110",
+    "205",
+    "210"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of marks obtained by students in an English examination is given below :\nBelow 40 : 50\nBelow 50 : 125\nBelow 60 : 210\nBelow 70 : 315\nBelow 80 : 350\nWhat is the number of students who scored more than 50 marks ?",
+   "options": [
+    "100",
+    "125",
+    "200",
+    "225"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Circulation figures (in thousands) of different newspapers (A, B, C, D, E) for five years are given below :\nYear : A, B, C, D, E\n2019 : 20, 10, 15, 8, 20\n2020 : 12, 12, 18, 12, 12\n2021 : 24, 14, 17, 14, 15\n2022 : 26, 10, 16, 15, 9\n2023 : 22, 16, 14, 16, 11\nIn which of the given years was the circulation of the newspaper D close to its average circulation over all the years ?",
+   "options": [
+    "2020 and 2021",
+    "2022 and 2023",
+    "2022 only",
+    "2020 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Circulation figures (in thousands) of different newspapers (A, B, C, D, E) for five years are given below :\nYear : A, B, C, D, E\n2019 : 20, 10, 15, 8, 20\n2020 : 12, 12, 18, 12, 12\n2021 : 24, 14, 17, 14, 15\n2022 : 26, 10, 16, 15, 9\n2023 : 22, 16, 14, 16, 11\nIn which of the years from 2019 to 2022 was the circulation of the newspaper D close to the average circulation of all the newspapers in that year ?",
+   "options": [
+    "2019",
+    "2020",
+    "2021",
+    "2022"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Circulation figures (in thousands) of different newspapers (A, B, C, D, E) for five years are given below :\nYear : A, B, C, D, E\n2019 : 20, 10, 15, 8, 20\n2020 : 12, 12, 18, 12, 12\n2021 : 24, 14, 17, 14, 15\n2022 : 26, 10, 16, 15, 9\n2023 : 22, 16, 14, 16, 11\nHow many cases are there in which average of the circulation for an individual newspaper was more than the average of the circulation of all the newspapers ?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Study the following Pie Charts :\nChart-I : Number of houses : 1,20,000 (Pucca 110°, Kutcha 40°, Semi pucca 210°)\nChart-II : Population : 21,00,000 (Living in pucca houses 60°, Living in kutcha houses 70°, Houseless 20°, Living in semi pucca houses 210°)\nChart-III : Number of families : 3,60,000 (Living in pucca houses 70°, Living in semi pucca houses 85°, Houseless 20°, Living in kutcha houses 185°)\nOn an average, how many persons live in every pucca house ?",
+   "options": [
+    "8",
+    "8·54",
+    "9·54",
+    "7·54"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Study the following Pie Charts :\nChart-I : Number of houses : 1,20,000 (Pucca 110°, Kutcha 40°, Semi pucca 210°)\nChart-II : Population : 21,00,000 (Living in pucca houses 60°, Living in kutcha houses 70°, Houseless 20°, Living in semi pucca houses 210°)\nChart-III : Number of families : 3,60,000 (Living in pucca houses 70°, Living in semi pucca houses 85°, Houseless 20°, Living in kutcha houses 185°)\nIf 5000 more Kutcha houses are built, then what will be approximate change in angle for Kutcha houses in Pie Chart-I ?",
+   "options": [
+    "11°",
+    "13°",
+    "15°",
+    "23°"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Study the following Pie Charts :\nChart-I : Number of houses : 1,20,000 (Pucca 110°, Kutcha 40°, Semi pucca 210°)\nChart-II : Population : 21,00,000 (Living in pucca houses 60°, Living in kutcha houses 70°, Houseless 20°, Living in semi pucca houses 210°)\nChart-III : Number of families : 3,60,000 (Living in pucca houses 70°, Living in semi pucca houses 85°, Houseless 20°, Living in kutcha houses 185°)\nIf 300 families from the \"Houseless\" category shift into Kutcha houses, what will be the average number of families in every Kutcha house ?",
+   "options": [
+    "15",
+    "13·9",
+    "12·9",
+    "10·5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Marks obtained by 60 students in a test (Maximum Marks-100) are given below :\n60, 82, 63, 40, 88, 80, 24, 60, 09, 58, 44, 74\n57, 60, 63, 30, 31, 64, 00, 62, 37, 54, 10, 99\n35, 83, 58, 33, 92, 43, 66, 41, 78, 72, 32, 33\n65, 11, 60, 17, 53, 93, 57, 03, 29, 31, 82, 50\n63, 15, 41, 55, 72, 42, 32, 23, 30, 48, 67, 34\nWhat is the percentage (approximate) of students getting marks higher than or equal to 60 but less than 80 ?",
+   "options": [
+    "25·0",
+    "26·7",
+    "28·3",
+    "30·0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The arithmetic mean of 100 observations was 50. Later on, it was found that two observations were misread as 82 and 6 instead of 182 and 56. What is the value of the corrected mean ?",
+   "options": [
+    "50·1",
+    "51·5",
+    "52·3",
+    "53·4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  }
+ ]
+}

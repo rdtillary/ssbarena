@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 40",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1240,
+ "questions": [
+  {
+   "q": "A pendulum swings through an angle of 9° and its end describes an arc of length 14·3 cm. What is the length of the pendulum ? (Take π = 22/7)",
+   "options": [
+    "88 cm",
+    "91 cm",
+    "95 cm",
+    "98 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The arch of a bridge is in the form of an arc of a circle. If the span of the bridge is 40 m and height in the middle is 8 m, then what is the radius of curvature of the bridge ?",
+   "options": [
+    "25 m",
+    "27 m",
+    "29 m",
+    "31 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "If a, b and c are the sides of a right-angled triangle, where a > b > c, then what is the value of the expression (a + b + c)(a + b − c)(a − b + c)(a − b − c) ?",
+   "options": [
+    "4b²c²",
+    "−4b²c²",
+    "−2a²b²",
+    "−4a²b²"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The cube root of x varies inversely as the square root of y. x = 8 when y = 3. What is the value of x when y = ∛3 ?",
+   "options": [
+    "18",
+    "21",
+    "24",
+    "27"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Three solid lead spheres of diameters 6 cm, 8 cm and 10 cm are melted together and recast as a solid sphere. What is the percentage diminution of the surface area as compared to the sum of the surface areas of the three spheres ?",
+   "options": [
+    "25%",
+    "26%",
+    "27%",
+    "28%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A solid sphere of radius 3 cm is melted to form a hollow cylinder of height 4 cm and external diameter 10 cm. What is the thickness of the cylinder ?",
+   "options": [
+    "0·42 cm",
+    "0·46 cm",
+    "0·50 cm",
+    "1·00 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Three glasses P, Q and R have capacities in the ratio 1 : 2 : 3. All these glasses are completely filled with mixtures of milk and water. The ratio of milk to water in P is 1 : 2, in Q it is 2 : 3 and in R it is 3 : 1. If the content of all three glasses are put into a bigger container, what will be the ratio of milk to water in the container ?",
+   "options": [
+    "203 : 117",
+    "203 : 157",
+    "172 : 91",
+    "165 : 88"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "What is the LCM of x⁴ + x²y² + y⁴, x³ + y³, x³ − y³ ?",
+   "options": [
+    "(x² − y²)(x⁴ + x²y² + y⁴)²",
+    "(x² − y²)(x⁴ + 2x²y² + y⁴)",
+    "(x⁶ − y⁶)",
+    "(x⁶ + y⁶)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is (x² − y² − z² − 2yz)/(x² + y² − z² + 2xy) + (x² − y² − z² − 2yz)/(x² − y² + z² − 2xz) equal to ?",
+   "options": [
+    "x/(x + y − z)",
+    "(y + z)/(x + y − z)",
+    "2x/(x + y − z)",
+    "(2y + 2z)/(x + y − z)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If tan A + cot A = 2, where 0 < A < 90°, then what is the value of tan²A + tan³A + tan⁴A + .... + tanⁿA ?",
+   "options": [
+    "1",
+    "n − 2",
+    "n − 1",
+    "n"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Which of the following is/are identity/identities ?\n1. (sin³θ + cos³θ)/(sin θ + cos θ) + sin θ cos θ = 1; 0 < θ < π/2\n2. 1 − sin⁶θ = cos²θ (cos⁴θ + 3 sin²θ)\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 7 sin⁴θ + 9 cos⁴θ + 42 sin²θ = 16, 0 < θ < π/2, then what is tan θ equal to ?",
+   "options": [
+    "1",
+    "√2",
+    "√3",
+    "1/√3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "An isosceles triangle has its base length 2a and its height is h. On each side of the triangle a square is drawn external to the triangle. What is the area of the figure thus formed ?",
+   "options": [
+    "6a² + 2h² + 2ah",
+    "6a² + 2h² + ah",
+    "4a² + 2h² + ah",
+    "6a² + h² + ah"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If p = a²/[(b − a)(c − a)], q = b²/[(c − b)(a − b)], r = c²/[(a − c)(b − c)], then what is (p + q + r)² equal to ?",
+   "options": [
+    "9",
+    "4",
+    "1",
+    "0"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Which one of the following is a factor of a² − b² − c² + 2bc + a + b − c ?",
+   "options": [
+    "a + b + c + 1",
+    "a − b − c + 1",
+    "a + b + c − 1",
+    "a − b + c + 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  }
+ ]
+}

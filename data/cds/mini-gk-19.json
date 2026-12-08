@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 19",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1119,
+ "questions": [
+  {
+   "q": "Which of the following were objectives of the G20 Summit, 2023 under India's Presidency?\n1. Green development\n2. Accelerating progress on SDGs\n3. Women-led development\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The causal organism of dengue fever is a mosquito-borne virus which belongs to which one among the following categories?",
+   "options": [
+    "Flavi-ribo virus",
+    "Adenovirus",
+    "Vaccinia virus",
+    "Nipah virus"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "From which among the following are blood clotting factors released?",
+   "options": [
+    "RBCs",
+    "Eosinophils",
+    "Platelets",
+    "Monocytes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Pulse is felt due to the rhythmic contraction and relaxation of the",
+   "options": [
+    "chambers of heart",
+    "valves present in veins",
+    "aorta and main arteries",
+    "valves of heart"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "When eggs are heated, the transparent liquid portion around yolk turns solid and turbid white. This happens due to the thermal denaturation of",
+   "options": [
+    "fats",
+    "proteins",
+    "ribose sugar",
+    "carbohydrates"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. GDP deflator captures the average price of an unchanging basket of commodities that constitutes the GDP of the country.\n2. GDP deflator can be used to measure the real GDP of the economy but not the inflation rate.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. A price index captures the change in the average price of a constant basket of commodities.\n2. If the price index takes values 100, 110 and 121 in three consecutive years respectively, then the inflation rates in the 2nd and 3rd years are 10% and 21% respectively.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Most of India's reserves is held in the form of foreign currency.\n2. There is no cost of holding foreign currency as reserves by a nation.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct?",
+   "options": [
+    "The market mechanism over-produces a good that generates positive externality.",
+    "A cap and trade of pollution permits can be used by the government to achieve the social optimum.",
+    "The optimal amount of subsidy in the case of an activity that produces a positive externality is the difference between the social benefit and the private benefit at the optimum.",
+    "Tragedy of Commons is an example of negative externality."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements regarding GST is <b>not</b> correct?",
+   "options": [
+    "Amendment 115 to the Constitution of India kept alcohol for human use and five petroleum products outside the ambit of GST.",
+    "Amendment 122 to the Constitution of India kept only alcohol for human use outside the ambit of GST.",
+    "Precious metals are taxed at a rate of 1% under GST.",
+    "Unworked diamond is taxed at a rate of 0·25%."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements with regard to the Report of Tendulkar Committee (2009) on poverty estimates is/are correct?\n1. The Committee had used an all-India urban poverty line basket as a reference to derive both rural and urban poverty levels.\n2. The Committee had anchored the poverty line to the official food calorie norms.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following components of Central Government taxes on petroleum products is/are <b>not</b> shareable with the States?\n1. Basic Excise Duty\n2. Additional Excise Duty\n3. Special Additional Excise Duty\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Level of per capita GDP depends upon which of the following?\n1. Proportion of population in the working age\n2. Work participation rate\n3. Per worker productivity\nSelect the correct answer using the code given below.",
+   "options": [
+    "3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following are included in M1 definition of money for the Indian economy?\n1. Reserves\n2. Currency\n3. Time deposits\n4. Demand deposits\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 3 only",
+    "2 and 3",
+    "2 and 4",
+    "1, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct for National Income Accounting for India?",
+   "options": [
+    "Imports are subtracted in calculating Gross Domestic Product.",
+    "Net factor payments earned from abroad are included in Gross Domestic Product.",
+    "Purchase and sale of second-hand goods are not included in Gross Domestic Product.",
+    "Inventories are included in Gross Domestic Capital Formation."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Under normal downward sloping demand curve and fully elastic supply curve of a commodity, an exogenous decrease in demand would lead to",
+   "options": [
+    "increase in equilibrium price and quantity",
+    "decrease in equilibrium price and quantity",
+    "decrease in equilibrium quantity and no change in price",
+    "increase in equilibrium price and no change in quantity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The correct order of atomic radius of Li, Na, Be and O is",
+   "options": [
+    "Na > Li > Be > O",
+    "Na > Be > Li > O",
+    "Be > Li > Na > O",
+    "O > Be > Li > Na"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following catalytic systems is used for the reduction of unsaturated hydrocarbon to saturated hydrocarbon?",
+   "options": [
+    "Copper and H₂",
+    "Iron and H₂",
+    "Zinc and H₂",
+    "Nickel and H₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following has the highest ionic character?",
+   "options": [
+    "BeF₃",
+    "SiO₂",
+    "NCl₃",
+    "K₂S"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements regarding ice-cap climate is/are correct?\n1. In the Koeppen climate classification, the ice-cap climate is signified by the letters EF.\n2. It is the Earth's most severe climate, where the mean monthly temperature is never above 0 degree Celsius.\n3. This climate is found in the Pir Panjal and the Great Himalayas.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding the Industrial Revolution is/are correct?\n1. It was change of a society from a rural and agricultural lifestyle to one in which most people earned their living in the industrial or secondary sector of the economy.\n2. The first Industrial Revolution began in Germany in the early eighteenth century.\n3. During Industrial Revolution, technological advances in iron smelting, and later steel production, were accompanied by the invention of steam engine.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "Which of the following statements regarding insolation is/are correct?\n1. Insolation is predominantly short-wave radiation, with wavelengths in the range of 0·39 micrometre to 0·76 micrometre.\n2. Insolation is evenly distributed across the Earth because of the Earth's curved surface.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding river meanders is/are correct?\n1. It is a U-shaped bend in a river.\n2. An extremely tight meander is called a gooseneck; it is likely to become a cutoff, or oxbow lake, after a flood.\n3. Tectonic uplift can cause a river to continue downcutting along its meandering course, producing incised or entrenched meanders.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "How can one determine the relative humidity on a particular day at a given place?",
+   "options": [
+    "If temperature is given",
+    "If absolute humidity is given",
+    "If both temperature and absolute humidity are given",
+    "If percentage of absolute humidity is given"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which greenhouse gas has maximum average residence time in the atmosphere?",
+   "options": [
+    "CFC",
+    "CH₄",
+    "N₂O",
+    "Water vapour"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "What does BW stand for as per the Koeppen climate classification?",
+   "options": [
+    "Steppe climate",
+    "Desert climate",
+    "Tundra climate",
+    "Mesothermal climate"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which organisation publishes worldwide list of endangered species?",
+   "options": [
+    "The International Union for Conservation of Nature (IUCN)",
+    "The World Wide Fund for Nature (WWF)",
+    "The United Nations Environment Programme (UNEP)",
+    "The United Nations Development Programme (UNDP)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "On which among the following is National Waterway No. 2 situated?",
+   "options": [
+    "The Ganga, Haldia–Prayagraj",
+    "West Coast Canal, Kottapuram–Kollam",
+    "The Brahmaputra, Sadiya–Dhubri",
+    "Godavari and Krishna, Kakinada–Puducherry"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "What is culturable wasteland?",
+   "options": [
+    "Land that has been left fallow in last four years",
+    "Land that has been left fallow between one and two years",
+    "Land that has been left fallow for less than one year",
+    "Land that has been left fallow for more than five years"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Angular velocity for all locations on the Earth's surface is the same while linear velocity varies.\n2. Linear velocity is maximum at the equator and minimum at the poles.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  }
+ ]
+}

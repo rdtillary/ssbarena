@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 26",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1026,
+ "questions": [
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nHave an axe to grind",
+   "options": [
+    "to have a selfish aim or motive",
+    "a thing that causes problems",
+    "an essential equipment for work",
+    "to behave arrogantly"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nBite the bullet",
+   "options": [
+    "to be angry and unhappy",
+    "to start doing something in a very keen way",
+    "to accept something unpleasant and difficult",
+    "to try to do more than you are able to do"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nLaughing stock",
+   "options": [
+    "someone who does something very stupid and is made fun of",
+    "to avoid conflict",
+    "to laugh at someone secretly",
+    "a jovial and respected person"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nPay over the odds",
+   "options": [
+    "to get dividends for investments",
+    "to work hard to make payments",
+    "to treat someone in the bad way",
+    "to pay more for something than it is worth"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nPlay to the gallery",
+   "options": [
+    "to do something alone",
+    "to say things that will make people admire you",
+    "to behave in a very annoying way",
+    "to take big risks in business"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nBe in the soup",
+   "options": [
+    "to be in trouble",
+    "to be very healthy",
+    "to be good at the workplace",
+    "to be honest to people"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nA turn of the screw",
+   "options": [
+    "to begin to behave in a more positive way",
+    "to change people's opinions in your favour",
+    "to become unpopular",
+    "an action which makes a bad situation worse"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nA white elephant",
+   "options": [
+    "someone who is completely good and honest",
+    "something that has cost a lot of money but has no useful purpose",
+    "a situation where you waste time looking for something",
+    "to make someone feel anxious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nA hot potato",
+   "options": [
+    "someone who is very angry",
+    "something that is difficult to deal with",
+    "someone who is holier than appears to be",
+    "to be unable to decide"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nApples and oranges",
+   "options": [
+    "people who are close to each other",
+    "people who argue a lot",
+    "people who are different and thus incomparable",
+    "people who fight over minor issues"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Guest is / (b) unwelcome / (c) when he stays too long. / (d) No error",
+   "options": [
+    "Guest is",
+    "unwelcome",
+    "when he stays too long.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) My friend and benefactor / (b) has / (c) come. / (d) No error",
+   "options": [
+    "My friend and benefactor",
+    "has",
+    "come.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Either he / (b) or I / (c) am mistaken. / (d) No error",
+   "options": [
+    "Either he",
+    "or I",
+    "am mistaken.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Each of / (b) these substances / (c) are found in India. / (d) No error",
+   "options": [
+    "Each of",
+    "these substances",
+    "are found in India.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Who / (b) do you wish / (c) to see? / (d) No error",
+   "options": [
+    "Who",
+    "do you wish",
+    "to see?",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) It was one of the best speeches / (b) that has ever been / (c) made in the Parliament. / (d) No error",
+   "options": [
+    "It was one of the best speeches",
+    "that has ever been",
+    "made in the Parliament.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) I played with / (b) same bat / (c) that you used. / (d) No error",
+   "options": [
+    "I played with",
+    "same bat",
+    "that you used.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) His written statement / (b) defers in several important respects / (c) from his oral statement. / (d) No error",
+   "options": [
+    "His written statement",
+    "defers in several important respects",
+    "from his oral statement.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) I have ordered for / (b) three cups / (c) of coffee. / (d) No error",
+   "options": [
+    "I have ordered for",
+    "three cups",
+    "of coffee.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) One must not / (b) boast of / (c) one's own success. / (d) No error",
+   "options": [
+    "One must not",
+    "boast of",
+    "one's own success.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThere are plenty of graduates <u>anxious</u> for work.",
+   "options": [
+    "composed",
+    "eager",
+    "indifferent",
+    "prominent"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe power of the monarchy was <u>circumscribed</u> by the new law.",
+   "options": [
+    "constrained",
+    "naturalized",
+    "circumvented",
+    "notified"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nWe caught him <u>eavesdropping</u> outside the window.",
+   "options": [
+    "wandering aimlessly",
+    "talking loudly",
+    "listening secretly",
+    "reflecting calmly"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe party leader <u>exhorted</u> his members to start preparing for the formation of their government.",
+   "options": [
+    "expected",
+    "urged",
+    "facilitated",
+    "discouraged"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe local people are <u>hospitable</u> to strangers.",
+   "options": [
+    "surly",
+    "distant",
+    "frosty",
+    "cordial"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nSuch traditional methods seem <u>incongruous</u> in our technical age.",
+   "options": [
+    "unswerving",
+    "constant",
+    "unvarying",
+    "inappropriate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nMohan has <u>mercurial</u> temperament.",
+   "options": [
+    "volatile",
+    "pleasant",
+    "agreeable",
+    "merciful"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nIt is <u>obligatory</u> for all employees to wear protective clothing.",
+   "options": [
+    "voluntary",
+    "elective",
+    "optional",
+    "essential"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nShe has a genetic <u>predisposition</u> to liver disease.",
+   "options": [
+    "resistance",
+    "immunity",
+    "vulnerability",
+    "exemption"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nShe wore a <u>sardonic</u> smile on her face.",
+   "options": [
+    "mocking",
+    "respectful",
+    "reverential",
+    "deferential"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  }
+ ]
+}

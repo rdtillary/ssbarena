@@ -1,0 +1,132 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 7",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1207,
+ "questions": [
+  {
+   "q": "Let 12(tanθ + cotθ) = 25, where 45° < θ < 90°.\nWhat is a value of (sinθ − cosθ) ?",
+   "options": [
+    "−1/5",
+    "−2/5",
+    "1/5",
+    "2/5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let 12(tanθ + cotθ) = 25, where 45° < θ < 90°.\nWhat is a value of (cosecθ + secθ) ?",
+   "options": [
+    "4",
+    "35/12",
+    "25/12",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "cosecθ − sinθ = p³ and secθ − cosθ = q³\nWhat is tanθ equal to ?",
+   "options": [
+    "p/q",
+    "q/p",
+    "pq",
+    "√(pq)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "cosecθ − sinθ = p³ and secθ − cosθ = q³\nWhat is p⁴q² + p²q⁴ equal to ?",
+   "options": [
+    "−2",
+    "−1",
+    "0",
+    "1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p sin²α + q cos²α = m and p cos²β + q sin²β = n\nWhat is tan²α equal to ?",
+   "options": [
+    "(m − q)/(p − m)",
+    "(m − p)/(q − m)",
+    "(m − q)/(m − p)",
+    "(m − p)/(m − q)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p sin²α + q cos²α = m and p cos²β + q sin²β = n\nWhat is cot²β equal to ?",
+   "options": [
+    "(n − q)/(p − n)",
+    "(n − p)/(q − n)",
+    "(n − p)/(n − q)",
+    "(n − q)/(n − p)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p + q cotθ = 3 cosecθ and q − p cotθ = 2 cosecθ\nWhat is p² + q² equal to ?",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "13"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p + q cotθ = 3 cosecθ and q − p cotθ = 2 cosecθ\nWhat is tanθ equal to ?",
+   "options": [
+    "(2q + 3p)/(3q − 2p)",
+    "(2q − 3p)/(3q + 2p)",
+    "(3q + 2p)/(2q − 3p)",
+    "(3q − 2p)/(2q + 3p)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p = sinθ/(1 + cosθ + sinθ) and q = (1 + sinθ)/(1 + sinθ − cosθ)\nWhich one of the following is correct ?",
+   "options": [
+    "p − q = 0",
+    "2pq − 1 = 0",
+    "pq − 2 = 0",
+    "pq − 1 = 0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p = sinθ/(1 + cosθ + sinθ) and q = (1 + sinθ)/(1 + sinθ − cosθ)\nWhat is (p + 1/q)(q + 1/p) equal to ?",
+   "options": [
+    "1/2",
+    "17/4",
+    "9/2",
+    "21/4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

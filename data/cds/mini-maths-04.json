@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 4",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1204,
+ "questions": [
+  {
+   "q": "In a cyclic quadrilateral ABCD, the diagonal AC bisects the angle C. Which of the following statements is/are correct ?\nI. ∠ABD = ∠ADB\nII. The diagonal BD is parallel to the tangent of the circle at A\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let x be the length of a diagonal of a face of a cube and y be the length of a diagonal of the cube. If x + y = (5 + 2√6) units, then what is the total surface area of the cube ?",
+   "options": [
+    "6(x + y)",
+    "6xy",
+    "3(x + y)",
+    "3xy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle in which AB = AC and D is any point on BC. Which of the following statements is/are correct ?\nI. AB² − AD² = CD × BD\nII. BC² + BD² − DC² = 2BD × BC\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B with sides BC = a, CA = b and AB = c. Let p be the length of the perpendicular from B to AC. Which of the following statements is/are correct ?\nI. p = ac/√(a² + c²)\nII. pb = ac\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is an equilateral triangle. Let PQRS be a square inscribed in it such that P is on AB and Q is on AC. Which of the following is/are correct ?\nI. AP : PB = 4 : 3\nII. √3 AB = (2 + √3) PQ\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The perimeter of a right-angled isosceles triangle is 20 units. If α is the area of the triangle, then",
+   "options": [
+    "15 < α < 16",
+    "16 < α < 17",
+    "17 < α < 18",
+    "18 < α < 19"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let O be the centre of a circle. Let A, B and C lie on the circle such that ∠ABC = 153°. What is the value of ∠AOC ?",
+   "options": [
+    "54°",
+    "52°",
+    "39°",
+    "27°"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quadrilateral ABCD, the diagonals intersect at O. Let the area of the triangle ABD be p. If AO : OC = m : n, then what is the area of the triangle BCD ?",
+   "options": [
+    "np/m",
+    "mp/n",
+    "n²p/m²",
+    "m²p/n²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let ABCD be a parallelogram and E be the midpoint of BC. The diagonal BD and line segment AE intersects at F. If BF = 2·4 cm, then what is BD equal to ?",
+   "options": [
+    "6·0 cm",
+    "6·4 cm",
+    "7·2 cm",
+    "8·4 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at C. Let P be the midpoint of BC. If AP = 4√13 cm and AB = 20 cm, then what is the perimeter of the triangle ABC ?",
+   "options": [
+    "40 cm",
+    "48 cm",
+    "50 cm",
+    "60 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. Points M and N trisect BC. If AM = 6 cm and AN = 9 cm, then what is AC equal to ?",
+   "options": [
+    "4√39 cm",
+    "2√39 cm",
+    "24 cm",
+    "20 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. If AC = (p + q)/2 and BC = (p − q)/2, then which of the following statements is/are correct ?\nI. The value of AB is equal to the geometric mean of p and q.\nII. The perimeter of the triangle is p(q + 1).\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A sphere of diameter 14 cm is dropped into a cylindrical vessel partly filled with water. The radius of the vessel is 14 cm. If the sphere is completely submerged in water, then how much will the level of water rise ?",
+   "options": [
+    "7/3 cm",
+    "8/3 cm",
+    "14/3 cm",
+    "16/3 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a quadrilateral with sides AB = 9 cm, BC = 40 cm, CD = 28 cm and DA = 15 cm and one of the diagonals AC = 41 cm. Which of the following statements is/are correct ?\nI. The vertices A, B, C and D of the quadrilateral lie on a circle.\nII. The area of triangle ACD is 126 cm².\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The minute hand of a clock is 15 cm long and sweeps an area of 15π cm² on the dial of the clock. How much angle does it describe during this period ?",
+   "options": [
+    "12°",
+    "18°",
+    "24°",
+    "30°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

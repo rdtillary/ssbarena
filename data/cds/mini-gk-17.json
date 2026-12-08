@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 17",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1117,
+ "questions": [
+  {
+   "q": "Consider the following statements about the Jorwe culture of the Deccan :\n1. It covers, practically, the whole of modern Maharashtra except the coastal Konkan district.\n2. The Pravara-Godavari valleys seem to have been the nuclear zone.\n3. The large sites of this culture yield evidence of shifting agriculture.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about Madurai, the capital city of the Pandya kingdom :\n1. It has been described in <i>Maduraikkanchi</i> as a large grand city, enclosed by walls on three sides and the Vaigai river on the fourth side.\n2. The <i>Arthashastra</i> mentions it as a centre of fine cotton textiles.\n3. Other literary sources describe it as a major craft centre.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about Sawai Jai Singh's astronomical work :\n1. He learnt of the accuracy of European observations, and obtained de La Hire's tables from which he reproduced a refraction table.\n2. His astronomers also developed a telescope of their own to observe the lunar phases of Venus.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "<i>Man Kautuhal</i>, a work on music, was prepared under the aegis of",
+   "options": [
+    "Raja Man Singh of Gwalior",
+    "Tansen",
+    "Meera Bai",
+    "Amir Khusrau"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Consider the following statements regarding the Sugamya Bharat Abhiyan :\n1. This programme is initiated by the Department of Empowerment of Persons with Disabilities, Ministry of Social Justice and Empowerment.\n2. It aims to develop an inclusive society for persons with disabilities.\n3. It has provisions of pension for persons with disabilities.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following was <b>not</b> a part of the action programme of the Non-Cooperation Movement?",
+   "options": [
+    "The Congress organisation was to reach down to the village and the Mohalla level",
+    "Boycott of government affiliated schools and colleges",
+    "Taking control of the law and order machinery of the State by the Congress Working Committee",
+    "Surrender of titles and honours given by the government"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about the Mauryan State and the forest people :\n1. The forest people were subjected to new forms of political and economic dominance and the necessity to subordinate and assimilate them led to a change in the earlier attitude of excluding these people from imperial territory.\n2. The State recognised that the forest produce was the sole monopoly of the forest people.\n3. The State was concerned with the conservation of forests and to this end the burning of forests was prohibited.\n4. The forest people could be harnessed to serve the State and could be used as troops, spies and assassins.\nHow many of the above statements is/are correct?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "At which of the following places was diamond mining carried out during the Delhi Sultanate period?",
+   "options": [
+    "Awadh",
+    "Khambhat",
+    "Panna",
+    "Lakhnauti"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following statements is true for James Webb Space Telescope launched in December 2021?",
+   "options": [
+    "It orbits the Sun, about 15 lakh km away from the Earth.",
+    "It orbits the Earth, about 15 lakh km away.",
+    "It is stationary in space nearly 10 lakh km away from the Earth.",
+    "It revolves around the Moon nearly 3·5 lakh km away from the Earth."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following particles are subatomic particles?\n1. Electron\n2. Proton\n3. Neutron\n4. Muon\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "1, 2, 3 and 4",
+    "2 and 3 only",
+    "1, 2 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Qubit refers to a two-valued quantity used in",
+   "options": [
+    "classical computers",
+    "classical cryptography",
+    "quantum computers",
+    "lasers"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Photo 51 refers to an image of",
+   "options": [
+    "a crater on the Moon",
+    "DNA molecules",
+    "the virus responsible for COVID-19",
+    "the virus responsible for common cold"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The rest mass of Higgs boson is estimated to be close to",
+   "options": [
+    "0·5 MeV",
+    "900 MeV",
+    "100 GeV",
+    "1000 GeV"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following correctly describes the principle of the working of an atomic clock?",
+   "options": [
+    "Vibration of a small quartz crystal",
+    "Simple harmonic motion of atoms inside a crystal",
+    "Resonant frequency in cesium (or rubidium) atom",
+    "Excitation and de-excitation of hydrogen atoms"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Political analysis involves both normative and empirical approaches. Which of the following statements is/are correct about the two approaches?\n1. Knowledge acquired through the empirical approach is value-loaded.\n2. Knowledge acquired through the normative approach is objectively neutral.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one amongst the following <b>cannot</b> be a feature of a 'totalitarian regime'?",
+   "options": [
+    "State control of the political and often personal realms of individual life",
+    "A monopoly of the means of mass communication",
+    "One-party State",
+    "Autonomy of civil society"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements are <b>not</b> correct?\n1. In world politics, 'hard power' can be exercised by both States and other actors involving use of threat or coercion.\n2. Globalisation is necessarily economic, not cultural.\n3. The term 'Washington Consensus' refers to a policy that seeks intervention in the market.\n4. 'Autarky' is generally understood as economic 'self-sufficiency'.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "2 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements :\n1. Under Part III of the Constitution of India, individuals can enforce rights guaranteed by this Part when they are violated by the action of a government authority.\n2. Under Part III of the Constitution of India, individuals can enforce rights guaranteed by this Part when they are violated by not only the action of a government authority, but also by its inaction.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements :\n1. The International Covenant on Civil and Political Rights (ICCPR) provides that everyone shall have the right to recognition everywhere as a person before the law.\n2. Although India agrees in principle with the ethos of ICCPR, it has not yet ratified it fully.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements with respect to the right to have a legal aid is/are correct?\n1. Under the Constitution of India, it is given under the Directive Principles of State Policy.\n2. It is the duty of the police to inform the nearest Legal Aid Committee immediately after the arrest of a person.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements as per the 'Universal Declaration of Human Rights' is/are correct?\n1. The Declaration provides that everyone has a right to seek and enjoy in other country's asylum from prosecution in respect of political crimes.\n2. The Declaration provides that everyone has the freedom from arbitrary deprival of nationality, except for the freedom to change nationality.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following UN organisations has been awarded with Nobel Prize twice?",
+   "options": [
+    "IPCC",
+    "IAEA",
+    "UNHCR",
+    "UNICEF"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements is/are correct about vaccination that provides protection against an infectious disease?\n1. It blocks the entry of the infectious agent into body.\n2. It produces antibodies against infection.\n3. It kills the infectious agent when it enters in the body.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which cells in human body have <b>no</b> nucleus?",
+   "options": [
+    "Muscle cells",
+    "Phagocytic cells",
+    "Red blood cells",
+    "Ciliated cells"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The use of plastics has led to a number of environment-related problems. For this, which one of the following statements is correct?",
+   "options": [
+    "They are non-biodegradable.",
+    "They do not get released into water and food.",
+    "They do not have any biochemical synthesis activity.",
+    "They are harmless to humans."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Microbodies found to be present in plant and animal cells contain",
+   "options": [
+    "broken down membranes",
+    "enzymes",
+    "acidic fluids",
+    "waste metabolites"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "An antibacterial enzyme present in saliva and tears is called",
+   "options": [
+    "ribozyme",
+    "lipase",
+    "lysozyme",
+    "isomerase"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which set of vegetables is underground stem or modified stem of a plant?",
+   "options": [
+    "Potato, artichoke, round gourd",
+    "Onion, garlic, carrot",
+    "Potato, onion, garlic",
+    "Potato, garlic, turnip"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following indicators is/are used to observe the monetary transmission mechanism in the economy?\n1. Weighted average lending rate\n2. Weighted average domestic term deposit rate\n3. 1-year median MCLR\n4. SDF rate\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 and 4",
+    "4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements regarding instruments of monetary policy :\n1. Standing deposit facility (SDF) rate was introduced in April 2022.\n2. SDF rate replaced fixed reverse repo rate as the floor of the LAF corridor.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  }
+ ]
+}

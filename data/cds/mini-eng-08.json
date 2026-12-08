@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 8",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1008,
+ "questions": [
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nSomeone's ears are flapping",
+   "options": [
+    "Someone in a state of intense agitation",
+    "Someone in a state of heightened excitement",
+    "Someone desperate to eavesdrop on a conversation",
+    "Someone embarrassed at being caught in the act of lying"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nTwist of the knife",
+   "options": [
+    "Slicing through the difficulties that one faces in life",
+    "To accept defeat in the face of an enemy",
+    "The last thrust of a difficult operation",
+    "To make someone who is already feeling bad, feel worse with one's words or actions"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nBlow your own trumpet",
+   "options": [
+    "Be very loud in company",
+    "All sound and fury, signifying nothing",
+    "Excessively boastful of one's own achievements",
+    "Be scathing in one's criticism of others"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nGet under someone's skin",
+   "options": [
+    "To fall intensely in love with someone",
+    "To cause intense liking in someone",
+    "To understand someone completely",
+    "To annoy or irritate someone intensely"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nMany hands make light work",
+   "options": [
+    "Many people working together can light a new path",
+    "Many people helping can help accomplish a task quickly",
+    "Many people working together can make work non-serious",
+    "Workers light up the work they undertake"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nA bird in hand is worth two in the bush",
+   "options": [
+    "What's hidden is always a matter of speculation",
+    "What we have is always more valuable than what we have a chance of getting",
+    "A gift is always better kept close to oneself",
+    "What can happen is always better than what has happened"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nMake heavy weather",
+   "options": [
+    "Cloud seeding",
+    "To pollute the air",
+    "To complain about wet and rainy conditions",
+    "Unnecessarily create difficulty in dealing with a task"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nSweep under the carpet",
+   "options": [
+    "Maintain secrecy under any circumstance",
+    "Hide from general view",
+    "Keep a problem under wraps in the hope that it will be forgotten",
+    "Do a quick clean up job"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nA purple patch",
+   "options": [
+    "A beautiful valley of flowers",
+    "The final bloom of the season",
+    "A great run of luck or success or form",
+    "A bodily discolouration related to heredity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the response that most appropriately describes the meaning of the idiom or proverb.\nPut out to pasture",
+   "options": [
+    "To retire or render redundant",
+    "To feed someone",
+    "To diminish importance",
+    "To incubate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nThe opposing political parties nevertheless took a <u>bilateral</u> position in the national interest.",
+   "options": [
+    "impartial",
+    "intermittent",
+    "perilous",
+    "bipartisan"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nAlthough she had sampled food from all the restaurants in the food court, she remained <u>indefinite</u> towards the culinary fare on offer.",
+   "options": [
+    "imperious",
+    "indifferent",
+    "imperilled",
+    "disinvested"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nThe attitude of the whalers was marked by <u>antipathy</u> towards the marine life they had to encounter.",
+   "options": [
+    "sympathy",
+    "empathy",
+    "indifference",
+    "animus"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nThe family was rendered <u>diligent</u> due to the crash in the share market.",
+   "options": [
+    "indigent",
+    "intransigent",
+    "indignant",
+    "apathetic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nHe had cultivated such great temperance in his personality that he was <u>impassioned</u> in his dealing with the vicissitudes of life.",
+   "options": [
+    "dispassionate",
+    "perfunctory",
+    "devolved",
+    "disambiguated"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nThe document was discerned to be a <u>postscript</u>, where clearly an earlier manuscript had been replaced by a new one.",
+   "options": [
+    "parchment",
+    "palimpsest",
+    "pastiche",
+    "montage"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nHe was accused of <u>simulism</u> for having copied from someone else without due acknowledgement.",
+   "options": [
+    "sensationalism",
+    "institutionalism",
+    "plagiarism",
+    "spoonerism"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nThe domineering manager behaved in a <u>paternal</u> manner with his subordinates, not allowing them to decide for themselves.",
+   "options": [
+    "prim",
+    "petulant",
+    "presumptuous",
+    "paternalistic"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nMuch to their disappointment, the team leader spared no more than a <u>reflective</u> glance at the draft plan drawn up by his team.",
+   "options": [
+    "perfunctory",
+    "precise",
+    "engaging",
+    "egregious"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that most appropriately improves/corrects the underlined word in the context of the sentence.\nHer actions were considered <u>salutary</u> because they were done without good reason or cause.",
+   "options": [
+    "ingratiated",
+    "gratuitous",
+    "grating",
+    "gargantuan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) In his well-recognised stentorian yet amused voice / (b) the principal demanded an unique excuse / (c) from the student hauled up for alleged minor misdemeanour. / (d) No error",
+   "options": [
+    "In his well-recognised stentorian yet amused voice",
+    "the principal demanded an unique excuse",
+    "from the student hauled up for alleged minor misdemeanour.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The visiting school children / (b) went around the lake / (c) during trip to the famous lake city. / (d) No error",
+   "options": [
+    "The visiting school children",
+    "went around the lake",
+    "during trip to the famous lake city.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The unfair distribution / (b) of assets among the family members / (c) angered the more hardworking members of the family-owned firm. / (d) No error",
+   "options": [
+    "The unfair distribution",
+    "of assets among the family members",
+    "angered the more hardworking members of the family-owned firm.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Given the nature of the problem / (b) it was not unnatural for there to be / (c) bad blood among the two of them. / (d) No error",
+   "options": [
+    "Given the nature of the problem",
+    "it was not unnatural for there to be",
+    "bad blood among the two of them.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) He emphasised the need for / (b) strict discipline and compliance / (c) among the newly-appointed staff. / (d) No error",
+   "options": [
+    "He emphasised the need for",
+    "strict discipline and compliance",
+    "among the newly-appointed staff.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The officer marvelled / (b) at the low attendance / (c) remarking on the presence of less than twenty people at work. / (d) No error",
+   "options": [
+    "The officer marvelled",
+    "at the low attendance",
+    "remarking on the presence of less than twenty people at work.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The entire attention of the visiting / (b) dignitaries centred around / (c) the craftwork on display. / (d) No error",
+   "options": [
+    "The entire attention of the visiting",
+    "dignitaries centred around",
+    "the craftwork on display.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) A group of wayfaring tourists / (b) who had trudged for hundreds of kilometres / (c) has finally arrived at the destination. / (d) No error",
+   "options": [
+    "A group of wayfaring tourists",
+    "who had trudged for hundreds of kilometres",
+    "has finally arrived at the destination.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The tumult among the gathered spectators / (b) rose to a crescendo / (c) upon the arrival of their most favourite superstar. / (d) No error",
+   "options": [
+    "The tumult among the gathered spectators",
+    "rose to a crescendo",
+    "upon the arrival of their most favourite superstar.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The listings on the menu that had been proffered by him / (b) were selected after meticulous care / (c) and discernment with regard to taste and preference. / (d) No error",
+   "options": [
+    "The listings on the menu that had been proffered by him",
+    "were selected after meticulous care",
+    "and discernment with regard to taste and preference.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  }
+ ]
+}

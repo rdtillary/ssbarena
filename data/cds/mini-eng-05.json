@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1005,
+ "questions": [
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Failure is the stepping stone to success.\nS2 : Successive failures are not however successive stepping stones to success.\nThe second sentence :",
+   "options": [
+    "contradicts the wisdom of the first",
+    "contrasts the wisdom of the first",
+    "confirms the wisdom of the first",
+    "qualifies the wisdom of the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : All human beings are created equal in every respect.\nS2 : Some people are more equal than others.\nThe second sentence :",
+   "options": [
+    "contradicts the first",
+    "corroborates the first",
+    "correlates to the first",
+    "coincides with the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The origin of the universe has been traced to the Big Bang.\nS2 : There can be no knowledge of what existed before the Big Bang.\nThe second sentence :",
+   "options": [
+    "contradicts the assertion made in the first",
+    "explains the basis behind the first",
+    "establishes limits on the assertion made in the first",
+    "confirms the assertion made in the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The highest clouds in the skies are the most fascinating.\nS2 : We are most attracted to those things that are most out of our reach.\nThe second sentence :",
+   "options": [
+    "reiterates the axiom stated in the first",
+    "annuls the axiom stated in the first",
+    "contradicts the axiom stated in the first",
+    "contrasts the assertion made in the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : A four-stroke engine is more efficient than a two-stroke engine.\nS2 : The two-stroke engine has been phased out to protect the environment.\nThe second sentence :",
+   "options": [
+    "correlates to the first",
+    "contradicts the first",
+    "contrasts with the first",
+    "confirms the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Bottled water is safer than tap water.\nS2 : In many countries tap water is fed to babies.\nThe second sentence :",
+   "options": [
+    "asserts the first",
+    "confirms the first",
+    "contrasts with the first",
+    "is an extension of the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The peacock is India's national bird.\nS2 : The Great Indian Bustard is the state bird of Rajasthan.\nThe second sentence :",
+   "options": [
+    "provides additional information to what is contained in the first",
+    "provides contradictory information to what is contained in the first",
+    "provides less information than what is contained in the first",
+    "provides escalatory information to what is contained in the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Field games are generally more popular than individual sports.\nS2 : Across the world tennis is more popular than hockey.\nThe second sentence :",
+   "options": [
+    "reiterates the first",
+    "contradicts the first",
+    "contrasts with the first",
+    "reinforces the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Forest cover is conducive to ecological recovery.\nS2 : Unchecked urbanisation leads to environmental degradation.\nThe second sentence :",
+   "options": [
+    "correlates to the first",
+    "disputes the first",
+    "contrasts with the first",
+    "contradicts the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Indians have been emigrating to countries across the world for centuries.\nS2 : The Indian diaspora is a model of success across the world.\nThe second sentence :",
+   "options": [
+    "corroborates the first",
+    "disputes the first",
+    "is a logical consequence of the first",
+    "has no logical dependence on the first"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : and the outcome in cases selected in prior years'\nQ : the suggestions received from the field\nR : formations are reviewed by a cross functional\nS : committee to refine the scenarios and parameters",
+   "options": [
+    "QPRS",
+    "PQRS",
+    "SQPR",
+    "RSQP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : pollution control equipment broadly\nQ : include wastewater treatment plants,\nR : the various categories of water\nS : drinking water treatment plants and effluent treatment plants",
+   "options": [
+    "PQRS",
+    "QSRP",
+    "RPQS",
+    "SRQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : facilitate the present and prospective entrepreneurs\nQ : for manufacturing and service units\nR : were notified in 2020, with guidelines to\nS : some new composite criteria of classification",
+   "options": [
+    "RPQS",
+    "SQPR",
+    "SQRP",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : outside the formal education system\nQ : the policy seeks to educate and\nR : equip potential entrepreneurs, both within and\nS : in the entrepreneurship domain",
+   "options": [
+    "PQRS",
+    "SRPQ",
+    "RSQP",
+    "SQRP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : organizing Rozgar Melas across the nation for\nQ : providing suitable job opportunities in the private sector to the youth\nR : National Skill Development Corporation under the aegis of MSDE has been\nS : to give impetus to the employment initiatives in the country",
+   "options": [
+    "SRQP",
+    "PQSR",
+    "RPQS",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : to women-led development and the dream of New India\nQ : India is moving from women's development\nR : and an equal partner in the country's overall development\nS : is where women are empowered, strong",
+   "options": [
+    "QPRS",
+    "QPSR",
+    "SQPR",
+    "PSRQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : to provide additional one crore LPG\nQ : Ujjwala 2.0 was launched in 2021\nR : households under the Pradhan Mantri Ujjwala Yojana\nS : connections to adult women of poor",
+   "options": [
+    "QSRP",
+    "SRPQ",
+    "PSQR",
+    "QPSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : process from the initial stage of planning\nQ : environmental impact assessment\nR : is a planning tool to integrate environmental\nS : concerns into the developmental",
+   "options": [
+    "QSRP",
+    "QRSP",
+    "SPQR",
+    "QPSR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : that may push the viewers to\nQ : hours of content are shown in a way\nR : think that they are watching a\nS : programme rather than an advertisement",
+   "options": [
+    "QPRS",
+    "SQPR",
+    "SQRP",
+    "RSQP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : engaged in performing visual and literary arts\nQ : in the field of intangible heritage\nR : the Ministry extends financial support to individuals,\nS : group of individuals and cultural organisations",
+   "options": [
+    "RSPQ",
+    "QPSR",
+    "RQPS",
+    "PSQR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Find which part of speech the underlined word belongs to.\nHis <u>happiness</u> was obvious, as he had won unprecedented appreciation for his hard work.",
+   "options": [
+    "Collective noun",
+    "Abstract noun",
+    "Adjective",
+    "Common noun"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Find which part of speech the underlined word belongs to.\nI <u>wonder</u> if at times it rains to give us some respite from the dull moments of life.",
+   "options": [
+    "Adverb",
+    "Conjunction",
+    "Verb",
+    "Participle"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Find which part of speech the underlined word belongs to.\nThe manager expects <u>every</u> employee to do his duty.",
+   "options": [
+    "Infinite numeral adjective",
+    "Distributive numeral adjective",
+    "Demonstrative adjective",
+    "Definite numeral adjective"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Find which part of speech the underlined word belongs to.\n<u>The righteous</u> always emerge victorious.",
+   "options": [
+    "Plural Noun",
+    "Adverb",
+    "Determiner",
+    "Singular Noun"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Find which part of speech the underlined word belongs to.\nIt rained <u>every</u> day during the month of August.",
+   "options": [
+    "Adverb",
+    "Pronoun",
+    "Conjunction",
+    "Adjective"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker to make the sentence complete.\nI must, ________, ask for tolerance from the board.",
+   "options": [
+    "therefore",
+    "thus",
+    "for example",
+    "likely"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker to make the sentence complete.\n________, eloquent expression of this skepticism can be found in the high theory removed from the reality.",
+   "options": [
+    "Unengagingly",
+    "Somewhat",
+    "Indeed",
+    "Fortunate"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker to make the sentence complete.\nI shall consider, ________, the narrow lines of argument articulated by philosophers.",
+   "options": [
+    "sui generis",
+    "in particular",
+    "matter of fact",
+    "serendipitously"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker to make the sentence complete.\n________, issues of religious plurality are embedded in the relationship between different followers of the party.",
+   "options": [
+    "Somewhat",
+    "Significantly",
+    "Unexpectedly",
+    "Overmuch"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker to make the sentence complete.\n________, we can take recourse to, what I call, an argument from ordinary life.",
+   "options": [
+    "Aggrievedly",
+    "Finally",
+    "Fatally",
+    "Acceptably"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  }
+ ]
+}

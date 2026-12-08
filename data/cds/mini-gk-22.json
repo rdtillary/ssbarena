@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 22",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1122,
+ "questions": [
+  {
+   "q": "Which of the following are included in the definition of Narrow Money ?\n1. Currency with the public\n2. Demand deposits\n3. 'Other' deposits with Reserve Bank of India\n4. Banker's deposits with Reserve Bank of India\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 4",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 and 4 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is/are the effects of devaluation or depreciation of currency ?\n1. It leads to increase in imports and decrease in exports.\n2. It leads to increase in exports and decrease in imports.\n3. It leads to increase in domestic inflation.\n4. It leads to decrease in domestic inflation.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "1 and 4 only",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following taxes is <b>not</b> subsumed under the Goods and Services Tax in India ?",
+   "options": [
+    "Customs Duties",
+    "Central Excise Duties",
+    "Service Tax",
+    "Taxes on Petroleum and Petroleum Products"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "A simple pendulum swings between two extreme positions P and T, passing through Q, R (the lowest, mean position) and S. Which one of the following statements is true ?",
+   "options": [
+    "The pendulum has minimum potential energy at positions P and T.",
+    "The pendulum has minimum potential energy at positions Q and S.",
+    "The pendulum has minimum potential energy at position R.",
+    "The pendulum has same potential energy at all positions."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "In which of the following media is the speed of sound the maximum ?",
+   "options": [
+    "Glass",
+    "Stainless steel",
+    "Water",
+    "Oxygen"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A charged particle moves through a magnetic field <b>B</b> with a velocity <b>v</b>. Which one of the following statements is true for the force (<b>F</b>) experienced by the particle ?",
+   "options": [
+    "<b>F</b> is maximum when <b>v</b> and <b>B</b> are parallel to each other.",
+    "<b>F</b> is maximum when <b>v</b> and <b>B</b> are anti-parallel to each other.",
+    "<b>F</b> is maximum when <b>v</b> and <b>B</b> are perpendicular to each other.",
+    "The force <b>F</b> is independent of the angle between <b>v</b> and <b>B</b>."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is the correct relation between Celsius and Fahrenheit temperature scales ? (Symbols carry their usual meanings)",
+   "options": [
+    "T_F = (10/3)T_C + 32",
+    "T_F = (5/9)T_C + 36",
+    "T_F = (9/5)T_C + 36",
+    "T_F = (9/5)T_C + 32"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following statements is correct regarding the travel of a light beam from a rare to a dense medium ?",
+   "options": [
+    "A light beam travelling from a rare medium to a dense medium slows down and bends towards the normal.",
+    "A light beam travelling from a rare medium to a dense medium speeds up and bends towards the normal.",
+    "A light beam travelling from a rare medium to a dense medium slows down and bends away from the normal.",
+    "A light beam travelling from a rare medium to a dense medium speeds up and bends away from the normal."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "In which one of the following cases do both physical and chemical changes take place ?",
+   "options": [
+    "Burning of candle",
+    "Freezing of water",
+    "Cooking of food",
+    "Rusting of iron"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following statements is correct about diamond and graphite ?",
+   "options": [
+    "Diamond and graphite have similar physical and chemical properties.",
+    "Diamond is hard but graphite is smooth and slippery.",
+    "Diamond and graphite are both non-conductors of electricity.",
+    "Both diamond and graphite have similar structures."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following substances is a compound ?",
+   "options": [
+    "Sugar",
+    "Air",
+    "Milk",
+    "Tea"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "What is the total number of naturally occurring elements ?",
+   "options": [
+    "114",
+    "94",
+    "86",
+    "82"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following statements regarding acids is <b>not</b> correct ?",
+   "options": [
+    "Hydrochloric acid is present in the gastric juice secreted by the stomach.",
+    "Acetic acid is the main constituent of vinegar.",
+    "Oxalic acid is found in tamarind paste.",
+    "Lemon and orange juices contain citric acid and ascorbic acid respectively."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is the correct combination of organelles and their functions ?",
+   "options": [
+    "Mitochondria – Respiration; Chloroplast – Photosynthesis; Ribosome – Protein Synthesis; Rough endoplasmic reticulum – Transport of proteins",
+    "Mitochondria – Respiration; Chloroplast – Photosynthesis; Ribosome – Transport of proteins; Rough endoplasmic reticulum – Protein synthesis",
+    "Mitochondria – Respiration; Chloroplast – Protein synthesis; Ribosome – Photosynthesis; Rough endoplasmic reticulum – Transport of proteins",
+    "Mitochondria – Photosynthesis; Chloroplast – Respiration; Ribosome – Protein synthesis; Rough endoplasmic reticulum – Transport of proteins"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Cell wall is absent in which one of the following organisms ?",
+   "options": [
+    "Bacteria",
+    "Diatom",
+    "Mushroom",
+    "Tapeworm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Water goes up through xylem vessels in tall trees. The process in plants and properties of water that help in upward movement are :",
+   "options": [
+    "Respiration and cohesion",
+    "Transpiration pull, cohesion and adhesion",
+    "Root pressure, cohesion and adhesion",
+    "Transpiration and adhesion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Energy and nutrients flow from one trophic level to another in an ecosystem. Which one of the following statements correctly describes the direction of flow of energy and nutrients in an ecosystem ?",
+   "options": [
+    "Energy flow is cyclic and nutrient flow is unidirectional.",
+    "Energy flow is unidirectional and nutrient flow is cyclic.",
+    "Both energy and nutrient flow are unidirectional.",
+    "Both energy and nutrient flow are cyclic."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is a saprophyte ?",
+   "options": [
+    "<i>Cuscuta</i>",
+    "<i>Rhizopus</i>",
+    "<i>Spirogyra</i>",
+    "Grass"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In ovules of Angiosperms, which one of the following is <b>not</b> a haploid cell ?",
+   "options": [
+    "Nucellus",
+    "Synergid",
+    "Egg",
+    "Antipodal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Arrange the following events associated with Shivaji in chronological order :\n1. Attack on Afzal Khan\n2. Capture of Torna\n3. Attack on Shaista Khan\n4. Annexation of Javli\nSelect the correct answer using the code given below :",
+   "options": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "1, 2, 3, 4",
+    "3, 1, 2, 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Who among the following is the author of the book '<i>The Indian Struggle 1920 – 1942</i>' ?",
+   "options": [
+    "Vinayak Damodar Savarkar",
+    "Subhas Chandra Bose",
+    "Vallabhbhai Patel",
+    "Sarat Chandra Bose"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following is <b>not</b> a woman Nayanar saint ?",
+   "options": [
+    "Karaikkal Ammaiyar",
+    "Mangayarkkarasiyar",
+    "Andal",
+    "Isaignaniyar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following pairs of terms and their meanings is <b>not</b> correctly matched ?",
+   "options": [
+    "Nagarakkani : Land owned by the nagaram",
+    "Nattar : Male serpent deity",
+    "Yupa : Sacrificial post",
+    "Viragal : 'Hero stone' in the Tamil Nadu area"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Where is the famous Gupta period Deogarh Temple situated ?",
+   "options": [
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Rajasthan"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements with reference to the Nataraj bronze sculpture of Chola period :\n1. Shiva is shown balancing himself on his right leg representing <i>tirobhava</i>.\n2. Shiva is shown raising his left leg in <i>bhujangatrasita</i> stance, representing kicking away the illusion from the devotee's mind.\n3. The main right hand holds the <i>damaru</i>, Shiva's favourite musical instrument.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following statements about ASEAN are correct ?\n1. The Chairmanship of ASEAN rotates annually based on the alphabetical order of the English names of Member States.\n2. The Chairmanship is decided by voting among the Member States.\n3. \"One Vision, One Identity, One Community\" is the ASEAN motto.\n4. 12th August is celebrated as ASEAN Day.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements about the Public Distribution System :\n1. The Public Distribution System is operated under the joint responsibility of Centre and State/Union Territories.\n2. Food Corporation of India has assumed the responsibility for procurement, storage and transportation of food grains to the State Governments.\n3. Both Centre and State have the joint responsibility to identify eligible beneficiaries.\n4. Some States also distribute additional items of mass consumption through the PDS outlets such as pulses, edible oil, etc.\nWhich of the statements given above are correct ?",
+   "options": [
+    "2 and 3 only",
+    "1, 2 and 4",
+    "1 and 2 only",
+    "3 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following concepts are considered as pillars of Human Development ?\n1. Equity\n2. Sustainability\n3. Productivity\n4. Security\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following pairs of events and years is <b>not</b> correctly matched ?",
+   "options": [
+    "Launch of the first communications satellite : 1962",
+    "Completion of a continuous around the world fibre-optic cable link : 1997",
+    "Creation of the SWIFT system for worldwide electronic interbank fund transfer : 1977",
+    "Introduction of the World Wide Web (www) : 1995"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Identify the type of soil on the basis of given characteristics :\n1. They contain a large proportion of sodium, potassium and magnesium, and thus, they are infertile.\n2. Their structure ranges from sandy to loamy.\n3. They are more widespread in western Gujarat, deltas of the eastern coast and in Sunderban areas of West Bengal.",
+   "options": [
+    "Peaty soil",
+    "Laterite soil",
+    "Arid soil",
+    "Saline soil"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  }
+ ]
+}

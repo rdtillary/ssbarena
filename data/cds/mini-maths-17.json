@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 17",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1217,
+ "questions": [
+  {
+   "q": "If sin α + cos α = √2, where 0 < α < π/2, then what is sin³α − cos³α equal to ?",
+   "options": [
+    "1",
+    "1/2",
+    "1/4",
+    "0"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is (1 + cot α − cosec α)(1 + tan α + sec α) equal to ?",
+   "options": [
+    "1/2",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If tan θ = (sin α − cos α)/(sin α + cos α), where θ and α (α ≠ π/4) are acute angles, then what is √2 sin θ equal to ?",
+   "options": [
+    "sin α − cos α",
+    "sin α + cos α",
+    "cos α − sin α",
+    "±(sin α − cos α)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "For how many values of α does the expression (sin α + 2)(sin α + 4)(sin α − 2)(sin α − 4) become zero ?",
+   "options": [
+    "No value",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is the value of x, where 0 ≤ x < 30°, satisfying tan 3x tan 6x = 1 ?",
+   "options": [
+    "0°",
+    "10°",
+    "12°",
+    "15°"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is (a − b)²/[(b − c)(c − a)] + (b − c)²/[(c − a)(a − b)] + (c − a)²/[(a − b)(b − c)] − 3 equal to, where a ≠ b ≠ c ?",
+   "options": [
+    "0",
+    "3",
+    "a + b + c",
+    "3(a − b)(b − c)(c − a)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Given that (100 × 99 × 98 × ... × 3 × 2 × 1)/100ⁿ is an integer. What is the largest value of n for which this is true ?",
+   "options": [
+    "20",
+    "21",
+    "24",
+    "None of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A man starting from a place P went x metre (x > 120 m) East before turning South. He went 40 m straight before turning to West. He went 60 m to reach a place Q. From Q he went 200 m North and reached a place R. If PR = 200 m, then what is x equal to ?",
+   "options": [
+    "150 m",
+    "180 m",
+    "200 m",
+    "240 m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If x² + y² + z² = 3, where x, y and z are integers, then how many values can (xy + yz + zx) have ?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If x, y, z are real numbers such that x + y + z = 10 and xy + yz + zx = 18, then what is the value of x³ + y³ + z³ − 3xyz ?",
+   "options": [
+    "400",
+    "440",
+    "460",
+    "500"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is √(17 − 4√15) + √(8 − 2√15) equal to ?",
+   "options": [
+    "√3",
+    "2√3",
+    "2(√5 − √3)",
+    "2(√5 + √3)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the maximum value of the sum of the numbers 36, 33, 30, 27, 24, ... ?",
+   "options": [
+    "240",
+    "237",
+    "234",
+    "231"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "There are two natural numbers m and n (m > n). When m is divided by 12, it leaves a remainder 4. When n is divided by 12, it leaves a remainder 6. Which of the following statements is/are correct ?\nI. The remainder when (m + n) is divided by 12 is 10.\nII. The remainder when (m − n) is divided by 12 is 10.\nSelect the correct answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If (x + y) : (y + z) : (z + x) = 3 : 5 : 6 and x + y + z = 14, then what is x² + y² + z² equal to ?",
+   "options": [
+    "81",
+    "84",
+    "87",
+    "90"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The ratio of sum of two numbers to their difference is 5 : 1. What is the ratio of the sum of their squares to the difference of their squares ?",
+   "options": [
+    "13 : 5",
+    "25 : 1",
+    "9 : 4",
+    "16 : 1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

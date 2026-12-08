@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 11",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1211,
+ "questions": [
+  {
+   "q": "Let sinα/sinβ = 4√2/3 and cosα/cosβ = 2√3/9.\nWhat is tan²β equal to?",
+   "options": [
+    "1/√2",
+    "3/√2",
+    "1/3",
+    "2/3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let (1 + sinθ)/cosθ = p + √(p² + 1).\nWhat is secθ equal to?",
+   "options": [
+    "p",
+    "√(p² + 1)",
+    "1/√(p² + 1)",
+    "p/√(p² + 1)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let (1 + sinθ)/cosθ = p + √(p² + 1).\nWhat is tanθ equal to?",
+   "options": [
+    "p",
+    "√(p² + 1)",
+    "1/√(p² + 1)",
+    "p/√(p² + 1)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let sinθ + cosθ = p and secθ + cosecθ = q, where p ≠ 1.\nWhat is the relation between p and q?",
+   "options": [
+    "p = q(p² − 1)",
+    "2p = q(p² − 1)",
+    "q = p² − 1",
+    "2q = p(p² − 1)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let sinθ + cosθ = p and secθ + cosecθ = q, where p ≠ 1.\nWhat is tanθ + cotθ equal to?",
+   "options": [
+    "p/q",
+    "q/p",
+    "2p/q",
+    "2q/p"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two trains X and Y are travelling in the same direction at 100 km/hr and 60 km/hr respectively. Train X crosses a man in train Y in 9 seconds. What is the length of train X?",
+   "options": [
+    "80 m",
+    "100 m",
+    "120 m",
+    "150 m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two persons X and Y leave place P for place Q at 7:00 a.m. and 7:10 a.m. respectively along the same path. X walks at a speed of 4·8 km/hr and Y walks at a speed of 6 km/hr. How many kilometres from place P will X meet Y?",
+   "options": [
+    "3 km",
+    "3·5 km",
+    "4 km",
+    "4·5 km"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "There are two employees X and Y. X's salary is first increased by 12% and then decreased by 10%, and Y's salary is first increased by 10% and then decreased by 12%. If their salaries at present are equal, then what was the ratio of initial salary of X to initial salary of Y?",
+   "options": [
+    "50 : 53",
+    "51 : 53",
+    "121 : 126",
+    "121 : 125"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "In a village consisting of p persons, x% can read and write. Of the males, only y% can read and write. Of the females, only z% can read and write. If x, y > z, then what is the number of males in the village?",
+   "options": [
+    "p(x − z)/(y − z)",
+    "p(y − z)/(x − z)",
+    "px/y",
+    "py/x"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "X and Y are two alloys of copper (Cu) and zinc (Zn). Alloy X is prepared by mixing Cu and Zn in the ratio 5 : 4, and alloy Y is prepared by mixing Cu and Zn in the ratio 5 : 13 respectively. If equal quantities of alloys X and Y are melted to form a third alloy Z, then what is the ratio of Cu to Zn in Z?",
+   "options": [
+    "5 : 8",
+    "5 : 7",
+    "6 : 7",
+    "7 : 8"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two students X and Y appeared in a test. The score of X is 20 more than that of Y. If the score of X is 75% of the sum of the scores of X and Y, then what is the ratio of score of X to score of Y?",
+   "options": [
+    "5 : 1",
+    "4 : 1",
+    "3 : 1",
+    "3 : 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If one root of the equation 2x² − 5px + 2p² = 0 exceeds the other by 4, then what is the value of p?",
+   "options": [
+    "8/3",
+    "4/3",
+    "2/3",
+    "1/3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "An amount of ₹10,000 is borrowed at 10% per annum on compound interest for 3 years, compounded annually, and paid back in 3 equal annual installments during these years. What is the amount of each installment (approximately)?",
+   "options": [
+    "₹4,437",
+    "₹4,237",
+    "₹4,021",
+    "₹3,811"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "What is the solution of the inequalities 5x + 3 < 8x − 9 and 2x + 20 > 5x + 2?",
+   "options": [
+    "4 < x < 6",
+    "3 < x < 5",
+    "x < 3 or x > 5",
+    "x < 4 or x > 6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A shopkeeper gives three consecutive discounts 10%, 20% and 25% after which he sells the article at a profit of 8% on the cost price. Had he sold the article after the first discount, how much profit would he have got?",
+   "options": [
+    "20%",
+    "40%",
+    "50%",
+    "None of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  }
+ ]
+}

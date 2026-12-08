@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 3",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1203,
+ "questions": [
+  {
+   "q": "Let P = N² where N is an odd integer. What is the remainder when P is divided by 8 ?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A reduction of 10% in the price of sugar enables a person to buy 6·2 kg more for ₹2790. What is the reduced price per kilogram ?",
+   "options": [
+    "₹50",
+    "₹48",
+    "₹45",
+    "₹42"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A single discount which is equivalent to a series of discounts p %, (p/2) %, (p/4) % is 31·6%. What is the value of p ?",
+   "options": [
+    "24%",
+    "20%",
+    "18%",
+    "16%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A locomotive engine can go 40 km/hr. Its speed gets reduced by a quantity that varies directly as the square root of the number of wagons attached. It is known that its speed becomes 16 km/hr if 36 wagons are attached. What is the smallest number of wagons with which the engine is unable to move ?",
+   "options": [
+    "100",
+    "81",
+    "64",
+    "49"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two numbers P and Q are such that P : Q = x : y. If 1 is added to both the numbers, the ratio becomes 7 : 10. If 3 is added to both the numbers, the ratio becomes 3 : 4. What is (x + y) : (x − y) equal to ?",
+   "options": [
+    "−5",
+    "−3",
+    "3",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "ABC is a triangle right-angled at C. A semicircle is drawn on AB as diameter. Let P be any point on AC produced such that AP = AB = 10 cm. Further, B and P are joined. If BC = 8 cm, then what is BP equal to ?",
+   "options": [
+    "4√5 cm",
+    "9 cm",
+    "10 cm",
+    "5√5 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "All possible groups of 3 distinct numbers from among A, B, C, D and E are formed. If the aggregate of sums of numbers of each group is 120, then what is the arithmetic mean of A, B, C, D and E ?",
+   "options": [
+    "4",
+    "5",
+    "10",
+    "20"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The arithmetic mean of 100 observations is 50. If 10 is added to each observation then what will be the new arithmetic mean ?",
+   "options": [
+    "50",
+    "55",
+    "60",
+    "65"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The sum of the deviations of a set of n numbers x₁, x₂, x₃, ..., xₙ measured from 15 is −90 and the sum of the deviations of the same numbers measured from −3 is 54. What is the arithmetic mean ?",
+   "options": [
+    "3·25",
+    "3·50",
+    "3·75",
+    "4·25"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The numbers 59, 53, 51, 43, 36, (8x + 1), (x² + 1), 13, 12, 9, 7, 3 are written in descending order and their median is 25. What is/are the values of x ?",
+   "options": [
+    "−12 only",
+    "4 only",
+    "−12, 4",
+    "12, −4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "If cosθ/(1 − sinθ) + cosθ/(1 + sinθ) = 4, then which one of the following is a value of (tan²θ + cot²θ) ?",
+   "options": [
+    "5/3",
+    "10/3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "For 0 < θ < π/2, consider the following :\nI. (tan⁴θ + tan⁶θ)(cot⁴θ + cot⁶θ) = sec²θ cosec²θ\nII. (tanθ + sinθ)/(tanθ − sinθ) = cot²θ (secθ + 1)²\nWhich of the above is/are identities ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 3sinθ + 4cosθ = 5, then what is a value of 4tanθ + 3cotθ ?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "At a point on level ground, the tangent of the angle of elevation of the top of a tower is found to be 5/6. On walking 70 m towards the tower, the tangent of the angle of elevation of the top of the tower is found to be 9/8. What is the height of the tower ?",
+   "options": [
+    "225 m",
+    "270 m",
+    "300 m",
+    "330 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two persons are on diametrically opposite sides of a tower. They measure the angles of elevation of the top of the tower as 30° and 60° respectively. If the height of the tower is 100 m, what is the approximate distance between the two persons ?",
+   "options": [
+    "220 m",
+    "225 m",
+    "230 m",
+    "235 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

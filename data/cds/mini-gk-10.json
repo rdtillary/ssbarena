@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 10",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1110,
+ "questions": [
+  {
+   "q": "Which of the following is one of the 'three gems' (<i>triratna</i>) of Jainism ?",
+   "options": [
+    "Brahmacharya",
+    "Samyag-darshana",
+    "Sunrita",
+    "Asteya"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one among the following motifs does <b>not</b> appear on Harappan seals ?",
+   "options": [
+    "Humped Bull",
+    "Elephant",
+    "Lion",
+    "Crocodile"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one among the following is the earliest text ?",
+   "options": [
+    "<i>Natyashastra</i> of Bharata",
+    "<i>Sushruta Samhita</i>",
+    "<i>Ashtadhyayi</i>",
+    "<i>Manusmriti</i>"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following statements about Ashoka's inscriptions is correct ?",
+   "options": [
+    "The Major Rock Edict found in Kerala is in Sanskrit.",
+    "Minor Rock Edicts in Bihar are found only in Pataliputra.",
+    "The Dhauli Major Rock Edict makes a mention of the Kalinga War.",
+    "Kalsi in Uttarakhand is a site of Major Rock Edicts."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following statements about the Ajivikas is <b>not</b> correct ?",
+   "options": [
+    "They did not practise discrimination on the basis of caste or class.",
+    "They had a corporate organisation and canonical texts.",
+    "They practised severe asceticism, often eating very little food.",
+    "They formed an alliance with Jainas against Buddhists."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the use of stirrup in India :\n1. The Konarak horse sculpture (c. 1250) shows a ring-stirrup.\n2. A broad, probably wooden, stirrup appears in Khajuraho sculptures (probably 10th century).\n3. The iron-stirrup was used in the Delhi Sultans' armies from the thirteenth century onwards.\nHow many of the above statements is/are correct ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Nil"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "In the Rig Veda Samhita, use of the terms <i>ishukrit</i> and <i>isukara</i> referred to the maker of :",
+   "options": [
+    "Arrows",
+    "Swords",
+    "<i>Vajra</i> (Thunderbolt)",
+    "Maces"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following does <b>not</b> refer to the bow (and arrow) as a weapon of war in ancient India ?",
+   "options": [
+    "Sharnga",
+    "Kunta",
+    "Kodanda",
+    "Karmuka"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "What is the military-device referred to by the term <i>manjaniq</i> ?",
+   "options": [
+    "A device for loading field-guns with gunpowder",
+    "Preparing cavalry for rapid charge",
+    "A bolting device for strengthening the gates of forts",
+    "A device for throwing stones (mangonel)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "In medieval India, the process of indigo extraction underwent great improvement as a result of the :",
+   "options": [
+    "use of fertilizer enhancing the quality of indigo crop.",
+    "introduction of mechanical crushing tools for indigo stems.",
+    "use of gypsum and lime mortars in making the inner surfaces of indigo vats water-proof.",
+    "employment of slave labour in quick desilting of indigo crucibles."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following is listed in the <i>Ain-i Akbari</i> as one of the 'Indian sciences' prescribed by Akbar for scholars to learn at school ?",
+   "options": [
+    "<i>Ayurveda</i>",
+    "<i>Vyakarana</i>",
+    "<i>Ganita</i>",
+    "<i>Jyotisha</i>"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Consider the following statements about the arms used by Europeans in warfare in India :\n1. The flint-lock muskets could work even in wet weather.\n2. The addition of bayonet made musket a more effective and dangerous weapon in close combat.\n3. The wrought-iron cannon barrels were easy to move and manoeuvre.\nHow many of the above statements is/are correct ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Nil"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following statements about the grammarian Katyayana is correct ?",
+   "options": [
+    "He was a contemporary of Panini.",
+    "He was a contemporary of Patanjali.",
+    "He belonged to a period between Panini and Patanjali.",
+    "He belonged to a period later than both Panini and Patanjali."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following statements about Rig Vedic goddesses is correct ?",
+   "options": [
+    "Ushas represents freedom from sickness.",
+    "Sinivali bestows children.",
+    "Aditi is goddess of dawn.",
+    "Raka is goddess of speech."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following statements about the Buddhist Goddess Hariti is correct ?",
+   "options": [
+    "She was converted by the Buddha from a blood-thirsty <i>yakshi</i> to a benevolent maternal figure.",
+    "She is the feminine personification of wisdom.",
+    "She protects people from eight great fears.",
+    "She is a warrior goddess associated with the dawn."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the literary language Apabhramsha :\n1. It appeared in recognizable forms by the sixth century.\n2. It developed out of mixtures of regional vernaculars with the Prakrits and Sanskrit.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who composed <i>Zainavilas</i>, a history of the rulers of Kashmir, in the time of Zainul Abidin ?",
+   "options": [
+    "Bhattavatara",
+    "Jonaraja",
+    "Shrivara",
+    "Vachaspati"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "In which one of the following works has Amir Khusrau praised the climate of India, its languages, notably Sanskrit, its arts and music and even its animals ?",
+   "options": [
+    "<i>Ijaz-i Khusrawi</i>",
+    "<i>Dewal Rani Khizr Khani</i>",
+    "<i>Khazainul Futuh</i>",
+    "<i>Nuh Sipihr</i>"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following works was written in early eighteenth century by the Bengali poet Rameshwar Bhattacharya ?",
+   "options": [
+    "<i>Dharmamangal</i>",
+    "<i>Shivsankirttan</i>",
+    "<i>Mansimha</i>",
+    "<i>Vidyasundar</i>"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following present day territories was outside the limits of Ashoka's empire ?",
+   "options": [
+    "Brahmaputra valley, Assam",
+    "Baluchistan",
+    "North Bengal",
+    "Kashmir valley"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Isobars of elements have same :",
+   "options": [
+    "Atomic numbers.",
+    "Number of electrons.",
+    "Mass numbers.",
+    "Number of neutrons."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following could <b>not</b> be explained by Rutherford's nuclear model ?",
+   "options": [
+    "Stability of the atom",
+    "Presence of nucleus in the centre of an atom",
+    "Comparison of sizes of atom and nucleus",
+    "Nucleus is positively charged"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "If atomic number of an element is 11, the correct name, symbol and valency are :",
+   "options": [
+    "Lithium, Li, 1",
+    "Magnesium, Mg, 2",
+    "Boron, B, 3",
+    "Sodium, Na, 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following gas is used in making soft drinks ?",
+   "options": [
+    "NH₃",
+    "PH₃",
+    "COCl₂",
+    "CO₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is considered as a compound ?",
+   "options": [
+    "Silicon",
+    "Tin",
+    "Sugar solution",
+    "Calcium carbonate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Rutherford's α-particle scattering experiment on gold foil is responsible for the discovery of :",
+   "options": [
+    "Neutron",
+    "Electron",
+    "Proton",
+    "Atomic nucleus"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is a metalloid ?",
+   "options": [
+    "Germanium",
+    "Coke",
+    "Iodine",
+    "Sugar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> explained by the Dalton's atomic theory ?",
+   "options": [
+    "Law of conservation of mass",
+    "Law of constant composition",
+    "Presence of different kind of sub-atomic particles in an atom",
+    "Law of multiple proportion"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following contains all Lewis acids ?",
+   "options": [
+    "AlCl₃, Co³⁺, BF₃",
+    "BCl₃, NH₃, OH⁻",
+    "Mg²⁺, H₂O, F⁻",
+    "BF₃, NH₃, H₂O"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Number of electrons present in the species H₂⁺, He, H₂ and O₂⁺ respectively are :",
+   "options": [
+    "1, 2, 2, 15",
+    "1, 2, 1, 14",
+    "2, 2, 2, 16",
+    "0, 2, 1, 14"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  }
+ ]
+}

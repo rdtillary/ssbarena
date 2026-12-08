@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1103,
+ "questions": [
+  {
+   "q": "With reference to the Industrial Revolution, consider the following statements :\n1. The Industrial Revolution saw the replacement of handicrafts by power-driven machinery.\n2. The industrialised countries became dependent upon other countries for the supply of raw materials necessary for their industries.\n3. Large-scale production started with the help of machinery in factories.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "Which of the pairs of Ashokan inscription and location is/are correctly matched ?\n1. Jaugada : Karnataka\n2. Bahapur : New Delhi\n3. Rajula-Mandagiri : Andhra Pradesh\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "1, 2 and 3",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "With reference to the Indo-Roman trade in ancient India, the term <i>'aurei'</i> refers to :",
+   "options": [
+    "Perfume",
+    "Wine",
+    "Black Pepper",
+    "Coins"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "<i>Basohli</i>, a bold and intense style of miniature painting, is associated with which one of the following regions of India ?",
+   "options": [
+    "Bihar",
+    "Chhattisgarh",
+    "Madhya Pradesh",
+    "Himachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following factors was/were responsible for the rise of Magadha as the most powerful Mahajanapada during the 6th century BCE ?\n1. Region of productive agriculture\n2. Accessibility to iron-mines\n3. Availability of elephants in the region\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following pairs of theories about origin of the Earth and their propounders is/are correctly matched ?\n1. Gaseous Hypothesis : Kant\n2. Binary Star Hypothesis : Russell\n3. Planetesimal Hypothesis : Chamberlin\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one among the following statements regarding igneous rock is correct ?",
+   "options": [
+    "When magma cools deep in the Earth's interior, it results in the formation of fine-grained igneous rocks.",
+    "Basalt is a type of intrusive igneous rock.",
+    "Most of the minerals of igneous rocks are silicates.",
+    "Extrusive igneous rocks often undergo lithification."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements regarding metamorphic rocks :\n1. Ortho-metamorphic rocks are formed from igneous rocks.\n2. Intense heat of the intruding magmas results in metamorphism of the surrounding rocks, a process known as dynamic metamorphism.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements regarding Volcanic Cones :\n1. During volcanic eruptions, acid lava cones are formed by highly viscous lavas.\n2. Viscous lavas have high mobility and can travel for long distances.\n3. Acid lavas result in the formation of high cones with steep slopes.\n4. Composite cones are the highest volcanic cones.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2, 3 and 4 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about Mechanical Weathering :\n1. More compact and highly consolidated rocks are least affected by freeze-thaw weathering.\n2. Shattering of rocks is more common in hot deserts.\n3. Crystalline rocks are often prone to exfoliation.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about the causes of ground surface inversion of temperature :\n1. Ground surface inversion is also termed as radiation inversion.\n2. The existence of negative lapse rate results in surface inversion.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List-I (Forest type) with List-II (Specie) and select the answer using the codes given below the Lists :\nList-I: A. Tropical Moist Forest  B. Littoral and Swamp Forest  C. Tropical Thorn Forest  D. Alpine Forest\nList-II: 1. Kail  2. Khair  3. Sonneratia  4. Rosewood\nCode (A B C D):",
+   "options": [
+    "4 3 2 1",
+    "4 2 3 1",
+    "1 2 3 4",
+    "1 3 2 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding the Northwestern Himalayas :\n1. Karewa formations in Kashmir consist of thick deposits of glacial clay and other materials embedded with moraines.\n2. Pangong Tso and Tso Moriri in Ladakh are freshwater lakes.\n3. River Jhelum exhibits meanders in the Kashmir Valley.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements about the types of drought in India :\n1. A meteorological drought occurs when the mean annual rainfall is less than 75%.\n2. Agricultural drought arises out of extreme moisture stress.\n3. Soil moisture drought is related to meteorological drought.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Match List-I (Forest Research Institute) with List-II (Location) and select the answer using the codes given below the Lists :\nList-I: A. Tropical Forest Research Institute  B. Rain Forest Research Institute  C. Himalayan Forest Research Institute  D. Forest Research Centre for Eco-Rehabilitation\nList-II: 1. Prayagraj  2. Jorhat  3. Jabalpur  4. Shimla\nCode (A B C D):",
+   "options": [
+    "1 2 4 3",
+    "1 4 2 3",
+    "3 2 4 1",
+    "3 4 2 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements about the Black Soils of India is/are correct ?\n1. Black Soils cover most of the Deccan Plateau.\n2. Also known as 'Regur', they are generally clayey, deep and impermeable.\n3. Since they are impermeable, rainfed crops do not grow well in Black Soils.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following rivers is also known by the name of \"Dihang\" in Northeast India ?",
+   "options": [
+    "Dikhow",
+    "Brahmaputra",
+    "Subansiri",
+    "Teesta"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "'Shipki La', a high altitude pass in the Himalayas, is located in :",
+   "options": [
+    "Chumbi Valley",
+    "Brahmaputra Valley",
+    "Satluj Valley",
+    "Teesta Valley"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "During chemical weathering, when minerals in feldspar change to kaolinite clays, the process is termed as :",
+   "options": [
+    "Carbonation",
+    "Chelation",
+    "Hydration",
+    "Oxidation"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one among the following pairs of National Parks and locations is <b>not</b> correctly matched ?",
+   "options": [
+    "Ranthambore : Rajasthan",
+    "Gir : Gujarat",
+    "Nandankanan : Odisha",
+    "Keibul Lamjao : Arunachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one among the following is the first and the oldest Government-owned coal mining company in India ?",
+   "options": [
+    "Neyveli Lignite Corporation Limited",
+    "Eastern Coalfields Limited",
+    "Singareni Collieries Company Limited",
+    "Mahanadi Coalfields Limited"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding ocean currents :\n1. Difference in water density is the main cause for the formation of ocean currents.\n2. Density of water depends on temperature, salinity and pressure.\n3. As a rule, ocean waters move from areas of higher density to areas of lower density as a current.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "1, 2 and 3",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about the Sargasso Sea :\n1. It is the only sea without a land boundary.\n2. The Sargasso Sea records the lowest salinity in the Atlantic Ocean.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List-I (Type of Tide) with List-II (Characteristic) and select the answer using the codes given below the Lists :\nList-I: A. Spring Tides  B. Neap Tides  C. Apogean Tides  D. Equinoctial Spring Tides\nList-II: 1. Low tides caused when the Sun, Earth and Moon are in the position of quadrature  2. Occur when the Moon is the farthest from the Earth  3. Tides recurring at an interval of six months  4. Very high tides caused when the Sun, Moon and Earth are almost in the same line\nCode (A B C D):",
+   "options": [
+    "3 1 2 4",
+    "3 2 1 4",
+    "4 2 1 3",
+    "4 1 2 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following pairs of major sea ports of India and their characteristics are correctly matched ?\n1. Deendayal Port : Tidal Port\n2. Jawaharlal Nehru Port : Landlocked Port\n3. V.O. Chidambaranar Port : Artificial Deep-Sea Harbour\n4. Paradip Port : Natural Shallow Water Port\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "2 and 4 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements about the position of the Chief of Defence Staff :\n1. He is the Head of the Department of Military Affairs within the Ministry of Defence.\n2. He is the Permanent Chairman of the Chiefs of Staff Committee.\n3. He does not exercise any military command over the three Service Chiefs.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Match List-I (Name of the Institution) with List-II (Type of Training) and select the answer using the codes given below the Lists :\nList-I: A. Indian Military Academy  B. National Defence Academy  C. National Defence College  D. Officers Training Academy\nList-II: 1. Training cadets for Short Service Commission  2. Training the persons joining the Army as officers  3. Training cadets of three services of Defence forces before inducting them into respective pre-commissioning training academies  4. Training of selected senior officers of the armed forces and civil service officers\nCode (A B C D):",
+   "options": [
+    "1 3 4 2",
+    "1 4 3 2",
+    "2 3 4 1",
+    "2 4 3 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following statements about 'Saansad Adarsh Gram Yojana' (SAGY) is/are correct ?\n1. It comes under the Ministry of Parliamentary Affairs, Government of India.\n2. It was launched in 2014 on the birth anniversary of Jayaprakash Narayan.\n3. Mahatma Gandhi's vision of Gram Swaraj is the inspiration behind this scheme.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following former Presidents of India :\n1. Dr. Sarvepalli Radhakrishnan\n2. Dr. Zakir Hussain\n3. Neelam Sanjiva Reddy\nHow many of the above Presidents has/have also served as Vice-President of India ?",
+   "options": [
+    "None",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following statements regarding the Fundamental Rights of the Constitution of India is <b>not</b> correct ?",
+   "options": [
+    "They provide for equality of opportunity in matters of public employment.",
+    "They guarantee freedom of conscience and free profession, practice and propagation of religion.",
+    "They prohibit discrimination on the grounds only of religion, race and caste.",
+    "They are legally enforceable."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  }
+ ]
+}

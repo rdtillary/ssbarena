@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 41",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1241,
+ "questions": [
+  {
+   "q": "Let α and β be the roots of the equation 1/(x + a + b) = 1/x + 1/a + 1/b; a ≠ 0, b ≠ 0, x ≠ 0. Which one of the following is a quadratic equation whose roots are α² and β² ?",
+   "options": [
+    "x² + (a² + b²)x + a²b² = 0",
+    "x² − (a² + b²)x + a²b² = 0",
+    "x² − (a² + b²)x − a²b² = 0",
+    "x² + (a² + b²)x − a²b² = 0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If x = 6/(7 − 6/(7 − 6/(7 − 6/(7 − x)))); x > 1, then what is the value of x² − 3x + 2 equal to ?",
+   "options": [
+    "0",
+    "1",
+    "18",
+    "20"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A train completely overtakes two persons, walking in the same direction with speeds 3 km/hr and 4 km/hr in 9 seconds and 75/8 seconds respectively. What is the length of the train ?",
+   "options": [
+    "60 m",
+    "62·5 m",
+    "55 m",
+    "67·5 m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person bought an article and sold it at a profit of 20%. Had he bought it at 20% less, what would have been the profit percentage if the selling price had been the same ?",
+   "options": [
+    "25%",
+    "40%",
+    "50%",
+    "60%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If 2s = a + b + c, then what is s² + (s − a)(s − b) + (s − b)(s − c) + (s − c)(s − a) equal to ?",
+   "options": [
+    "(a + b + c)²",
+    "ab + bc + ca",
+    "2(ab + bc + ca)",
+    "3(ab + bc + ca)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A sphere of radius 5 cm is dropped in a right circular cylindrical vessel partly filled with water. The radius of the cylindrical vessel is 10 cm. If the sphere is completely submerged in water, by how much will the level of water rise in the cylindrical vessel ?",
+   "options": [
+    "5/3 cm",
+    "5/2 cm",
+    "1 cm",
+    "5/6 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider the following statements :\n1. The angle in a sector greater than a semi-circle is less than a right angle.\n2. If two sides of a pair of opposite sides of a cyclic quadrilateral are equal, then its diagonals are also equal.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "If a, b, c, x, y, z are real numbers such that (a + b + c)² − 3(ab + bc + ca) + 3(x² + y² + z²) = 0, then which one of the following is correct ?",
+   "options": [
+    "a = b = c, x = y = z ≠ 0",
+    "a = b = c = 0, x = y = z = 1",
+    "a = b = c, x = y = z = 0",
+    "a ≠ b ≠ c, x = y = z = 0"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "In a triangle ABC, angle B = 90° and p is the length of the perpendicular from B to AC. If BC = 10 cm and AC = 12 cm, then what is the value of p ?",
+   "options": [
+    "5√11/3",
+    "10√11/3",
+    "40/√61",
+    "12/25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The mean of p, q, r, s and t is 280. If the mean of p, r and t is 240, what is the mean of q and s ?",
+   "options": [
+    "310",
+    "320",
+    "330",
+    "340"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A, B, C, D, E, F and G are cousins. D is thrice as old as A. Further, C is as many years younger to B, as G to E and E to D. The average age of D and G is 16 years; the average age of A and E is 11 years; the average age of B and C is also 11 years. B and C have equal weight. A's weight is 10 kg less than that of B; D is 4 kg heavier than E; E is 4 kg heavier than F; F is 4 kg heavier than G. Further, D has age-weight ratio of 9 : 20, where age is in years and weight in kg; A has age-weight ratio of 2 : 5. Moreover, none of them is more than 40 kg.\n\nWhat is D's age (in years) ?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A, B, C, D, E, F and G are cousins. D is thrice as old as A. Further, C is as many years younger to B, as G to E and E to D. The average age of D and G is 16 years; the average age of A and E is 11 years; the average age of B and C is also 11 years. B and C have equal weight. A's weight is 10 kg less than that of B; D is 4 kg heavier than E; E is 4 kg heavier than F; F is 4 kg heavier than G. Further, D has age-weight ratio of 9 : 20, where age is in years and weight in kg; A has age-weight ratio of 2 : 5. Moreover, none of them is more than 40 kg.\n\nWhat is the average age (in years) of B, C, D, E and G ?",
+   "options": [
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A, B, C, D, E, F and G are cousins. D is thrice as old as A. Further, C is as many years younger to B, as G to E and E to D. The average age of D and G is 16 years; the average age of A and E is 11 years; the average age of B and C is also 11 years. B and C have equal weight. A's weight is 10 kg less than that of B; D is 4 kg heavier than E; E is 4 kg heavier than F; F is 4 kg heavier than G. Further, D has age-weight ratio of 9 : 20, where age is in years and weight in kg; A has age-weight ratio of 2 : 5. Moreover, none of them is more than 40 kg.\n\nWhat is the difference between the weights (in kg) of G and C ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A, B, C, D, E, F and G are cousins. D is thrice as old as A. Further, C is as many years younger to B, as G to E and E to D. The average age of D and G is 16 years; the average age of A and E is 11 years; the average age of B and C is also 11 years. B and C have equal weight. A's weight is 10 kg less than that of B; D is 4 kg heavier than E; E is 4 kg heavier than F; F is 4 kg heavier than G. Further, D has age-weight ratio of 9 : 20, where age is in years and weight in kg; A has age-weight ratio of 2 : 5. Moreover, none of them is more than 40 kg.\n\nWhat is the average weight (in kg) of A, B, C, D, E, F and G ?",
+   "options": [
+    "201/7",
+    "197/7",
+    "30",
+    "32"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A, B, C, D, E, F and G are cousins. D is thrice as old as A. Further, C is as many years younger to B, as G to E and E to D. The average age of D and G is 16 years; the average age of A and E is 11 years; the average age of B and C is also 11 years. B and C have equal weight. A's weight is 10 kg less than that of B; D is 4 kg heavier than E; E is 4 kg heavier than F; F is 4 kg heavier than G. Further, D has age-weight ratio of 9 : 20, where age is in years and weight in kg; A has age-weight ratio of 2 : 5. Moreover, none of them is more than 40 kg.\n\nConsider the following statements :\n1. The age of F cannot be determined due to insufficient data.\n2. The average weight of D and F is equal to weight of E.\n3. The weight difference is maximum for D and A.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

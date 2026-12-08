@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 24",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1124,
+ "questions": [
+  {
+   "q": "Which one of the following statements about Mission Indradhanush, launched by the Government of India in 2014, is correct ?",
+   "options": [
+    "It relates to provisions for Child Health Screening and Early Intervention Services.",
+    "It meets the diverse health needs of adolescents.",
+    "It aims to increase the full immunisation coverage for children.",
+    "Its objective is to achieve universal access to equitable, affordable, and quality healthcare services."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following amendments to the Constitution of India has introduced reservations in education and in public employment for people from the Economically Weaker Sections (EWS) of society ?",
+   "options": [
+    "The Constitution (101st Amendment) Act",
+    "The Constitution (102nd Amendment) Act",
+    "The Constitution (122nd Amendment) Act",
+    "The Constitution (103rd Amendment) Act"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which among the following Fundamental Rights is <b>not</b> suspended when an Emergency is declared ?",
+   "options": [
+    "Protection in respect of conviction for offences",
+    "Right to constitutional remedies",
+    "Right to move freely throughout the territory of India",
+    "Equality before law"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Any question pertaining to the disqualification of a member of the Lok Sabha on the ground of defection is decided by :",
+   "options": [
+    "The President of India",
+    "The Speaker of the Lok Sabha",
+    "The Supreme Court of India",
+    "The concerned Political Party"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following statements about Indian Maritime University (IMU) is <b>not</b> correct ?",
+   "options": [
+    "It was established through an Act of Parliament as a Central University.",
+    "It was established primarily to support the Indian Navy.",
+    "It is located in Chennai.",
+    "It was established to extend the benefits of knowledge and skill for development of individuals and society by associating closely with local, regional and national issues of development."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following pairs is/are correctly matched ?\n(Plateau : Continent)\n1. Abyssinian : Africa\n2. Patagonian : Australia\n3. Anatolian : Asia\n4. Iberian : North America\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following pairs of Isolines and its properties are correctly matched ?\n1. Isonif : Snowfall\n2. Isohel : Sunshine\n3. Isohaline : Salinity\n4. Isohypse : Cloudiness\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "2, 3 and 4",
+    "1 and 3 only",
+    "1, 2 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following is the correct order of clouds in ascending order (lowest to highest) of height from surface ?\n1. Cirrocumulus\n2. Nimbostratus\n3. Cirrus\n4. Altostratus\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2, 4, 3",
+    "2, 4, 3, 1",
+    "3, 2, 1, 4",
+    "2, 4, 1, 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following pairs of revolution in agriculture sector and its production are correctly matched ?\n1. Pink revolution : Shrimp production\n2. Yellow revolution : Oilseeds production\n3. Black revolution : Biodiesel production\n4. Golden revolution : Egg production\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following statements about National Highways Authority of India (NHAI) is <b>not</b> correct ?",
+   "options": [
+    "NHAI collects fees on the National Highway.",
+    "NHAI conducts training of Highway Engineers at entry level and in-service.",
+    "NHAI provides consultancy and construction services in India and abroad.",
+    "NHAI regulates and controls the plying of vehicles for its proper management."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements about the National Centre for Good Governance (NCGG) are correct ?\n1. NCGG was set up by the Sardar Vallabhbhai Patel National Police Academy.\n2. The National Institute of Administrative Research (NIAR) has been rechristened and subsumed into NCGG.\n3. NCGG is an apex-level autonomous body under the Ministry of Home Affairs.\n4. The Chairperson of the Governing Body of the NCGG is the Cabinet Secretary to the Government of India.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 4",
+    "2 and 4 only",
+    "1 and 3 only",
+    "3 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (International Yoga Day) with List II (Theme) and select the correct answer using the code given below.\nList I : A. 6th Edition, B. 7th Edition, C. 8th Edition, D. 9th Edition\nList II : 1. Yoga for well-being, 2. Yoga for health – Yoga at home, 3. Yoga for Vasudhaiva Kutumbakam, 4. Yoga for Humanity",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The joint multinational maritime exercise named IBSAMAR is conducted by the Navies of which of the following countries ?",
+   "options": [
+    "India, Bangladesh, Sri Lanka and Maldives",
+    "India, Bangladesh and South Africa",
+    "India, Bangladesh, Sri Lanka and Mauritius",
+    "India, Brazil and South Africa"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "In which one of the following cities is the Heliopolis Commonwealth War Grave Cemetery located ?",
+   "options": [
+    "Marseille",
+    "Washington D.C.",
+    "Cairo",
+    "Athens"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Under which one of the following rivers has India's first underwater metro rail tunnel been constructed ?",
+   "options": [
+    "Yamuna",
+    "Ganga",
+    "Hooghly",
+    "Gomti"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which among the following set of national teams participated in the South Asian Football Federation Championship – 2023 ?",
+   "options": [
+    "Sri Lanka, India, Bangladesh",
+    "Lebanon, Kuwait, Pakistan",
+    "India, Pakistan, Myanmar",
+    "Nepal, Sri Lanka, Bhutan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which butterfly species was recently named the official butterfly of Jammu and Kashmir ?",
+   "options": [
+    "Noble's Helen",
+    "Kaisar-i-Hind",
+    "Blue Duke",
+    "Blue Pansy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which company operated the ill-fated Titan submersible which recently imploded killing all five passengers while on a dive to visit the Titanic shipwreck under the waters of the North Atlantic ?",
+   "options": [
+    "Odyssey Marine Exploration",
+    "M.A.R.E. (Marine Adventure for Research and Education)",
+    "OceanGate Expeditions",
+    "Seafarer Exploration Corporation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which among the following is India's longest road tunnel ?",
+   "options": [
+    "Atal Tunnel",
+    "Kuthiran Tunnel",
+    "Dr. Syama Prasad Mookerjee Tunnel",
+    "Banihal Qazigund Road Tunnel"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (Padma Vibhushan/Padma Bhushan Awardee, 2023) with List II (Category) and select the correct answer using the code given below.\nList I : A. Dilip Mahalanabis (posthumous), B. Sudha Murthy, C. S.M. Krishna, D. S.L. Bhyrappa\nList II : 1. Literature & Education, 2. Public Affairs, 3. Social Work, 4. Medicine",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (Festivals of North East India) with List II (State) and select the correct answer using the code given below.\nList I : A. Hornbill Festival, B. Chapchar Kut, C. Nongkrem Dance Festival, D. Saga Dawa\nList II : 1. Meghalaya, 2. Sikkim, 3. Nagaland, 4. Mizoram",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "From which one of the following countries has India procured the S-400 Triumf air defence missile system ?",
+   "options": [
+    "United Kingdom",
+    "U.S.A.",
+    "France",
+    "Russia"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Abhinav Bindra is the winner of the first ever individual Olympic gold medal for India. He won gold in which shooting event and in which Olympic Games ?",
+   "options": [
+    "10 meter air pistol, London",
+    "10 meter air rifle, London",
+    "10 meter air rifle, Beijing",
+    "10 meter air pistol, Beijing"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Cheetahs were recently re-introduced to India from Africa. From which language is the name 'Cheetah' derived ?",
+   "options": [
+    "Swahili",
+    "Afrikaans",
+    "Somali",
+    "Sanskrit"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "A new species of pit-viper was discovered in 2019 and named after the State in which it was found. Identify the State from among the following :",
+   "options": [
+    "Kerala",
+    "Arunachal Pradesh",
+    "Andaman and Nicobar Islands",
+    "Assam"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following set of players from India have either won or secured the runner-up position in the All England Badminton Tournament ?",
+   "options": [
+    "Prakash Padukone, P.V. Sindhu, Parupalli Kashyap",
+    "Pullela Gopichand, Saina Nehwal, Lakshya Sen",
+    "Prakash Padukone, Pullela Gopichand, Srikanth Kidambi",
+    "Lakshya Sen, Saina Nehwal, P.V. Sindhu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following leaders recently won the election to the office of the President of Turkey ?",
+   "options": [
+    "Recep Tayyip Erdoğan",
+    "Kemal Kiliçdaroğlu",
+    "Ahmet Necdet Sezer",
+    "Abdullah Gül"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Georgi Gospodinov Georgiev won the International Booker Prize, 2023 for the darkly comic novel by the name :",
+   "options": [
+    "<i>The Promise</i>",
+    "<i>Shuggie Bain</i>",
+    "<i>Time Shelter</i>",
+    "<i>Girl, Woman, Other</i>"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The <i>Grand Order of the Chain of the Yellow Star</i> is the highest civilian honour of which among the following countries ?",
+   "options": [
+    "Fiji",
+    "Papua New Guinea",
+    "Egypt",
+    "Suriname"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following correctly represents the theme on which the interiors of the new Parliament Building is based ? (Lok Sabha ; Rajya Sabha)",
+   "options": [
+    "Lotus ; Banyan",
+    "Peacock ; Lotus",
+    "Peacock ; Banyan",
+    "Lotus ; Peacock"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}

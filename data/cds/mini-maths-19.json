@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 19",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1219,
+ "questions": [
+  {
+   "q": "A hall is of length l, breadth b and height h. The maximum distance between any two points (say P and Q) inside the hall is 14 m, whereas the maximum distance between two points (say P and R) on the floor is 6√5 m.\nWhat is h equal to ?",
+   "options": [
+    "3·5 m",
+    "4 m",
+    "4·5 m",
+    "5 m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A hall is of length l, breadth b and height h. The maximum distance between any two points (say P and Q) inside the hall is 14 m, whereas the maximum distance between two points (say P and R) on the floor is 6√5 m.\nIf α is the angle between the line joining P and Q, and the line joining P and R, then what is cos α equal to ?",
+   "options": [
+    "2√5/7",
+    "3√5/7",
+    "1/3",
+    "2/3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The sides of an open box are 0·5 cm thick and bottom is 1 cm thick. The internal length, breadth and depth are respectively 14 cm, 10 cm and 8 cm. It is completely filled with water.\nIf the material weighs 2000 kg per cubic metre, then what is the weight of the material used in the construction of the box ?",
+   "options": [
+    "360 gm",
+    "365 gm",
+    "720 gm",
+    "730 gm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The sides of an open box are 0·5 cm thick and bottom is 1 cm thick. The internal length, breadth and depth are respectively 14 cm, 10 cm and 8 cm. It is completely filled with water.\nIf water weighs 1000 kg per cubic metre, then what is the weight of the box with water ?",
+   "options": [
+    "1·850 kg",
+    "1·900 kg",
+    "2·050 kg",
+    "2·100 kg"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle right-angled at A. Further, AB = 8 cm, BC = 10 cm. D is the point on BC such that AD is perpendicular to BC.\nWhat is AD equal to ?",
+   "options": [
+    "4·8 cm",
+    "5·0 cm",
+    "5·2 cm",
+    "5·4 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at A. Further, AB = 8 cm, BC = 10 cm. D is the point on BC such that AD is perpendicular to BC.\nWhat is ratio of area of triangle ADC to area of triangle ADB ?",
+   "options": [
+    "7 : 15",
+    "9 : 16",
+    "2 : 3",
+    "3 : 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The annual rainfall at a place is 40 cm. The weight of water is 1 metric tonne per cubic meter.\nWhat is the volume of rainfall in cubic meter per hectare ?",
+   "options": [
+    "40",
+    "400",
+    "4000",
+    "40000"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The annual rainfall at a place is 40 cm. The weight of water is 1 metric tonne per cubic meter.\nWhat is the weight of water (in metric tonnes) of annual rainfall falling there on a hectare of land ?",
+   "options": [
+    "40",
+    "400",
+    "4000",
+    "40000"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The angle at the vertex of a conical body is 120°.\nWhat is the ratio of the radius of the conical body to its slant height ?",
+   "options": [
+    "1 : 2",
+    "√3 : 1",
+    "√3 : 2",
+    "√2 : 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The angle at the vertex of a conical body is 120°.\nIf the sum of slant height, height and radius is (9 + 3√3) cm, then what is the volume of the cone ?",
+   "options": [
+    "27π cubic cm",
+    "18√3π cubic cm",
+    "24π cubic cm",
+    "27√3π cubic cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A person sells article X for ₹34,500 and makes a profit of 15%. He sells article Y at a loss of 10%. He neither loses nor gains on the whole because of these two transactions. What is the selling price of article Y ?",
+   "options": [
+    "₹40,000",
+    "₹40,500",
+    "₹41,000",
+    "₹51,500"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "100 quintals is what percent of 10 metric tonnes ?",
+   "options": [
+    "1%",
+    "10%",
+    "100%",
+    "1000%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A circle is inscribed in an equilateral triangle. The radius of the circle is 2 cm. What is the area of the triangle ?",
+   "options": [
+    "12√3 square cm",
+    "12 square cm",
+    "9√3 square cm",
+    "9 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The sides of a triangle are k, 1·5k and 2·25k. What is the sum of the squares of its medians ?",
+   "options": [
+    "359k²/64",
+    "379k²/64",
+    "389k²/64",
+    "399k²/64"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "If 2s = a + b + c, then what is s(s − a)(s − b)(s − c)[1/(s − a) + 1/(s − b) + 1/(s − c) − 1/s] equal to ?",
+   "options": [
+    "abc",
+    "2abc",
+    "4abc",
+    "ab + bc + ca"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  }
+ ]
+}

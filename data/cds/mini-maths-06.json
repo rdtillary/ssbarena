@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 6",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1206,
+ "questions": [
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is rⁿ less than 1, where r is a real number and n is a natural number ?\nStatement-I : 0 < r² < 1\nStatement-II : 0 < r³ < 2\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is (p² + q²) always composite number, where p and q are different prime numbers ?\nStatement-I : (p − q) is an odd integer\nStatement-II : (p + q) is an odd integer\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is (0·5)ⁿ + (0·5)⁻ⁿ always greater than 2, where n is an integer ?\nStatement-I : n is an even integer\nStatement-II : n is negative\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : LCM of three numbers p, q and r (p > q > r > 0) is 30 and their HCF is 5. What is the product of the three numbers ?\nStatement-I : p = 15\nStatement-II : q = 10\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Let XYZ be a 3-digit number and the difference between XYZ and ZYX is equal to PQR. Is (P + R) equal to Q ?\nStatement-I : P = 3\nStatement-II : R = 6\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "x⁴ + px³ + qx² + x + 6 is divisible by x² − x − 6.\nWhat is the value of p ?",
+   "options": [
+    "−2",
+    "−1",
+    "1",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "x⁴ + px³ + qx² + x + 6 is divisible by x² − x − 6.\nWhat is the value of q ?",
+   "options": [
+    "−7",
+    "−5",
+    "−3",
+    "−1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "16(x⁴ + 1/x⁴) − 257 = 0\nWhat is (x² + 1/x²) equal to ?",
+   "options": [
+    "25/16",
+    "21/16",
+    "19/4",
+    "17/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "16(x⁴ + 1/x⁴) − 257 = 0\nWhat is (x³ + 1/x³) equal to ?",
+   "options": [
+    "65/8",
+    "63/8",
+    "61/8",
+    "59/8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let x = (√6 + √5)/(√6 − √5) and y = (√6 − √5)/(√6 + √5).\nWhat is (x² − y²) equal to ?",
+   "options": [
+    "22√30",
+    "44√30",
+    "66√30",
+    "88√30"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Let x = (√6 + √5)/(√6 − √5) and y = (√6 − √5)/(√6 + √5).\nWhat is (x² − xy + y²) equal to ?",
+   "options": [
+    "487",
+    "483",
+    "481",
+    "480"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "X is an alloy of copper and zinc. Y is an alloy containing 80% of copper, 4% of zinc and 16% of tin. A fused mass of X and Y is found to contain 74% of copper, 16% of zinc and 10% of tin.\nWhat is the percentage of copper in X ?",
+   "options": [
+    "60%",
+    "64%",
+    "66%",
+    "70%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "X is an alloy of copper and zinc. Y is an alloy containing 80% of copper, 4% of zinc and 16% of tin. A fused mass of X and Y is found to contain 74% of copper, 16% of zinc and 10% of tin.\nWhat is the percentage of zinc in X ?",
+   "options": [
+    "40%",
+    "36%",
+    "34%",
+    "30%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person borrows a sum of ₹16,000 on simple interest at the beginning of a year. After 4 months, ₹24,000 more is borrowed at a rate of interest double the previous one. At the end of the year, the total interest on both the loans is ₹4800.\nWhat is the initial rate of interest per annum ?",
+   "options": [
+    "8%",
+    "10%",
+    "12%",
+    "16%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A person borrows a sum of ₹16,000 on simple interest at the beginning of a year. After 4 months, ₹24,000 more is borrowed at a rate of interest double the previous one. At the end of the year, the total interest on both the loans is ₹4800.\nWhat is the ratio of the interest on the first loan to the interest on the second loan ?",
+   "options": [
+    "1 : 2",
+    "2 : 3",
+    "3 : 4",
+    "4 : 5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  }
+ ]
+}

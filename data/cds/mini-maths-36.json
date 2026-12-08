@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 36",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1236,
+ "questions": [
+  {
+   "q": "If a² − bc = α, b² − ac = β, c² − ab = γ, then what is (aα + bβ + cγ) / [(a + b + c)(α + β + γ)] equal to ?",
+   "options": [
+    "a + b − c",
+    "a − b + c",
+    "−a + b + c",
+    "1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If (x − 1)³ is a factor of x⁴ + αx³ + βx² + γx − 1, then the other factor will be :",
+   "options": [
+    "x + 1",
+    "x − 3",
+    "x + 2",
+    "x"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A 2-digit number is such that the sum of the number and the number obtained by reversing the order of the digits of the number is 55. Further, the difference of the given number and the number obtained by reversing the order of the digits of the number is 45. What is the product of the digits ?",
+   "options": [
+    "5",
+    "2",
+    "1",
+    "0"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If A and B can finish a work in 10 days, B and C can finish the same work in 12 days, C and A can finish the same work in 15 days; then in how many days can A, B and C together finish half of the work ?",
+   "options": [
+    "8 days",
+    "5 days",
+    "4 days",
+    "3 days"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person borrowed ₹ 10,000 at 12% rate of interest per annum compounded quarterly for a period of 9 months. What is the interest paid by him to settle his account after 9 months ?",
+   "options": [
+    "₹ 927·27",
+    "₹ 947·47",
+    "₹ 967·67",
+    "₹ 987·87"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "For what relation between a and b is the equation sin θ = (a + b)/(2√(ab)) possible ?",
+   "options": [
+    "a = b",
+    "a ≤ b",
+    "a ≥ b",
+    "a > b"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Three persons A, B and C together can do a piece of work in 36 days. A and B together can do five times as much work as C alone; B and C together can do as much work as A alone. If A and C together can do n times as much work as B alone, then what is the value of n ?",
+   "options": [
+    "1·5",
+    "2",
+    "2·5",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If 2a/3 = 4b/5 = 3c/4, then what is the value of (18/a)√(a² + c² − b²) ?",
+   "options": [
+    "3√5",
+    "√355",
+    "√375",
+    "3√15"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "The sum of deviations of n numbers from 10 and 20 are a, b respectively. If b/a = −4, then what is the mean of these n numbers ?",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "If the median of observations 12, 1, 8, 54, 61, 28, 45, 35, 21, 17 is M, then what is the value of 2M + 5 ?",
+   "options": [
+    "12",
+    "28",
+    "52",
+    "54"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "How many real roots does the equation √(x + 9) = x − 3 have ?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If x = 97 + 56√3, then what is the value of ⁴√x + 1/⁴√x ?",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Let L be the LCM and H be the HCF of two given numbers. L and H are in the ratio 3 : 2. If the sum of the two numbers is 45, then what is the product of the numbers ?",
+   "options": [
+    "243",
+    "486",
+    "504",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "A man walks at an average speed of 3 km/hr from his home and reaches office 40 minutes early. If he walks at an average speed of 2 km/hr, he would reach office 40 minutes late. What is the distance between his home and office ?",
+   "options": [
+    "6 km",
+    "8 km",
+    "10 km",
+    "12 km"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If 3^(x − 1) + 3^(3 − x) = 6, then what is 2^(x − 1) + 2^(3 − x) equal to ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  }
+ ]
+}

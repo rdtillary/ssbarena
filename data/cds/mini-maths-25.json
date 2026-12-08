@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 25",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1225,
+ "questions": [
+  {
+   "q": "A vertical pole of length 80 m is situated on the horizontal plane. The base of the pole is at P. There are two points A and B such that P, A, B are on the same straight line. Let the angles of elevation of top of the pole from A and B be α and β (α > β) respectively. If PA = 64 m and AB = 36 m, then what is (α + β) equal to ?",
+   "options": [
+    "60°",
+    "90°",
+    "120°",
+    "135°"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let k be a positive integer. What is the quotient when x^(8k+3) + x^(8k+6) + x^(8k+9) + x^(8k+12) is divided by (1 + x³)(1 + x⁶) ?",
+   "options": [
+    "x^(8k)",
+    "x^(8k+1)",
+    "x^(8k+2)",
+    "x^(8k+3)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A square is drawn inside a square of side 14 cm in such a way that the corners of the inner square coincide with the mid points of the sides of the outer square. What is the area lying between the two squares ?",
+   "options": [
+    "98 square cm",
+    "56 square cm",
+    "49 square cm",
+    "24·5 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The base of a right-angled triangle is 4/3 times the height of triangle. If the area of the triangle is 54 square cm, then what is the perimeter of the triangle ?",
+   "options": [
+    "30 cm",
+    "32 cm",
+    "36 cm",
+    "40 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the area of a triangle having sides 4, 4 and 6 units ?",
+   "options": [
+    "3√7 square unit",
+    "8 square unit",
+    "7 square unit",
+    "7√3 square unit"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let ABC be a triangle right-angled at B. Let P be the point on BC such that BP = PC. If AB = 10 cm, ∠BAP = 45° and ∠CAP = θ (use tan(α + β) = (tanα + tanβ)/(1 − tanα tanβ))\nWhat is tanθ equal to ?",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "1/5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let ABC be a triangle right-angled at B. Let P be the point on BC such that BP = PC. If AB = 10 cm, ∠BAP = 45° and ∠CAP = θ (use tan(α + β) = (tanα + tanβ)/(1 − tanα tanβ))\nIf ∠ACP = γ, then what is tanγ equal to ?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let ABC be a triangle right-angled at B. Let P be the point on BC such that BP = PC. If AB = 10 cm, ∠BAP = 45° and ∠CAP = θ.\nConsider the following statements :\nI. The line segment AP divides the area of the triangle ABC into two equal parts\nII. The perimeter of the triangle APC is more than 46 cm\nIII. The area of the triangle APC is 50 square cm\nWhich of the statements given above are correct ?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A frequency distribution is as follows :\nMarks : 18-26, 27-35, 36-44, 45-53, 54-62, 63-71, 72-80\nNumber of students : 5, 7, 10, 15, 8, 3, 2\nWhat is the median of the distribution ?",
+   "options": [
+    "44·9",
+    "45·5",
+    "45·9",
+    "46·3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A frequency distribution is as follows :\nMarks : 18-26, 27-35, 36-44, 45-53, 54-62, 63-71, 72-80\nNumber of students : 5, 7, 10, 15, 8, 3, 2\nWhat is the mode of the distribution ?",
+   "options": [
+    "47·25",
+    "47·75",
+    "48·25",
+    "48·75"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. Given that AC − AB = 2 cm and BC = 16 cm.\nIf ∠BAC = θ then what is sinθ + cosθ equal to ?",
+   "options": [
+    "1",
+    "71/65",
+    "73/65",
+    "79/65"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. Given that AC − AB = 2 cm and BC = 16 cm.\nIf BD is the perpendicular on the side AC, then what is the length of BD ?",
+   "options": [
+    "1008/65 cm",
+    "756/65 cm",
+    "168/7 cm",
+    "165/7 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let MN be a chord of length 16 cm of a circle with centre at O and radius 10 cm. The tangents at M and N intersect at a point P. Further, OP intersects MN perpendicularly at Q.\nWhat is OQ equal to ?",
+   "options": [
+    "5 cm",
+    "6 cm",
+    "7 cm",
+    "8 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let MN be a chord of length 16 cm of a circle with centre at O and radius 10 cm. The tangents at M and N intersect at a point P. Further, OP intersects MN perpendicularly at Q.\nWhat is PM equal to ?",
+   "options": [
+    "10 cm",
+    "12 cm",
+    "40/3 cm",
+    "50/3 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let MN be a chord of length 16 cm of a circle with centre at O and radius 10 cm. The tangents at M and N intersect at a point P. Further, OP intersects MN perpendicularly at Q.\nWhat is the area of triangle OMN ?",
+   "options": [
+    "36 square cm",
+    "40 square cm",
+    "45 square cm",
+    "48 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

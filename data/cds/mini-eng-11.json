@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 11",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1011,
+ "questions": [
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The minimum thermometer has a large bore and its fluid is colourless alcohol.\nS6 : The daily temperature is recorded since a permanent, continuous record of temperature is desired.\nP : When the meniscus moves up the bore it leaves the index behind to register the lowest temperature.\nQ : Resetting the dumbbell of the minimum thermometer is accompanied by the action of inverting the stem until the index slides down to the meniscus.\nR : A tiny, dark index in the shape of a long dumbbell is placed in the bore below the top of the alcohol column.\nS : It is mounted horizontally and as the alcohol contracts with the decreasing temperature the meniscus of the alcohol pulls the index down.",
+   "options": [
+    "QSRP",
+    "QPRS",
+    "SQRP",
+    "SRQP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The Cretaceous Period extends from about 146 million years ago to 65 million years ago.\nS6 : During this period, enormous quantity of basaltic lava was poured out to the surface assuming a great thickness of over three thousand meters.\nP : Apart from deposits this period is marked by the transgression of the sea and outpouring of huge quantity of lava so as to form the Deccan trap and intrusion of plutonic rocks such as gabbro and granite.\nQ : Towards the end of the Cretaceous Period the peninsula was affected by intense volcanic activity.\nR : This outpouring has been very widely distributed in the country with divergent facies of deposits being found in different parts of India.\nS : In contrast to the relatively newer Himalayas, these facies that are found in different parts of India are much older in origin.",
+   "options": [
+    "QSRP",
+    "QPRS",
+    "PRSQ",
+    "PQSR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The Central Indian Highlands known as the Vindhyan Mountains occupy a large basin extending from Chittorgarh in the west to Sasaram and Dehri-on-Sone in the east.\nS6 : The Panna District of Madhya Pradesh and the Kurnool District of Andhra Pradesh are well-known for diamond production.\nP : One branch of the basin extends from Sasaram to Hoshangabad.\nQ : In some of the exposures of the Vindhyan Systems are found diamond-bearing conglomerates.\nR : This branch of this basin occupies a large continuous area stretching over one lakh square kilometre from the Chambal to the Sone.\nS : Several isolated exposures of sedimentary rocks occur in the Bastar area of Chhatisgarh.",
+   "options": [
+    "PRSQ",
+    "QPRS",
+    "SPQR",
+    "PQSR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Drought is a continuous and lengthy period during which no significant rainfall is recorded during the rainy season.\nS6 : In India, droughts are more frequent in the areas where the average annual rainfall is less than 60 cm and the variability of rainfall is over 20 per cent.\nP : This definition however, does not apply to Mawsynram and Cherrapunji, where even one week recording less than 0·25 mm of rainfall may be considered as a drought period.\nQ : In general, the areas recording less than 60 cm of rainfall annually and in which the variability of rainfall is more than 20 per cent are the drought prone areas in India.\nR : In India, the Meteorological Department has defined drought as a period of at least 22 consecutive days on none of which is there more than 0·25 mm of rainfall.\nS : Areas where the variability of rainfall varies between 20 to 60 per cent are the chronic drought prone areas.",
+   "options": [
+    "QRPS",
+    "SPQR",
+    "PQSR",
+    "RPQS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The definition of large farmers differs from state to state in India.\nS6 : This trend increased the income base of those who were already relatively well-off and better placed in society.\nP : In the initial phase of the Green Revolution, the large farmers were able to adopt the High Yielding Varieties easily.\nQ : The new varieties increased their savings, both to buy machinery that can displace labour and to purchase more land.\nR : For example, a farmer having 10 acres in Kerala is a large farmer, while in Rajasthan, Punjab and Haryana he falls under the category of a small or medium farmer.\nS : All the studies conducted in areas where Green Revolution is a success show that the large farmers have been the main gainers of the package programme.",
+   "options": [
+    "QPRS",
+    "RSPQ",
+    "PQSR",
+    "SQRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The Great Depression was a period of unemployment, low profits, low prices of goods, high poverty and a stand-still trade market that affected the entire world.\nS6 : Most notably among these was the New Deal, which involved large scale federal relief programmes, aid to agriculture, support for labour unions, etc.\nP : It began around 1929 and lasted till the mid-1930s.\nQ : Though the stock market crash of 1929 did not cause the Depression, it certainly increased the difficulty of recovery.\nR : The worst hit sectors were heavy industry, agriculture, mining and logging.\nS : The Depression ended in 1935 and led to major political initiatives.",
+   "options": [
+    "QPRS",
+    "SQPR",
+    "PRQS",
+    "SQRP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Resources are essential for sustenance as well as for development.\nS6 : Conservation does not prohibit the use of resources but emphasises judicious and planned use of natural resources.\nP : Over-exploitation and unplanned consumption of resources for development, however, are leading to their depletion.\nQ : These consequences can be tackled by adopting resource conservation as a means to manage and save resources for a better future.\nR : Such depletion has socio-economic and environmental consequences.\nS : Conservation of resources means efficiently using resources that are needed now, without harming future prospects.",
+   "options": [
+    "QPRS",
+    "SQPR",
+    "PRQS",
+    "SQRP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Land is a very important resource.\nS6 : India has a vast landmass but it is important to ensure careful planning in the utilization of its land resources.\nP : It is therefore an important asset that needs to be used with care and concern because it is finite in nature.\nQ : All over the world, land supports natural vegetation, wildlife, human life, economic activities, and communication and transport systems.\nR : Hence, land is of great significance for all nations.\nS : In consequence to all of these, careful planning of land use assumes the utmost significance.",
+   "options": [
+    "QRPS",
+    "SQPR",
+    "QPSR",
+    "SQRP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The National Forest Policy (1952) has outlined that the desired forest area of a country must be at least 33 per cent of the geographical area.\nS6 : Some land is termed as land put to other non-agricultural uses; this includes settlements, roads, railways, industries, etc.\nP : However the present forest cover is only 23 per cent, much lower than the desired percentage.\nQ : This was felt to be necessary for maintaining the ecological balance.\nR : Some land is termed as wasteland; this includes rocky, arid and desert areas.\nS : This creates difficulties for millions of people who live in the fringe areas of forests and depend upon the forests for their livelihood.",
+   "options": [
+    "PQRS",
+    "SQPR",
+    "QSPR",
+    "QPSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Trade and transport have been very significant in the progress of human life.\nS6 : Thus, trade transport and communication complement each other.\nP : For a long time trade and transport moved within the restricted boundaries of space and time.\nQ : This has been made possible by the development of a fast and efficient transport and communication system.\nR : However, with the developments in the field of science and technology, trade and transport have spread all over the world.\nS : The world has, as a consequence, become one big village and distances have become immaterial or, to be more precise, distances seem to have shrunk.",
+   "options": [
+    "PSQR",
+    "PRSQ",
+    "QSPR",
+    "SQRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Vernacular, B. Rhetoric, C. Parlance, D. Jargon\nList II : 1. Language intended to influence people, 2. Language of ordinary people, 3. Language used for a specialized communication, 4. Language used by a particular group of people",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Internecine, B. Revoke, C. Exonerate, D. Venerable\nList II : 1. Officially cancelling the power of an agreement, 2. To clear someone officially from an earlier accusation, 3. Things occurring between people of same community, 4. Valued and respected",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Atonement, B. Sacrilege, C. Clawback, D. Bandwagon\nList II : 1. Retrieving money already paid, 2. Contaminating a holy place, 3. Involvement of a large number of people in something, 4. Making amends for mistakes",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Felony, B. Restitution, C. Chagrin, D. Diatribe\nList II : 1. A long written piece of criticism, 2. To return a lost or stolen article, 3. Serious crime, 4. Distressed on account of humiliation",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Wrangle, B. Wacky, C. Codex, D. Postscript\nList II : 1. Additional piece of information added to the main text, 2. Amusing and strange, 3. Complicated and prolonged argument, 4. An ancient text",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Inveterate, B. Sangfroid, C. Oracy, D. Interment\nList II : 1. Something that always happens, 2. Ability to express well in speech, 3. Ability to stay calm in difficult situation, 4. Burying the dead",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Ex gratia, B. Suo moto, C. Arraignment, D. Locus standi\nList II : 1. The right or capacity to bring an action, 2. Something that is done for free, 3. On his own motion, 4. To state the charges in a court of law",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Fait accompli, B. Hedonism, C. Hoplarchy, D. Ochlocracy\nList II : 1. Something already decided with no option to deny, 2. Government by the military, 3. Government by the mobs, 4. Pertaining to pleasure",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-2, C-4, D-3",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Nadir, B. Rhapsody, C. Amble, D. Pittance\nList II : 1. Walking slowly, 2. Very small amount of money, 3. Lowest point of something, 4. Written or spoken expressions of praise",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (word/expression/specialised term) with List II (meaning) and select the correct answer using the code given below.\nList I : A. Damp squib, B. Excerpt, C. Rostrum, D. Scourge\nList II : 1. Small raised platform on a stage, 2. Something that causes a great deal of trouble, 3. Situations or events that are less impressive than expected, 4. Small part of a longer text, film or musical piece",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "An underlined word has been used in three sentences S1, S2 and S3. In how many sentences has the word been used correctly? If it has not been correctly used in any of them, mark (d).\nS1 : The <u>cuneiform</u> pattern in the arch of the temples give them a grand appearance.\nS2 : <u>Cuneiform</u> literally means wedge-shaped, and is an ancient form of writing on clay.\nS3 : <u>Cuneiform</u>-shaped geographical features across the desert bear the mark of vigorous wind erosion.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "An underlined word has been used in three sentences S1, S2 and S3. In how many sentences has the word been used correctly? If it has not been correctly used in any of them, mark (d).\nS1 : He displayed real <u>chutzpah</u> while facing the belligerent opposition all by himself.\nS2 : The lawyer displayed rare <u>chutzpah</u> in presenting tectonic evidence in court that changed the track of the case entirely.\nS3 : He ran with <u>chutzpah</u> to secure first prize at the award ceremony.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "An underlined word has been used in three sentences S1, S2 and S3. In how many sentences has the word been used correctly? If it has not been correctly used in any of them, mark (d).\nS1 : It was <u>quotidian</u> on account of the courtiers to take great pains to maintain the dignity of the ailing monarch.\nS2 : The rules of conduct of the highest judiciary are <u>quotidian</u> principles on which rest the very foundations of justice and democracy.\nS3 : His <u>quotidian</u> life is, contrary to what people think, rather unexciting.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "An underlined word has been used in three sentences S1, S2 and S3. In how many sentences has the word been used correctly? If it has not been correctly used in any of them, mark (d).\nS1 : The <u>moribund</u> state of the decaying colony depressed everyone.\nS2 : The strength of the collective remained <u>moribund</u> despite attempts at scuttling unity.\nS3 : Driven by a common purpose, the <u>moribund</u> group decided it would prevail notwithstanding of the adverseness of the situation.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "An underlined word has been used in three sentences S1, S2 and S3. In how many sentences has the word been used correctly? If it has not been correctly used in any of them, mark (d).\nS1 : The Gangetic plains are blessed with historically-significant <u>fecundity</u> on account of its rich soil.\nS2 : The couple sought blessings at the temple that was believed to possess the power to transform childlessness into <u>fecundity</u>.\nS3 : The grass across the prairies made the landscape appear particularly <u>fecund</u>, with cattle grazing by the thousands.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker/expression to make the sentence complete.\n________, the process by which the State took over from the Church the registration of births, death, and marriages was complete by 1792 in Europe.",
+   "options": [
+    "Besides",
+    "However",
+    "Later",
+    "Instead"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker/expression to make the sentence complete.\n________, the matter cannot be settled that easily.",
+   "options": [
+    "Unevenly",
+    "Unfortunately",
+    "Unfortunate",
+    "Whatever"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker/expression to make the sentence complete.\n________, the leader's comments came a day after the party's performance in the region was not encouraging.",
+   "options": [
+    "Despite",
+    "Engagingly",
+    "Moreover",
+    "Endearingly"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker/expression to make the sentence complete.\n________, the squad also has a couple of new faces who are equally well-qualified to play the forthcoming match.",
+   "options": [
+    "While",
+    "Because of",
+    "Meanwhile",
+    "Kind of"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Choose the most appropriate discourse marker/expression to make the sentence complete.\nThe Principal was addressing the students on ways and means of conducting the sports meet of the college. ________, responding to the opinion of one of the athletes, she wanted to learn about how more sports could be included in the meet.",
+   "options": [
+    "In spite of",
+    "While",
+    "Still",
+    "Further"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  }
+ ]
+}

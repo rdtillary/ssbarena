@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 18",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1018,
+ "questions": [
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The Attorney-General of India is appointed by the President of India.\nS6 : He shall receive such remuneration as the President may determine.\nP : In the performance of his duties, the Attorney-General shall have the right of audience in all courts in the territory of India.\nQ : The Attorney-General shall hold office during the pleasure of the President.\nR : Any person qualified to be a judge of the Supreme Court can be appointed for the post.\nS : The duty of the Attorney-General is to give advice to the Government of India upon such legal matters, and to perform such other duties of a legal character, as may from time to time be referred to him or assigned to him by the President, and to discharge the functions conferred on him by or under the Constitution or any other law for the time being in force.",
+   "options": [
+    "PSRQ",
+    "QPRS",
+    "RSPQ",
+    "SRPQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : COVID-19 was a health catastrophe that caused great distress.\nS6 : It triggered the movement of more than 7 million people through lockdown and post-lockdown periods.\nP : India also undertook the Vande Bharat Mission.\nQ : Made-in-India vaccines were sent to more than 90 countries on a commercial and grant basis.\nR : India justified its credentials as a global HADR player deploying Rapid Response Teams to Maldives, Kuwait and Mauritius launching the multiphased mission SAGAR.\nS : During the pandemic, India re-established its credentials as the Pharmacy of the World by supplying medicines and equipment to over 150 countries in the face of daunting logistical challenges.",
+   "options": [
+    "SQRP",
+    "SPRQ",
+    "QPRS",
+    "QRSP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The New Development Bank (NDB) has been instituted with a vision to support and foster infrastructure and sustainable initiatives in emerging economies.\nS6 : India is one of the largest borrowers from the Bank in the sectors of transport, health, water and financial sectors.\nP : The purpose of the Bank is to mobilise resources for infrastructure and sustainable projects in BRICS and other emerging economies.\nQ : Each member country has a shareholding of 20 per cent.\nR : The founding members of the NDB—Brazil, Russia, India, China and South Africa—brought in capital USD 1 billion as initial contribution.\nS : India and other four founding members have equal shareholding in the Bank.",
+   "options": [
+    "PQSR",
+    "SPRQ",
+    "QSRP",
+    "RSQP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Ayurveda literally means 'science of life'.\nS6 : It is about the interrelationships between these aspects.\nP : Ayurveda has evolved from the various Vedic hymns rooted in the fundamental philosophies about life, disease and health.\nQ : Ayurveda takes an integrated view of the physical, mental, spiritual and social aspects of human beings.\nR : The <i>Charaka Samhita</i> and <i>Sushruta Samhita</i>, which developed around 2500 BCE, are the main treatises of Ayurveda.\nS : According to Ayurveda, health is considered a prerequisite for achieving the goals of life, i.e., <i>Dharma, Artha, Kama</i> and <i>Moksha</i>.",
+   "options": [
+    "PRSQ",
+    "SPQR",
+    "QRSP",
+    "QSPR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The National Education Policy, 2020 is an important policy on education.\nS6 : The policy was formulated through consultation process at every stage—from preformulation to formulation and implementation.\nP : To fulfil its objectives, it seeks to bring access, equity, quality, affordability and accountability in education for sustainable development.\nQ : It has come after 34 years, replacing the National Policy on Education, 1986.\nR : The policy also lays emphasis on bringing out the unique capabilities of each student, promoting ethical values, encouraging critical thinking, fostering a culture of research and encouraging rootedness and pride in India.\nS : It aims to transform India into a vibrant knowledge society and global knowledge superpower by making both school and college education more holistic and flexible.",
+   "options": [
+    "PRSQ",
+    "QSPR",
+    "RQSP",
+    "SQRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Cotton is one of the most important cash crops in India, and it makes India an important global player in cotton production.\nS6 : To support the cotton industry, the Government of India regularly announces Minimum Support Price (MSP) for two basic staple groups, viz., medium staple and long staple cotton.\nP : Cotton sustains the livelihood of an estimated 508 million cotton farmers and 40–50 million people engaged in related activities such as cotton processing and trade.\nQ : India's contribution to cotton production comes from around 126 lakh hectares under cotton cultivation which is around 38 per cent of the world area.\nR : The country accounts for around 25 per cent of the total global fibre production.\nS : In the raw material consumption basket of the Indian textile industry, the proportion of cotton is around 60 per cent.",
+   "options": [
+    "PQRS",
+    "SRPQ",
+    "QSRP",
+    "RQSP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : One of the features of humanist culture in Italy was a slackening of the control of religion over human life.\nS6 : There was also a concern at this time with good manners.\nP : Though they were not irreligious, Italians were strongly attracted to material wealth, power and glory.\nQ : He wrote a pamphlet defending acquisition of wealth as a virtue.\nR : In <i>On Pleasure</i>, Lorenzo Valla, another humanist, criticised the Christian injunction against pleasure.\nS : Francesco Barbaro was a humanist from Venice.",
+   "options": [
+    "QRSP",
+    "QPSR",
+    "PSQR",
+    "RSPQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Rural Postal Life Insurance was started in 1995.\nS6 : Therefore, various schemes of PLI and RPLI are very popular amongst eligible clients.\nP : It also aims to spread insurance awareness among the rural population.\nQ : However, PLI and RPLI continue to offer life insurance cover at lower premium rate and higher bonus.\nR : The prime objective of the scheme is to provide insurance cover to the rural public in general and to benefit weaker sections and women workers of rural areas in particular.\nS : With liberalisation of the insurance sector, Postal Life Insurance and Rural Postal Life Insurance are operating in a very competitive market.",
+   "options": [
+    "QRSP",
+    "QPSR",
+    "RPSQ",
+    "RSPQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Digital Locker is a key initiative under Digital India, aimed at transforming India into a digitally empowered society and knowledge economy.\nS6 : These legacy documents can be electronically signed using the eSign facility.\nP : Targeted at the idea of paperless governance, Digital Locker is a platform for issuance and verification of documents and certificates in a digital way.\nQ : Organisations that are registered with Digital Locker can push electronic copies of documents and certificates directly into citizens' lockers.\nR : Citizens can also upload scanned copies of their legacy documents in their accounts.\nS : Indian residents, who sign up for a DigiLocker account, get a dedicated cloud storage space.",
+   "options": [
+    "PSQR",
+    "QSRP",
+    "RSPQ",
+    "SPRQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Nano Mission Programme was initiated in 2007.\nS6 : The efforts of this mission are evident through India's global ranking based on the publications in SCI journals.\nP : The Nano Mission is likely to pave the path for India's domination in cutting-edge science.\nQ : Its goal is to foster, promote and develop all aspects of nanoscience and nanotechnology.\nR : This is an umbrella programme which promotes basic research and focuses on nanotechnology adaptation and transfer to industry for use by masses.\nS : The support under this extends to create skilled human resources, projects related to nanoscience and nanotechnology and building infrastructure of nano S&T labs at several institutes spread across the country.",
+   "options": [
+    "PSRQ",
+    "QRPS",
+    "RPQS",
+    "SPRQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nShe sings much <u>better</u> than I do.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Verb",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nThe story was in all the <u>dailies</u>.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Determiner"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\n<u>Smoking</u> is injurious to health.",
+   "options": [
+    "Participle",
+    "Infinitive",
+    "Gerund",
+    "Verb"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nWhat made you choose the <u>one</u> rather than the other?",
+   "options": [
+    "Pronoun",
+    "Verb",
+    "Number",
+    "Adverb"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nThere is still <u>some</u> water in the bottle.",
+   "options": [
+    "Adverb",
+    "Conjunction",
+    "Determiner",
+    "Verb"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\n<u>Hurray</u>! We have won the match.",
+   "options": [
+    "Interjection",
+    "Conjunction",
+    "Adjective",
+    "Interrogative"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\n<u>Having</u> finished her work, Sharmila left home at 8:00 PM.",
+   "options": [
+    "Participle",
+    "Auxiliary verb",
+    "Adverb",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nMy teacher always moves <u>around</u> in her class while teaching.",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Conjunction",
+    "Noun"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nThe <u>cantankerous</u> men of the town roar around the marketplace.",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Determiner",
+    "Adjective"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word in the sentence.\nIndia is revered as the <u>fountainhead</u> of democracy in the world today.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Interjection"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nOur tragedy today is a general and universal physical fear so long sustained by now that we can even bear it. There are no longer problems of the spirit. There is only the question : When will I be blown up? Because of this, the young man or woman writing today has forgotten the problems of the human heart in conflict with itself which alone can make good writing because only that is worth writing about, worth the agony and the sweat. He must learn them again. He must teach himself that the basest of all things is to be afraid; and, teaching himself that, forget it forever, leaving no room in his workshop for anything but the old verities and truths of the heart, the old universal truths lacking which any story is ephemeral and doomed—love and honour and pity and pride and compassion and sacrifice. Until he does so, he labours under a curse. He writes not of love but of lust, of defeats in which nobody loses anything of value, of victories without hope and, worst of all, without pity or compassion. His griefs grieve on no universal bones, leaving no scars. He writes not of the heart but of the glands.\n\nUntil he relearns these things, he will write as though he stood among and watched the end of man. I decline to accept the end of man. It is easy enough to say that man is immortal simply because he will endure : that when the last dingdong of doom has clanged and faded from the last worthless rock hanging tideless in the last red and dying evening, that even then there will still be one more sound : that of his puny inexhaustible voice, still talking.\n\nI refuse to accept this. I believe man will not merely endure : he will prevail. He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice.\n\nThe tragedy of our times is",
+   "options": [
+    "we are unable to bear pain",
+    "we have forgotten the problems of the human heart",
+    "we have learnt to bear general and universal physical fear",
+    "the fear of the spirit"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nOur tragedy today is a general and universal physical fear so long sustained by now that we can even bear it. There are no longer problems of the spirit. There is only the question : When will I be blown up? Because of this, the young man or woman writing today has forgotten the problems of the human heart in conflict with itself which alone can make good writing because only that is worth writing about, worth the agony and the sweat. He must learn them again. He must teach himself that the basest of all things is to be afraid; and, teaching himself that, forget it forever, leaving no room in his workshop for anything but the old verities and truths of the heart, the old universal truths lacking which any story is ephemeral and doomed—love and honour and pity and pride and compassion and sacrifice. Until he does so, he labours under a curse. He writes not of love but of lust, of defeats in which nobody loses anything of value, of victories without hope and, worst of all, without pity or compassion. His griefs grieve on no universal bones, leaving no scars. He writes not of the heart but of the glands.\n\nUntil he relearns these things, he will write as though he stood among and watched the end of man. I decline to accept the end of man. It is easy enough to say that man is immortal simply because he will endure : that when the last dingdong of doom has clanged and faded from the last worthless rock hanging tideless in the last red and dying evening, that even then there will still be one more sound : that of his puny inexhaustible voice, still talking.\n\nI refuse to accept this. I believe man will not merely endure : he will prevail. He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice.\n\nWhat must writers learn again?",
+   "options": [
+    "The lessons of life",
+    "The problems of a heart in conflict with itself",
+    "To be afraid",
+    "To be fearless"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nOur tragedy today is a general and universal physical fear so long sustained by now that we can even bear it. There are no longer problems of the spirit. There is only the question : When will I be blown up? Because of this, the young man or woman writing today has forgotten the problems of the human heart in conflict with itself which alone can make good writing because only that is worth writing about, worth the agony and the sweat. He must learn them again. He must teach himself that the basest of all things is to be afraid; and, teaching himself that, forget it forever, leaving no room in his workshop for anything but the old verities and truths of the heart, the old universal truths lacking which any story is ephemeral and doomed—love and honour and pity and pride and compassion and sacrifice. Until he does so, he labours under a curse. He writes not of love but of lust, of defeats in which nobody loses anything of value, of victories without hope and, worst of all, without pity or compassion. His griefs grieve on no universal bones, leaving no scars. He writes not of the heart but of the glands.\n\nUntil he relearns these things, he will write as though he stood among and watched the end of man. I decline to accept the end of man. It is easy enough to say that man is immortal simply because he will endure : that when the last dingdong of doom has clanged and faded from the last worthless rock hanging tideless in the last red and dying evening, that even then there will still be one more sound : that of his puny inexhaustible voice, still talking.\n\nI refuse to accept this. I believe man will not merely endure : he will prevail. He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice.\n\nA writer's workshop should be filled with",
+   "options": [
+    "stories of love and lust",
+    "stories of victories",
+    "universal truths",
+    "ephemeral facts"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nOur tragedy today is a general and universal physical fear so long sustained by now that we can even bear it. There are no longer problems of the spirit. There is only the question : When will I be blown up? Because of this, the young man or woman writing today has forgotten the problems of the human heart in conflict with itself which alone can make good writing because only that is worth writing about, worth the agony and the sweat. He must learn them again. He must teach himself that the basest of all things is to be afraid; and, teaching himself that, forget it forever, leaving no room in his workshop for anything but the old verities and truths of the heart, the old universal truths lacking which any story is ephemeral and doomed—love and honour and pity and pride and compassion and sacrifice. Until he does so, he labours under a curse. He writes not of love but of lust, of defeats in which nobody loses anything of value, of victories without hope and, worst of all, without pity or compassion. His griefs grieve on no universal bones, leaving no scars. He writes not of the heart but of the glands.\n\nUntil he relearns these things, he will write as though he stood among and watched the end of man. I decline to accept the end of man. It is easy enough to say that man is immortal simply because he will endure : that when the last dingdong of doom has clanged and faded from the last worthless rock hanging tideless in the last red and dying evening, that even then there will still be one more sound : that of his puny inexhaustible voice, still talking.\n\nI refuse to accept this. I believe man will not merely endure : he will prevail. He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice.\n\nAccording to the author, the end of man is untenable because",
+   "options": [
+    "of his inexhaustible voice",
+    "of his endurance",
+    "of his mortal life",
+    "of his spirit, born of his soul"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nOur tragedy today is a general and universal physical fear so long sustained by now that we can even bear it. There are no longer problems of the spirit. There is only the question : When will I be blown up? Because of this, the young man or woman writing today has forgotten the problems of the human heart in conflict with itself which alone can make good writing because only that is worth writing about, worth the agony and the sweat. He must learn them again. He must teach himself that the basest of all things is to be afraid; and, teaching himself that, forget it forever, leaving no room in his workshop for anything but the old verities and truths of the heart, the old universal truths lacking which any story is ephemeral and doomed—love and honour and pity and pride and compassion and sacrifice. Until he does so, he labours under a curse. He writes not of love but of lust, of defeats in which nobody loses anything of value, of victories without hope and, worst of all, without pity or compassion. His griefs grieve on no universal bones, leaving no scars. He writes not of the heart but of the glands.\n\nUntil he relearns these things, he will write as though he stood among and watched the end of man. I decline to accept the end of man. It is easy enough to say that man is immortal simply because he will endure : that when the last dingdong of doom has clanged and faded from the last worthless rock hanging tideless in the last red and dying evening, that even then there will still be one more sound : that of his puny inexhaustible voice, still talking.\n\nI refuse to accept this. I believe man will not merely endure : he will prevail. He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice.\n\nThe word 'puny' means",
+   "options": [
+    "brave",
+    "daring",
+    "tiny",
+    "doomed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPeople do not understand the nature or ramifications of most educational changes. They become involved in change voluntarily or involuntarily and in either case experience ambivalence about its meanings, form, and consequences. I have implied that there are a number of things at stake—changes in goals, skills, philosophy or beliefs, behaviour, etc. Subjectively these different aspects are experienced in a diffuse, incoherent manner. Change often is not conceived of as being multidimensional. Objectively, it is possible to clarify the meaning of an educational change by identifying and describing its separate dimensions. Ignorance of these dimensions explains a number of interesting phenomena in the field of educational changes : for example, why some people accept an innovation they do not understand; why some aspects of a change are implemented and others not; why strategies for change neglect certain essential components.\n\nThe concept of objective reality is tricky. Reality is always defined by individuals and groups. But individuals and groups interact to produce social phenomena (constitutions, laws, policies, educational change programmes), which exist outside any given individual. There is also the danger that the objective reality is only the reflection of the producers of change and thus simply a glorified version of their subjective conceptions. We can reduce this problem by following the practice of posing double questions : \"What is the existing conception of reality on a given issue?\" Followed quickly by \"says who?\"\n\nPeople do not understand the nature or ramifications of educational change because",
+   "options": [
+    "they do not understand the multidimensional character of change",
+    "they see the certainty in the change",
+    "they are ambiguous in their decision",
+    "it takes time and hard work"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPeople do not understand the nature or ramifications of most educational changes. They become involved in change voluntarily or involuntarily and in either case experience ambivalence about its meanings, form, and consequences. I have implied that there are a number of things at stake—changes in goals, skills, philosophy or beliefs, behaviour, etc. Subjectively these different aspects are experienced in a diffuse, incoherent manner. Change often is not conceived of as being multidimensional. Objectively, it is possible to clarify the meaning of an educational change by identifying and describing its separate dimensions. Ignorance of these dimensions explains a number of interesting phenomena in the field of educational changes : for example, why some people accept an innovation they do not understand; why some aspects of a change are implemented and others not; why strategies for change neglect certain essential components.\n\nThe concept of objective reality is tricky. Reality is always defined by individuals and groups. But individuals and groups interact to produce social phenomena (constitutions, laws, policies, educational change programmes), which exist outside any given individual. There is also the danger that the objective reality is only the reflection of the producers of change and thus simply a glorified version of their subjective conceptions. We can reduce this problem by following the practice of posing double questions : \"What is the existing conception of reality on a given issue?\" Followed quickly by \"says who?\"\n\nPeople would accept an innovation with understanding, if",
+   "options": [
+    "they find meaning of the innovation in their use",
+    "there is clarity regarding its aspects",
+    "they themselves learn to innovate in their contexts",
+    "they work with their immediate and distant colleagues"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPeople do not understand the nature or ramifications of most educational changes. They become involved in change voluntarily or involuntarily and in either case experience ambivalence about its meanings, form, and consequences. I have implied that there are a number of things at stake—changes in goals, skills, philosophy or beliefs, behaviour, etc. Subjectively these different aspects are experienced in a diffuse, incoherent manner. Change often is not conceived of as being multidimensional. Objectively, it is possible to clarify the meaning of an educational change by identifying and describing its separate dimensions. Ignorance of these dimensions explains a number of interesting phenomena in the field of educational changes : for example, why some people accept an innovation they do not understand; why some aspects of a change are implemented and others not; why strategies for change neglect certain essential components.\n\nThe concept of objective reality is tricky. Reality is always defined by individuals and groups. But individuals and groups interact to produce social phenomena (constitutions, laws, policies, educational change programmes), which exist outside any given individual. There is also the danger that the objective reality is only the reflection of the producers of change and thus simply a glorified version of their subjective conceptions. We can reduce this problem by following the practice of posing double questions : \"What is the existing conception of reality on a given issue?\" Followed quickly by \"says who?\"\n\nWhat is the caution the author sounds with regard to 'objective reality'?",
+   "options": [
+    "Objective reality is a collective reality which may have many problems",
+    "Objective reality may be influenced by subjective thinking and considerations",
+    "Objective reality is the collective influence of all people",
+    "Objective considerations are part of the subjective reality and thus they are interrelated"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPeople do not understand the nature or ramifications of most educational changes. They become involved in change voluntarily or involuntarily and in either case experience ambivalence about its meanings, form, and consequences. I have implied that there are a number of things at stake—changes in goals, skills, philosophy or beliefs, behaviour, etc. Subjectively these different aspects are experienced in a diffuse, incoherent manner. Change often is not conceived of as being multidimensional. Objectively, it is possible to clarify the meaning of an educational change by identifying and describing its separate dimensions. Ignorance of these dimensions explains a number of interesting phenomena in the field of educational changes : for example, why some people accept an innovation they do not understand; why some aspects of a change are implemented and others not; why strategies for change neglect certain essential components.\n\nThe concept of objective reality is tricky. Reality is always defined by individuals and groups. But individuals and groups interact to produce social phenomena (constitutions, laws, policies, educational change programmes), which exist outside any given individual. There is also the danger that the objective reality is only the reflection of the producers of change and thus simply a glorified version of their subjective conceptions. We can reduce this problem by following the practice of posing double questions : \"What is the existing conception of reality on a given issue?\" Followed quickly by \"says who?\"\n\nWhich two words in the passage mean the opposite of the word 'whole'?",
+   "options": [
+    "Version and ramifications",
+    "Phenomena and programmes",
+    "Components and dimensions",
+    "Conceptions and programmes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPeople do not understand the nature or ramifications of most educational changes. They become involved in change voluntarily or involuntarily and in either case experience ambivalence about its meanings, form, and consequences. I have implied that there are a number of things at stake—changes in goals, skills, philosophy or beliefs, behaviour, etc. Subjectively these different aspects are experienced in a diffuse, incoherent manner. Change often is not conceived of as being multidimensional. Objectively, it is possible to clarify the meaning of an educational change by identifying and describing its separate dimensions. Ignorance of these dimensions explains a number of interesting phenomena in the field of educational changes : for example, why some people accept an innovation they do not understand; why some aspects of a change are implemented and others not; why strategies for change neglect certain essential components.\n\nThe concept of objective reality is tricky. Reality is always defined by individuals and groups. But individuals and groups interact to produce social phenomena (constitutions, laws, policies, educational change programmes), which exist outside any given individual. There is also the danger that the objective reality is only the reflection of the producers of change and thus simply a glorified version of their subjective conceptions. We can reduce this problem by following the practice of posing double questions : \"What is the existing conception of reality on a given issue?\" Followed quickly by \"says who?\"\n\nWhich of the following sums up the idea of the author?",
+   "options": [
+    "Change is subjective and warrants objectivity from conceptualisation to implementation",
+    "Subjectivity cannot be ruled out by describing the main dimensions of change",
+    "It is difficult to conceptualise the change which satisfies all sections with understanding",
+    "Change has to be conceptualised collectively in its many dimensions, and dealt with objectively"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  }
+ ]
+}

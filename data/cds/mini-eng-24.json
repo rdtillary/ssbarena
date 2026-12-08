@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 24",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1024,
+ "questions": [
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe persevered ________ difficulties.",
+   "options": [
+    "despite of",
+    "because of",
+    "although",
+    "in spite of"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe walked slowly ________ his bandaged leg.",
+   "options": [
+    "though",
+    "because of",
+    "although",
+    "in spite of"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe accepted the car ________ his claim for ₹50,000.",
+   "options": [
+    "in spite of",
+    "in lieu of",
+    "despite of",
+    "in front of"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nI'll phone you sometime ________ the afternoon.",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "into"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe raised several questions ________ the future of the organisation.",
+   "options": [
+    "concern to",
+    "concerned for",
+    "concerning",
+    "concerned with"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe is the gentleman whose name is written ________ the board.",
+   "options": [
+    "that",
+    "with",
+    "in",
+    "on"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ his negligence the company suffered a heavy loss.",
+   "options": [
+    "In accordance with",
+    "Instead of",
+    "On account of",
+    "In front of"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ the resistance offered by the culprit, he was arrested by the police.",
+   "options": [
+    "Regarding",
+    "Respecting",
+    "Notwithstanding",
+    "Considering"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ his illness, he could not finish the work on time.",
+   "options": [
+    "Subsequent for",
+    "As a consequence of",
+    "In consequence to",
+    "On account"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ rope ladders they scaled the wall.",
+   "options": [
+    "By means of",
+    "Throughout the",
+    "For the sake of",
+    "By way"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nHe is diligent; therefore ________.",
+   "options": [
+    "he will not succeed",
+    "he can't succeed",
+    "he will succeed",
+    "he succeed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nA bomb went off in the city centre, but fortunately ________.",
+   "options": [
+    "only few hurt",
+    "somebody was hurt",
+    "nobody was hurt",
+    "everybody was hurt"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nEach of the scholars ________.",
+   "options": [
+    "have done well",
+    "has done well",
+    "shall done well",
+    "will done well"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nHe asked whether either of the brothers ________.",
+   "options": [
+    "were at home",
+    "are at home",
+    "was at home",
+    "have come home"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nOne cannot be too careful of ________.",
+   "options": [
+    "his good name",
+    "their good name",
+    "whether good name",
+    "one's good name"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nThe applicant is the native of this country, so he has the right ________.",
+   "options": [
+    "to have vote",
+    "to vote",
+    "of vote",
+    "at vote"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nNo sooner had he returned ________.",
+   "options": [
+    "than he was off again",
+    "but he was off again",
+    "therefore went away",
+    "thence went away"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nFortunately the news ________.",
+   "options": [
+    "wasn't as bad as we expected",
+    "weren't as bad as we expected",
+    "couldn't as bad as we expected",
+    "happened with as bad as we expected"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nWhen I was on holiday, ________.",
+   "options": [
+    "my whole luggage were stolen",
+    "my part luggage was stolen",
+    "all my luggage was stolen",
+    "my some luggage was stolen"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nI got up very early, ________.",
+   "options": [
+    "but Jack got up much before",
+    "but Jack got up even before",
+    "but Jack got up earlier to me",
+    "but Jack got up even earlier"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat is the writers' idea of 'truth' in the paragraph?",
+   "options": [
+    "Truth and divinity go hand-in-hand",
+    "Truth can be told and avoided conveniently",
+    "Truth is a compulsion sometimes",
+    "Truth may be a choice of ancient Grecians"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhy do men love lies?",
+   "options": [
+    "For advantage",
+    "For the love of lying",
+    "For the sake of lies",
+    "A lie is imaginative"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhich metaphor is used in the passage to compare the value of truth and lies?",
+   "options": [
+    "Pearls versus diamonds",
+    "Beauty versus plain unadorned truth",
+    "Ease versus difficulty",
+    "Deception versus sincerity"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat literary device does the author use when he says, \"truth is naked\"?",
+   "options": [
+    "symbolism",
+    "personification",
+    "allegory",
+    "paradox"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nWhat is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief; affecting free-will in thinking, as well as in acting. And though the sects of philosophers of that kind be gone, yet there remain certain discoursing wits, which are of the same veins, though there be not so much blood in them, as was in those of the ancients. But it is not only the difficulty and labour, which men take in finding out of truth, nor again, that when it is found, it imposeth upon men's thoughts, that doth bring lies in favour; but a natural though corrupt love of the lie itself. One of the later school of the Grecians, examineth matter, and is at a stand to think what should be in it, that men should love lies; where neither they make for pleasure as with poets, nor for advantage, as with the merchants; but for the lie's sake. But I cannot tell; this same truth, is a naked, and open day-light, that doth not show the masks, and mummeries, and triumphs, of the world, half so stately and daintily as candle-lights. Truth may perhaps come to the price of a pearl, that showeth best by day; but it will not rise to the price of a diamond, or carbuncle, that showeth best in varied lights. A mixture of a lie doth ever add pleasure. Doth any man doubt, that if there were taken out of men's minds, vain opinions, flattering hopes, false valuations, imaginations as one would, and the like, but it would leave the minds, of a number of men, poor shrunken things, full of melancholy and indisposition, and unpleasing to themselves?\n\nWhat would happen if truths were not mixed with lies?",
+   "options": [
+    "There would not be any pleasure in the pursuit of truth",
+    "Truth would be clear and undiluted",
+    "Lies would no longer be necessary",
+    "The beauty of truth would shine forth"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAccording to the author, legal literacy",
+   "options": [
+    "needs to be interpreted and understood in consonance with elements of social custom and justice",
+    "needs to be interpreted and understood in consonance with elements of economic and psychological factors and law",
+    "needs to be interpreted and understood in terms of unjust existence of human being and justice",
+    "needs to be interpreted and understood in consonance with elements of environmental conservation and law"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAs a citizen one is supposed to",
+   "options": [
+    "make a balance between the legal aspects and cultural existence",
+    "give a priority to our cultural existence.",
+    "give a priority to constitutional provisions.",
+    "know that knowledge about constitutional regulation is an impediment to cultural existence."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nThe above passage deals in",
+   "options": [
+    "Law and Justice",
+    "Legal Literacy",
+    "Literacy and Education",
+    "Constitutional Law"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nAccording to the writer 'diverse combinatory prowess' means",
+   "options": [
+    "A process of evolving a legal and constitutional system of cohesive elements.",
+    "A provision of evolving a law of customary practices by avoiding constitutional provisions",
+    "A provision of evolving constitutional laws by neglecting customary practices",
+    "A process of combining contrasting elements into a competent legal mechanism"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nThe 'law' is an enterprise that seeks to rule us all from cradle to the grave, whether as constitution confronting custom, or as custom confronting constitution, and often indeed as the diverse combinatory prowess of both. The very notion of enterprise suggests risk-taking i.e., risk as a site for both opportunity as well as failure for regulation or felicitation of approved social conduct. At the same moment, this coupling of the constitutional and custom is at the outset designed to pluralise the notion of legal literacy, a message yet to be fully constructed and conveyed co-equally to those who govern us and those who would resist domination. As citizens, we are supposed to know the law made by the state, whether we intend to obey it or break it. As members of cultural and religious communities, we also need to know the norms that define our membership of these collectives. Often, our identity and obligations as members of a political society and of diverse memberships within cultural and religious communities constitute spheres of peaceful coexistence. Often, too these collide. To decide what obligations ought to have precedence, each one of us in collision situations has to know a great deal about the law of the state and that constituting community and identity other than the political. Literacy in state law is important but never enough for an understanding of multiple sources of obligations that constantly press upon us. This invites engagement with many difficult questions including what we may want to mean by literacy, law, domination, and resistance. Further, the question always is : how far do resources of legal literacy endow us with resources of justice for all and care of self and care for others?\n\nWhich among the following is closest in meaning to the word 'resistance'?",
+   "options": [
+    "conforming",
+    "promotion",
+    "defiance",
+    "liberating"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  }
+ ]
+}

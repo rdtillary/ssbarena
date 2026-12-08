@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 10",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1210,
+ "questions": [
+  {
+   "q": "If √(2 + √(2 + √(2 + √(2 + ...)))) = cosecθ, then what is sinθ equal to?",
+   "options": [
+    "1",
+    "√3/2",
+    "1/√2",
+    "1/2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 8sinθ − cosθ = 4, where 0 < θ < π/2, then what is cosecθ equal to?",
+   "options": [
+    "1",
+    "3/2",
+    "5/3",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 2tanθ = sec²θ − 2, where 0 < θ < π/2, then what is cotθ equal to?",
+   "options": [
+    "√2 − 1",
+    "√2 + 1",
+    "√3 − 1",
+    "√3 + 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is (secθ − tanθ) − √[(1 − sinθ)/(1 + sinθ)] equal to?",
+   "options": [
+    "0",
+    "2tanθ",
+    "2secθ",
+    "sinθ + cosθ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If cotθ = √7, then what is (cosec²θ − sec²θ)/(cosec²θ + sec²θ) equal to?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "3/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The difference between the two acute angles in a right-angled triangle is π/12 radian. One of the acute angles of the triangle is",
+   "options": [
+    "60°",
+    "57·5°",
+    "52·5°",
+    "47·5°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If α and β are the roots of the equation log₁₀[998 + √(x² − 18x + 76)] = 3 then what is (α − β)² equal to?",
+   "options": [
+    "16",
+    "25",
+    "36",
+    "49"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If x⁴ + y⁴ = 14x²y², then consider the following :\nI. log₁₀(x² + y²) = log₁₀x + log₁₀y + 2log₁₀2\nII. log₁₀(x² − y²) = log₁₀x + log₁₀y + log₁₀2 + 0·5log₁₀3\nWhich of the above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Which of the following is/are the factor(s) of (3x + y)² + (3x + y)(x + 5y) − 20(x + 5y)²?\nI. (4x + 13y)\nII. (x + 19y)\nSelect the correct answer using the code given below.",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is [x/(x − y) + y/(y − z) + z/(z − x)] / [(x + y)/(x − y) + (y + z)/(y − z) + (z + x)/(z − x) + 3] equal to?",
+   "options": [
+    "1",
+    "1/2",
+    "1/3",
+    "1/4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let p sin²α + q cos²α = m, q sin²β + p cos²β = n; p ≠ m, n and q ≠ m, n.\nWhat is (tanα/tanβ)² equal to?",
+   "options": [
+    "−(m − q)(n − q)/[(m − p)(n − p)]",
+    "−(m − q)(n − p)/[(m − p)(n − q)]",
+    "(m − q)(n − q)/[(m − p)(n − p)]",
+    "(m − q)(n − p)/[(m − p)(n − q)]"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let p sin²α + q cos²α = m, q sin²β + p cos²β = n; p ≠ m, n and q ≠ m, n.\nIf α and β are complementary angles, then which one of the following is correct?",
+   "options": [
+    "mn − 1 = 0",
+    "mn + 1 = 0",
+    "m + n = 0",
+    "m − n = 0"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let cosecθ − sinθ = p and secθ − cosθ = q.\nWhat is (p sinθ + q cosθ) equal to?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let cosecθ − sinθ = p and secθ − cosθ = q.\nWhat is p²q²(p² + q² + 3) equal to?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let sinα/sinβ = 4√2/3 and cosα/cosβ = 2√3/9.\nWhat is tan²α equal to?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

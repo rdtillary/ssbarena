@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 30",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1230,
+ "questions": [
+  {
+   "q": "What is the digit at the 100th place of number (225)⁴⁰ ?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If a, b, c, d are natural numbers, then how many possible remainders are there when 1ᵃ + 2ᵇ + 3ᶜ + 4ᵈ is divided by 10 ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If n is a natural number, then what is the sum of all distinct remainders of 4ⁿ + 6ⁿ + 9ⁿ + 11ⁿ when divided by 10 for various values of n ?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "When the number (12345678910111213 ... 99100) is divided by 16, what will be the remainder ?",
+   "options": [
+    "15",
+    "12",
+    "4",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A, B, C, D can complete a work in 3, 6, 9, 12 hours respectively. Further, only one person can work at a time in each hour and nobody can work for two consecutive hours. It is not necessary to engage all. What is the minimum number of hours that they will take to finish the work ?",
+   "options": [
+    "36/25",
+    "12/5",
+    "4",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If p = ∛(a + √(a² + b³)) + ∛(a − √(a² + b³)), then what is p³ + 3bp equal to ?",
+   "options": [
+    "−2a",
+    "a",
+    "2a",
+    "3a"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A plank of wood 4·25 m long and 3·4 m wide is to be cut into square pieces of equal size. How many square pieces of largest size can be cut from the plank, if no wastage is allowed ?",
+   "options": [
+    "45",
+    "90",
+    "400",
+    "500"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the HCF of x⁴ − 13x²y² − 300y⁴, x³ − 4x²y − 4xy² − 5y³ and x³ − 125y³ ?",
+   "options": [
+    "x − 5y",
+    "x + 5y",
+    "x² + 5xy + 25y²",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "If HCF of 768 and x⁶y² is 32xy for natural numbers x ≥ 2, y ≥ 2, then what is the value of (x + y) ?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the smallest natural number n such that (n + 1) × n × (n − 1) × (n − 2) × ... 3 × 2 × 1 is divisible by 910 ?",
+   "options": [
+    "91",
+    "90",
+    "13",
+    "12"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The expression 555⁷⁷⁷ + 777⁵⁵⁵ is divisible by which of the following ?\n1. 2\n2. 3\n3. 37\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Consider the following statements :\n1. If (3m³ + 2m² + 5m + n)/m is not an integer, where m and n are integers, then n is not divisible by m.\n2. 5(8ᵐ) + 2³ᵐ is divisible by 48 for all whole numbers m.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The sum of two positive numbers is 40. If the GM of these two numbers is lower than their AM by 20%, then what is the difference between the two numbers ?",
+   "options": [
+    "12",
+    "18",
+    "24",
+    "28"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "50 men can complete a work in 40 days. They begin the work together but a batch of 5 men left after each period of 10 days. What is the time to complete the work ?",
+   "options": [
+    "45 days",
+    "50 days",
+    "55 days",
+    "60 days"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If x = 1/(2 + 3/(4 + 5/(6 + 7/(8 + 9/10)))), then which one of the following is correct ?",
+   "options": [
+    "0 < x < 0·5",
+    "x = 0·5",
+    "0·5 < x < 1·0",
+    "x > 1·0"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  }
+ ]
+}

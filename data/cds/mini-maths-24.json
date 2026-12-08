@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 24",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1224,
+ "questions": [
+  {
+   "q": "A 4-digit number N has exactly 15 distinct divisors. What is the total number of distinct divisors of N² ?",
+   "options": [
+    "16",
+    "30",
+    "45",
+    "225"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If p, q and r are the lengths (in cm) of the sides of a right-angled triangle, then (p − q − r)(q − r − p)(r − p − q) is always",
+   "options": [
+    "Positive only",
+    "Negative only",
+    "Non-positive only",
+    "Non-negative only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the minimum value of (a⁸ + a⁴ + 1)(b⁸ + b⁴ + 1)/(a⁴b⁴), where a > 0, b > 0 ?",
+   "options": [
+    "1",
+    "4",
+    "9",
+    "16"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "In a class containing 200 students, n students prefer both tea and coffee; 2n students prefer coffee, 3n students prefer tea; 4n students prefer neither tea nor coffee. What is the value of n ?",
+   "options": [
+    "20",
+    "25",
+    "30",
+    "35"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "Let ABC be a triangle with area 36 square cm. If AB = 9 cm, BC = 12 cm and ∠ABC = θ, then what is cosθ equal to ?",
+   "options": [
+    "√5/3",
+    "√5/4",
+    "1/3",
+    "2/3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let n be a natural number. The HCF of n, n + 10 is 10. If the LCM is x (a 2-digit number), then how many values of x are possible ?",
+   "options": [
+    "Only one",
+    "Only two",
+    "Only three",
+    "More than three"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is HCF of a⁴ + 2a³ + 3a² + 2a + 1 and a⁶ − 2a³ + 1 ?",
+   "options": [
+    "a³ + 3a² + 2a + 1",
+    "a³ + a² + a + 1",
+    "(a² + a + 1)²",
+    "(a² − a + 1)²"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "If the roots of the equation x² − (k − 2)x + (k + 1) = 0 are equal, then what are the values of k ?",
+   "options": [
+    "0, 4",
+    "0, 8",
+    "4, 4",
+    "2, 6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is [(cosθ − sinθ + 1)/(cosθ + sinθ − 1)](cotθ − cosecθ) equal to ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is (sinθ − 2sin³θ)/(2cos³θ − cosθ) equal to ?",
+   "options": [
+    "sin²θ",
+    "cos²θ",
+    "cotθ",
+    "tanθ"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The mean weight of 150 students in a class is 60 kg. The mean weight of boys in the class is 70 kg and that of girls is 55 kg. What is the ratio of number of boys to number of girls ?",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "2 : 1",
+    "2 : 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Two towers A and B of height 23 m and 11 m respectively, stand 9 m apart. A straight rod is joined to the two tops of the towers. A monkey sitting on the top of A, climbs the rod to reach the top of B. If the monkey takes 5 minutes to reach the other end, what is the average speed of the monkey ?",
+   "options": [
+    "10 m/min",
+    "5 m/min",
+    "10 cm/sec",
+    "5 cm/sec"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A spherical wooden ball of radius r is to be divided into eight identical parts by cutting by planes passing through the same diameter. What is the surface area of each final piece ?",
+   "options": [
+    "πr²/3",
+    "3πr²/2",
+    "2πr²/3",
+    "4πr²/3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A trolley with two wheels one metre apart is moved clockwise on the circular track around a ground with radius 50 m (described by right wheel). If the size of each wheel is of 1 foot radius and the right wheel turns 1000 times, how many times will the other wheel turn ?",
+   "options": [
+    "1010",
+    "1015",
+    "1020",
+    "1025"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "What is the remainder when 70 × 71 × 72 × 73 × 74 × 75 × 76 × 77 × 78 × 79 is divided by 1000 ?",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "0"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  }
+ ]
+}

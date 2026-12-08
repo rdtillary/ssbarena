@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 7",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1007,
+ "questions": [
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Ensue, B. Morass, C. Imbroglio, D. Potpourri\nList II : 1. Muddy ground, 2. Complex disputes, 3. Collection of different things, 4. To happen as a result",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Malversation, B. Conundrum, C. Incessant, D. Mulct\nList II : 1. Continuing without a break, 2. Confusing problem, 3. Extracting money in the form of taxes, 4. Corrupt behaviour of a public servant",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Impugn, B. Spew, C. Harangue, D. Gibberish\nList II : 1. Meaningless words, 2. Expressing doubts about something, 3. Flowing out of something in a forceful way, 4. Aggressive lecturing",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Caveat, B. Amble, C. Acolyte, D. Archaic\nList II : 1. Old-fashioned, 2. Warning, 3. Walking at a slow pace, 4. Ardent follower",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Kernel, B. Brook, C. Jinx, D. Solace\nList II : 1. Something that causes bad luck, 2. Small stream, 3. Something that gives feeling of comfort, 4. Soft part inside a seed",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Feat, B. Fate, C. Fathom, D. Faux pas\nList II : 1. The development of events outside a person's control, 2. Used to measure depth of water, 3. An embarrassing mistake, 4. An achievement requiring great courage",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Semitic, B. Seminary, C. Send off, D. Semblance\nList II : 1. Similarity of appearance, 2. Training college for priests, 3. A family of languages that includes Hebrew, 4. Wish good luck to person leaving",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Hatch, B. Haughty, C. Gruff, D. Gruelling\nList II : 1. Rough and low in pitch, 2. Arrogant behaviour, 3. Tiring and demanding, 4. A door in an aircraft",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Extirpate, B. Extol, C. Extremity, D. Expunge\nList II : 1. Praise enthusiastically, 2. Farthest point, 3. To remove completely, 4. Destroy completely",
+   "options": [
+    "A-4, B-2, C-1, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-2, C-1, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I (Word/Expression) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Devious, B. Devolution, C. Detriment, D. Detract\nList II : 1. Cause something to seem less valuable, 2. Skilful in using underhand tactics, 3. Transfer of power from higher to lower government, 4. The state of being harmed or damaged",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (71)",
+   "options": [
+    "recognized",
+    "recognize",
+    "recognizing",
+    "been recognized"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (72)",
+   "options": [
+    "ought to",
+    "should",
+    "must",
+    "may"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (73)",
+   "options": [
+    "on",
+    "in",
+    "for",
+    "with"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (74)",
+   "options": [
+    "unequal",
+    "inequal",
+    "inequality",
+    "equal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (75)",
+   "options": [
+    "these",
+    "those",
+    "that",
+    "some"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (76)",
+   "options": [
+    "also",
+    "with",
+    "to",
+    "for"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (77)",
+   "options": [
+    "suggested",
+    "suggesting",
+    "have suggested",
+    "suggest"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (78)",
+   "options": [
+    "numeracy",
+    "number",
+    "proficiency",
+    "calculation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (79)",
+   "options": [
+    "no",
+    "any",
+    "few",
+    "some"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nIt is increasingly (71) ____ that learning levels within many countries are highly unequal. This (72) ____ be happening because of institutional features of school systems, such as early streaming, regional diversity (73) ____ expenditure or political engagement, (74) ____ access to education, and non-equitable access to different types of providers. Among the developed countries, (75) ____ with more equal learning outcomes (76) ____ have better average learning outcomes, (77) ____ that appropriate interventions in the education sector may have positive effects on both equality and the quality of education. Economic inequality is associated with the distribution of (78) ____ skills among adults, although the direction of causation is unclear. Arguably, (79) ____ society will ever reach total equality in the learning outcomes of every individual. (80) ____ in learning outcomes may depend on individual ability and motivation, as well as the type of background one comes from and the types of resources one has access to.\n\nBlank (80)",
+   "options": [
+    "Difference",
+    "Different",
+    "Differentiated",
+    "Differences"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nNot ________ metal is necessarily solid in its natural state.",
+   "options": [
+    "each",
+    "every",
+    "all",
+    "any"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nThe reminder has gone out on ________ occasions, requiring personnel to complete their personal files.",
+   "options": [
+    "further",
+    "several",
+    "untold",
+    "most"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nIt is important for people to work ________ their co-workers in the office to ensure maximum productivity.",
+   "options": [
+    "for",
+    "into",
+    "with",
+    "over"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nYou can choose ________ shirt you like from the collection available in the shop.",
+   "options": [
+    "whatever",
+    "whatsoever",
+    "whichever",
+    "which"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nDepending on your preference, you can choose to complete either or ________ courses being offered by the university.",
+   "options": [
+    "some",
+    "many",
+    "any",
+    "both"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used most appropriately.\nWords : Dairy, Dreary, Diary\n1. She quietly stored all her sacred memories in her private <u>dairy</u>.\n2. The proceedings of the meeting went on and on and were quite <u>dreary</u>.\n3. They always bought their milk products from the local <u>diary</u>.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used most appropriately.\nWords : Braid, Beard, Brood\n1. The engineers were asked to <u>braid</u> the river by converting it into single body with the aid of an artificial dam.\n2. Wise men, they say, often sport a <u>beard</u>.\n3. Among certain avian species the males are known to <u>brood</u> the eggs laid by females.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 3 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used most appropriately.\nWords : Lesion, Legion, Lesson\n1. The scan of the affected area indicated the presence of a life-threatening <u>lesion</u>.\n2. He had a <u>legion</u> of followers who hung on to his every word.\n3. It is important to <u>lesson</u> the burden of others as we venture through life.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used most appropriately.\nWords : Depose, Deplore, Deport\n1. The director asked the actor to <u>depose</u> himself and instead act naturally.\n2. The people are enthusiastically declaring that they <u>deplore</u> the salutary impact of the decisions taken by the administration.\n3. Under extreme circumstances, the government can <u>deport</u> someone from a country.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "2 only",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used most appropriately.\nWords : Bate, Bait, Bade\n1. Those who had gathered for the unveiling were asked to <u>bate</u> their curiosity.\n2. They set the <u>bait</u> to capture the leopard for tagging.\n3. He reluctantly <u>bade</u> goodbye to his belongings.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 only",
+    "2 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  }
+ ]
+}

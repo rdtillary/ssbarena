@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 11",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1111,
+ "questions": [
+  {
+   "q": "Consider the following statements with respect to performance of the merchandise export of India in FY – 2024 :\n1. Share of capital goods such as machinery, equipment and other durable goods decreased substantially.\n2. Share of consumer goods and intermediate goods increased.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following statements about Project Nexus is correct ?",
+   "options": [
+    "It is an international agreement to enable labour movement between countries.",
+    "It is an international initiative to enable instant cross-border retail payments.",
+    "It is an international initiative to transfer technology between countries.",
+    "It is an international agreement to create database on financial inclusion."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "While calculating the consumer price index, 'housing' as an item is classified as :",
+   "options": [
+    "Core consumer durable",
+    "Core consumer non-durable",
+    "Core capital goods",
+    "Core service"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following established the first Global Capability Centre in India ?",
+   "options": [
+    "Honeywell",
+    "Citibank",
+    "Texas Instruments",
+    "SAP Labs India"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following pairs is/are <b>not</b> correctly matched ?\n1. Global Value Chains (GVC) : International Product Sharing\n2. World Integrated Trade Solutions : Database on GVC related Trade\n3. Current Account Deficit (CAD) : Foreign Direct Investment\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "How can currency depreciation stimulate an increase in net exports ?\n1. By reducing export costs\n2. By reducing import prices\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Core inflation is :",
+   "options": [
+    "CPI headline inflation minus all non-food items",
+    "WPI inflation minus all food and non-food items",
+    "CPI headline inflation minus food and energy items",
+    "WPI inflation minus food and energy items"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "In alignment with the guidelines of NEP 2020, 'Poshan bhi Padhai bhi' (PBPB) was launched under which one among the following programmes ?",
+   "options": [
+    "Integrated Teacher Training Programme",
+    "Vidya Pravesh",
+    "Early Childhood Care and Education",
+    "Samagra Shiksha Abhiyan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following defines flexi workers in India ?",
+   "options": [
+    "Formal contract staff employed through organised contract",
+    "Informal sector employees working in urban areas",
+    "Agricultural labour migrating to urban areas",
+    "Regular salaried workers working in registered companies"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following is an integrated teacher training programme ?",
+   "options": [
+    "Vidya Pravesh",
+    "NISHTHA",
+    "Vidyanjali",
+    "DIKSHA"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which instrument is used to measure the blood pressure manually ?",
+   "options": [
+    "Sphygmomanometer",
+    "Centrifuge",
+    "Electrophoresis",
+    "Thermal cycler"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Myopia is also known as :",
+   "options": [
+    "Far-sightedness",
+    "Near-sightedness",
+    "Cataract",
+    "Presbyopia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Why does the Rough Endoplasmic Reticulum look 'rough' under a microscope ?",
+   "options": [
+    "Due to the presence of ribosomes on its surface",
+    "Due to the absence of ribosomes on its surface",
+    "Due to the presence of lysosomes on its surface",
+    "Due to the presence of mitochondria on its surface"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a plant hormone ?",
+   "options": [
+    "Gibberellins",
+    "Abscisic acid",
+    "Auxins",
+    "Thyroxine"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The normal systolic pressure in human beings is :",
+   "options": [
+    "80 mm of Hg",
+    "100 mm of Hg",
+    "120 mm of Hg",
+    "140 mm of Hg"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Sponges belong to which one among the following phylum ?",
+   "options": [
+    "Porifera",
+    "Platyhelminthes",
+    "Cnidaria",
+    "Annelida"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Lactose is made up of :",
+   "options": [
+    "Glucose only",
+    "Glucose and Fructose",
+    "Glucose and Sucrose",
+    "Glucose and Galactose"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The enzymes which catalyze the same reaction but have different amino acid compositions are commonly referred as :",
+   "options": [
+    "Isoenzymes",
+    "Isotopes",
+    "Isomers",
+    "Coenzymes"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "How many Carbon atoms are present in a Pyruvate molecule ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The human eye has a point that lacks photoreceptor cells. This is identified as :",
+   "options": [
+    "Fovea",
+    "Blind spot",
+    "Dark spot",
+    "Orbit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following Constitution Amendment Acts introduced GST (Goods and Services Tax) in course of inter-state trade or commerce ?",
+   "options": [
+    "Constitution (One Hundred and First Amendment) Act",
+    "Constitution (One Hundred and Second Amendment) Act",
+    "Constitution (One Hundred and Fourth Amendment) Act",
+    "Constitution (One Hundred and Sixth Amendment) Act"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following UN agencies has received the Nobel Prize more than once ?",
+   "options": [
+    "ILO",
+    "WFP",
+    "UNICEF",
+    "UNHCR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements about Central Vigilance Commission (CVC) :\n1. Central Vigilance Commissioner is appointed by the President of India.\n2. The Committee to recommend the appointment of Central Vigilance Commissioner has the Minister of Home Affairs as one of the members.\n3. In certain circumstances the Leader of the single largest group in opposition in Lok Sabha can be on the Committee to recommend the appointment of Central Vigilance Commissioner.\nHow many of the above statements is/are correct ?",
+   "options": [
+    "Nil",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "International Day of Democracy, as decided vide a UN General Assembly resolution, is observed on :",
+   "options": [
+    "20 January",
+    "1 July",
+    "15 September",
+    "9 December"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about the NITI Aayog is/are correct ?\n1. Prime Minister of India is the Chairperson of its Governing Council.\n2. Lieutenant Governor of Ladakh is a member of its Governing Council.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about National Commission for Women are correct ?\n1. It is a statutory body.\n2. It has the mandate to review the constitutional and legal safeguards for women.\n3. It has the mandate to advise the Government on all policy matters affecting women.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which, amongst the following, is the latest language to be included in the Eighth Schedule of the Constitution of India ?",
+   "options": [
+    "Maithili",
+    "Nepali",
+    "Konkani",
+    "Manipuri"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following states has the highest number of seats in the Council of States ?",
+   "options": [
+    "Andhra Pradesh",
+    "Bihar",
+    "Madhya Pradesh",
+    "Tamil Nadu"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about the Indus Waters Treaty is/are correct ?\n1. The term 'Eastern Rivers' means the Sutlej, the Beas and the Ravi taken together.\n2. The term 'Western Rivers' means the Indus, the Jhelum and the Chenab taken together.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements is/are correct as per the Constitution of India ?\n1. The Constitution (Eighty-sixth Amendment) Act has added the Right to Education to the chapter of Directive Principles of State Policy.\n2. Right to Work and Right to Education are both, Fundamental Rights and Directive Principles of State Policy.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  }
+ ]
+}

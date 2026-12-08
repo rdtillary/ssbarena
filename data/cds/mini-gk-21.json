@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 21",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1121,
+ "questions": [
+  {
+   "q": "A person can see near objects clearly through his eyes but <b>cannot</b> see distant objects clearly. The possible reason(s) for this defect could be :\n1. Excessive curvature of the eye lens.\n2. The eye-ball has become too small.\n3. The focal length of the eye lens is too large.\n4. Elongation of the eye-ball.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 and 4 only",
+    "1 and 4 only",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Consider a journey by a car represented by a distance–time graph in three parts A, B and C. Part A is a straight line from the origin with a moderate slope, part B is a much steeper straight line, and part C is a straight line with a very small slope. The speed of the car in these parts is vₐ, v_b and v_c, respectively. Which one of the following is correct in this case ?",
+   "options": [
+    "vₐ < v_b < v_c",
+    "v_b > vₐ > v_c",
+    "vₐ = v_b = v_c",
+    "vₐ > v_b ; vₐ > v_c"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A concave mirror of radius of curvature 50 cm is used to form an image of an object kept at a distance of 25 cm from the mirror on its principal axis. What will be the position of the image from the mirror ?",
+   "options": [
+    "At infinity",
+    "At 50 cm",
+    "At 25 cm",
+    "At 75 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "If the Moon is brought closer to the Earth such that its distance from the Earth becomes half of the original distance, then the gravitational force of attraction between the Earth and the Moon would :",
+   "options": [
+    "reduce to half of its original value.",
+    "increase to two times of its original value.",
+    "remain the same as the original value.",
+    "increase to four times of its original value."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Sonic boom is produced when a source of sound travels at a speed :",
+   "options": [
+    "greater than the speed of sound.",
+    "greater than the speed of light.",
+    "lesser than the speed of sound.",
+    "equal to the speed of sound."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following are the correct symbols for the elements gold, tin and lead, respectively ?",
+   "options": [
+    "Ga, Sb, Pb",
+    "At, Sn, Le",
+    "Au, Sn, Pb",
+    "Au, Sb, Pb"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "How much percentage of carbon dioxide is present in the atmosphere of Venus and Mars ?",
+   "options": [
+    "45 – 47%",
+    "52 – 55%",
+    "74 – 77%",
+    "95 – 97%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which among the following methods is used to separate the constituents present in a compound ?",
+   "options": [
+    "Electrochemical method",
+    "Heating method",
+    "Fractional distillation",
+    "Decomposition followed by ion exchange"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "During white-washing of walls, slaked lime reacts slowly with carbon dioxide in air to form a thin layer of calcium carbonate on the walls. Which of the following reactions represents this correctly ?",
+   "options": [
+    "CaO (s) + CO₂ (g) → CaCO₃ (s)",
+    "CaO (l) + CO₂ (g) → CaCO₃ (s)",
+    "Ca(OH)₂ (l) + CO₂ (l) → CaCO₃ (s) + H₂O (l)",
+    "Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃ (s) + H₂O (l)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following equations is the balanced chemical equation for the given reaction ?\nFe + H₂O → Fe₃O₄ + H₂",
+   "options": [
+    "Fe + 4H₂O → Fe₃O₄ + H₂",
+    "3Fe + H₂O → Fe₃O₄ + 2H₂",
+    "3Fe + 4H₂O → Fe₃O₄ + 4H₂",
+    "3Fe + 4H₂O → Fe₃O₄ + H₂"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The term Phyllotaxy refers to the pattern of :",
+   "options": [
+    "arrangement of leaves.",
+    "branching in stem.",
+    "flower formation on branch.",
+    "arrangement of flowers."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Chromosomes are composed of DNA and :",
+   "options": [
+    "lipids",
+    "vitamins",
+    "proteins",
+    "carbohydrates"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Bacteria have an undefined nuclear region which lacks a nuclear membrane and contains only DNA without proteins. Such a region is called :",
+   "options": [
+    "Nucleosome",
+    "Nucleus",
+    "Nucleoprotein",
+    "Nucleoid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In a simplified diagram of a plant cell, five parts/organelles are marked 1 to 5 : 1 marks the outermost thick boundary, 2 the thin boundary just inside it, 3 the folded membranes next to the nucleus, 4 the round body with a dark dot, and 5 the large grey sac filling much of the cell. Which one of the following correctly represents these parts/organelles ?",
+   "options": [
+    "1 – cell membrane; 2 – cell wall; 3 – vacuole; 4 – endoplasmic reticulum; 5 – nucleus",
+    "1 – cell wall; 2 – cell membrane; 3 – endoplasmic reticulum; 4 – vacuole; 5 – nucleus",
+    "1 – cell wall; 2 – cell membrane; 3 – endoplasmic reticulum; 4 – nucleus; 5 – vacuole",
+    "1 – cell wall; 2 – cell membrane; 3 – vacuole; 4 – endoplasmic reticulum; 5 – nucleus"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is the language of the famous political treatise <i>Amuktmalyada</i> ?",
+   "options": [
+    "Sanskrit",
+    "Tamil",
+    "Kannada",
+    "Telugu"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following statements about the Shvetambara Sect of Jainism is <b>not</b> correct ?",
+   "options": [
+    "It refers to monks, who wear white clothes.",
+    "It refers to monks, who migrated to the south of Vindhyas in 4th century BCE.",
+    "They recognized the existence of canonical texts including the 12 Angas.",
+    "They believed that women can also attain salvation."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Where is the Vikramkhol Cave located ?",
+   "options": [
+    "Odisha",
+    "Bihar",
+    "Telangana",
+    "West Bengal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements regarding the 'Levallois Technique' :\n1. It refers to making perforated Harappa pottery.\n2. It refers to making prehistoric flake tools.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. The Bakshali Manuscript written in the Gatha language (a refined version of old Prakrit) using the Sharada script deals with topics such as fractions, square roots, arithmetic and geometric progressions.\n2. In the field of geometry, Aryabhatta described the various properties of a circle giving a very accurate value for pi (π) correct to four decimal places at 3·1416.\n3. Sharangadhara Samhita is an important text on political system of ancient India.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> correct about the Indian Independence Act, 1947 ?",
+   "options": [
+    "The Bill for the Indian Independence Act was introduced in Parliament on July 4 and received the Royal Assent on July 18, 1947.",
+    "Act of 1947 laid down the basic framework of the Indian Constitution.",
+    "The Act provided for the establishment of two independent Dominions to be known as India and Pakistan.",
+    "The Act empowered the Constituent Assembly of each Dominion to have unlimited power to frame and adopt any constitution."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "As per the Cabinet Resolution of 1st January, 2015, the NITI Aayog consists of :\n1. Prime Minister of India\n2. Governing Council comprising of Chief Minister of all the States and Lieutenant Governors of Union Territories\n3. Rural Development Minister\n4. Chief Executive Officer to be appointed by the Prime Minister\nSelect the correct answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "1, 2 and 4",
+    "1 and 2 only",
+    "3 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The executive is given an advance grant to meet temporary and running requirements of Government of India in the beginning of the new financial year until the demands are voted by the legislature. This is known as :",
+   "options": [
+    "Vote of Credit",
+    "Vote on Account",
+    "Appropriation Bill",
+    "Advance Account"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following is/are United Nations Sustainable Development Goal(s) ?\n1. Decent work and economic growth\n2. Peace, justice and strong institutions\n3. Responsible consumption and production\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 only",
+    "1 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements on 'Fog' :\n1. Fog is simply a cloud that forms close to the ground.\n2. Radiation fog is associated with radiation cooling of the land at night.\n3. Advection fog forms when moisture is blown over a cold surface and is chilled by contact.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following landforms is/are formed by wind erosion ?",
+   "options": [
+    "Cirque",
+    "Stack",
+    "Zeugen",
+    "Stack and Zeugen both"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following crops is <b>not</b> cultivated under dryland farming ?",
+   "options": [
+    "Jowar",
+    "Ragi",
+    "Sugarcane",
+    "Groundnut"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following forms of settlement develops around a lake ?",
+   "options": [
+    "Linear",
+    "Cross-shaped",
+    "Circular",
+    "Square"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "How can resources be classified on the basis of their origin ?",
+   "options": [
+    "Biotic and abiotic",
+    "Renewable and non-renewable",
+    "Individual and community",
+    "Potential and reserve"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one among the following is the highest mountain in Africa ?",
+   "options": [
+    "Atlas Mountain",
+    "Mount Kilimanjaro",
+    "Mount Kenya",
+    "Mount Elgon"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following action(s) by the Government would lead to contraction of money supply in the economy ?\n1. Purchase of Treasury Bills by the central bank from public\n2. Sale of Treasury Bills by the central bank to public\n3. Sale of foreign exchange by the central bank\n4. Purchase of foreign exchange by the central bank\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 4 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "2 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  }
+ ]
+}

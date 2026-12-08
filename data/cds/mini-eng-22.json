@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 22",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1022,
+ "questions": [
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nI always preferred to study Physics and Mathematics, now choosing Economics and Literature for further studies is another <u>kettle of fish</u>.",
+   "options": [
+    "Completely different matter",
+    "Slightly different matter",
+    "Completely difficult matter",
+    "Doing things in a hurry"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe criticised the participants for <u>sitting on the fence</u> and not contributing in finalising the report.",
+   "options": [
+    "Not following the rules",
+    "Taking sides",
+    "Not taking a decision",
+    "Showing no respect to the Chair"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe <u>strained every nerve</u> to understand the discourse on Philosophy.",
+   "options": [
+    "Tried hard",
+    "Criticized",
+    "Tried half heartedly",
+    "Raised questions"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nWhen it comes to using technology, she is completely <u>at sea</u>.",
+   "options": [
+    "Relaxed",
+    "Confused",
+    "Comfortable",
+    "Prepared"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe is not a great scholar but he has the <u>gift of the gab</u>.",
+   "options": [
+    "Ability to write creatively",
+    "Ability to read fluently",
+    "Ability to convince",
+    "Ability to speak confidently"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nThis car belonged to Ravi, but recently it <u>changed hands</u>.",
+   "options": [
+    "Change of ownership",
+    "Change of driver",
+    "Change of mechanic",
+    "Change of machinery"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nHe turned down the new assignment; he felt that he already had too many <u>irons in the fire</u>.",
+   "options": [
+    "Having involvement in illegal activities",
+    "Having problems in completing tasks",
+    "Having financial hurdles",
+    "Having multiple tasks to complete"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nSomething should be done to stop <u>the brain drain</u> of Indian scientists to other countries.",
+   "options": [
+    "Movement of professionals to another country for higher studies",
+    "Movement of professionals to another country for better prospect",
+    "Movement of professionals to another country for security",
+    "Movement of professionals to another country for excursion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\nI just need to take rest and then I'll be <u>as right as rain</u>.",
+   "options": [
+    "To be in good mental and physical state",
+    "To be physically active",
+    "To be able to recall the past events",
+    "To be able to work for long-hours"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Choose the option that best describes the meaning of the underlined idiom/phrase.\n<u>It is all Greek to me.</u>",
+   "options": [
+    "Something which I don't believe",
+    "Something which I don't accept",
+    "Something which I don't recognize",
+    "Something which I don't understand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) You should / (b) read the newspaper regularly / (c) to be update with current affairs. / (d) No error",
+   "options": [
+    "You should",
+    "read the newspaper regularly",
+    "to be update with current affairs.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Our grandparents / (b) will be visited / (c) by us this weekend. / (d) No error",
+   "options": [
+    "Our grandparents",
+    "will be visited",
+    "by us this weekend.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) However, the task is from done, / (b) particularly in ensuring equity in / (c) the distribution of quality education. / (d) No error",
+   "options": [
+    "However, the task is from done,",
+    "particularly in ensuring equity in",
+    "the distribution of quality education.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Looking ahead, the university / (b) is expunging revenue generation / (c) opportunities to add more facilities for students and staff. / (d) No error",
+   "options": [
+    "Looking ahead, the university",
+    "is expunging revenue generation",
+    "opportunities to add more facilities for students and staff.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) If you are interested in / (b) applying for the job, your application / (c) must received by Friday. / (d) No error",
+   "options": [
+    "If you are interested in",
+    "applying for the job, your application",
+    "must received by Friday.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Perhaps the biggest threat today / (b) is the impact of climate change on food / (c) systems and livelihoods of poor farmers. / (d) No error",
+   "options": [
+    "Perhaps the biggest threat today",
+    "is the impact of climate change on food",
+    "systems and livelihoods of poor farmers.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) In such a volatile global environment, / (b) it is heartening that India / (c) demonstrated admirable resilence and achieved robust recovery. / (d) No error",
+   "options": [
+    "In such a volatile global environment,",
+    "it is heartening that India",
+    "demonstrated admirable resilence and achieved robust recovery.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Write an email to your friend / (b) expressing you regret for not being able / (c) to attend his birthday party. / (d) No error",
+   "options": [
+    "Write an email to your friend",
+    "expressing you regret for not being able",
+    "to attend his birthday party.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Migrating elephant herds appear like / (b) West Bengal so much that they spend more / (c) time here than in the neighbouring states from where they cross over. / (d) No error",
+   "options": [
+    "Migrating elephant herds appear like",
+    "West Bengal so much that they spend more",
+    "time here than in the neighbouring states from where they cross over.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Trucked neatly under the pile of clothes / (b) in the cupboard are the letters written / (c) by my mother to my father thirty years ago. / (d) No error",
+   "options": [
+    "Trucked neatly under the pile of clothes",
+    "in the cupboard are the letters written",
+    "by my mother to my father thirty years ago.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHis views on the matter are <u>utopian</u>.",
+   "options": [
+    "realistic",
+    "ideal",
+    "practicable",
+    "materialistic"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe shortage of funds will render <u>nugatory</u> the implementation of reform policies.",
+   "options": [
+    "explicit",
+    "implicit",
+    "ineffectual",
+    "composite"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHe first <u>convulsed</u> and then collapsed on the floor.",
+   "options": [
+    "shivered",
+    "crouched",
+    "shouted",
+    "cried"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nWe must not become <u>complacent</u> about the progress of the technology.",
+   "options": [
+    "discontented",
+    "contented",
+    "ignorant",
+    "unsure"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe employees rejected the <u>derisory</u> pay offer.",
+   "options": [
+    "partial",
+    "full",
+    "derogatory",
+    "inadequate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThey successfully <u>defused</u> the situation.",
+   "options": [
+    "mitigated",
+    "mediated",
+    "activated",
+    "narrated"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe business <u>floundered</u> during the pandemic.",
+   "options": [
+    "faced many problems",
+    "glided through",
+    "floated through",
+    "succeeded"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHis speeches were models of <u>brevity</u>.",
+   "options": [
+    "lengthiness",
+    "concision",
+    "permanence",
+    "exemplary"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHe was too <u>obtuse</u> to understand the merits of the case.",
+   "options": [
+    "sensitive",
+    "careful",
+    "quick witted",
+    "dull"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nNo one knew what <u>transpired</u> during the meeting.",
+   "options": [
+    "emerged",
+    "exchanged",
+    "was spoken",
+    "merged"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  }
+ ]
+}

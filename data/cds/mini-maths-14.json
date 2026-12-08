@@ -1,0 +1,132 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 14",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1214,
+ "questions": [
+  {
+   "q": "Which measure of central tendency is least affected by the presence of extreme observations in the data?",
+   "options": [
+    "Arithmetic mean",
+    "Harmonic mean",
+    "Geometric mean",
+    "Median"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "To find the average ratio like price/unit, work done/hour, kilometre/hour under certain conditions, the suitable measure of central tendency applicable is",
+   "options": [
+    "arithmetic mean",
+    "geometric mean",
+    "harmonic mean",
+    "mode"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of marks of 100 candidates in a particular examination is as follows :\nMore than 10 : 100\nMore than 20 : 75\nMore than 30 : 60\nMore than 40 : 40\nWhat are the average marks of the candidates?",
+   "options": [
+    "20·5",
+    "22·5",
+    "30·5",
+    "32·5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The arithmetic mean of 200 observations is 60. If 5 is multiplied to each observation, then what will be the new arithmetic mean?",
+   "options": [
+    "500",
+    "300",
+    "60",
+    "40"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A distribution consists of 3 components with frequencies 45, 40 and 55 having their means 2, 2·5 and 2 respectively. What is the mean of the combined distribution?",
+   "options": [
+    "2·14",
+    "2·25",
+    "2·37",
+    "2·50"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Which one of the following is a positional average?",
+   "options": [
+    "Arithmetic mean",
+    "Median",
+    "Mode",
+    "Geometric mean"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The following data represent the distance covered (in metres) by two groups of athletic children. It is known that the median distance in the first group is 20·8 metres while the mean distance in the second group is 17·3 metres. Some frequencies in both the groups are missing :\nDistance Class : First Group : Second Group\n0–5 : u : 3u\n5–10 : v : 2v\n10–15 : 11 : 40\n15–20 : 52 : 50\n20–25 : 75 : 30\n25–30 : 22 : 28\nWhat is the value of u?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The following data represent the distance covered (in metres) by two groups of athletic children. It is known that the median distance in the first group is 20·8 metres while the mean distance in the second group is 17·3 metres. Some frequencies in both the groups are missing :\nDistance Class : First Group : Second Group\n0–5 : u : 3u\n5–10 : v : 2v\n10–15 : 11 : 40\n15–20 : 52 : 50\n20–25 : 75 : 30\n25–30 : 22 : 28\nWhat is the value of v?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Consider the following distribution having median value 24 :\nMarks : Number of Students\nLess than 10 : 5\nLess than 20 : 30\nLess than 30 : 30 + k\nLess than 40 : 48 + k\nLess than 50 : 55 + k\nWhat is the value of k?",
+   "options": [
+    "20",
+    "22",
+    "25",
+    "30"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Consider the following distribution having median value 24 :\nMarks : Number of Students\nLess than 10 : 5\nLess than 20 : 30\nLess than 30 : 30 + k\nLess than 40 : 48 + k\nLess than 50 : 55 + k\nWhat is the mean of the distribution?",
+   "options": [
+    "21·625",
+    "22·225",
+    "23·225",
+    "24·625"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  }
+ ]
+}

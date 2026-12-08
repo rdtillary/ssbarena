@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 12",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1112,
+ "questions": [
+  {
+   "q": "As defined in Article 12 of the Constitution of India, 'State' includes :\n1. Parliament of India\n2. State Governments\n3. State Legislatures\n4. Local authorities in India\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4",
+    "2 and 4 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following descriptions with regard to Parliamentary Privilege for Members of the Parliament of India is/are correct ?\n1. The Speaker is empowered to refer <i>suo moto</i> any question of privilege for investigation\n2. A question of privilege is accorded priority over other items in the List of Business\n3. The privilege extends to freedom from preventive arrest or detention\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following statements about an adjournment motion in the Parliament of India is <b>not</b> correct ?",
+   "options": [
+    "Its objective is to draw attention of the House to any recent matter of urgent public importance.",
+    "Adjournment motion is an extraordinary procedure.",
+    "This motion can be invoked on any matter of urgent importance that may even be within the jurisdiction of a State Government.",
+    "The Chair has absolute discretion to refuse consent."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The Kyoto Protocol specifically relates to which one among the following issues ?",
+   "options": [
+    "Emission reduction",
+    "Ozone layer depletion",
+    "Chlorofluorocarbons",
+    "Biodiversity management"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Who among the following was responsible for demarcating the borders between India and Pakistan during the partition in 1947 ?",
+   "options": [
+    "Cyril Radcliffe",
+    "Mortimer Durand",
+    "Henry McMahon",
+    "Arthur Belfour"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one among the following statements about Dr. Muthulakshmi Reddy, a freedom fighter, is <b>not</b> correct ?",
+   "options": [
+    "She was the first girl student to be admitted into a men's college.",
+    "She was the first woman legislator in British India.",
+    "She was a medical professional.",
+    "She was honoured with Bharat Ratna in 1956."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "\"Since wars begin in the minds of men, it is in the minds of men that the defences of peace must be constructed.\" This observation can be found in the Constitution of which one of the following Organs of the United Nations ?",
+   "options": [
+    "World Health Organisation",
+    "United Nations Educational, Scientific and Cultural Organisation",
+    "International Atomic Energy Agency",
+    "United Nations Economic and Social Council"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following countries does <b>not</b> share its territorial boundary with Ukraine ?",
+   "options": [
+    "Poland",
+    "Romania",
+    "Lithuania",
+    "Belarus"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. First Law Commission recommended Indian Penal Code, 1860.\n2. Indian Penal Code, 1860 has been completely replaced by the Bharatiya Nyaya Sanhita, 2023.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements with regard to the setting up of the Backward Class Commission in India :\n1. The First Backward Class Commission, set up by the Government of India, is popularly known as Kaka Kalelkar Commission.\n2. The Third Backward Class Commission, set up by the Government of India, is popularly known as Mandal Commission.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following is the purpose of firewall ?",
+   "options": [
+    "Preventing unauthorised access to computer via the internet",
+    "Installation of software that can harm the computer",
+    "Recording everything that is done on computer",
+    "Running checks to prevent virus attacks"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> an application software ?",
+   "options": [
+    "Spreadsheet",
+    "AutoCAD",
+    "MS PowerPoint",
+    "Linker"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which among the following is a malicious software ?",
+   "options": [
+    "Hacking",
+    "Password Cracking",
+    "Trojan Horse",
+    "Firewall"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "What is an interactive combination of text, graphics, video, audio and images termed as ?",
+   "options": [
+    "JPEG",
+    "Multimedia",
+    "AVA",
+    "PNG"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is the characteristic of Artificial Intelligence ?",
+   "options": [
+    "Replicates human decision making",
+    "Stores relevant information",
+    "Stores similar kind of data for a specific purpose",
+    "Allows user to interact with media"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which organisation/institute has recently started the new initiatives such as <i>Bharat Vidya Pariyojana</i>, <i>Brihattar Bharat</i> and <i>Nari Samvaad Prakalp</i> ?",
+   "options": [
+    "IGNOU",
+    "Sahitya Akademi",
+    "Centre for Cultural Resources and Training (CCRT)",
+    "Indira Gandhi National Centre for Arts (IGNCA)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following educational institutions established under the Union Ministry of Culture is promoting to preserve, protect and promote Lord Buddha's teaching and value of love, compassion and non-violence for developing good moral values and practices ?",
+   "options": [
+    "Indian Institute of Advanced Study, Shimla",
+    "National Council of Educational Research & Training, New Delhi",
+    "Nava Nalanda Mahavihara, Nalanda",
+    "IGNOU, New Delhi"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "\"Nirbhaya Fund\", a non-lapsable corpus fund, which is to be utilized for the projects specifically designed to improve the safety and security of women is administered by :",
+   "options": [
+    "The Ministry of Women & Child Development",
+    "The Ministry of Home Affairs",
+    "The Ministry of Finance",
+    "The Ministry of Education"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The <i>Paramparagat Krishi Vikas Yojana</i> (PKVY) launched in 2015 – 16 by the Central Government is aimed to :",
+   "options": [
+    "make agriculture more modern and globally competitive.",
+    "provide improved access to irrigation and enhanced water efficiency.",
+    "support promotion of organic farming in the country.",
+    "reduce dependence of agriculture on monsoon."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "When did the Union Government establish a separate 'Ministry of Cooperation' with the vision of \"Sahkar Se Samriddhi\" ?",
+   "options": [
+    "2014",
+    "2016",
+    "2018",
+    "2021"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Ministry of Defence, Government of India, has declared 2025 as the year of :",
+   "options": [
+    "Rehabilitation of the families of martyrs",
+    "Reforms",
+    "Peace",
+    "Self-reliance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following statements about Open Network for Digital Commerce (ONDC) is/are correct ?\n1. It was launched in 2021 by the Government of India.\n2. Its aim is to democratize e-commerce in India.\n3. India has surpassed China in 2024 in e-retail penetration.\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "\"Million Minds Augmenting National Aspirations and Knowledge\" (MANAK), a scheme under the flagship programme, Innovation in Science Pursuit for Inspired Research (INSPIRE), caters to :",
+   "options": [
+    "The college students studying in the undergraduate programme in the age group of 19 – 25 years.",
+    "The research scholars in recognized research laboratories of national importance.",
+    "The college teachers of the country.",
+    "The school children studying in classes 6 – 10 in the age group of 10 – 15 years."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following were awarded the Major Dhyan Chand Khel Ratna Award 2024 ?\n1. Shri Gukesh D\n2. Shri Harmanpreet Singh\n3. Shri Praveen Kumar\n4. Ms. Manu Bhaker\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2, 3 and 4",
+    "1 and 4 only",
+    "1, 2 and 4 only",
+    "2 and 3 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements about a prominent film personality of India :\nHe was born in Hyderabad. He emerged in the 1970s with a series of films that challenged mainstream Bollywood. He became widely known for <i>Bharat Ek Khoj</i>, a landmark 53-episode television series. He directed a 2023 biopic about Sheikh Mujibur Rahman.\nIdentify the personality from the following :",
+   "options": [
+    "Govind Nihalani",
+    "Girish Karnad",
+    "Shyam Benegal",
+    "Mani Ratnam"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "'The Order of Mubarak Al-Kabeer' is the highest national award of :",
+   "options": [
+    "Egypt",
+    "Kuwait",
+    "Bahrain",
+    "United Arab Emirates"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Bald eagle has recently been officially declared as the national bird of which one among the following countries ?",
+   "options": [
+    "China",
+    "England",
+    "USA",
+    "Ireland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Surya Kiran is a joint military exercise between India and :",
+   "options": [
+    "Bangladesh",
+    "Bhutan",
+    "Singapore",
+    "Nepal"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. Moidam-The Mound-Burial system of the Ahom dynasty was inscribed in the UNESCO World Heritage list.\n2. The Government of India conferred the status of classical language to Pali, Assamese, Bengali and Maithili.\n3. Project PARI is an initiative of Ministry of Education.\nSelect the answer using the code given below :",
+   "options": [
+    "2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following PSLVs, launched by ISRO, is <b>not</b> correctly matched with their Missions ?",
+   "options": [
+    "PSLV C60 : SPADEX",
+    "PSLV C59 : Proba-3",
+    "PSLV C58 : XPoSat",
+    "PSLV C57 : DS-SAR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 16",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1016,
+ "questions": [
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Minimise'\n1. Reduce something to the smallest possible degree\n2. Reduce expenses, or the degree of anything or of any activity",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Deify'\n1. To treat someone in high office with utmost reverence\n2. Worship or treat someone as a god",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Raconteur'\n1. Someone who is capable of telling stories in an interesting manner\n2. Somebody who believes in only telling tall tales",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Emasculate'\n1. Making someone strong and powerful\n2. Increase one's musculature",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Perturbation'\n1. Mental anxiety and disturbance\n2. Deviation of a system or moving object caused by an outside influence",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "In the following pair of sentences, the keywords have been underlined. Identify the sentence/s in which the underlined words have been used correctly in the context.\n1. <u>In spite</u> the cold he decided to climb the mountain top.\n2. <u>Despite</u> of the warning she was determined to swim the entire distance.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "In the following pair of sentences, the keywords have been underlined. Identify the sentence/s in which the underlined words have been used correctly in the context.\n1. The issue of human rights is <u>immanent</u> in the constitution of most countries.\n2. They invited an <u>imminent</u> person as the chief guest for the event.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "In the following pair of sentences, the keywords have been underlined. Identify the sentence/s in which the underlined words have been used correctly in the context.\n1. <u>Among</u> those who had applied for the job I found four candidates to be outstanding.\n2. <u>Amidst</u> the confusion caused by the melee, the perpetrators slipped away.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "In the following pair of sentences, the keywords have been underlined. Identify the sentence/s in which the underlined words have been used correctly in the context.\n1. They <u>will</u> soon be applying for the permission.\n2. They <u>shall</u> be pleased with the arrangements made by us.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "In the following pair of sentences, the keywords have been underlined. Identify the sentence/s in which the underlined words have been used correctly in the context.\n1. You have been frivolous, <u>whereas</u> I have been serious.\n2. The difficulties seemed insurmountable; <u>nevertheless</u>, the courage to carry on was undaunted.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I with List II and select the correct answer using the code given below.\nList I (Game) : A. Golf, B. Cricket, C. Polo, D. Tennis\nList II (Arena) : 1. Court, 2. Pitch, 3. Course, 4. Ground",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I with List II and select the correct answer using the code given below.\nList I : A. Dolphin (Animal), B. Elephant, C. Monkey, D. Cheetah\nList II : 1. Trumpet (Sound), 2. Chatter, 3. Chirp, 4. Click",
+   "options": [
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I with List II and select the correct answer using the code given below.\nList I : A. Fish (Animal), B. Ducks, C. Ants, D. Crows\nList II : 1. Colony of (Grouping), 2. Flock of, 3. Paddling of, 4. School of",
+   "options": [
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I with List II and select the correct answer using the code given below.\nList I : A. Clump of (Grouping), B. Bunch of, C. Stack of, D. Bundle of\nList II : 1. Clothes (Object), 2. Firewood, 3. Flowers, 4. Grass",
+   "options": [
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Match List I with List II and select the correct answer using the code given below.\nList I : A. Swimming (Sport), B. Kho Kho, C. Kabaddi, D. Fencing\nList II : 1. Touché (Related word), 2. Butterfly, 3. Chaser, 4. Ankle hold",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Two sentences are given. Identify the option that most appropriately combines both the sentences into one sentence.\nHe was adamant about refusing the honour bestowed upon him. He did not trust the credentials of the organisation that intended to recognise his contribution.",
+   "options": [
+    "He was adamant about refusing the honour bestowed upon him as because he did not trust the credentials of the organisation that intended to recognise his contribution.",
+    "He was adamant about refusing the honour bestowed upon him due to he did not trust the credentials of the organisation that intended to recognise his contribution.",
+    "He was adamant about refusing the honour bestowed upon him since he did not trust the credentials of the organisation that intended to recognise his contribution.",
+    "He was adamant about refusing the honour bestowed upon him whenever he did not trust the credentials of the organisation that intended to recognise his contribution."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Two sentences are given. Identify the option that most appropriately combines both the sentences into one sentence.\nHe undertook the difficult task. He did so albeit the fact that he did not have any spare time.",
+   "options": [
+    "He undertook the difficult task in spite of the fact that he did not have any spare time.",
+    "He undertook the difficult task because of the fact that he did not have any spare time.",
+    "He undertook the difficult task contrary to the fact that he did not have any spare time.",
+    "He undertook the difficult task nevertheless for the fact that he did not have any spare time."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Two sentences are given. Identify the option that most appropriately combines both the sentences into one sentence.\nHe wrote the exam with the utmost confidence. He was grossly underprepared for the examination.",
+   "options": [
+    "He wrote the exam with the utmost confidence so he was grossly underprepared for the examination.",
+    "He wrote the exam with the utmost confidence for whenever he was grossly underprepared for the examination.",
+    "He wrote the exam with the utmost confidence nevertheless he was grossly underprepared for the examination.",
+    "He wrote the exam with the utmost confidence although he was grossly underprepared for the examination."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Two sentences are given. Identify the option that most appropriately combines both the sentences into one sentence.\nHe pledged to donate his body parts. He was himself the beneficiary of organ transplantation.",
+   "options": [
+    "He pledged to donate his body parts though he was himself the beneficiary of organ transplantation.",
+    "He pledged to donate his body parts because he was himself the beneficiary of organ transplantation.",
+    "He pledged to donate his body parts if he was himself the beneficiary of organ transplantation.",
+    "He pledged to donate his body parts but he was himself the beneficiary of organ transplantation."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Two sentences are given. Identify the option that most appropriately combines both the sentences into one sentence.\nHe was adamant to undertake the journey to the hills. He had promised to visit his school.",
+   "options": [
+    "He was adamant to undertake the journey to the hills for he had promised to visit his school.",
+    "He was adamant to undertake the journey to the hills even he had promised to visit his school.",
+    "He was adamant to undertake the journey to the hills if he had promised to visit his school.",
+    "He was adamant to undertake the journey to the hills forever he had promised to visit his school."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate improvement over the underlined word(s). If no improvement is needed, mark (d).\nSimilar mishaps are continually <u>happening</u> on the new highway because of improper signalling.",
+   "options": [
+    "manifesting",
+    "occurring",
+    "repeating",
+    "no improvement"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate improvement over the underlined word(s). If no improvement is needed, mark (d).\nThe visiting school children <u>circumnavigated around</u> the Dal Lake with visible delight during their visit to Srinagar.",
+   "options": [
+    "circumnavigated about",
+    "circumnavigated on",
+    "circumnavigated",
+    "no improvement"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate improvement over the underlined word(s). If no improvement is needed, mark (d).\nThe Principal of the school assembled the students and <u>emphasised the importance</u> of discipline in their everyday lives.",
+   "options": [
+    "emphasised on the importance",
+    "emphasised over the importance",
+    "emphasised upon the importance",
+    "no improvement"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate improvement over the underlined word(s). If no improvement is needed, mark (d).\nThe group was accused of biased participation in the discussion because their entire attention was <u>centred around</u> their own proposal.",
+   "options": [
+    "centred on",
+    "centred in",
+    "centred over",
+    "no improvement"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate improvement over the underlined word(s). If no improvement is needed, mark (d).\nHe claimed that he was merely <u>an uninterested</u> participant in the negotiation.",
+   "options": [
+    "an interested",
+    "a disinterested",
+    "a uninterested",
+    "no improvement"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate voice of the given phrase.\nChange from Active to Passive voice :\nRespect your elders",
+   "options": [
+    "You should respect elders",
+    "Elders are respected",
+    "Respect the elders",
+    "Elders should be respected"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate voice of the given phrase.\nChange from Active to Passive voice :\nShut the door",
+   "options": [
+    "The door is to be shut",
+    "Let the door be shut",
+    "The door be shut",
+    "No change"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate voice of the given phrase.\nChange from Passive to Active voice :\nSujata was advised by her mother to carry an umbrella while stepping out into the rain",
+   "options": [
+    "Her mother advised Sujata to carry an umbrella while stepping out into the rain",
+    "Sujata advised her mother to carry an umbrella while stepping out into the rain",
+    "The mother advised Sujata to carry an umbrella while stepping out into the rain",
+    "No change"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate voice of the given phrase.\nChange from Passive to Active voice :\nHe was said to be a good cricketer",
+   "options": [
+    "They said he is a good cricketer",
+    "They said he was a good cricketer",
+    "He is a good cricketer",
+    "No change"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate voice of the given phrase.\nChange from Passive to Active voice :\nHis hair is being cut by a professional",
+   "options": [
+    "A professional will be cutting his hair",
+    "A professional is cutting his hair",
+    "He will be getting a professional haircut",
+    "No change"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  }
+ ]
+}

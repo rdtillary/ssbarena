@@ -1,0 +1,132 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 28",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1228,
+ "questions": [
+  {
+   "q": "What is the HCF of 2³⁶ − 1 and 2⁴⁵ − 1 ?",
+   "options": [
+    "1023",
+    "512",
+    "511",
+    "255"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "The section of a solid right circular cone by a plane containing vertex and perpendicular to base is an equilateral triangle of side 14 cm. What is the volume of the cone ? (π = 22/7)",
+   "options": [
+    "1078√3 cubic cm",
+    "1078/√3 cubic cm",
+    "539√3 cubic cm",
+    "539/√3 cubic cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Three identical cones each with base radius 3 cm are placed on their bases so that each is touching the other two. There will be one and only circle that would pass through each of the vertices of the cones. What is the area of the circle ?",
+   "options": [
+    "3π square cm",
+    "6π square cm",
+    "9π square cm",
+    "12π square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A circle is inscribed in a triangle ABC right-angled at B. If AB = 5 cm and BC = 12 cm, then what is the radius of the circle ?",
+   "options": [
+    "1 cm",
+    "1·5 cm",
+    "2 cm",
+    "2·5 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The ratio of sum of interior angles to sum of exterior angles of a regular polygon of n sides is 7/2. What is the measure of an interior angle of polygon ?",
+   "options": [
+    "110°",
+    "120°",
+    "130°",
+    "140°"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The number 199 can be written as m² − n², where m, n are natural numbers (m > n). What is the value of mn ?",
+   "options": [
+    "9900",
+    "9800",
+    "9701",
+    "Cannot be uniquely determined"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "How many numbers of the form 2ⁿ − 1 and less than 2000 are prime ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "In a class of 160 students, each of them opt at least one language from among English, Hindi and Sanskrit. It is found that 130 students opt English, 120 students Hindi and 110 Sanskrit. If the students opt either only one language or all three languages, then what is the number of students who study all three languages ?",
+   "options": [
+    "40",
+    "60",
+    "80",
+    "100"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "Let S = 5ᵃ + 7ᵇ + 11ᶜ + 13ᵈ, where a, b, c and d are natural numbers. What is the number of distinct remainders of S when it is divided by 10 ?",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "More than 5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "In a right triangle ABC, ∠A = 90° and AD is perpendicular to BC. If ∠CAD = 60° and BC = 6 cm, then what is AB equal to ?",
+   "options": [
+    "3 cm",
+    "4 cm",
+    "5 cm",
+    "6 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  }
+ ]
+}

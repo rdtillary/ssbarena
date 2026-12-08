@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 33",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1233,
+ "questions": [
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet a, b, c and d be positive integers.\nQuestion : Which one of a, b, c, d is closest to the product abcd ?\nStatement-I : a > b > c\nStatement-II : c is not the smallest.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet mn = k, where m and n are prime numbers and k is an even number.\nQuestion : What is the value of mn − n + 1 ?\nStatement-I : m > n\nStatement-II : One of the numbers is 2.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : If p is a positive integer, then what is the remainder when pⁿ is divided by p + 1 ?\nStatement-I : n is even.\nStatement-II : p is even.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is xy positive ?\nStatement-I : x = ∛(−0·19683)\nStatement-II : y = ∛x\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet a, b and c be the sides of a triangle ABC.\nQuestion : Is the triangle equilateral ?\nStatement-I : a² + b² + c² = (ab + bc + ca)\nStatement-II : 3a² + 3b² + 4c² = 2ab + 4bc + 4ca\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nArea of a rectangle with length x and breadth y is P and area of a parallelogram (which is strictly not a rectangle) with adjacent sides of length x and y is Q.\nQuestion : Is P > Q ?\nStatement-I : x : y = 2 : 1\nStatement-II : The angle between the two adjacent sides of the parallelogram is 60°.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nA circle touches all the four sides AB, BC, CD, DA of a quadrilateral ABCD.\nQuestion : What is the perimeter of the quadrilateral ?\nStatement-I : AB + DC = 10 cm\nStatement-II : AD + BC = 10 cm\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : What is the ratio of the lengths of diagonals of a rhombus ?\nStatement-I : One diagonal of the rhombus is equal to its side.\nStatement-II : The longer diagonal of the rhombus is equal to √3 times its side.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nThe chord of a circle of radius R touches at a point on the circumference of a concentric circle of radius r. The length of the chord is 24 units.\nQuestion : What are the values of r and R ?\nStatement-I : r is an integer.\nStatement-II : R is an integer.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nP, Q, R, S are the mid-points of sides AB, BC, CD, DA respectively of a quadrilateral ABCD.\nQuestion : What is the difference in the area of the quadrilateral ABCD and the area of the quadrilateral PQRS ?\nStatement-I : Area of the quadrilateral ABCD is 100 square unit.\nStatement-II : Area of the quadrilateral PQRS is 50 square unit.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a pie-diagram (with radius 7 cm), the central angles of the sectors are in the ratio 2 : 3 : 7 : 5 : 1. (Take π = 22/7)\n\nIf P is the area of the smallest sector and Q is the area of the largest sector, then what is P + Q equal to ?",
+   "options": [
+    "88/3 square cm",
+    "77/3 square cm",
+    "149/6 square cm",
+    "616/9 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "In a pie-diagram (with radius 7 cm), the central angles of the sectors are in the ratio 2 : 3 : 7 : 5 : 1. (Take π = 22/7)\n\nIf p is the perimeter of the smallest sector, then what is the value of 9p ?",
+   "options": [
+    "142 cm",
+    "148 cm",
+    "156 cm",
+    "221 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nHow far from station Q will the two trains meet ?",
+   "options": [
+    "104 km",
+    "144 km",
+    "156 km",
+    "504 km"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nAt what time will the two trains meet ?",
+   "options": [
+    "5:28 a.m.",
+    "5:44 a.m.",
+    "4:56 a.m.",
+    "6:24 a.m."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nIf the lengths of the two trains A and B are 400 m and 500 m respectively, then what is the time taken by them to cross each other ?",
+   "options": [
+    "21·6 seconds",
+    "18·2 seconds",
+    "17·4 seconds",
+    "15·4 seconds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

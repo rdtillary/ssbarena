@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 37",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1237,
+ "questions": [
+  {
+   "q": "If x(a − b + ab/(a − b)) = y(a + b − ab/(a + b)) and x + y = 2a³, then what is x − y equal to ?",
+   "options": [
+    "−2b³",
+    "−2ab³",
+    "2b³",
+    "2ab³"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Which one of the following is a factor of 3√3x³ + 2√2y³ − 18xy + 6√6 ?",
+   "options": [
+    "√3x + √2y − √3",
+    "√3x + √2y − √6",
+    "3x² + 2y² − √18x − √12y − √6xy + 6",
+    "3x² + 2y² + √18x + √12y − √6xy + 6"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is number of digits in the expansion of 125¹⁰⁰ ? (Given log₁₀ 2 = 0·301)",
+   "options": [
+    "69",
+    "70",
+    "209",
+    "210"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the HCF of acx³ + bcx² + adx² + acdx + bdx + bcd and adx³ + acx² + bdx² + bcx + acdx + bcd if HCF (c, d) = 1, c ≠ d ?",
+   "options": [
+    "bx + c",
+    "cx + d",
+    "ax + d",
+    "ax + b"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "If xⁿ − pyⁿ + qzⁿ is divisible by x² + abyz − bzx − axy, then what is p/aⁿ − q/bⁿ equal to ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider the following statements :\n1. If (a + b) is directly proportional to (a − b), then (a² + b²) is directly proportional to ab.\n2. If a is directly proportional to b, then (a² − b²) is directly proportional to ab.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If (3a + 6b + c + 2d) × (3a − 6b − c + 2d) = (3a − 6b + c − 2d) × (3a + 6b − c − 2d), then which one of the following is correct ?",
+   "options": [
+    "ab = cd",
+    "ac = bd",
+    "ad = bc",
+    "ad + bc = 0"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 3 sin θ + 5 cos θ = 5, then what is the value of 5 sin θ − 3 cos θ equal to ?",
+   "options": [
+    "5",
+    "−3",
+    "−2",
+    "0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The combined age of a man and his wife is 6 times the combined age of their children. Two years ago their combined age was 10 times the combined age of their children; and six years later their combined age will be 3 times the combined age of their children. How many children do they have if each child is at least 2 years old ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is 3(sin x − cos x)⁴ + 6(sin x + cos x)² + 4(sin x)⁶ + 4(cos x)⁶ equal to ?",
+   "options": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is the value of sin θ + cos θ, if θ satisfies the equation cot²θ − (√3 + 1) cot θ + √3 = 0; 0 < θ < π/4 ?",
+   "options": [
+    "√2",
+    "2",
+    "(√3 + 1)/2",
+    "(√3 − 1)/2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Which one of the following is a value of θ, if θ satisfies the equation tan 2θ tan 4θ − 1 = 0; 0 < θ < π/2 ?",
+   "options": [
+    "π/12",
+    "π/15",
+    "π/6",
+    "π/5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If tan x = (sin θ + cos θ)/(sin θ − cos θ), π/4 < θ < π/2, then what is √2 sin x equal to ?",
+   "options": [
+    "sin θ + cos θ",
+    "sin θ − cos θ",
+    "(sin θ + cos θ)/2",
+    "(sin θ − cos θ)/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "How many values of θ will satisfy the equation (sin²θ − 4 sin θ + 3)(4 − cos²θ + 4 sin θ) = 0, where 0 < θ < π/2 ?",
+   "options": [
+    "None",
+    "Only one",
+    "Only two",
+    "Only three"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If x sin³θ + y cos³θ = sin θ cos θ and x sin θ − y cos θ = 0, for every θ ∈ (0, π/2), then what is x² + y² equal to ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 5",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1205,
+ "questions": [
+  {
+   "q": "The diameter of a copper solid sphere is 6 cm. The sphere is melted and recast into a wire. If the diameter of the wire is 0·5 cm, then what is the length of the wire ?",
+   "options": [
+    "5·24 m",
+    "5·36 m",
+    "5·76 m",
+    "5·96 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A square and a rectangle have the same perimeter p and their areas differ by q units. What is the square of the difference between the length and breadth of the rectangle ?",
+   "options": [
+    "1·5q",
+    "2q",
+    "2·5q",
+    "4q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A triangle PQR is inscribed in a circle with its centre at O. A tangent PT is drawn at P such that ∠QPT = 36°. What is ∠POQ equal to ?",
+   "options": [
+    "36°",
+    "54°",
+    "72°",
+    "108°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABCD is a cyclic quadrilateral. AB and DC are produced to meet at P. Which of the following statements is/are correct ?\nI. ΔPAD is similar to ΔPBC\nII. ∠PAD + ∠PDA = ∠PBC + ∠PCB\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let O be the centre of a circle. Let the chords AB = 10 cm and CD = 24 cm be two parallel chords of the circle. The two chords are on opposite side of the centre and the distance between them is 17 cm. Let P be the midpoint of AB and Q be the midpoint of CD. Further, the points O and A, the points O and C, the points A and C are joined. Which of the statements given below is/are correct ?\nI. Area of triangle OAP is equal to area of triangle OCQ.\nII. Area of triangle OAC is equal to 102 cm².\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A metallic sheet of rectangular shape is 48 cm × 36 cm. From each corner a square of side x cm is cut off and an open box is made of the remaining sheet. If the box holds 5·12 litre of water, then what is the value of x ?",
+   "options": [
+    "6 cm",
+    "7·5 cm",
+    "8 cm",
+    "8·5 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two triangles ABC right-angled at A and DBC right-angled at D are drawn such that AC and DB intersect at P. If AP = x, PC = y and BP = z, then what is (AC + BD) equal to ?",
+   "options": [
+    "(xy + yz + zx)/z",
+    "(xy + yz + zx + z²)/z",
+    "(xy + yz + zx + y²)/y",
+    "(xy + yz + zx + x²)/x"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a triangle ABC, AB = 18 cm, BC = 22 cm and AC = 15 cm. The bisector of ∠BAC intersects BC at D. What is (BD × DC) equal to ?",
+   "options": [
+    "121 cm²",
+    "120 cm²",
+    "117 cm²",
+    "96 cm²"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The volume of a cube is 8 cm³ and is equal to the volume of a cuboid of length x, breadth y and height z, where x, y and z are natural numbers (x > y > z). Let n be the number of such cuboids with different dimensions. What is the value of n ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let x, y, z (all prime) be the length, breadth and height respectively of a cuboid with x > y > z. The volume of the cuboid is 30k³ cubic units, where k is a natural number. What is the total surface area of the cuboid ?",
+   "options": [
+    "60 square units",
+    "62 square units",
+    "64 square units",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : A circle is inscribed in the equilateral triangle Δ. What is the radius of the circle ?\nStatement-I : Area of Δ is equal to 16√3 cm².\nStatement-II : Perimeter of Δ is 24 cm.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : ABCD is a quadrilateral in which AD = BC. What is ∠ABC + ∠ADC equal to ?\nStatement-I : AB is parallel to DC\nStatement-II : AD is not parallel to BC\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : ABCD is a quadrilateral such that AC bisects ∠A and ∠C. Is AB/DC equal to AD/BC ?\nStatement-I : AB is parallel to DC\nStatement-II : AD is parallel to BC\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : P, Q, R and S are respectively the mid-points of sides AB, BC, CD, DA of a rhombus ABCD. These points are joined to form a quadrilateral PQRS. Is the quadrilateral cyclic ?\nStatement-I : ∠ABC = 120°\nStatement-II : ∠BCD = 60°\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Two circles with radii p, q (p > q) in cm touch externally, where p, q are natural numbers and each greater than 1. What is the value of (p − q) ?\nStatement-I : The sum of their areas is 130π cm²\nStatement-II : The distance between the centres of the two circles is 14 cm\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  }
+ ]
+}

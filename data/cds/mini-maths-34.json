@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 34",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1234,
+ "questions": [
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is the area of the square ?",
+   "options": [
+    "512/17 square cm",
+    "625/13 square cm",
+    "1024/17 square cm",
+    "1296/13 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is tan α + tan β equal to ?",
+   "options": [
+    "13/16",
+    "15/16",
+    "17/16",
+    "17/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is the area of triangle CDE ?",
+   "options": [
+    "416/17 square cm",
+    "312/13 square cm",
+    "208/17 square cm",
+    "156/13 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a circle with centre O, AC and BD being perpendicular diameters (A right, C left, B top, D bottom). Taking OC as a diameter, a smaller circle is drawn. The shaded region consists of the smaller circle and the two segments cut off by the chords AB and AD. Let OB = 7 cm. (Use π = 22/7)\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "38·5 square cm",
+    "48 square cm",
+    "52·5 square cm",
+    "66·5 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a circle with centre O, AC and BD being perpendicular diameters (A right, C left, B top, D bottom). Taking OC as a diameter, a smaller circle is drawn. The shaded region consists of the smaller circle and the two segments cut off by the chords AB and AD. Let OB = 7 cm. (Use π = 22/7)\n\nWhat is the ratio of the area of the shaded region to the area of the non-shaded region ?",
+   "options": [
+    "19/25",
+    "18/25",
+    "17/25",
+    "16/25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let two parallel line segments PQ = 5 cm and RS = 3 cm be perpendicular to a horizontal line AB (Q and S lie on AB). The point of intersection of PS and QR is M and MN is perpendicular to QS (N on QS).\n\nWhat is the length of MN ?",
+   "options": [
+    "3/8 cm",
+    "5/8 cm",
+    "9/8 cm",
+    "15/8 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let two parallel line segments PQ = 5 cm and RS = 3 cm be perpendicular to a horizontal line AB (Q and S lie on AB). The point of intersection of PS and QR is M and MN is perpendicular to QS (N on QS).\n\nWhat is the ratio of the area of the quadrilateral PQNM to the area of the quadrilateral RSNM ?",
+   "options": [
+    "200/117",
+    "212/117",
+    "275/117",
+    "250/117"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nIf the people coming from a particular State belonging to S are 15% and 24,000 in number, then what is the total number of migrating people belonging to the age group B ?",
+   "options": [
+    "1·2 lac",
+    "1·25 lac",
+    "1·30 lac",
+    "1·50 lac"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nWhat is the maximum of differences between the number of people coming from different groups P, Q, R and S ?",
+   "options": [
+    "1·6 lac",
+    "1·8 lac",
+    "2·4 lac",
+    "2·6 lac"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nWhat is the difference between number of people coming from R having age group A and those coming from Q having age group D ?",
+   "options": [
+    "6,000",
+    "8,000",
+    "12,000",
+    "18,000"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Consider two identical rectangles ABCD and BEDF (they share the diagonal BD and overlap). Let AB = 1 cm and BC = 2 cm.\n\nWhat is the area of the overlapping region ?",
+   "options": [
+    "8/5 square cm",
+    "5/4 square cm",
+    "4/5 square cm",
+    "3/4 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical rectangles ABCD and BEDF (they share the diagonal BD and overlap). Let AB = 1 cm and BC = 2 cm.\n\nWhat is the area of the non-overlapping region ?",
+   "options": [
+    "3/4 square cm",
+    "11/4 square cm",
+    "3/2 square cm",
+    "5/4 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is AB + BC equal to ?",
+   "options": [
+    "10 cm",
+    "12 cm",
+    "13 cm",
+    "14 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is the radius of the circle with centre at O₁ ?",
+   "options": [
+    "4 − √5",
+    "1 + √5",
+    "2 + √5",
+    "3 − √5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is the radius of the circle with centre at O₂ ?",
+   "options": [
+    "5 − √10",
+    "1 + 2√5",
+    "(22 − 4√10)/9",
+    "(22 − 2√10)/9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  }
+ ]
+}

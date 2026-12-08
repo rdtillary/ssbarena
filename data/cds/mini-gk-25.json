@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 25",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1125,
+ "questions": [
+  {
+   "q": "A sprinter feels cramps and pain in the thigh muscles after a run. This is due to accumulation of",
+   "options": [
+    "lactic acid",
+    "CO₂",
+    "pyruvic acid",
+    "ethanol"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A leaf was plucked from a plant on a sunny day and kept for 2 minutes in boiling water. It was subsequently immersed in boiling alcohol and treated with iodine solution. What will be the final colour of the leaf after the test?",
+   "options": [
+    "Colourless",
+    "Green",
+    "Blue",
+    "White"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "If the red blood cells (RBCs) of human blood are isolated and are diluted in normal saline (an isotonic solution to blood), what will happen to the RBCs?",
+   "options": [
+    "The RBCs will swell",
+    "The RBCs will swell and burst",
+    "The RBCs will shrink",
+    "No change in the diameters of the RBCs"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following statements regarding bile secreted by liver is <b>not</b> correct?",
+   "options": [
+    "Bile contains enzymes for digestion of lipids.",
+    "Bile facilitates emulsification of fats.",
+    "Bile neutralizes the acidic pH of the food coming from stomach.",
+    "Bile makes the pH of the food alkaline and facilitates action of pancreatic enzymes."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The blood pressure of a normal human being is found to be 120/80 mmHg. These 'numbers' represent the blood pressure at",
+   "options": [
+    "ventricular contraction and ventricular relaxation, respectively",
+    "ventricular relaxation and ventricular contraction, respectively",
+    "auricular contraction and auricular relaxation, respectively",
+    "ventricular contraction and auricular contraction, respectively"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A person burned a firecracker in front of a cliff and heard its echo 5 s after it burst. The distance of the cliff from the person, if the speed of the sound is 340 m/s, is close to",
+   "options": [
+    "1700 m",
+    "170 m",
+    "85 m",
+    "850 m"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements about the microphone and the speaker of a mobile phone :\n1. The microphone converts sound to a mechanical signal.\n2. The microphone converts sound to an electrical signal.\n3. The speaker converts a mechanical signal to sound.\n4. The speaker converts an electrical signal to sound.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 3",
+    "1 and 4",
+    "2 and 3",
+    "2 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A 100 W electric bulb is used for 10 hours a day. How many units of electrical energy are consumed by the bulb in 3 days? (1 unit = 1 kWh)",
+   "options": [
+    "3·00",
+    "1·08",
+    "2·16",
+    "0·33"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The area under the velocity-time graph for a particle moving in a straight line with uniform acceleration gives",
+   "options": [
+    "its average velocity",
+    "its net displacement",
+    "the distance travelled by it",
+    "its average speed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The power of a lens of focal length 10 cm is",
+   "options": [
+    "0·1 dioptre",
+    "1 dioptre",
+    "10 dioptre",
+    "100 dioptre"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements regarding burning of magnesium ribbon in air :\n1. White powder of MgO is formed.\n2. It is an example of combustion reaction.\n3. Heat and light are produced.\nWhich of the statements given above are correct?",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements with regard to the reaction given below are correct?\nCaO(s) + H₂O(l) → Ca(OH)₂ (aq) + Heat\n1. Quicklime is used for white-washing of walls.\n2. The solution of slaked lime is used for whitewashing of walls.\n3. CaO reacts slowly with CO₂ in air to form a thin layer of CaCO₃ on walls.\n4. Calcium hydroxide called 'slaked lime' is an inorganic compound.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "2 and 4",
+    "2 and 3",
+    "1, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements with regard to heating of lead nitrate powder over a flame are correct?\n1. Brown fumes of NO are released.\n2. Colourless O₂ gas is released.\n3. It is an example of oxidation reaction.\n4. It is an example of thermal decomposition used for the production of NO₂ gas.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2",
+    "2, 3 and 4",
+    "1, 3 and 4",
+    "2 and 4 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> an oxidation reaction?",
+   "options": [
+    "Rusting of iron",
+    "Opening of soda bottle",
+    "Rancidity",
+    "Combustion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following clues about a State of India :\n1. It is known as 'land of red river and blue hills'.\n2. It contains three of the six physiographic divisions of India.\n3. It covers about 2·39 percent of total areas of the country.\nIdentify the State on the basis of the given clues.",
+   "options": [
+    "Karnataka",
+    "Andhra Pradesh",
+    "Assam",
+    "Chhattisgarh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following sets of States shares boundary with Telangana?",
+   "options": [
+    "Odisha, Andhra Pradesh, Karnataka, Maharashtra",
+    "Chhattisgarh, Andhra Pradesh, Karnataka, Madhya Pradesh",
+    "Odisha, Andhra Pradesh, Karnataka, Madhya Pradesh",
+    "Chhattisgarh, Andhra Pradesh, Karnataka, Maharashtra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Rani told her friends that last year she did boating in four different lakes, namely, Loktak, Barapani, Kolleru and Pulicat. Which of the following States did she visit?",
+   "options": [
+    "Manipur, Meghalaya, Kerala, Tamil Nadu",
+    "Manipur, Meghalaya, Andhra Pradesh, Tamil Nadu",
+    "Mizoram, Assam, Kerala, Tamil Nadu",
+    "Mizoram, Assam, Andhra Pradesh, Tamil Nadu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "According to the Census 2011, which of the following statements is/are correct?\n1. A person who can only read but cannot write, is not literate.\n2. A person aged seven years and above, who can both read and write with understanding in any language is treated as literate.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Tropic of Cancer passes through how many coastal and landlocked States of India, respectively?",
+   "options": [
+    "1 and 7",
+    "2 and 6",
+    "2 and 5",
+    "3 and 5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following situations can lead to inflation?",
+   "options": [
+    "Rapid growth of aggregate demand outweighing supply",
+    "Sluggish growth of aggregate demand",
+    "Reduction in the money supply",
+    "Higher levels of unemployment"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following policies help to raise interest rate unambiguously and thereby lead to appreciation of currency?",
+   "options": [
+    "Expansionary fiscal and monetary policy",
+    "Contractionary fiscal and monetary policy",
+    "Contractionary fiscal policy and expansionary monetary policy",
+    "Contractionary monetary policy and expansionary fiscal policy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The contraction of private investment spending due to deficit spending by the Government is called",
+   "options": [
+    "crowding out",
+    "crowding in",
+    "pump priming",
+    "dumping"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which among the following is/are the objective/objectives of the NITI Aayog?\n1. Imposing policies on the States/UTs\n2. Allocation of funds at National and State levels\n3. Design strategies and long-term policies and programme frameworks\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The computation of poverty in terms of Monthly Per Capita Consumption Expenditure (MPCE) based on the Mixed Reference Period was recommended by the",
+   "options": [
+    "Lakdawala Committee",
+    "Tendulkar Committee",
+    "Dandekar Committee",
+    "Alagh Committee"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is/are the sub-mission/sub-missions of the National Skill Development Mission (NSDM)?\n1. Institutional training\n2. Overseas employment\n3. Leveraging of public infrastructure\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "2 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following strategies is/are adopted for implementing the POSHAN Abhiyaan?\n1. Inter-sectoral convergence for better service delivery\n2. Use of technology (ICT) for real-time growth monitoring of women and children\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following conditions is/are necessary for the issue of a writ of certiorari in India?\n1. There should be a tribunal or an officer having legal authority to determine questions affecting rights of subjects and having a duty to act judicially.\n2. Such tribunal or officer has acted without jurisdiction.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following Chief Justices of India ordered the constitution of a Special Bench called 'Social Justice Bench'?",
+   "options": [
+    "Justice H. L. Dattu",
+    "Justice K. G. Balakrishnan",
+    "Justice R. M. Lodha",
+    "Justice Y. K. Sabharwal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following is the author of the book, <i>Bandi Jivan</i>?",
+   "options": [
+    "Rash Behari Bose",
+    "Veer Savarkar",
+    "Aruna Asaf Ali",
+    "Sachindranath Sanyal"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "In the election held in 1937, in which two provinces was the Indian National Congress <b>not</b> able to emerge as the single largest party?",
+   "options": [
+    "Punjab and Sind",
+    "Assam and North-West Frontier Province",
+    "Punjab and Assam",
+    "Assam and Madras"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 22",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1222,
+ "questions": [
+  {
+   "q": "A real number x is such that the sum of the number and four times its square is the least. What is that number ?",
+   "options": [
+    "−0·625",
+    "−0·125",
+    "0·125",
+    "1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The difference of the square of two natural numbers m and n (m > n) is 72. How many pairs of natural numbers will satisfy ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Let N be a 5-digit number. When N is divided by 6, 12, 15, 24 it leaves respectively 2, 8, 11, 20 as remainders. What is the greatest value of N ?",
+   "options": [
+    "99960",
+    "99956",
+    "99950",
+    "99946"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the remainder when 111²²² + 222³³³ + 333⁴⁴⁴ is divided by 5 ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What are the last three digits in the multiplication of 4321012345 × 98766789 ?",
+   "options": [
+    "1, 0, 5",
+    "2, 0, 5",
+    "2, 1, 5",
+    "3, 0, 5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "p varies directly as (x² + y² + z²). When x = 1, y = 2, z = 3, then p = 70. What is the value of p when x = −1, y = 1, z = 5 ?",
+   "options": [
+    "100",
+    "125",
+    "135",
+    "140"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let N be the least positive multiple of 11 that leaves a remainder of 5 when divided by 6, 12, 15, 18. Which one of the following is correct ?",
+   "options": [
+    "900 < N < 1000",
+    "1000 < N < 1100",
+    "1100 < N < 1200",
+    "1200 < N < 1300"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is 1/(√10 + √9) + 1/(√11 + √10) + 1/(√12 + √11) + ... + 1/(√196 + √195) equal to ?",
+   "options": [
+    "17",
+    "14",
+    "11",
+    "10"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Train X crosses a man standing on the platform in 24 seconds and train Y crosses a man standing on the platform in 18 seconds. They cross each other while running in opposite directions in 20 seconds. What is the ratio of speed of X to speed of Y ?",
+   "options": [
+    "1 : 2",
+    "2 : 3",
+    "1 : 3",
+    "3 : 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let p, q be the roots of the equation x² + mx − n = 0 and m, n be the roots of the equation x² + px − q = 0 (m, n, p, q are non-zero numbers). Which of the following statements is/are correct ?\nI. m(m + n) = −1\nII. p + q = 1\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the maximum value of 8 sinθ − 4 sin²θ ?",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "12"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is (1 + tanα tanβ)² + (tanα − tanβ)² equal to ?",
+   "options": [
+    "tan²α tan²β",
+    "sec²α sec²β",
+    "tan²α cot²β",
+    "sec²α tan²β"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following statements :\nI. tan50° − cot50° is positive\nII. cot25° − tan25° is negative\nWhich of the statements is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 0 ≤ (α − β) ≤ (α + β) ≤ π/2, tan(α + β) = √3 and tan(α − β) = 1/√3, then what is tanα·cot2β equal to ?",
+   "options": [
+    "1",
+    "√2",
+    "√3",
+    "1/√3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is the value of sin²θ cos²θ (sec²θ + cosec²θ) equal to ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}

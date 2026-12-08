@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 20",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1220,
+ "questions": [
+  {
+   "q": "How much will ₹10,000 amount to in one year's time at 4% rate of interest per annum if the interest is compounded once in every three months ? (take approximate value)",
+   "options": [
+    "₹10,406",
+    "₹10,416",
+    "₹10,426",
+    "₹10,436"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If p = 0·09̄ (0·0999…), then what is the value of 70p² + 43p − 5 ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "10"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the remainder when 2¹⁰¹ is divided by 101 ?",
+   "options": [
+    "1",
+    "2",
+    "5",
+    "7"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If p (≠ 0) and q (≠ 0) are the roots of the equation x² + px + q = 0, then what is p² + q² equal to ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The equations x² + px + q = 0 and x² + qx + p = 0 (p ≠ q) have a common root. What is the value of (p + q) ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If x² − 5x + 4 is a factor of x⁴ − px² + q, then what are the values of p and q respectively ?",
+   "options": [
+    "17, 16",
+    "16, 17",
+    "15, 16",
+    "16, 15"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If two quadratic equations px² + px + 4 = 0 and x² + qx + q = 0 have a common root 2, then what is p + q equal to ?",
+   "options": [
+    "−3",
+    "−2",
+    "0",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the HCF of the polynomials x⁸ + x⁴ + 1 and x⁴ + x² + 1 ?",
+   "options": [
+    "1",
+    "x⁴ − x² + 1",
+    "x⁴ + x² + 1",
+    "x⁴ − x² − 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "An arc AB of a circle subtends an angle x radian at the centre O. If the area of the sector AOB is equal to half of the square of length of arc AB, then what is x equal to ?",
+   "options": [
+    "1/4",
+    "1/2",
+    "1",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider the following statements in respect of prime numbers p and q :\nI. Their LCM is always an odd number.\nII. Sum of their LCM and HCF is always an even number.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "The frequency distribution of 205 observations on X is given below :\nX : 3, 5, 6, 7\nFrequency : f, f + 2, f − 3, f + 6\nWhat is the value of f ?",
+   "options": [
+    "50",
+    "60",
+    "70",
+    "80"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of 205 observations on X is given below :\nX : 3, 5, 6, 7\nFrequency : f, f + 2, f − 3, f + 6\nWhat is the median of the frequency distribution ?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "It cannot be determined from the given data"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of 205 observations on X is given below :\nX : 3, 5, 6, 7\nFrequency : f, f + 2, f − 3, f + 6\nWhat is the mode of the frequency distribution ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "It cannot be determined from the given data"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of 205 observations on X is given below :\nX : 3, 5, 6, 7\nFrequency : f, f + 2, f − 3, f + 6\nWhat is the most appropriate graphical representation of the given frequency distribution of X ?",
+   "options": [
+    "Bar diagram",
+    "Histogram",
+    "Frequency polygon",
+    "Pie Chart"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The frequency distribution of 205 observations on X is given below :\nX : 3, 5, 6, 7\nFrequency : f, f + 2, f − 3, f + 6\nWhat is the mean of the frequency distribution ?",
+   "options": [
+    "3·29",
+    "4·29",
+    "5·29",
+    "6·29"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  }
+ ]
+}

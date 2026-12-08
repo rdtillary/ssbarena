@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 23",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1223,
+ "questions": [
+  {
+   "q": "If 64^(sin²θ) + 64^(cos²θ) = 16 where 0 ≤ θ ≤ π/2, then what is the value of tanθ + cotθ ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If cosecθ − cotθ = m and secθ − tanθ = n, then what is cosecθ + secθ equal to ?",
+   "options": [
+    "½(m + n + 1/m + 1/n)",
+    "(m + n + 1/m + 1/n)",
+    "½(m + n − 1/m − 1/n)",
+    "(m + n − 1/m − 1/n)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "From a point X on a bridge across a river, the angles of depression of two points P and Q on the banks on opposite side of the river are α and β respectively. If the point X is at a height h above the surface of the river, what is the width of the river if α and β are complementary ?",
+   "options": [
+    "2h(tanα + cotα)",
+    "h tanα·tanβ",
+    "h cotα·cotβ",
+    "h secα·cosecα"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "In a triangle ABC, ∠ABC = 60° and AD is the altitude. If AB = 6 cm and BC = 8 cm, then what is the area of the triangle ?",
+   "options": [
+    "12 square cm",
+    "12√3 square cm",
+    "24 square cm",
+    "24√3 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If p and q are the roots of the equation x² − sin²θ x − cos²θ = 0, then what is the minimum value of p² + q² ?",
+   "options": [
+    "1/2",
+    "1",
+    "3/2",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The arithmetic mean of n numbers is M. If the sum of first (n − 1) terms is k, then what is the nth number ?",
+   "options": [
+    "M − k",
+    "nM − k",
+    "n(M − k)",
+    "M − nk"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "What is the geometric mean of 3, 9, 27, 81, 243, 729, 2187 ?",
+   "options": [
+    "81",
+    "105",
+    "144",
+    "243"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A person purchases one kg of tea powder from each of the four places A, B, C, D at the rate of ₹1000 per 1 kg, 2 kg, 4 kg, 5 kg. If on an average he purchased x kg of tea powder per ₹1000, then what is the approximate value of x ?",
+   "options": [
+    "1·95",
+    "2·00",
+    "2·05",
+    "2·10"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "What is the sum of the largest and the smallest 4-digit numbers made by using single digit prime numbers (without repetition) ?",
+   "options": [
+    "7887",
+    "7997",
+    "8998",
+    "9889"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the remainder when 3²⁵⁵ is divided by 28 ?",
+   "options": [
+    "1",
+    "11",
+    "24",
+    "27"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the value of x (0 ≤ x ≤ 8) if (100⁹⁷ + 100⁵⁴ + x + 1) leaves a remainder 0 when divided by 9 ?",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "In a triangle ABC, D is a point on BC. If AB·DC = AC·BD, ∠BAD = α and ∠CAD = β then which one of the following is correct ?",
+   "options": [
+    "α = β",
+    "α = 2β",
+    "2α = β",
+    "2α = 3β"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let N = 12345678AB be a 10-digit number, where A, B are digits. If N is divisible by 9, then which of the following statements is/are correct ?\nI. (A + B) is divisible by 9\nII. If A is odd, then B is odd\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If x³ + 1/x³ = 65/8 and y³ + 1/y³ = 730/27, then which one of the following is a value of xy ?",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 11x + 5y is a prime number where x, y are natural numbers then what is the minimum value of (x + y) ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  }
+ ]
+}

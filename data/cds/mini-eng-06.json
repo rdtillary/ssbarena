@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 6",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1006,
+ "questions": [
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning and the grammatical parts of both the words.\nLose and Loose",
+   "options": [
+    "Lose is a verb meaning to misplace and loose is an adjective meaning slack or movable.",
+    "Lose is an adjective meaning slack or movable and loose is a verb meaning to misplace.",
+    "Lose is an adjective meaning to misplace and loose is a verb meaning slack or movable.",
+    "Lose is a verb meaning slack or movable and loose is an adjective meaning to misplace."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning and the grammatical parts of both the words.\nAnyway and Any way",
+   "options": [
+    "Anyway is an adverb meaning any manner or method. Any way is a phrase meaning regardless.",
+    "Anyway is a phrase meaning any manner or method. Any way is an adverb meaning regardless.",
+    "Anyway is an adverb meaning regardless. Any way is a phrase meaning any manner or method.",
+    "Anyway is a phrase meaning regardless. Any way is an adverb meaning any manner or method."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning and the grammatical parts of both the words.\nAllusion and Illusion",
+   "options": [
+    "Allusion is a noun that is an implied reference to something. Illusion is a noun that refers to a false idea.",
+    "Illusion is a noun that is an implied reference to something. Allusion is a noun that refers to a false idea.",
+    "Allusion is a verb that refers to an implied reference to something. Illusion is a verb that refers to a false idea.",
+    "Illusion is an adverb that refers to an implied reference to something. Allusion is an adjective that refers to a false idea."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning and the grammatical parts of both the words.\nAppraise and Apprise",
+   "options": [
+    "Appraise is a verb meaning to inform about something. Apprise is a verb meaning to examine and form an opinion about something.",
+    "Appraise is a verb meaning to examine and form an opinion about something. Apprise is a verb meaning to inform about something.",
+    "Appraise is a noun meaning to inform about something. Apprise is a noun meaning to examine and form an opinion about something.",
+    "Appraise is an adverb meaning to examine and form an opinion about something. Apprise is a verb meaning to inform about something."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning and the grammatical parts of both the words.\nClimactic and Climatic",
+   "options": [
+    "Climactic is an adverb meaning moment of heightened excitement. Climatic is an adverb meaning climate of a particular area.",
+    "Climactic is an adjective meaning climate of a particular area. Climatic is an adjective meaning moment of heightened excitement.",
+    "Climactic is a verb meaning moment of heightened excitement. Climatic is a verb meaning climate of a particular area.",
+    "Climactic is an adjective meaning moment of heightened excitement. Climatic is an adjective meaning climate of a particular area."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word (in different tense forms). Select the one which makes use of the word correctly.\nWord : Advice",
+   "options": [
+    "He adviced his friend to take a break from his hectic schedule.",
+    "The doctor's advice went unheeded by his patient.",
+    "The teacher repeatedly adviced her students to take safety precautions on the road.",
+    "Elders are often advicing their children on various aspects of their heritage."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word (in different tense forms). Select the one which makes use of the word correctly.\nWord : Illicit",
+   "options": [
+    "The police put out a notice to illicit more information from the public.",
+    "Illicit trading in liquor became profitable during the prohibition.",
+    "The offer for new residential areas illicited a lukewarm response.",
+    "The news of the earthquake illicited a massive outpouring of help for the victims."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word (in different tense forms). Select the one which makes use of the word correctly.\nWord : Effect",
+   "options": [
+    "The weather conditions began to effect his health.",
+    "Climate change will have long term effect on every aspect of planetary life.",
+    "The people of the town were deeply effected by the new laws that were passed by the government.",
+    "All creatures are effected by emotion."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word (in different tense forms). Select the one which makes use of the word correctly.\nWord : Brake",
+   "options": [
+    "Frequent disruptions caused the braking of the flow of the speaker.",
+    "The rapid swirling water caused the dam walls to brake.",
+    "The driver braked sharply to avoid a collision.",
+    "The young officer did not know how to brake the unwelcome news to the family."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word (in different tense forms). Select the one which makes use of the word correctly.\nWord : Incite",
+   "options": [
+    "He has a deep incite into various aspects of social formations.",
+    "The words of the speaker incited feelings of anger, sorrow and grief.",
+    "His research gave the audience an incite into market trends.",
+    "Since he was incite she decided to call out to him."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The Tungabhadra is the chief tributary of the Krishna formed by the union, near Kudali, of the two streams Tunga and Bhadra.\nS6 : The Tungabhadra has served as a historic natural frontier right through the centuries.\nP : The river is perennial in character and comes down in frequent heavy rushes during the rains.\nQ : The rain-bearing river was dammed by the rulers of Vijayanagara near Hampi for watering the palaces and gardens of that great city.\nR : The united stream strikes in a north-easterly direction through Mysore and skirts the adjacent districts.\nS : The bed of both the headstreams of the Tungabhadra is rocky.",
+   "options": [
+    "PQSR",
+    "PRSQ",
+    "RSPQ",
+    "RQSP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : In July 1917, Prince Lvov was replaced by a socialist revolutionary Alexander Kerensky as the head of the provisional government.\nS6 : In Russia the Soviets have been in existence since 1905, and the Soviet system played a especially important role under the Provisional Government.\nP : However, such a partial replacement failed to satisfy the Bolsheviks.\nQ : The revolutionaries did not want a parliamentary republic nor a bourgeois democracy but rather they wanted a soviet of workers, soldiers, and labourers.\nR : When the February Revolution broke out, the leader of the Bolsheviks, Lenin, was in Switzerland.\nS : He arrived in Russia in April 1917, and was followed by Trotsky.",
+   "options": [
+    "PQSR",
+    "PRSQ",
+    "QPSR",
+    "RQSP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The history of India's struggle for freedom is an enthralling one.\nS6 : A more vibrant retelling is perhaps required of this tumultuous period of our history.\nP : It has all the drama and excitement of an epic tale.\nQ : And yet, in most history textbooks, what students encounter are facts, figures, names and numbers.\nR : As in epics, heroism was often accompanied by extreme sacrifice.\nS : Accounts of this period are loaded with tales of loyalty, allegiance, high ideals and peaceful protests.",
+   "options": [
+    "PQSR",
+    "SQRP",
+    "QPSR",
+    "PRSQ"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Louis XVI of the Bourbon family of Kings married the Austrian princess Marie Antoinette in 1770.\nS6 : Remarkably nevertheless, under Louis XVI, France helped the thirteen American colonies to gain their independence from Britain.\nP : Furthermore, lenders, who gave the state credit, now began to charge 10 per cent interest on loans.\nQ : The ascension was preceded by a war that added more than a billion livre to a debt that had already risen to more than 2 billion livre.\nR : In 1774, Louis XVI ascended the throne of France at the age of 20.\nS : Long years of war had drained the financial resources of France.",
+   "options": [
+    "SRPQ",
+    "SQRP",
+    "RQSP",
+    "RSQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Montesquieu was a great philosopher of his time.\nS6 : He supported constitutional monarchy in France like the English one.\nP : He wanted power to be shared between the king, the nobles, and the Third Estate.\nQ : In his book The Spirit of the Laws, he propagated the theory of separating powers into three branches of government — the Legislative, the Executive and the Judiciary.\nR : To prevent any one of the three classes from becoming too powerful, Montesquieu suggested the making of a new constitution based on checks and balances.\nS : If this was done, he argued, there would be no tyranny and the liberty of the individual could be safeguarded.",
+   "options": [
+    "PQSR",
+    "SQRP",
+    "QPRS",
+    "RSQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Glaciation has important effects on the landscape beyond the direct modifications created by ice erosion and deposition.\nS6 : At the same time, ice advanced from the Welsh mountains into the Vale of Evesham and combined with northern ice to pond up a large proglacial lake covering much of the Midlands.\nP : One example is that glaciation frequently disrupts pre-existing drainage lines, initiating a new pattern persisting after the ice has disappeared.\nQ : The Midlands, what is now the Coventry/Warwick area, was formerly drained by the head waters of the River Soar, flowing into the Trent south of Nottingham.\nR : Two well-documented instances of such effects occur in England.\nS : During glaciation, the valleys of Soar and Trent were occupied by ice advancing from the north.",
+   "options": [
+    "PQSR",
+    "RPQS",
+    "SRPQ",
+    "RSQP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The primary evidence for climate change that occurred many million years ago is the rocks and deposits themselves.\nS6 : In other words, despite the clear legacy in many parts of the world of recent glaciation, the vast majority of sedimentary rocks were laid down in warm climatic conditions.\nP : Sediments and fossil in the poles tell us a great deal about the environment in which they were laid down.\nQ : We must, of course, bear in mind when interpreting this information that, because of the movement of the continents, no one latitude of the Earth has necessarily gone through such marked climatic vicissitudes.\nR : Nevertheless, even allowing for this factor, one of the most remarkable discoveries about the climate change of the past is that the two poles of the Earth have been free of ice for at least 90 per cent of the known history of the planet.\nS : We may find in close proximity to one another, coal deposits indicating the humid conditions of the tropics, red sandstones laid down in deserts and morainic materials reflecting polar conditions.",
+   "options": [
+    "PQSR",
+    "QSPR",
+    "SQRP",
+    "RSQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Every geological period has been dominated by one particular form of life; as conditions changed to those of a new period, different types of organisms emerged into dominance.\nS6 : The origin of completely new biological systems is comparatively rare, so consequently only a few major types have developed during the history of life.\nP : Individual shifts rely on opportunity, ecological access, and the development of a new adaptation.\nQ : Characteristically these shifts are rapid and are followed by a bout of adaptive radiation into the new ecological zone — for example, with the emergence of life on land.\nR : Within each period, natural selection has created a vast array of adaptive experiments culminating in a breakthrough to a new biological system that may cross the ecological barrier to the next period.\nS : Every breakthrough of shift in dominance is dependent on ones that have occurred before so that the process of evolution is progressive.",
+   "options": [
+    "PQSR",
+    "QSPR",
+    "RSPQ",
+    "RQPS"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The sun is the primary transmitter of energy for the processes of change on the Earth's surface and in the atmosphere.\nS6 : Only a small part of insolation is absorbed and converted into thermal energy.\nP : Its rays are transmitted in various wavelengths of the solar spectrum, mainly in the ultraviolet, visible, and infrared bands.\nQ : When components of the solar spectrum reach the earth, the insolation is partially absorbed and converted to thermal energy.\nR : The amount of energy the earth receives from other celestial bodies is negligible by comparison.\nS : Radiant energy from the sun that strikes the earth is called insolation.",
+   "options": [
+    "PSQR",
+    "QSPR",
+    "SQRP",
+    "RSQP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Temperature indicates the relative degree of molecular activity, or heat, of a substance.\nS6 : The boiling point of water under standard conditions is at 100 degrees Centigrade.\nP : Temperature is an index of sensible heat, not a direct measure of the quantity of energy.\nQ : Zero on this scale is the 'triple point' temperature, at which the gaseous, liquid, and solid states of water are at equilibrium under standard atmospheric pressure.\nR : If heat flows from one body to another, the former has the higher temperature.\nS : To indicate the temperature of a body, an arbitrary scale of reference is employed.",
+   "options": [
+    "QSRP",
+    "QSPR",
+    "SQRP",
+    "PRSQ"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Qualification, 2. Conditionally, 3. Qualify, 4. Qualifying",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Error, 2. Erroneously, 3. Err, 4. Erroneous",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-2, C-3, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Think, 2. Care, 3. Carefully, 4. Careful",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-1, C-3, D-4",
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Dually, 2. Duplication, 3. Duplicate, 4. Duple",
+   "options": [
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-3, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Emanant, 2. Exodus, 3. Outward, 4. Exit",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Extremely, 2. Spectatorial, 3. Spectator, 4. Spectate",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Interjection, D. Adjective\nList II : 1. Auditory, 2. Hear, 3. Hark, 4. Hearing",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Knowing, 2. Know, 3. Knowingly, 4. Knowledge",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-3, C-2, D-4",
+    "A-1, B-2, C-3, D-4",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Cogitation, 2. Pensively, 3. Cogitate, 4. Cogitative",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (Parts of Speech) with List II (Word) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Intuitive, 2. Intuition, 3. Intuitively, 4. Intuit",
+   "options": [
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  }
+ ]
+}

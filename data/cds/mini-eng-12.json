@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 12",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1012,
+ "questions": [
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning of both the words.\nElicit and Illicit",
+   "options": [
+    "Elicit is a verb meaning forbidden by law. Illicit is an adjective meaning draw a reaction from someone.",
+    "Elicit is an adverb meaning to draw a reaction from someone. Illicit is a determiner meaning forbidden by law.",
+    "Elicit is a verb meaning to draw a reaction from someone. Illicit is an adjective meaning forbidden by law.",
+    "Elicit is an adverb meaning forbidden by law. Illicit is an adjective meaning to draw a reaction from someone."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning of both the words.\nEnsure and Insure",
+   "options": [
+    "Ensure is a transitive verb meaning to make something certain. Insure is a transitive verb meaning to make certain by taking necessary precaution.",
+    "Ensure is a determiner meaning to make something certain. Insure is a determiner meaning to make certain by taking necessary precaution.",
+    "Ensure is a determiner meaning to make certain by taking necessary precaution. Insure is a determiner to make something certain.",
+    "Ensure is an adjective meaning to make certain by taking necessary precaution. Insure is a conjunction to make something certain."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning of both the words.\nImitated and Intimated",
+   "options": [
+    "Imitate is a pronoun meaning take or follow as a model. Intimate is a noun meaning closely acquainted.",
+    "Imitate is an adjective meaning closely acquainted. Intimate is a verb meaning take or follow as a model.",
+    "Imitate is an interjection meaning take or follow as a model. Intimate is an adverb meaning closely acquainted.",
+    "Imitate is a verb meaning take or follow as a model. Intimate is an adjective meaning closely acquainted."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning of both the words.\nCompare and Compere",
+   "options": [
+    "Compare is an adjective and it means to estimate or measure something. Compere is a determiner and it refers to the person who introduces the performers.",
+    "Compare is a verb and it means to estimate or measure something. Compere is a noun and it refers to the person who introduces the performers.",
+    "Compare is a verb and it refers to the person who introduces the performers. Compere is a noun and it means to estimate or measure something.",
+    "Compare is a conjunction and it means to estimate or measure something. Compere is an auxiliary verb and it refers to the person who introduces the performers."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "A pair of words is given. Select the option that most appropriately describes the meaning of both the words.\nPrecept and Percept",
+   "options": [
+    "Precept is a verb and it means a general rule intended to regulate behaviour. Percept is an adjective and it means an object of perception.",
+    "Precept is a pronoun and it means a general rule intended to regulate behaviour. Percept is an adjective and it means an object of perception.",
+    "Precept is a noun and it means a general rule intended to regulate behaviour. Percept is a noun and it means an object of perception.",
+    "Precept is a noun and it means an object of perception. Percept is a noun and it means a general rule intended to regulate behaviour."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word. In only one of them is the word used correctly. Select the correct option.\nWord : Practice",
+   "options": [
+    "He would practice for his basketball match for hours every day.",
+    "Our neighbour has been practicing acupuncture for a long time.",
+    "As she practiced, the sound of music filled the halls.",
+    "It is a not good practice to repeat old mistakes."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word. In only one of them is the word used correctly. Select the correct option.\nWord : Immensely",
+   "options": [
+    "Savita felt immensely happy when she got promoted as one of the Directors.",
+    "Ravi's contribution was immensely to the successful completion of the project.",
+    "Some countries produce oil immensely which impact the world economy.",
+    "He boasts of eating breakfast immensely and falls sick often."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word. In only one of them is the word used correctly. Select the correct option.\nWord : Insuperable",
+   "options": [
+    "The difficulties presented by the situation seemed to be insuperable.",
+    "The group went insuperable for weeks during the agitation until the demands were met.",
+    "The insuperable element in the whole engagement was the leader herself.",
+    "The hostel administration remained insuperable for a month."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word. In only one of them is the word used correctly. Select the correct option.\nWord : Amoral",
+   "options": [
+    "Murder can be categorized as an amoral act.",
+    "We must send out a message that we are not an amoral society.",
+    "It is amoral to cheat the one who loves you.",
+    "The pursuit of victory at all costs allows for amoral conduct."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Four sentences have been framed using the given word. In only one of them is the word used correctly. Select the correct option.\nWord : Emigrate",
+   "options": [
+    "Animals emigrate in search of food from place to place.",
+    "The family decided to emigrate to a safe and secure country.",
+    "Workers emigrate from province to province in search of seasonal jobs.",
+    "New laws were being enacted to control emigration into the country."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Present participle of verb, D. Adjective\nList II : 1. Intentional, 2. Intention, 3. Intend, 4. Intending",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Infinite form of verb, D. Adjective\nList II : 1. Experimental, 2. Experiment, 3. Experimentation, 4. To experiment",
+   "options": [
+    "A-1, B-4, C-2, D-3",
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Gerund, D. Adjective\nList II : 1. Discriminatory, 2. Discrimination, 3. Discriminate, 4. Discriminating",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Suppose, 2. Supposed, 3. Supposition, 4. Supposedly",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-4, C-1, D-3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Justify, 2. Juridical, 3. Justice, 4. Just",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3",
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Straight, 2. Straightest, 3. Straighten, 4. Straightness",
+   "options": [
+    "A-2, B-3, C-1, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-3, C-1, D-2",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Gerund, D. Adjective\nList II : 1. Neglect, 2. Neglectfulness, 3. Neglecting, 4. Negligent",
+   "options": [
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Forbid, 2. Forbiddingly, 3. Forbiddance, 4. Forbidden",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Hardy, 2. Hardness, 3. Harden, 4. Hard",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Match List I (parts of speech) with List II (example) and select the correct answer using the code given below.\nList I : A. Noun, B. Verb, C. Adverb, D. Adjective\nList II : 1. Fastest, 2. Fasten, 3. Fastness, 4. Fast",
+   "options": [
+    "A-1, B-2, C-4, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (111)",
+   "options": [
+    "Moved",
+    "Moving",
+    "Having moved",
+    "Moves"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (112)",
+   "options": [
+    "then",
+    "when",
+    "till",
+    "for"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (113)",
+   "options": [
+    "has",
+    "have",
+    "has had",
+    "had had"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (114)",
+   "options": [
+    "observing",
+    "observance",
+    "observant",
+    "observation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (115)",
+   "options": [
+    "portraying",
+    "portray",
+    "portrayed",
+    "portrayal"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (116)",
+   "options": [
+    "suffixed",
+    "suffused",
+    "suffusing",
+    "surfaced"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (117)",
+   "options": [
+    "standard",
+    "standardised",
+    "standards",
+    "stand"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (118)",
+   "options": [
+    "far-off",
+    "far",
+    "far-out",
+    "far-fetched"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (119)",
+   "options": [
+    "even",
+    "for",
+    "with",
+    "still"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\n(111) ____ by the charm of Nature around him, man has expressed his appreciation of it in works of art produced by him. This goes back to a time (112) ____ he was still a primitive being. Art (113) ____ a softening influence on him. The earliest paintings of the prehistoric age in the caves all over the world give us magnificent examples of the (114) ____ eye and the trained hand in man's savage state. The colours chosen, the movement (115) ____ and the expressions the pictures are (116) ____ with really make us marvel, even if all of them are not of the (117) ____ of the paintings at Altamira. The prehistoric cave paintings in India give us a picture of life in those (118) ____ days of the early man in India. It is a great and true experience that Kalidasa expresses, when he feels that (119) ____ the happiest man feels (120) ____ when he sees beautiful things or hears melodious notes.\n\nBlank (120)",
+   "options": [
+    "elates",
+    "elating",
+    "elated",
+    "excite"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  }
+ ]
+}

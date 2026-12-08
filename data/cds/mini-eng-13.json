@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 13",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1013,
+ "questions": [
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe leader's views were <u>equivocal</u> on the contentious issue.",
+   "options": [
+    "obscure",
+    "ambiguous",
+    "clear",
+    "vague"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe authorities interacted with a group of <u>mutinous</u> students.",
+   "options": [
+    "unruly",
+    "contumacious",
+    "seditious",
+    "obedient"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHis behaviour was quite <u>belligerent</u>.",
+   "options": [
+    "bellicose",
+    "antagonistic",
+    "combative",
+    "amiable"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe was <u>effusive</u> in his praise.",
+   "options": [
+    "exuberant",
+    "profuse",
+    "voluble",
+    "reticent"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe is often accused of being <u>iniquitous</u> in his conduct.",
+   "options": [
+    "preposterous",
+    "execrable",
+    "virtuous",
+    "revolting"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nWorking in dim light ________ eye issues such as glaucoma.",
+   "options": [
+    "contributes",
+    "precipitates",
+    "eradicates",
+    "eliminates"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nHe owns several sports cars and has an ________ lifestyle.",
+   "options": [
+    "opulent",
+    "occult",
+    "ocular",
+    "obscure"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nThose medicines, ________ are used to treat kidney infection, have been withdrawn from the market.",
+   "options": [
+    "what",
+    "which",
+    "when",
+    "who"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\n________ intake of sugar can cause health problems.",
+   "options": [
+    "Access",
+    "Excess of",
+    "Excessive",
+    "Excessively"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nShe suffered ________ pain because of the leg injury.",
+   "options": [
+    "hurting",
+    "excruciating",
+    "consuming",
+    "protracting"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nThe country's politics ________ complex, with more than ten parties competing for power.",
+   "options": [
+    "are",
+    "am",
+    "is",
+    "were"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nThe job advertisement stipulates that the applicant ________ three years' experience.",
+   "options": [
+    "have",
+    "had",
+    "shall have",
+    "must have"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nNewspapers have reported heavy flooding in the coastal areas. The damage ________ to be extensive.",
+   "options": [
+    "expected",
+    "is expecting",
+    "has been expected",
+    "is expected"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nThe local bank was robbed by a group of men, ________ were armed.",
+   "options": [
+    "four of whom",
+    "four of these",
+    "four of those",
+    "four whom"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate choice to fill in the blank.\nThe country ________ several economic changes in the past two decades.",
+   "options": [
+    "underwent",
+    "had undergone",
+    "will be undergoing",
+    "have been undergoing"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nA watched pot never boils",
+   "options": [
+    "Surveillance destroys creativity",
+    "To experience failure due to over eagerness",
+    "To have no chance of achieving something",
+    "Desperate anticipation makes time drag on"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nLook to your laurels",
+   "options": [
+    "To make an extra effort to secure one's position",
+    "To look suitable for a particular situation",
+    "To guard one's trophies",
+    "To praise oneself"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nPlay devil's advocate",
+   "options": [
+    "To try to defeat someone by tricking them",
+    "To perform with a lot of skills",
+    "To delay doing something",
+    "To pretend to be against an idea in order to discuss it more carefully"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nBe in the same boat",
+   "options": [
+    "To say two things in the same breath",
+    "To be in the same unpleasant situation",
+    "To do something that is dangerous",
+    "To pretend to be something that you are not"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nTilt at windmills",
+   "options": [
+    "To be young and inexperienced",
+    "To celebrate good news",
+    "To blow hot air",
+    "To waste time dealing with enemies and problems that do not exist"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the essence of human resource development is\nQ : remedial role in\nR : balancing the socio-economic fabric of the country\nS : education which plays a significant and",
+   "options": [
+    "PSQR",
+    "PQSR",
+    "RSQP",
+    "RQSP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : in this endeavour\nQ : gender budgeting is a critical strategy\nR : is central to mitigate gender inequalities and\nS : financing for gender equality",
+   "options": [
+    "QPRS",
+    "QRPS",
+    "SRQP",
+    "SPRQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : balanced diet and are vital items of\nQ : are essential ingredients for a wholesome and\nR : fruit and vegetables\nS : mass consumption",
+   "options": [
+    "RQPS",
+    "RPSQ",
+    "SRPQ",
+    "SQRP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : relating to the reduction of greenhouse gases\nQ : and extending financial support to\nR : developing countries\nS : India's position is reflected in decisions",
+   "options": [
+    "SRPQ",
+    "SPQR",
+    "PRSQ",
+    "RSPQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : disbursement of pension expeditiously\nQ : all efforts are made to process the\nR : once all requisite documents are received from\nS : the beneficiaries",
+   "options": [
+    "QPSR",
+    "RSQP",
+    "PRSQ",
+    "SPQR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : than interpreting it\nQ : combating poverty continues\nR : understanding poverty is more important\nS : to elude humanity because",
+   "options": [
+    "QSRP",
+    "PRSQ",
+    "SRQP",
+    "RSPQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the National Education Policy-2020 envisages\nQ : and pedagogy in schools and colleges\nR : following the liberal approach\nS : a restructuring of existing curriculum",
+   "options": [
+    "SRQP",
+    "PQRS",
+    "RPSQ",
+    "RQSP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the Amazon Basin in the central north\nQ : America's physiography is\nR : in the west and\nS : dominated by the Andes Mountains",
+   "options": [
+    "RSPQ",
+    "SPRQ",
+    "QSRP",
+    "PQRS"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : encompassing a great many\nQ : has been eclectic\nR : historically and culturally Indian society\nS : differences and contradictions",
+   "options": [
+    "RQPS",
+    "RSQP",
+    "PQRS",
+    "PQSR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : systems of India and is considered\nQ : the Siddha system is\nR : to be a form of age-old experiential wisdom\nS : one of the ancient comprehensive medical",
+   "options": [
+    "RPSQ",
+    "QSPR",
+    "PSQR",
+    "PRSQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  }
+ ]
+}

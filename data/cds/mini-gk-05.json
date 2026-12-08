@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1105,
+ "questions": [
+  {
+   "q": "Consider the following international events :\n1. Signing of the Simla Agreement\n2. Agra Summit between India and Pakistan\n3. Signing of the SAARC Charter at the First SAARC Summit\n4. India's first nuclear test\nWhich one of the following is the correct chronological order of the above events ?",
+   "options": [
+    "1, 3, 4, 2",
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 1, 2, 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following features is correct about the 'First Past the Post System' of election ?",
+   "options": [
+    "A candidate who wins may not get the majority of votes",
+    "More than one representative may be elected from one constituency",
+    "Voters vote for the party, not the candidate",
+    "Every party gets seats in the legislature in proportion to percentage of votes that it gets"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Match List-I (Special provision in the Constitution of India) with List-II (State) and select the answer using the code given below the Lists :\nList-I : A. Article 371, B. Article 371-A, C. Article 371-B, D. Article 371-I\nList-II : 1. Nagaland, 2. Gujarat, 3. Assam, 4. Goa",
+   "options": [
+    "A-4, B-1, C-3, D-2",
+    "A-4, B-3, C-1, D-2",
+    "A-2, B-1, C-3, D-4",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements as per the Constitution of India is/are correct ?\n1. Provision for the reservation of seats for women in the Lok Sabha and the Rajya Sabha has been made vide 106th Amendment of the Constitution.\n2. There are provisions for the reservation of seats for women in the Legislative Assemblies and Legislative Councils of the States.\n3. There are provisions for the reservation of seats for women in Panchayats.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "1 only",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following pairs of Subjects and Lists under the Seventh Schedule of the Constitution of India is <b>not</b> correctly matched ?",
+   "options": [
+    "Forest : Concurrent List",
+    "Taxes on land and building : State List",
+    "Insurance : Union List",
+    "Census : Concurrent List"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements with reference to the Preamble to the Constitution of India are correct ?\n1. The word 'secular' comes before the word 'socialist'.\n2. The word 'justice' comes before the word 'equality'.\n3. The word 'fraternity' comes after the word 'liberty'.\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following statements about 'Motions' in the Parliament of India is correct ?",
+   "options": [
+    "A Motion of No-Confidence can be admissible against an individual minister in the Council of Ministers.",
+    "A No-Confidence Motion must set out grounds on which it is based.",
+    "Rajya Sabha is not empowered to entertain a motion of No-Confidence.",
+    "A Censure Motion need not be based on specific grounds or charges."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Part IV-A of the Constitution of India deals with which one of the following areas ?",
+   "options": [
+    "Appointment of Members to Public Service Commissions",
+    "Fundamental Duties",
+    "Functions of Public Service Commissions",
+    "Provisions for the functioning of the State Governments"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The 'Durand Line' is a border demarcation that separates which of the following countries ?",
+   "options": [
+    "Afghanistan and Iran",
+    "Afghanistan and Pakistan",
+    "India and Pakistan",
+    "Afghanistan and China"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following social movements :\n1. Chipko Movement\n2. Bardoli Satyagraha\n3. Satyashodhak Samaj\nWhich one of the following is the correct chronological order (starting with the earliest) of the launch of the above social movements ?",
+   "options": [
+    "2, 1, 3",
+    "3, 1, 2",
+    "3, 2, 1",
+    "1, 2, 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following statements about the Tashkent Agreement is correct ?",
+   "options": [
+    "It was an agreement between India and the Soviet Union.",
+    "It was an agreement between India and Pakistan.",
+    "It was an agreement that led to the formation of Bangladesh.",
+    "It was an agreement between India and Mongolia."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which among the following is <b>not</b> a language listed in the Eighth Schedule of the Constitution of India ?",
+   "options": [
+    "Manipuri",
+    "Gondi",
+    "Nepali",
+    "Dogri"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following can be considered a part of the ancient Indian <i>Smriti</i> Literature ?\n1. Puranas\n2. Ramayana\n3. Kalpa-Sutra\n4. Vedas\nSelect the answer using the code given below :",
+   "options": [
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1 and 2 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following was India's first Woman Chief Minister ?",
+   "options": [
+    "Sarojini Naidu",
+    "Sucheta Kripalani",
+    "Vijaya Lakshmi Pandit",
+    "Hansa Mehta"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following statements is/are correct ?\n1. C. Rajagopalachari was the first recipient of the Bharat Ratna.\n2. Pandit Deen Dayal Upadhyaya initiated the concept of 'Integral Humanism'.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following pairs of Institute and their location is/are correctly matched ?\n1. Indian Institute of Advanced Study : Shimla\n2. Indian Institute of Public Administration : New Delhi\n3. Sushma Swaraj Institute of Foreign Service : Nainital\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "1 only",
+    "2 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements :\n1. Erok Sim is a festival mainly celebrated by the Santhal community.\n2. Sangken is a Buddhist festival celebrated in Arunachal Pradesh.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "'Maitree' is a Joint Military Exercise between India and :",
+   "options": [
+    "Bangladesh",
+    "Thailand",
+    "Malaysia",
+    "Sri Lanka"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following criteria are specified for granting Special Category Status to States in India ?\n1. Hilly and difficult terrain\n2. Economic and infrastructural backwardness\n3. Strategic coastal zone\n4. Sizeable share of tribal population\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "1, 2 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Who among the following is the founder of the Congress Socialist Party ?",
+   "options": [
+    "Acharya Narendra Dev",
+    "Jawaharlal Nehru",
+    "Motilal Nehru",
+    "Asoka Mehta"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The rule to determine the direction of a current induced in a coil due to its rotation in a magnetic field is :",
+   "options": [
+    "Right-Hand Thumb Rule.",
+    "Fleming's Left-Hand Rule.",
+    "Fleming's Right-Hand Rule.",
+    "Hund's Rule."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A car travels a total distance L. It travels half the distance with speed v₁ and the other half with speed v₂. The average speed of the car is :",
+   "options": [
+    "(v₁ + v₂)/2",
+    "2v₁v₂/(v₁ + v₂)",
+    "(v₁ + v₂)L/(2v₁v₂)",
+    "0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The linear momentum of a particle is conserved if :",
+   "options": [
+    "the net force on it is maximum.",
+    "the net force on it is zero.",
+    "the net torque on it is zero.",
+    "the net work done on it is maximum."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "When a stone tied to a string is whirled in a circle, the work done on it by the string :",
+   "options": [
+    "is positive.",
+    "is negative.",
+    "is zero.",
+    "depends on the mass of the stone."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Assume 'A' does 500 J of work in 'x' minutes and 'B' does 1000 J of work in 20 minutes. If the power delivered by 'A' is P₁ and 'B' is P₂ and P₁ = 2P₂, then 'x', in minutes is :",
+   "options": [
+    "10",
+    "5",
+    "20",
+    "25"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A sound wave travelling at a speed of 330 m/s produces 20 crests and 20 troughs in 0·1 second. The wavelength of the sound wave is :",
+   "options": [
+    "1·1 m",
+    "3·3 m",
+    "1·65 m",
+    "2·2 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An X-ray can be deflected :",
+   "options": [
+    "by a magnetic field.",
+    "by an electric field.",
+    "by both electric and magnetic field.",
+    "neither by electric field nor by magnetic field."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "In a simple astronomical telescope, the objective and the eyepiece used respectively, are :",
+   "options": [
+    "a convergent lens and a divergent lens.",
+    "a divergent lens and a divergent lens.",
+    "a divergent lens and a convergent lens.",
+    "a convergent lens and a convergent lens."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Twinkling of a star is due to :",
+   "options": [
+    "Interference of light",
+    "Refraction of light",
+    "Polarization of light",
+    "Diffraction of light"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Van de Graaff generator generates :",
+   "options": [
+    "electrostatic charge",
+    "magnetic field",
+    "high voltage low alternating current",
+    "high voltage low direct current"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  }
+ ]
+}

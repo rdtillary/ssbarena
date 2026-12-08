@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 32",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1232,
+ "questions": [
+  {
+   "q": "If (a + b) : (b + c) : (c + a) = 5 : 7 : 6, then what is the value of (a − b + c) : (a + b − c) ?",
+   "options": [
+    "1 : 1",
+    "2 : 3",
+    "3 : 1",
+    "4 : 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let x be the compound interest at the end of 3 years on a sum of ₹ 1000 at the rate of 10% compounded annually and y be the simple interest at the end of 3 years on a sum of ₹ 1000 at the annual rate of 11%. What is the difference between x and y ?",
+   "options": [
+    "₹ 16",
+    "₹ 15",
+    "₹ 5",
+    "₹ 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "In a quadrilateral ABCD, AB = 6 cm, BC = 18 cm, CD = 6 cm and DA = 10 cm. If the diagonal BD = x, then which one of the following is correct ?",
+   "options": [
+    "8 < x < 12",
+    "12 < x < 16",
+    "16 < x < 18",
+    "18 < x < 20"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quarter circle of radius R, a circle of radius r is inscribed. What is the ratio of R to r ?",
+   "options": [
+    "(√2 + 1) : 1",
+    "(√3 + 1) : 1",
+    "3 : 2",
+    "5 : 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quadrilateral ABCD, AB = BC and CD = DA; AC and BD are diagonals such that AC = 6 cm and BD = 12 cm. What is the area of the quadrilateral ?",
+   "options": [
+    "24 square cm",
+    "30 square cm",
+    "36 square cm",
+    "40 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If tan (3A) = cot (A − 22°), where 3A is an acute angle, then what is the value of A ?",
+   "options": [
+    "25°",
+    "27°",
+    "28°",
+    "30°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If (sin θ − cos θ + 1)/(sin θ + cos θ − 1) = p sec θ + q tan θ, where 0 < θ < π/2, then what is p + q equal to ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The angles of elevation of the top of a tower from two points A and B at a distance of x m and (x + 5) m from the base of the tower of height 6 m and in the same straight line with it are complementary. What is the value of x ?",
+   "options": [
+    "4 m",
+    "5 m",
+    "6 m",
+    "9 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following statements :\n1. In a triangle ABC, if sin A + sin B + sin C = 3√3/2, then the triangle can be equilateral.\n2. In a triangle ABC, if cos A + cos B + cos C = 3/2, then the triangle can be equilateral.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two trains A and B leave Delhi for Hyderabad at 7:00 a.m. and 7:50 a.m. on the same day and travel at 80 kmph and 100 kmph respectively. After how many kilometers from Delhi will the two trains be together ?",
+   "options": [
+    "200/3 km",
+    "100 km",
+    "400/3 km",
+    "1000/3 km"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "The length, breadth and height of a cuboid are increased by 10%, 20% and 50% respectively. What is the percentage increase in volume of the cuboid ?",
+   "options": [
+    "100%",
+    "99%",
+    "98%",
+    "50%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "₹ 9400 is distributed among P, Q, R in such a way that if ₹ 93, ₹ 24, ₹ 55 are deducted from their respective shares, then they have money in the ratio 3 : 4 : 5. What is the share of P ?",
+   "options": [
+    "₹ 2307",
+    "₹ 2376",
+    "₹ 2508",
+    "₹ 2896"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If P² varies as R and Q² varies as R, (P ≠ Q), then which of the following are correct ?\n1. P² + Q² varies as R.\n2. PQ varies as R.\n3. P² − Q² varies as R.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "p number of men can finish a piece of work in q days. If there are 50% more men, then the work will be finished 12 days earlier. What is the value of q ?",
+   "options": [
+    "48",
+    "40",
+    "36",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "What is the minimum value of ((a² + 3a + 1)/a)((b² + 3b + 1)/b) for a, b > 0 ?",
+   "options": [
+    "1",
+    "9",
+    "16",
+    "25"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  }
+ ]
+}

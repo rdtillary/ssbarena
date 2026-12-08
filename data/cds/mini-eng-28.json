@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 28",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1028,
+ "questions": [
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nSteve has gone away. He will be away ________ Monday.",
+   "options": [
+    "on",
+    "by",
+    "until",
+    "from"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI'll see you ________ Friday morning.",
+   "options": [
+    "in",
+    "on",
+    "along",
+    "at"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nWrite your name ________ the top of the page.",
+   "options": [
+    "at",
+    "in",
+    "by",
+    "with"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nSohan is studying ________ the university.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "from"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nHe is indebted ________ his friend.",
+   "options": [
+    "from",
+    "with",
+    "by",
+    "to"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nCan I be held responsible ________ my spouse's debts?",
+   "options": [
+    "for",
+    "to",
+    "by",
+    "with"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nIt was fun to hang out ________ the pier.",
+   "options": [
+    "down",
+    "with",
+    "in",
+    "beneath"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nCan you pass ________ sugar, please?",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "No article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nOur train leaves from ________ platform number 5.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "No article"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\n________ children learn very quickly.",
+   "options": [
+    "Some",
+    "A",
+    "Any",
+    "Much"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nThey were informed that the inaugural version of the scheme",
+   "options": [
+    "had three parts.",
+    "was three parts.",
+    "have three parts.",
+    "had has three parts."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nWhat would you do",
+   "options": [
+    "if you would won a lot of money?",
+    "if you have won a lot of money?",
+    "if you will win a lot of moneys?",
+    "if you won a lot of money?"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nIf it stopped raining",
+   "options": [
+    "we had gone out.",
+    "we could go out.",
+    "we should go out.",
+    "we ought to go out."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nLet me know",
+   "options": [
+    "if you have any further news.",
+    "if you had any further news.",
+    "if you has any further news.",
+    "if you had have any further news."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nWe stayed",
+   "options": [
+    "at the cheap hotel in the town.",
+    "at the cheaper hotel in the town.",
+    "at the cheapest hotel in the town.",
+    "at a cheapest hotel in the town."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nJulia got married",
+   "options": [
+    "as she was 22.",
+    "when she was 22.",
+    "because she was 22.",
+    "since she was 22."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nWhat time",
+   "options": [
+    "does this train get at London?",
+    "does this train get in London?",
+    "does this train get into London?",
+    "does this train get to London?"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nHow are you",
+   "options": [
+    "getting on in your new job?",
+    "getting of in your new job?",
+    "getting along your new job?",
+    "getting off in your new job?"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nI am trying to",
+   "options": [
+    "shut down on coffee.",
+    "cut down on coffee.",
+    "break down on coffee.",
+    "turn down on coffee."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the option that best completes the sentence.\nMany accidents",
+   "options": [
+    "cause careless driving.",
+    "have caused careless driving.",
+    "are caused by careless driving.",
+    "will cause careless driving."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nThe third great defect of our civilization is that it does not know what to do with its knowledge. Science has given us powers fit for the gods, yet we use them as small children. For example, we do not know how to manage our machines. Machines were made to be humanity's servants, yet man has grown so dependent on them that they are in a fair way to become his masters. Already most people spend most of their lives looking after and waiting upon machines. And the machines are very stern masters. They must be kept at the right temperature. And if they do not get their meals when they expect them, they grow sulky and refuse to work or burst with rage and blow up and spread ruin and destruction all around. So we have to wait upon them very attentively and do all that we can to keep them in a good temper. Already we find it difficult either to work or play without the machines, and a time may come when they will rule us altogether, just as we rule the animals.\n\nAnd this brings me to the point at which I asked, \"What do we do with all the time which the machines have saved for us, and the new energy they have given us?\" On the whole, it must be admitted, we do very little. For the most part, we use our time and energy to make more and better machines which will give us still more time and still more energy, and what are we to do with them? The answer, I think, is that we should try to become more civilized. For the machines themselves, and the power which the machines have given us, are not civilization but aids to civilization. But you will remember that we agreed at the beginning that being civilized meant making and linking beautiful things, thinking freely and living rightly and maintaining justice equally among people. A person has a better chance today to do these things than he/she ever had before; he/she has more time, more energy, less to fear and less to fight against. If he/she will give his/her time and energy which his/her machines have won for him/her to make more beautiful things, to find out more and more about the universe, to remove the cause of quarrels between nations, to discover how to prevent poverty, then I think our civilization would undoubtedly be the greater as it would be more lasting than it has ever been.\n\nThe general tone of the passage is",
+   "options": [
+    "critical",
+    "descriptive",
+    "demonstrative",
+    "informational"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nThe third great defect of our civilization is that it does not know what to do with its knowledge. Science has given us powers fit for the gods, yet we use them as small children. For example, we do not know how to manage our machines. Machines were made to be humanity's servants, yet man has grown so dependent on them that they are in a fair way to become his masters. Already most people spend most of their lives looking after and waiting upon machines. And the machines are very stern masters. They must be kept at the right temperature. And if they do not get their meals when they expect them, they grow sulky and refuse to work or burst with rage and blow up and spread ruin and destruction all around. So we have to wait upon them very attentively and do all that we can to keep them in a good temper. Already we find it difficult either to work or play without the machines, and a time may come when they will rule us altogether, just as we rule the animals.\n\nAnd this brings me to the point at which I asked, \"What do we do with all the time which the machines have saved for us, and the new energy they have given us?\" On the whole, it must be admitted, we do very little. For the most part, we use our time and energy to make more and better machines which will give us still more time and still more energy, and what are we to do with them? The answer, I think, is that we should try to become more civilized. For the machines themselves, and the power which the machines have given us, are not civilization but aids to civilization. But you will remember that we agreed at the beginning that being civilized meant making and linking beautiful things, thinking freely and living rightly and maintaining justice equally among people. A person has a better chance today to do these things than he/she ever had before; he/she has more time, more energy, less to fear and less to fight against. If he/she will give his/her time and energy which his/her machines have won for him/her to make more beautiful things, to find out more and more about the universe, to remove the cause of quarrels between nations, to discover how to prevent poverty, then I think our civilization would undoubtedly be the greater as it would be more lasting than it has ever been.\n\nThe use of machines has failed to bring us",
+   "options": [
+    "spiritual freedom",
+    "more leisure and more energy",
+    "slavery and destruction",
+    "culture and civilization"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nThe third great defect of our civilization is that it does not know what to do with its knowledge. Science has given us powers fit for the gods, yet we use them as small children. For example, we do not know how to manage our machines. Machines were made to be humanity's servants, yet man has grown so dependent on them that they are in a fair way to become his masters. Already most people spend most of their lives looking after and waiting upon machines. And the machines are very stern masters. They must be kept at the right temperature. And if they do not get their meals when they expect them, they grow sulky and refuse to work or burst with rage and blow up and spread ruin and destruction all around. So we have to wait upon them very attentively and do all that we can to keep them in a good temper. Already we find it difficult either to work or play without the machines, and a time may come when they will rule us altogether, just as we rule the animals.\n\nAnd this brings me to the point at which I asked, \"What do we do with all the time which the machines have saved for us, and the new energy they have given us?\" On the whole, it must be admitted, we do very little. For the most part, we use our time and energy to make more and better machines which will give us still more time and still more energy, and what are we to do with them? The answer, I think, is that we should try to become more civilized. For the machines themselves, and the power which the machines have given us, are not civilization but aids to civilization. But you will remember that we agreed at the beginning that being civilized meant making and linking beautiful things, thinking freely and living rightly and maintaining justice equally among people. A person has a better chance today to do these things than he/she ever had before; he/she has more time, more energy, less to fear and less to fight against. If he/she will give his/her time and energy which his/her machines have won for him/her to make more beautiful things, to find out more and more about the universe, to remove the cause of quarrels between nations, to discover how to prevent poverty, then I think our civilization would undoubtedly be the greater as it would be more lasting than it has ever been.\n\nAccording to the passage, our civilization would be made greater",
+   "options": [
+    "if man devotes his time to make more beautiful things",
+    "if man looks after and waits upon machines",
+    "if machines are made man's servants",
+    "if man discovers how to prevent poverty"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nThe third great defect of our civilization is that it does not know what to do with its knowledge. Science has given us powers fit for the gods, yet we use them as small children. For example, we do not know how to manage our machines. Machines were made to be humanity's servants, yet man has grown so dependent on them that they are in a fair way to become his masters. Already most people spend most of their lives looking after and waiting upon machines. And the machines are very stern masters. They must be kept at the right temperature. And if they do not get their meals when they expect them, they grow sulky and refuse to work or burst with rage and blow up and spread ruin and destruction all around. So we have to wait upon them very attentively and do all that we can to keep them in a good temper. Already we find it difficult either to work or play without the machines, and a time may come when they will rule us altogether, just as we rule the animals.\n\nAnd this brings me to the point at which I asked, \"What do we do with all the time which the machines have saved for us, and the new energy they have given us?\" On the whole, it must be admitted, we do very little. For the most part, we use our time and energy to make more and better machines which will give us still more time and still more energy, and what are we to do with them? The answer, I think, is that we should try to become more civilized. For the machines themselves, and the power which the machines have given us, are not civilization but aids to civilization. But you will remember that we agreed at the beginning that being civilized meant making and linking beautiful things, thinking freely and living rightly and maintaining justice equally among people. A person has a better chance today to do these things than he/she ever had before; he/she has more time, more energy, less to fear and less to fight against. If he/she will give his/her time and energy which his/her machines have won for him/her to make more beautiful things, to find out more and more about the universe, to remove the cause of quarrels between nations, to discover how to prevent poverty, then I think our civilization would undoubtedly be the greater as it would be more lasting than it has ever been.\n\nAccording to the passage, which one of the following descriptions about machines is true?",
+   "options": [
+    "They already rule us like we rule animals.",
+    "They wait upon us attentively.",
+    "They are inexorable masters.",
+    "They have made man more civilized."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – I\nThe third great defect of our civilization is that it does not know what to do with its knowledge. Science has given us powers fit for the gods, yet we use them as small children. For example, we do not know how to manage our machines. Machines were made to be humanity's servants, yet man has grown so dependent on them that they are in a fair way to become his masters. Already most people spend most of their lives looking after and waiting upon machines. And the machines are very stern masters. They must be kept at the right temperature. And if they do not get their meals when they expect them, they grow sulky and refuse to work or burst with rage and blow up and spread ruin and destruction all around. So we have to wait upon them very attentively and do all that we can to keep them in a good temper. Already we find it difficult either to work or play without the machines, and a time may come when they will rule us altogether, just as we rule the animals.\n\nAnd this brings me to the point at which I asked, \"What do we do with all the time which the machines have saved for us, and the new energy they have given us?\" On the whole, it must be admitted, we do very little. For the most part, we use our time and energy to make more and better machines which will give us still more time and still more energy, and what are we to do with them? The answer, I think, is that we should try to become more civilized. For the machines themselves, and the power which the machines have given us, are not civilization but aids to civilization. But you will remember that we agreed at the beginning that being civilized meant making and linking beautiful things, thinking freely and living rightly and maintaining justice equally among people. A person has a better chance today to do these things than he/she ever had before; he/she has more time, more energy, less to fear and less to fight against. If he/she will give his/her time and energy which his/her machines have won for him/her to make more beautiful things, to find out more and more about the universe, to remove the cause of quarrels between nations, to discover how to prevent poverty, then I think our civilization would undoubtedly be the greater as it would be more lasting than it has ever been.\n\nAccording to the passage, how do we use the powers bestowed upon us by science?",
+   "options": [
+    "Judiciously",
+    "Temperamentally",
+    "Divinely",
+    "Irrationally"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPlastic is an essential commodity with multiple uses based on its key qualities of malleability, flexibility, and durability. Plastics are omnipresent in agriculture, fisheries, renewable energy, transport, technology, retail, textiles, personal care products, and all the other sectors and industries that directly or indirectly affect our daily life. Plastic has indeed made our lives more convenient, but it has come at a higher price than we imagined. The plastic pollution overflowing our landfills, clogging waterways, and infiltrating the ocean is primarily made of discarded items and packaging. Plastic lasts for hundreds of years, slowly disintegrating into smaller and smaller pieces, but never fully degrading. Indeed, one of the key perks of plastic is its longevity. And yet, the plastic packaging of nearly every product we purchase and many plastic products themselves are intended to be discarded after a single use. Throwaway plastic is an oxymoron, but it has become our sad, increasingly dangerous reality.\n\nPlastic pollution should make everyone angry. This is a crisis we can see with the naked eye, day in and day out. Plastic has been found on even the most remote, uninhabited islands, and in the deepest parts of the ocean. Because we can see it, we are more keenly aware of it, unlike some other forms of pollution. In 2019, the World Health Organization (WHO) called for further studies on the impacts of microplastics on human health. An initial study, hampered by a lack of adequate data, concluded microplastics pose no danger at current levels (WHO, 2019). Although the WHO report was inconclusive about the effects of plastic on human health, other studies have linked the chemicals in plastic to negative health outcomes including endocrine disruption (Dabre 2020). Plastic particles have been detected in drinking water and in the food we eat, with a 2019 study commissioned by WWF estimating humans consume about five grams (or one credit card in weight) of plastic every week.\n\nWe have seen the devastating effects plastic has on marine life. For instance, unable to process ingested plastic waste pieces, seabirds and other sea creatures starve to death. We have seen sea turtles and other animals tangled in fishing nets or trapped in plastic pack rings. Plastic pollution also wreaks havoc on land, clogging drains and preventing rainwater from soaking into the soil, which leads to flooding. Terrestrial creatures also suffer the effects of plastic waste, with some getting trapped in discarded plastic bags and suffocating to death.\n\nPlastic has distressing effects on",
+   "options": [
+    "only humans",
+    "only marine life",
+    "both humans and marine life",
+    "None of the above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPlastic is an essential commodity with multiple uses based on its key qualities of malleability, flexibility, and durability. Plastics are omnipresent in agriculture, fisheries, renewable energy, transport, technology, retail, textiles, personal care products, and all the other sectors and industries that directly or indirectly affect our daily life. Plastic has indeed made our lives more convenient, but it has come at a higher price than we imagined. The plastic pollution overflowing our landfills, clogging waterways, and infiltrating the ocean is primarily made of discarded items and packaging. Plastic lasts for hundreds of years, slowly disintegrating into smaller and smaller pieces, but never fully degrading. Indeed, one of the key perks of plastic is its longevity. And yet, the plastic packaging of nearly every product we purchase and many plastic products themselves are intended to be discarded after a single use. Throwaway plastic is an oxymoron, but it has become our sad, increasingly dangerous reality.\n\nPlastic pollution should make everyone angry. This is a crisis we can see with the naked eye, day in and day out. Plastic has been found on even the most remote, uninhabited islands, and in the deepest parts of the ocean. Because we can see it, we are more keenly aware of it, unlike some other forms of pollution. In 2019, the World Health Organization (WHO) called for further studies on the impacts of microplastics on human health. An initial study, hampered by a lack of adequate data, concluded microplastics pose no danger at current levels (WHO, 2019). Although the WHO report was inconclusive about the effects of plastic on human health, other studies have linked the chemicals in plastic to negative health outcomes including endocrine disruption (Dabre 2020). Plastic particles have been detected in drinking water and in the food we eat, with a 2019 study commissioned by WWF estimating humans consume about five grams (or one credit card in weight) of plastic every week.\n\nWe have seen the devastating effects plastic has on marine life. For instance, unable to process ingested plastic waste pieces, seabirds and other sea creatures starve to death. We have seen sea turtles and other animals tangled in fishing nets or trapped in plastic pack rings. Plastic pollution also wreaks havoc on land, clogging drains and preventing rainwater from soaking into the soil, which leads to flooding. Terrestrial creatures also suffer the effects of plastic waste, with some getting trapped in discarded plastic bags and suffocating to death.\n\nPlastic and plastic particles can be found",
+   "options": [
+    "in the oceanic depths",
+    "on mountain tops",
+    "in metals and minerals",
+    "All of the above"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPlastic is an essential commodity with multiple uses based on its key qualities of malleability, flexibility, and durability. Plastics are omnipresent in agriculture, fisheries, renewable energy, transport, technology, retail, textiles, personal care products, and all the other sectors and industries that directly or indirectly affect our daily life. Plastic has indeed made our lives more convenient, but it has come at a higher price than we imagined. The plastic pollution overflowing our landfills, clogging waterways, and infiltrating the ocean is primarily made of discarded items and packaging. Plastic lasts for hundreds of years, slowly disintegrating into smaller and smaller pieces, but never fully degrading. Indeed, one of the key perks of plastic is its longevity. And yet, the plastic packaging of nearly every product we purchase and many plastic products themselves are intended to be discarded after a single use. Throwaway plastic is an oxymoron, but it has become our sad, increasingly dangerous reality.\n\nPlastic pollution should make everyone angry. This is a crisis we can see with the naked eye, day in and day out. Plastic has been found on even the most remote, uninhabited islands, and in the deepest parts of the ocean. Because we can see it, we are more keenly aware of it, unlike some other forms of pollution. In 2019, the World Health Organization (WHO) called for further studies on the impacts of microplastics on human health. An initial study, hampered by a lack of adequate data, concluded microplastics pose no danger at current levels (WHO, 2019). Although the WHO report was inconclusive about the effects of plastic on human health, other studies have linked the chemicals in plastic to negative health outcomes including endocrine disruption (Dabre 2020). Plastic particles have been detected in drinking water and in the food we eat, with a 2019 study commissioned by WWF estimating humans consume about five grams (or one credit card in weight) of plastic every week.\n\nWe have seen the devastating effects plastic has on marine life. For instance, unable to process ingested plastic waste pieces, seabirds and other sea creatures starve to death. We have seen sea turtles and other animals tangled in fishing nets or trapped in plastic pack rings. Plastic pollution also wreaks havoc on land, clogging drains and preventing rainwater from soaking into the soil, which leads to flooding. Terrestrial creatures also suffer the effects of plastic waste, with some getting trapped in discarded plastic bags and suffocating to death.\n\nPlastic pollution appears to be",
+   "options": [
+    "an epidemic",
+    "a pandemic",
+    "a small menace",
+    "a temporal health issue"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPlastic is an essential commodity with multiple uses based on its key qualities of malleability, flexibility, and durability. Plastics are omnipresent in agriculture, fisheries, renewable energy, transport, technology, retail, textiles, personal care products, and all the other sectors and industries that directly or indirectly affect our daily life. Plastic has indeed made our lives more convenient, but it has come at a higher price than we imagined. The plastic pollution overflowing our landfills, clogging waterways, and infiltrating the ocean is primarily made of discarded items and packaging. Plastic lasts for hundreds of years, slowly disintegrating into smaller and smaller pieces, but never fully degrading. Indeed, one of the key perks of plastic is its longevity. And yet, the plastic packaging of nearly every product we purchase and many plastic products themselves are intended to be discarded after a single use. Throwaway plastic is an oxymoron, but it has become our sad, increasingly dangerous reality.\n\nPlastic pollution should make everyone angry. This is a crisis we can see with the naked eye, day in and day out. Plastic has been found on even the most remote, uninhabited islands, and in the deepest parts of the ocean. Because we can see it, we are more keenly aware of it, unlike some other forms of pollution. In 2019, the World Health Organization (WHO) called for further studies on the impacts of microplastics on human health. An initial study, hampered by a lack of adequate data, concluded microplastics pose no danger at current levels (WHO, 2019). Although the WHO report was inconclusive about the effects of plastic on human health, other studies have linked the chemicals in plastic to negative health outcomes including endocrine disruption (Dabre 2020). Plastic particles have been detected in drinking water and in the food we eat, with a 2019 study commissioned by WWF estimating humans consume about five grams (or one credit card in weight) of plastic every week.\n\nWe have seen the devastating effects plastic has on marine life. For instance, unable to process ingested plastic waste pieces, seabirds and other sea creatures starve to death. We have seen sea turtles and other animals tangled in fishing nets or trapped in plastic pack rings. Plastic pollution also wreaks havoc on land, clogging drains and preventing rainwater from soaking into the soil, which leads to flooding. Terrestrial creatures also suffer the effects of plastic waste, with some getting trapped in discarded plastic bags and suffocating to death.\n\nPlastic is considered an essential commodity because",
+   "options": [
+    "it has made our lives easier",
+    "it causes health hazard",
+    "it clogs natural ecosystem",
+    "it has multiple uses in our everyday lives"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K8"
+  },
+  {
+   "q": "Read the passage and answer the question based on the passage only.\n\nPassage – II\nPlastic is an essential commodity with multiple uses based on its key qualities of malleability, flexibility, and durability. Plastics are omnipresent in agriculture, fisheries, renewable energy, transport, technology, retail, textiles, personal care products, and all the other sectors and industries that directly or indirectly affect our daily life. Plastic has indeed made our lives more convenient, but it has come at a higher price than we imagined. The plastic pollution overflowing our landfills, clogging waterways, and infiltrating the ocean is primarily made of discarded items and packaging. Plastic lasts for hundreds of years, slowly disintegrating into smaller and smaller pieces, but never fully degrading. Indeed, one of the key perks of plastic is its longevity. And yet, the plastic packaging of nearly every product we purchase and many plastic products themselves are intended to be discarded after a single use. Throwaway plastic is an oxymoron, but it has become our sad, increasingly dangerous reality.\n\nPlastic pollution should make everyone angry. This is a crisis we can see with the naked eye, day in and day out. Plastic has been found on even the most remote, uninhabited islands, and in the deepest parts of the ocean. Because we can see it, we are more keenly aware of it, unlike some other forms of pollution. In 2019, the World Health Organization (WHO) called for further studies on the impacts of microplastics on human health. An initial study, hampered by a lack of adequate data, concluded microplastics pose no danger at current levels (WHO, 2019). Although the WHO report was inconclusive about the effects of plastic on human health, other studies have linked the chemicals in plastic to negative health outcomes including endocrine disruption (Dabre 2020). Plastic particles have been detected in drinking water and in the food we eat, with a 2019 study commissioned by WWF estimating humans consume about five grams (or one credit card in weight) of plastic every week.\n\nWe have seen the devastating effects plastic has on marine life. For instance, unable to process ingested plastic waste pieces, seabirds and other sea creatures starve to death. We have seen sea turtles and other animals tangled in fishing nets or trapped in plastic pack rings. Plastic pollution also wreaks havoc on land, clogging drains and preventing rainwater from soaking into the soil, which leads to flooding. Terrestrial creatures also suffer the effects of plastic waste, with some getting trapped in discarded plastic bags and suffocating to death.\n\nThe word 'clogging' in the passage means",
+   "options": [
+    "obstruction",
+    "flow",
+    "opening",
+    "clearing"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K8"
+  }
+ ]
+}

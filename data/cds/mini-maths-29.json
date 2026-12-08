@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 29",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1229,
+ "questions": [
+  {
+   "q": "If a : b : c : d = √4 : √3 : √2 : √1, then what is the value of (−a² + b² + c² + d²)/(a² − b² + c² − d²) ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The speeds of four cars are 2u, 3u, 4u and xu and the time taken by them to cover the same distance is xt, 4t, 3t and 2t respectively, where x, u, t are real numbers. What is the value of x ?",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If m : n = 1 : 2 and p : q = 3 : 4, then what is (2m + 4p) : (n + 3q) equal to ?",
+   "options": [
+    "1 : 1",
+    "1 : 3",
+    "2 : 1",
+    "2 : 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If the rate of interest is 5%, then what would be the difference between compound interest and simple interest received on ₹ 10,000 (each) after 3 years from now ?",
+   "options": [
+    "₹ 175·25",
+    "₹ 152·25",
+    "₹ 76·25",
+    "₹ 24·25"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A person bought a book at 3/4th of its listed price and sold it at 50% more than its listed price. What is the percentage of gain in the transaction ?",
+   "options": [
+    "20%",
+    "40%",
+    "75%",
+    "100%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If the difference between the interior and exterior angles of a regular polygon is 144°, then what is the number of sides of the polygon ?",
+   "options": [
+    "12",
+    "16",
+    "18",
+    "20"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "If the sum and product of the roots of a quadratic equation are 2 and −100 respectively, then which one of the following is correct ?",
+   "options": [
+    "There are infinitely many such equations having different roots.",
+    "There is only one such equation which is x² + 2x − 100 = 0.",
+    "There is only one such equation which is x² − 2x − 100 = 0.",
+    "There is no such equation."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 2 is a zero of the polynomial p(x) = x³ + 3x² − 6x − a, then what is the sum of the squares of the other zeros of the polynomial ?",
+   "options": [
+    "10",
+    "17",
+    "21",
+    "37"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If t = cos 79°, then what is cosec 79° (1 − cos 79°) equal to ?",
+   "options": [
+    "√((1 + t)/(1 − t))",
+    "t/√(1 − t²)",
+    "√(1 − t²)/t",
+    "√((1 − t)/(1 + t))"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Suppose p(x) = x⁴ + a₃x³ + a₂x² + a₁x + a₀ and q(x) = x⁴ + b₃x³ + b₂x² + b₁x + b₀ are the polynomials. If α, β, γ, δ are zeros of p(x) and α, β, γ, λ are zeros of q(x), then what is [p(x) − q(x)] / [(x − α)(x − β)(x − γ)] equal to ?",
+   "options": [
+    "−λ + δ",
+    "λ − δ",
+    "λ + δ",
+    "−λ − δ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If the equation x cos θ = x² + p has a real solution for every θ where 0 ≤ θ ≤ π/4, then which one of the following is correct ?",
+   "options": [
+    "p = 1/8",
+    "p ≤ 1/8",
+    "p ≥ 1/8",
+    "p ≤ 1/4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is the difference between the greatest value and the least value of cos²θ + 3 sin²θ + 2 ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "ABC is a right-angled triangle, right-angled at B such that AB = 6 cm and BC = 8 cm. What is the perimeter of the square inscribed in the triangle ABC with maximum area ?",
+   "options": [
+    "24/7 cm",
+    "96/7 cm",
+    "24 cm",
+    "32 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the greatest value of k for which 2x² − 4x + k = 0 has real roots ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider the following data :\n110, 41, 43, 95, 127, 99, 61, 92, 71, 93, 110, 36.\nIf 93 is replaced by 94, then consider the following statements :\n1. The difference between new median and old median is 1.\n2. The difference between new mean and old mean is less than 0·1.\n3. The difference between new mode and old mode is zero.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  }
+ ]
+}

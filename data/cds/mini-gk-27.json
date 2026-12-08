@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 27",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1127,
+ "questions": [
+  {
+   "q": "Consider the following statements and identify the actress :\n<i>She is a renowned film actress, director and producer, and an accomplished Indian classical dancer. She was conferred the Padma Shri in 1992 and has served as the Head of Central Board for Film Certification from 1998 to 2001. In recognition to her exemplary lifetime contribution to Indian Cinema, she was honoured with the prestigious Dadasaheb Phalke Award.</i>",
+   "options": [
+    "Vyjayanthimala",
+    "Waheeda Rehman",
+    "Mala Sinha",
+    "Asha Parekh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is the venue of the UN 2023 Water Conference?",
+   "options": [
+    "Washington, DC",
+    "New York",
+    "San Diego",
+    "New Delhi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. <i>Tomb of Sand</i>, written by Geetanjali Shree, is the first book originally written in any Indian language to win the International Booker Prize.\n2. <i>Tomb of Sand</i> is the first novel translated from Hindi to be given the International Booker Prize.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The eighth edition of the Exercise Garuda Shakti, a bilateral military-to-military exercise, was conducted recently between the special forces of India and",
+   "options": [
+    "Japan",
+    "Indonesia",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is a measure that can be used by the Government for combatting inflation?",
+   "options": [
+    "Increasing the non-planned expenditure on defence, police, etc.",
+    "Providing more subsidies on exports",
+    "Increasing the rate of interest on savings and fixed deposits",
+    "Reduction in the cash reserve ratio (CRR)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The sustained decrease in the general price level is called as",
+   "options": [
+    "deflation",
+    "stagflation",
+    "devaluation",
+    "recession"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following indicators is included in the National Multidimensional Poverty Index (MPI)?",
+   "options": [
+    "Years of schooling",
+    "Literacy rate",
+    "Life expectancy",
+    "Per capita income"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The unemployment that occurs due to changes in the technology or in the demand for particular products is called",
+   "options": [
+    "frictional unemployment",
+    "structural unemployment",
+    "cyclical unemployment",
+    "disguised unemployment"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following is/are the objective/objectives of the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY)?\n1. Correcting regional imbalances in the availability of tertiary health care services\n2. Providing universal access to public health services and universal immunization\n3. Augmenting facilities for quality medical education in the country\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following political leaders suggested the dissolution of the Indian National Congress as a political organization and its replacement by a Lok Sevak Sangh?",
+   "options": [
+    "Vallabhbhai Patel",
+    "Dr. B. R. Ambedkar",
+    "M. K. Gandhi",
+    "Jawaharlal Nehru"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "India is the first country in the world to deploy an all-woman contingent to a UN Peacekeeping Mission. In which country did this mission operate?",
+   "options": [
+    "Liberia",
+    "Sudan",
+    "Burundi",
+    "Croatia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a part of the SWAYAM programme?",
+   "options": [
+    "Video lectures",
+    "Classroom lectures",
+    "Online discussion forum for clearing doubts",
+    "Specially prepared material that can be downloaded/printed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following Departments/Authorities is <b>not</b> under the Ministry of Home Affairs?",
+   "options": [
+    "The Department of States",
+    "The Department of Official Language",
+    "The National Authority Chemical Weapons Convention",
+    "The Department of Jammu, Kashmir and Ladakh Affairs"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following is given discretionary powers under the Fifth Schedule of the Constitution of India to set up a Tribes Advisory Council in a State which has Scheduled Tribes but not Scheduled Areas?",
+   "options": [
+    "The Governor of the concerned State",
+    "The President of India",
+    "The Inter-State Council",
+    "The Parliament of India"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following States/UTs are included in the Northern Zonal Council?",
+   "options": [
+    "Uttarakhand, Uttar Pradesh, Haryana, Punjab, Jammu and Kashmir",
+    "Haryana, Punjab, Himachal Pradesh, Rajasthan and NCT of Delhi",
+    "Uttar Pradesh, Uttarakhand, Punjab, Haryana and Rajasthan",
+    "Uttarakhand, Uttar Pradesh, Himachal Pradesh, Punjab and Haryana"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The notion of kinship projected by the Kushana rulers is best evidenced through which of the following?",
+   "options": [
+    "Their identification with deities",
+    "Grants to religious institutions",
+    "Inscriptional panegyrics",
+    "Coins and sculpture"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following were referred to as the 'Theris' in ancient India?",
+   "options": [
+    "Respected women",
+    "Elder nuns in Buddhism",
+    "Women denied the Bhikkhuni status",
+    "Women expelled from the Buddhist Sangha"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which member of the Servants of India Society founded the Seva Samiti at Allahabad in 1914?",
+   "options": [
+    "Shri Ram Bajpai",
+    "Hriday Nath Kunzru",
+    "S. G. Vaze",
+    "Srinivas Shastri"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The First Anglo-Maratha War was concluded by which one of the following?",
+   "options": [
+    "The Treaty of Surat",
+    "The Treaty of Purandar",
+    "The Convention of Wadgaon",
+    "The Treaty of Salbai"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Name the battle in which the Travancore King defeated the Dutch in 1741.",
+   "options": [
+    "The Battle of Porto Novo",
+    "The Battle of Colachel",
+    "The Battle of Pollilore",
+    "The Battle of Changanassery"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "In which one of the following revolts did the Koya and Konda tribal chiefs rise against the local overlord from a Mansabdar family?",
+   "options": [
+    "The Rampa Rebellion, 1879–1880",
+    "The Gudem Uprising, 1886",
+    "The Rampa Rebellion, 1922–1924",
+    "The Telangana Armed Struggle, 1946–1951"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which country won the FIFA World Cup (Men) for maximum number of times?",
+   "options": [
+    "Argentina",
+    "Brazil",
+    "France",
+    "Spain"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is the author of the famous novel, <i>City of Joy</i>?",
+   "options": [
+    "Larry Collins",
+    "Dominique Lapierre",
+    "Rudyard Kipling",
+    "Mark Tully"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following is honoured with the UN Environment Programme's 2022 Champions of the Earth Award in the Entrepreneurial Vision category?",
+   "options": [
+    "Ela Bhatt",
+    "Amit Dasgupta",
+    "Purnima Devi Barman",
+    "Vanshika Parmar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The theme of India's G20 Presidency 'Vasudhaiva Kutumbakam' or 'One Earth-One Family-One Future' is drawn from the",
+   "options": [
+    "<i>Maha Purana</i>",
+    "<i>Maha Upanishad</i>",
+    "<i>Rig Veda</i>",
+    "<i>Smriti</i>"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The 16th edition of Indo-Nepal annual joint training exercise in jungle warfare and counterterrorism operations was held in December 2022 at Nepal Army Battle School, Saljhandi. What is the name of this exercise?",
+   "options": [
+    "Sampriti",
+    "Mitra Shakti",
+    "Yudh Abhyas",
+    "Surya Kiran"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "If it is 10:00 a.m. at Greenwich Mean Time (GMT), then what will be the time at 90° E longitude?",
+   "options": [
+    "5:00 a.m.",
+    "4:00 a.m.",
+    "3:00 p.m.",
+    "4:00 p.m."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following groups of planets is termed as 'gas planets' as they are composed primarily of lighter ices, liquids and gases?",
+   "options": [
+    "Mars, Jupiter, Neptune, Uranus",
+    "Jupiter, Uranus, Neptune, Saturn",
+    "Saturn, Mars, Jupiter, Neptune",
+    "Neptune, Saturn, Mars, Uranus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following characteristics of a soil type :\n1. These soils consist of various proportions of sand, silt and clay.\n2. These soils contain adequate proportions of potash, phosphoric acid and lime.\n3. These soils can be further classified on the basis of their age.\nIdentify the type of soil on the basis of the given characteristics.",
+   "options": [
+    "Alluvial",
+    "Laterite",
+    "Arid",
+    "Black"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements and identify the correct answer using the code given below :\n1. In a thermal power station, fuels such as oil, coal or natural gas are used to generate electricity.\n2. Fuels are burned to heat water and turn it into steam, which goes through a turbine, which spins and turns, generating electricity.",
+   "options": [
+    "Statement 1 is correct but statement 2 is not correct",
+    "Statement 2 is correct but statement 1 is not correct",
+    "Both the statements are correct and statement 2 explains statement 1",
+    "Both the statements are correct but statement 2 does not explain statement 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  }
+ ]
+}

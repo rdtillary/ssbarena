@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 19",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1019,
+ "questions": [
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI don't like working ________ night.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "into"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI'll see you ________ the morning.",
+   "options": [
+    "at",
+    "on",
+    "along",
+    "in"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nThere is a mark ________ the wall.",
+   "options": [
+    "on",
+    "by",
+    "into",
+    "from"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nShalini usually goes to work ________ bus.",
+   "options": [
+    "on",
+    "by",
+    "at",
+    "with"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nShe has always been very polite ________ me.",
+   "options": [
+    "about",
+    "by",
+    "to",
+    "of"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI'm fed up ________ you.",
+   "options": [
+    "by",
+    "at",
+    "until",
+    "with"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nWe had a discussion ________ the project.",
+   "options": [
+    "beneath",
+    "with",
+    "about",
+    "in"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nShe is capable ________ winning the race.",
+   "options": [
+    "on",
+    "at",
+    "of",
+    "until"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nHis first novel has been translated ________ many languages.",
+   "options": [
+    "into",
+    "with",
+    "on",
+    "along"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nWe met a very nice family ________ our holiday.",
+   "options": [
+    "while",
+    "into",
+    "during",
+    "by"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) During recession / (b) many companies were compelled / (c) to decrease their workforce. / (d) No error",
+   "options": [
+    "During recession",
+    "many companies were compelled",
+    "to decrease their workforce.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The politicians / (b) parted ways / (c) due towards ideological differences. / (d) No error",
+   "options": [
+    "The politicians",
+    "parted ways",
+    "due towards ideological differences.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The murder was / (b) too abominable / (c) to described. / (d) No error",
+   "options": [
+    "The murder was",
+    "too abominable",
+    "to described.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Each new word / (b) in this book / (c) have a different meaning. / (d) No error",
+   "options": [
+    "Each new word",
+    "in this book",
+    "have a different meaning.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The news regarding / (b) the earthquake survivors / (c) are very disturbing. / (d) No error",
+   "options": [
+    "The news regarding",
+    "the earthquake survivors",
+    "are very disturbing.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) These equipments / (b) must have / (c) cost a fortune. / (d) No error",
+   "options": [
+    "These equipments",
+    "must have",
+    "cost a fortune.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Prateek doesn't / (b) look well today, / (c) doesn't he? / (d) No error",
+   "options": [
+    "Prateek doesn't",
+    "look well today,",
+    "doesn't he?",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) It was one of / (b) most eloquent speeches / (c) delivered by Swami Vivekananda. / (d) No error",
+   "options": [
+    "It was one of",
+    "most eloquent speeches",
+    "delivered by Swami Vivekananda.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) He suffered / (b) from fever when he was interviewed / (c) for the job. / (d) No error",
+   "options": [
+    "He suffered",
+    "from fever when he was interviewed",
+    "for the job.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) She forced / (b) herself / (c) to eat. / (d) No error",
+   "options": [
+    "She forced",
+    "herself",
+    "to eat.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nWinning the World Cup was the most <u>exhilarating</u> moment for the Indian cricket team.",
+   "options": [
+    "peaceful",
+    "prominent",
+    "thrilling",
+    "eager"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nJustice prevailed and the murderer was <u>decapitated</u>.",
+   "options": [
+    "beheaded",
+    "dismissed",
+    "kidnapped",
+    "discharged"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe hotel room had <u>dingy</u> walls.",
+   "options": [
+    "hazy",
+    "dark and dirty",
+    "pale",
+    "cloudy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nKeshav planned the event with <u>fastidious</u> care.",
+   "options": [
+    "inattentive",
+    "boring",
+    "meticulous",
+    "uninteresting"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nHer left leg was paralysed due to a <u>debilitating</u> disease.",
+   "options": [
+    "crippling",
+    "sad",
+    "strange",
+    "critical"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : Civics classes focus on citizenship and governance.\nS2 : The subject develops concepts that enable the reader to apply knowledge about government and the state to the idea of participative citizenship.\nThe second sentence",
+   "options": [
+    "expands the first",
+    "contrasts with the first",
+    "proposes a solution",
+    "states an effect"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : China has made rapid economic strides but at the cost of democracy.\nS2 : India has followed a path towards rapid economic growth, but by abiding by the norms of a democratic polity.\nThe second sentence",
+   "options": [
+    "negates the first",
+    "explains what is stated in the first",
+    "offers a contrast to the first",
+    "confirms the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The concept of right or wrong needs to be determined on the basis of principles.\nS2 : When it comes to matters related to the field of human rights, positions should be based solely on principles.\nThe second sentence",
+   "options": [
+    "establishes the first",
+    "develops an axiom based on the first",
+    "contradicts the first",
+    "delegitimises the premise of the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The concept of <i>Ahimsa</i> was adopted by Gandhiji after he was introduced to it by Tolstoy. The latter first read about it in German translation of <i>Thirukkural</i>, the great moral treatise in Tamil.\nS2 : Much in the same way that Gandhi was influenced by Tolstoy, in the United States of America, Martin Luther King Jr. shaped his Civil Rights Movement based on Gandhian principles.\nThe second sentence",
+   "options": [
+    "counters the first",
+    "defends the premise of the first",
+    "provides an analogy for the first",
+    "explains the first"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KR"
+  },
+  {
+   "q": "Select the most appropriate and relevant co-relationship of the second sentence (S2) to the first (S1).\nS1 : The best ever cricket captain India has ever had is <i>XYZ</i>.\nS2 : As captain, <i>XYZ</i> has won considerably more matches for India than any other captain.\nThe second sentence",
+   "options": [
+    "rebuts the first",
+    "is the premise for the first",
+    "contrasts with the first",
+    "dilutes the first"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KR"
+  }
+ ]
+}

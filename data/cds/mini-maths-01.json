@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 1",
+ "duration_minutes": 20,
+ "is_free": true,
+ "sort_order": 1201,
+ "questions": [
+  {
+   "q": "If p + q + r = 0, then what is z^(p²/qr) × z^(q²/rp) × z^(r²/pq) equal to ?",
+   "options": [
+    "1",
+    "z",
+    "z²",
+    "z³"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the value of k for which (k² − 5k + 4)x² + (k² − 3k − 4)x + (k² − 4k) = 0 is an identity ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If a²/(b² + c²) = b²/(c² + a²) = c²/(a² + b²), then what is the value of a⁴ + b⁴ + c⁴ equal to ?",
+   "options": [
+    "a²b² + b²c² + c²a²",
+    "2(a²b² + b²c² + c²a²)",
+    "3(a²b² + b²c² + c²a²)",
+    "4(a²b² + b²c² + c²a²)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 1/x = 1/p + 1/q, then what is [pq/(p² − q²)] × [(x + p)/(x − p) − (x + q)/(x − q)] equal to ?",
+   "options": [
+    "−2",
+    "−1",
+    "1",
+    "2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let P = 5⁵ × 15¹⁵ × 25²⁵ × 35³⁵ and Q = 10¹⁰ × 20²⁰ × 30³⁰ × 40⁴⁰. What is the number of consecutive zeros at the end of the sum (P + Q) ?",
+   "options": [
+    "100",
+    "65",
+    "50",
+    "Zero"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If (x − 5) is the HCF of x² − x − p and x² − qx − 10, then what is the value of (p + q) ?",
+   "options": [
+    "−23",
+    "−17",
+    "17",
+    "23"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The LCM and HCF of two polynomials p(x) and q(x) are (x + a)(x³ − a³) and (x² − ax + a²), respectively. If p(x) = x⁴ + a²x² + a⁴, then what is q(x) equal to ?",
+   "options": [
+    "x⁴ − 2a²x² + a⁴",
+    "x⁴ + 2a²x² + a⁴",
+    "x² − a²",
+    "x⁴ − a²x² + a⁴"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Which of the following expressions can divide both the polynomials x³ + 2x² − 5x + 2 and x³ + 4x² + x − 6 exactly ?\nI. x − 1\nII. x + 1\nIII. x + 2\nSelect the correct answer using the code given below :",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Eight men and 24 women can finish a piece of work in one day while 12 men and 18 women can also finish it in one day. What is the time taken by 24 men and 72 women to finish the work ?",
+   "options": [
+    "1/3 of a day",
+    "2/3 of a day",
+    "3 days",
+    "9/2 days"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "For what integral value of k, the system of equations kx − 5y + 6 = 0 and 4(k − 1)y − 12x + 3 = 0 has no solution ?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "No such value exists"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Seven times a two-digit positive number is equal to four times the number obtained by reversing the order of the digits. How many such two-digit numbers are there ?",
+   "options": [
+    "1",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "In what duration of time will ₹3300 become ₹3399 at 12% per annum interest compounded quarterly ?",
+   "options": [
+    "3 months",
+    "6 months",
+    "9 months",
+    "1 year"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If x varies directly as y, then which of the following is/are correct ?\nI. (x² + y²) varies directly as y².\nII. (x³/y⁴) varies directly as y.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "X can do a piece of work in 4 days and Y can do the same piece of work in 6 days. Which of the following statements is/are correct ?\nI. If X and Y work alternately starting with X, then the piece of work will be finished on the fifth day.\nII. If X and Y work alternately starting with Y, then the piece of work will be finished in less than 5 days.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "12 men working 8 hours a day can completely build a wall of length 100 m, breadth 20 cm and height 5 m in 10 days. How many days will 16 men working 10 hours a day require to build a wall of length 200 m, breadth 60 cm and height 5 m ?",
+   "options": [
+    "18",
+    "24",
+    "27",
+    "36"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

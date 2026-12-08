@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 25",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1025,
+ "questions": [
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nI like <u>that</u> boy.",
+   "options": [
+    "Noun",
+    "Demonstrative Pronoun",
+    "Participle",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nWithout health there is no <u>happiness</u>.",
+   "options": [
+    "Noun",
+    "Pronoun",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nYou have <u>no</u> sense.",
+   "options": [
+    "Noun",
+    "Determiner",
+    "Adverb",
+    "Preposition"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\n<u>None</u> of these cars is in use.",
+   "options": [
+    "Reflexive Pronoun",
+    "Demonstrative Pronoun",
+    "Distributive Pronoun",
+    "Indefinite Pronoun"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nWe shall <u>now</u> begin to work.",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Conjunction",
+    "Pronoun"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\n<u>Owing to</u> his ill health, he retired from business.",
+   "options": [
+    "Conjunction",
+    "Preposition",
+    "Participle",
+    "Determiner"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nMy sister is just sixteen and <u>therefore</u> not eligible to vote.",
+   "options": [
+    "Gerund",
+    "Adverb",
+    "Adjective",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\nThey tried <u>to</u> find fault with us.",
+   "options": [
+    "Participle",
+    "Verb",
+    "Infinitive",
+    "Gerund"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\n<u>Which</u> way shall we go?",
+   "options": [
+    "Noun",
+    "Gerund",
+    "Conjunction",
+    "Adjective"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the word class of the underlined word(s) in the sentence.\n<u>Alas!</u> He is dead.",
+   "options": [
+    "Determiner",
+    "Conjunction",
+    "Preposition",
+    "Interjection"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe was ________ speaker that I had ever heard.",
+   "options": [
+    "the most eloquent",
+    "the more eloquent",
+    "very eloquent",
+    "eloquent"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nWhat was the name of the person to ________ you spoke on the phone?",
+   "options": [
+    "who",
+    "whom",
+    "whose",
+    "which"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHave you seen Mohan ________?",
+   "options": [
+    "lately",
+    "yesterday",
+    "lastly",
+    "late"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nWe live in ________ an old house.",
+   "options": [
+    "rather",
+    "fairly",
+    "quite",
+    "pretty"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nI'm playing tennis tomorrow unless ________.",
+   "options": [
+    "it rains",
+    "it doesn't rain",
+    "it rained",
+    "it may rain"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThe ________ of the car is unknown.",
+   "options": [
+    "make up",
+    "making",
+    "made up",
+    "make"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nHe paid his debts ________ to the last penny.",
+   "options": [
+    "down",
+    "over",
+    "full",
+    "fully"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nDeveloping ________ in a diverse country requires detailed planning.",
+   "options": [
+    "growth",
+    "scarcity",
+    "poverty",
+    "infrastructure"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\n________ provisions have been made to support agriculture.",
+   "options": [
+    "Procurement",
+    "Subsidized",
+    "Adequate",
+    "Capital"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThe ________ growth in the Indian financial markets can be attributed to a number of reforms.",
+   "options": [
+    "efficiency",
+    "phenomenal",
+    "catastrophe",
+    "meteor"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : India has become\nQ : with time\nR : accounting for 25 per cent of the total available water\nS : the world's largest extractor of groundwater",
+   "options": [
+    "PQRS",
+    "PRSQ",
+    "QPSR",
+    "QRPS"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : present existential perils\nQ : all over the world\nR : the extremes\nS : of climate change",
+   "options": [
+    "RSPQ",
+    "PRSQ",
+    "QPSR",
+    "QRPS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : the company forecasts\nQ : aviation market amongst\nR : the G20 countries\nS : that India will be the fastest growing",
+   "options": [
+    "RSPQ",
+    "PSQR",
+    "SPQR",
+    "QRPS"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : near villages or herder camps\nQ : shangdongs are traditional\nR : stonewalls, usually built\nS : trapping pits with inverted funnel-shaped",
+   "options": [
+    "RSPQ",
+    "SPQR",
+    "PRSQ",
+    "QSRP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : several antiquities from other\nQ : nations over the years\nR : India has\nS : brought back",
+   "options": [
+    "RSPQ",
+    "RQSP",
+    "QRSP",
+    "QSPR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : the Aravalli hill ranges\nQ : of the Yamuna river and\nR : are spread out over the natural landscapes\nS : the biodiversity parks",
+   "options": [
+    "PRSQ",
+    "QRSP",
+    "SRQP",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : the family found out\nQ : their mother's friends were going to\nR : that some of\nS : Poland in a car",
+   "options": [
+    "PRQS",
+    "QSPR",
+    "SPRQ",
+    "RQSP"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : earth may seem immense\nQ : from the perspective of humans\nR : and almost limitless\nS : living on its surface",
+   "options": [
+    "PQRS",
+    "SPRQ",
+    "QSPR",
+    "RPSQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : in terms of trading volumes,\nQ : have grown substantially\nR : market capitalization and turnover\nS : the Indian financial markets",
+   "options": [
+    "PQRS",
+    "QRPS",
+    "RSPQ",
+    "SQPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled chunks P, Q, R and S to form a meaningful sentence.\nP : emerge at last into a\nQ : those who passed through\nR : country of unearthly beauty\nS : that valley of darkness",
+   "options": [
+    "PRQS",
+    "QSPR",
+    "RPQS",
+    "SQRP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  }
+ ]
+}

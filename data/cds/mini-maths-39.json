@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 39",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1239,
+ "questions": [
+  {
+   "q": "The total monthly electricity bill for a house consists of the sum of two parts, one part is proportional to number of rooms and the other part is proportional to number of units consumed. ₹ 400 is the monthly electricity bill for a house with 8 rooms and consuming 240 units and ₹ 320 is the monthly electricity bill for a house with 6 rooms and consuming 200 units.\n\nWhat is the monthly electricity bill for a house with 7 rooms consuming 300 units ?",
+   "options": [
+    "₹ 500",
+    "₹ 440",
+    "₹ 340",
+    "₹ 300"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A grouped frequency distribution of weekly wages (in ₹) is given below :\n2050 – 2550 : 5 workers\n2550 – 3050 : 10 workers\n3050 – 3550 : k workers\n3550 – 4050 : 8 workers\n4050 – 4550 : 2 workers\n4550 – 5050 : 10 workers\n\nIf average weekly wages earned by a worker is ₹ 3,520, then what is the value of k ?",
+   "options": [
+    "10",
+    "12",
+    "15",
+    "20"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A grouped frequency distribution of weekly wages (in ₹) is given below :\n2050 – 2550 : 5 workers\n2550 – 3050 : 10 workers\n3050 – 3550 : k workers\n3550 – 4050 : 8 workers\n4050 – 4550 : 2 workers\n4550 – 5050 : 10 workers\n\nWhat is the median (approximate value) of the distribution ?",
+   "options": [
+    "₹ 3,263",
+    "₹ 3,383",
+    "₹ 3,413",
+    "₹ 3,483"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "A quadratic equation is given by (a + b + c)x² − (2a + 2b)x + (a + b − c) = 0; where a, b and c are real and distinct.\n\nWhat are the roots of the equation ?",
+   "options": [
+    "1, (a + b − c)/(a + b + c)",
+    "1, (a − b + c)/(a + b + c)",
+    "−1, (−a − b + c)/(a + b + c)",
+    "−1, (a + b − c)/(a + b + c)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A quadratic equation is given by (a + b + c)x² − (2a + 2b)x + (a + b − c) = 0; where a, b and c are real and distinct.\n\nConsider the following statements :\n1. One of the roots of the equation is always less than 1 if a, b and c are all positive.\n2. One of the roots of the equation is always negative if a, b and c are all negative.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the radius of the sphere passing through the corners of the cuboid with edges 8 cm, 12 cm and 24 cm ?",
+   "options": [
+    "10·5 cm",
+    "14 cm",
+    "21 cm",
+    "28 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A lamp shade is in the shape of a part of a cone and its top and bottom ends are circles whose circumferences are respectively 30 cm and 40 cm. The perpendicular distance between the ends is 6 cm. If the cone were to be completed, then how far would its vertex be from the top end ?",
+   "options": [
+    "20 cm",
+    "18 cm",
+    "12 cm",
+    "9 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A sum of money at 20% rate of compound interest per annum becomes more than 100 times in n years. What is the least value of n ? (Use log₁₀ 2 = 0·301, log₁₀ 3 = 0·477)",
+   "options": [
+    "23",
+    "24",
+    "25",
+    "26"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "The corners of an equilateral triangular plate were cut in such a manner that it forms a regular hexagonal plate. What is the ratio of the area of the triangular plate to the area of the hexagonal plate ?",
+   "options": [
+    "2 : 1",
+    "3 : 2",
+    "4 : 3",
+    "5 : 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two equal arcs of different circles C₁ and C₂ subtend angles of 60° and 75° respectively, at the centres. What is the ratio of the radius of C₁ to the radius of C₂ ?",
+   "options": [
+    "4 : 5",
+    "5 : 4",
+    "1 : 1",
+    "3 : 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle with sides AB = 41 cm, BC = 28 cm and CA = 15 cm. If D, E and F are the mid-points of AB, BC and CA respectively, then what is the area of the triangle DEF ?",
+   "options": [
+    "63 square cm",
+    "45 square cm",
+    "31·5 square cm",
+    "22·5 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A triangle has sides 13 cm, 14 cm and 15 cm long. What is the length of the smallest altitude of the triangle ?",
+   "options": [
+    "11 cm",
+    "11·2 cm",
+    "12 cm",
+    "12·2 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The circumference of a circle exceeds the diameter by 16·8 cm. What is the diameter of the circle ? (Take π = 22/7)",
+   "options": [
+    "6·24 cm",
+    "6·42 cm",
+    "7·64 cm",
+    "7·84 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The hypotenuse AC of a right-angled ABC is 3√5 cm. If AB is doubled and BC is tripled such that ABC remains a right-angled triangle, the hypotenuse becomes 15 cm. What is AB + BC equal to ?",
+   "options": [
+    "10 cm",
+    "9 cm",
+    "2√5 cm",
+    "8 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the area of the region between two concentric circles if the chord of the outer circle of length 14 cm is a tangent of the inner circle ? (Take π = 22/7)",
+   "options": [
+    "125 square cm",
+    "132 square cm",
+    "144 square cm",
+    "154 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

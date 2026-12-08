@@ -1,0 +1,132 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 35",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1235,
+ "questions": [
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of triangle EOF ?",
+   "options": [
+    "12·5√3 square cm",
+    "6·25√3 square cm",
+    "12·5 square cm",
+    "6·25 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of trapezium AEFB ?",
+   "options": [
+    "30 square cm",
+    "25 square cm",
+    "20 square cm",
+    "18·75 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "14·75 square cm",
+    "14·25 square cm",
+    "7·225 square cm",
+    "7·625 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider a circle of area 9π square unit and an equilateral triangle ABC drawn such that vertex A is the topmost point of the circle and the base BC lies on the tangent to the circle at its lowest point. The shaded region is the part of the circle outside the triangle together with the part of the triangle outside the circle.\n\nWhat is the length of the side of the triangle ABC ?",
+   "options": [
+    "2√3 unit",
+    "4√3 unit",
+    "6√3 unit",
+    "8√3 unit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Consider a circle of area 9π square unit and an equilateral triangle ABC drawn such that vertex A is the topmost point of the circle and the base BC lies on the tangent to the circle at its lowest point. The shaded region is the part of the circle outside the triangle together with the part of the triangle outside the circle.\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "6(π + √3) square unit",
+    "3(π + 2√3) square unit",
+    "1·5(3π + 8√3) square unit",
+    "6(π + 2√3) square unit"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂.\n\nWhat is the sum of the areas of the two circles ?",
+   "options": [
+    "17π square unit",
+    "16·75π square unit",
+    "16·5π square unit",
+    "16·25π square unit"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂.\n\nWhich one of the following is correct in respect of angle θ ?",
+   "options": [
+    "0 < θ < 30°",
+    "30° < θ < 45°",
+    "45° < θ < 60°",
+    "60° < θ < 90°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂ (in degrees). The shaded region lies between AB (from P to the point where the smaller circle touches AB), the larger circle and the smaller circle.\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "(240 − 10π − πθ)/24 square unit",
+    "(240 − 6π − πθ)/24 square unit",
+    "(120 − 12π − πθ)/24 square unit",
+    "(240 − 12π − πθ)/24 square unit"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let ABCD be the diameter of a circle of radius 6 cm. The lengths AB, BC and CD are equal. Semi-circles are drawn with AB and BD as diameters, both on the lower side of ABCD. The shaded region is the part of the lower half of the circle lying outside both semi-circles.\n\nWhat is the ratio of the area of the shaded region to that of the non-shaded region ?",
+   "options": [
+    "2 : 7",
+    "2 : 5",
+    "3 : 5",
+    "5 : 8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let ABCD be the diameter of a circle of radius 6 cm. The lengths AB, BC and CD are equal. Semi-circles are drawn with AB and BD as diameters, both on the lower side of ABCD. The shaded region is the part of the lower half of the circle lying outside both semi-circles.\n\nWhat is the perimeter of the shaded region ?",
+   "options": [
+    "24π cm",
+    "18π cm",
+    "15π cm",
+    "12π cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

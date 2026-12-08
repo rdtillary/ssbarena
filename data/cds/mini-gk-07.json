@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 7",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1107,
+ "questions": [
+  {
+   "q": "In which one of the following states are the Guntupalle Buddhist Caves located ?",
+   "options": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Tamil Nadu",
+    "Kerala"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about Ajanta Cave paintings :\n1. The paintings depict <i>yakshas</i>, <i>gandharvas</i> and <i>apsaras</i>.\n2. The artists have used the technique of providing \"multiple perspectives\".\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "\"Neel Darpan\", a play that depicted the atrocities on the indigo planters, was translated into English by :",
+   "options": [
+    "Dinabandhu Mitra",
+    "Michael Madhusudan Dutta",
+    "James Long",
+    "James C. Scott"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Revolt of 1857, consider the following statements :\n1. Shah Mal mobilised the people of Baraut region of Uttar Pradesh and captured the bungalow of an Englishman and converted it into a \"hall of justice\".\n2. Gonoo was a Kol leader of the Singhbhum region of Chotanagpur.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following books portrays three images of the Mother Goddess : \"Mother as she was\", \"Mother as she is\" and \"Mother as she will be\" ?",
+   "options": [
+    "Durgeshnandini",
+    "Kapalkundala",
+    "Anandamath",
+    "Devi Chaudhurani"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the women achievers in modern India, consider the following statements :\n1. Pandita Ramabai published a book \"A Comparison Between Women and Men\" where she protested against the colonial view that men enjoyed all the rights, opportunities and benefits of change.\n2. Tarabai Shinde worked in the field of medicine to reduce child mortality in rural India.\n3. Sarojini Naidu led a delegation to London to demand for female franchise.\nHow many of the statements given above is/are correct ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The Sanikatta Salt Works, known for Salt Satyagraha, is located in :",
+   "options": [
+    "Gujarat",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The Kalaram temple, known for temple entry movements in the early twentieth century, is located in which state of India ?",
+   "options": [
+    "Maharashtra",
+    "Kerala",
+    "Tamil Nadu",
+    "Gujarat"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Matangini Hazra and Lakshman Naik sacrificed their lives in :",
+   "options": [
+    "Bardoli Satyagraha",
+    "Non-Cooperation Movement",
+    "Civil Disobedience Movement",
+    "Quit India Movement"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the history of India, the word \"kopeki\" is associated with :",
+   "options": [
+    "Clothes",
+    "Coins",
+    "Land measurement",
+    "A type of sport in South India"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one among the following pairs of type of firm and feature is <b>not</b> correctly matched ?",
+   "options": [
+    "Oligopoly firm : Interdependence in decision-making",
+    "Monopolistic firm : Firm is a price setter",
+    "Monopoly firm : Produces an efficient level of output",
+    "Perfectly competitive firm : Produces socially optimum output"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Union Budget 2025 increased the Sectoral cap of FDI to 100 per cent from 74 per cent for :",
+   "options": [
+    "Telecom Sector",
+    "Power Sector",
+    "Defence Sector",
+    "Insurance Sector"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The practice of reducing the size of a product while maintaining its sticker price is called :",
+   "options": [
+    "Shrinkflation",
+    "Reflation",
+    "Disinflation",
+    "Deflation"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements about innovation and research and development in India :\n1. India's rank in Global Innovation Index reported by World Intellectual Property Organization (WIPO) has improved significantly between 2015 and 2024.\n2. Funding of research and development is sourced primarily from private sector entities and is sectorally concentrated in pharmaceuticals and information technology.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements about the Indian Institute of Entrepreneurship (IIE) :\n1. The IIE was established in 1999 in Guwahati.\n2. The main aim of the institute is to provide training, research and consulting activities for small and micro enterprises.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements about Union Government's Expenditure on revenue account and effective capital expenditure :\n1. Effective capital expenditure as percentage of GDP has increased from 2020 – 21 to 2023 – 24.\n2. Expenditure on revenue account as percentage of GDP has increased from 2020 – 21 to 2023 – 24.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following statements about the Districts as Export Hubs (DEH) in India is <b>not</b> correct ?",
+   "options": [
+    "DEH was launched in August 2019.",
+    "The aim of DEH is to boost exports of only selected districts of the country.",
+    "India's Foreign Trade Policy 2023 reiterated the role of DEH.",
+    "DEH aims to promote exports by providing financial inclusion and facilitating logistical and infrastructural support."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements about Tim Tim Tare (TTT) is/are correct ?\n1. TTT is a pioneering initiative that aims at imparting essential life skills to adolescent students across India.\n2. TTT is a pioneering initiative that aims at imparting vocational and technical skills to students across India.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements regarding Annual Periodic Labour Force Survey (PLFS) report 2023 – 24 by the National Statistical Organization (NSO) :\n1. The agriculture sector remains dominant in employment, with its share rising from about 44 per cent in 2017 – 18 to about 46 per cent in 2023 – 24.\n2. The share of female workers in agriculture has increased during the period 2017 – 18 to 2023 – 24.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following platforms marks a transformative step in India's immunization efforts by digitizing vaccination records for pregnant women and children up to 16 years ?",
+   "options": [
+    "U-WIN",
+    "PM-ABHIM",
+    "eSanjeevani",
+    "FDSI"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which language uses the symbolic representation of machine codes needed to program a particular processor or processor family ?",
+   "options": [
+    "Machine Language",
+    "Assembly Language",
+    "High-Level Language",
+    "All of the above"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "What are the uses of software ports ?\n1. Connect client computer to server\n2. Connect external devices to computer\n3. Identify different services like email, file transfer\n4. Connecting peripherals like cameras, scanners\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 and 3",
+    "2 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Assuming the computer is a 4-bit computer, what result is produced after subtraction of 3 from 5 using the 2's complement representation ?",
+   "options": [
+    "0101",
+    "10010",
+    "1101",
+    "11001"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a logical operator ?",
+   "options": [
+    "NOT",
+    "OR",
+    "AND",
+    "Division"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which among the following are the purposes of deploying a Firewall ?\n1. Examine each packet arriving from Internet\n2. Prevent unauthorised access\n3. Block suspicious activity\n4. Interconnect telephones\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 3 and 4",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Amsterdam-St. Paul Plateau is located in which one of the following oceanic regions ?",
+   "options": [
+    "Arctic Ocean",
+    "North Atlantic Ocean",
+    "Southern Indian Ocean",
+    "South Pacific Ocean"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following pairs of City and Lake is <b>not</b> correctly matched ?",
+   "options": [
+    "Buffalo : Erie",
+    "Detroit : Superior",
+    "Milwaukee : Michigan",
+    "Toronto : Ontario"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements with reference to lines of latitudes is/are correct ?\n1. The distance between two successive latitudes changes slightly from the equator to the poles.\n2. If parallels of latitude are drawn at an interval of one degree, the total number of parallels thus drawn, including the equator, will be 179.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Arrange the following major elements present in the Earth's crust, in ascending order, in weight percentage :\n1. Aluminium\n2. Calcium\n3. Silicon\n4. Oxygen\nSelect the answer using the code given below :",
+   "options": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "2, 1, 3, 4",
+    "1, 2, 3, 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List-I (Island/Nation) with List-II (Tectonic Plate) and select the answer using the code given below the Lists :\nList-I : A. Comoros, B. Baffin Island, C. Sri Lanka, D. Andaman Islands\nList-II : 1. North American Plate, 2. African Plate, 3. Eurasian Plate, 4. Indo-Australian Plate",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 2",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1102,
+ "questions": [
+  {
+   "q": "Which of the following computer languages is/are assembly language(s) ?\n1. Python\n2. Java\n3. x86\n4. MIPS\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a characteristic of flash memory ?",
+   "options": [
+    "It is an ultraviolet erasable programmable ROM.",
+    "It is an electrically erasable programmable ROM.",
+    "It retains data without power.",
+    "It is a non-volatile memory."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct with regard to the UNIX operating system ?",
+   "options": [
+    "It is written in C.",
+    "It is portable to a variety of computers.",
+    "It is a multi-user operating system.",
+    "It cannot be time-shared by several users."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "In MP3 compression scheme, 60 minutes of music can be stored in about :",
+   "options": [
+    "600 MB",
+    "200 MB",
+    "50 MB",
+    "10 MB"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Code Division Multiple Access (CDMA) technology is primarily used in :",
+   "options": [
+    "Mobile phone communication",
+    "X-ray",
+    "Artificial Intelligence",
+    "Colour Xerox"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following items comprises the major portion of Revenue Expenditure in Budget 2025 – 26 of the Union Government of India ?",
+   "options": [
+    "Pension",
+    "Interest Payments",
+    "Road Transport and Highways",
+    "Defence Services"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements with respect to Pradhan Mantri Fasal Bima Yojana (PMFBY) :\n1. PMFBY provides risk insurance to farmers against crop damage due to non-preventable natural risks.\n2. PMFBY provides risk coverage of ₹ 2 lakh in case of death of the insured.\n3. PMFBY ensures flow of credit to the agriculture sector.\n4. PMFBY provides risk coverage of ₹ 2 lakh for complete disability of the insured.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "1 and 3",
+    "1 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements with respect to the Gender Inequality Index (GII) is/are correct ?\n1. GII reflects gender-based disadvantage in work participation, property and income dimensions.\n2. GII reflects gender-based disadvantage in reproductive health, empowerment and the labour market dimensions.\n3. The value of GII ranges from 0 to 1, with a GII of 0 indicating women and men faring equally in all dimensions.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Multidimensional Poverty Index (MPI) is measured by :",
+   "options": [
+    "Measuring each person's overlapping deprivations across the indicators in the health, education and standard of living dimensions",
+    "Measuring each person's separate efficiencies across the indicators in the wealth, income and standard of living dimensions",
+    "Measuring each person's poverty on the indicators of health, happiness and ownership of vehicles",
+    "Measuring inequalities and deprivations in respect of wealth, income and standard of living dimensions"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The financial instruments that generate proceeds for investment in environmentally sustainable and climate-suitable projects are called as :",
+   "options": [
+    "Green Bonds",
+    "Carbon Bonds",
+    "Climate Credit Bonds",
+    "Social Impact Bonds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following sectors is included in the list of the Sunrise Sectors in India ?",
+   "options": [
+    "Manufacturing Sector",
+    "Food Processing Sector",
+    "Textile Sector",
+    "Services Sector"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following countries were the founding members of the South Asian Association for Regional Cooperation (SAARC), established in 1985 ?\n1. India\n2. Nepal\n3. Maldives\n4. Afghanistan\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Government of India has announced a 6-year Mission for Aatmanirbharta (Self-reliance) in Pulses with a special focus to ensure 100 percent procurement at MSP of :",
+   "options": [
+    "Urad, Soyabean and Masoor",
+    "Tur, Urad and Masoor",
+    "Masoor, Chana and Tur",
+    "Moong, Tur and Soyabean"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following statements correctly defines the Infant Mortality Rate (IMR) ?",
+   "options": [
+    "IMR is the average number of infants born to a woman over her lifetime.",
+    "IMR is the average number of infants born in a year per 1000 deaths before attaining one year of age.",
+    "IMR is the number of deaths of infants under one year old per 1000 live births in a year.",
+    "IMR is the number of deaths of infants under one year of age per year."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following indexes is used to assess the state of governance across the States and UTs ?",
+   "options": [
+    "Sustainable Governance Index",
+    "E-Governance Index",
+    "Urban Governance Index",
+    "Good Governance Index"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Swami Vivekananda's speech in the World Parliament of Religions at Chicago in 1893 opened with which of the following words ?",
+   "options": [
+    "Sisters and brothers of America",
+    "Dear citizens of the world",
+    "Brothers and sisters of the world",
+    "Esteemed brothers and sisters"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following was called by Gandhiji as his <i>Rajya Guru</i> in May, 1915 ?",
+   "options": [
+    "Bal Gangadhar Tilak",
+    "Gopal Krishna Gokhale",
+    "G.G. Agarkar",
+    "Dadabhai Naoroji"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Swadeshi Movement, consider the following statements :\n1. The Swadeshi Movement had its genesis in the Anti-Partition movement, which was started to oppose the British decision to partition Bengal.\n2. Aurobindo Ghosh was in favour of extending the movement to the rest of India and carrying it beyond the programme of just Swadeshi and Boycott to a full-fledged political mass struggle.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Junagadh inscription of Rudradaman, consider the following statements :\n1. The script of this inscription is Kharosthi and the language is Prakrit.\n2. The inscription records the restoration of a reservoir called Sudarshana Lake.\n3. It is an undated inscription.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Bower Manuscript is known for being a valuable source on which one of the following subjects in ancient India ?",
+   "options": [
+    "Medicine",
+    "Mathematics",
+    "Astronomy",
+    "Chemistry"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following was the only Indian member to be present when the Vernacular Press Bill came up before the Legislative Council ?",
+   "options": [
+    "Jotendra Mohan Tagore",
+    "Peary Mohan Mukherjea",
+    "Dinshaw Petit",
+    "Dadabhai Naoroji"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Ranigumpha Cave (Odisha), consider the following statements :\n1. Ranigumpha Cave is plain and contains no murals or sculptures.\n2. Ranigumpha Cave is two-storeyed.\n3. Ranigumpha Cave consists of an oval courtyard.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Mesolithic site of Bagor is one of the most well-documented sites. It is located in :",
+   "options": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Haryana",
+    "Punjab"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Extensive pit-dwellings have been identified at the two Neolithic sites of :",
+   "options": [
+    "Piklihal and Maski",
+    "Chirand and Tekkalkota",
+    "Kodekal and Hallur",
+    "Burzahom and Gufkral"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Chalcolithic Ahar Culture has been identified in which of the following river systems ?",
+   "options": [
+    "Sarayu and Ganga river systems",
+    "Krishna and Tungabhadra river systems",
+    "Banas and Berach river systems",
+    "Brahmaputra and Meghna river systems"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following is a Neolithic site ?",
+   "options": [
+    "Bhimbetka",
+    "Utnur",
+    "Adamgarh",
+    "Birbhanpur"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "During the period 100 BCE – 200 CE, valuable evidence of India's maritime trade links has been identified from which of the following sites on the Coromandel Coast ?",
+   "options": [
+    "Arikamedu",
+    "Tamralipti",
+    "Bharukachcha",
+    "Muchiri"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the Gupta administrative system :\n1. The Gupta kings assumed imperial titles such as Maharajadhiraja, Parama-bhattaraka and Parameshvara.\n2. The Gupta kings also connected themselves with the Gods through epithets such as Parama-daivata and Parama-bhagavata.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who was the author of the book of travels, called <i>Rihla</i>, written in Arabic, providing extremely rich and interesting details about India ?",
+   "options": [
+    "Al-Biruni",
+    "Ibn Battuta",
+    "François Bernier",
+    "Nizamuddin Ahmad"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The twelfth century witnessed the emergence of a new movement in Karnataka, led by Basavanna (1106-68 CE) who was a minister in the court of a Kalachuri ruler. His followers were known as :",
+   "options": [
+    "Virashaivas",
+    "Pushtimargis",
+    "Avadhoots",
+    "Nathpanthis"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  }
+ ]
+}

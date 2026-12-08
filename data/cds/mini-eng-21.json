@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 21",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1021,
+ "questions": [
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe artist <u>pranced</u> around the stage singing enthusiastically.",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Verb"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nPut the fork and knife <u>in</u> the cutlery box.",
+   "options": [
+    "Preposition",
+    "Verb",
+    "Conjunction",
+    "Determiner"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nShe came <u>slowly</u> up to the main door.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Verb",
+    "Pronoun"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\n<u>Oh no!</u> I am getting late for the function.",
+   "options": [
+    "Preposition",
+    "Article",
+    "Noun",
+    "Interjection"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\n<u>They</u> are all going to attend the function.",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Pronoun",
+    "Conjunction"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe sun shone through the <u>dull</u> grey clouds.",
+   "options": [
+    "Noun",
+    "Adverb",
+    "Verb",
+    "Adjective"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe Principal is presiding <u>over</u> the meeting.",
+   "options": [
+    "Verb",
+    "Noun",
+    "Adjective",
+    "Preposition"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nCash machines <u>permit</u> people to withdraw money at any time.",
+   "options": [
+    "Verb",
+    "Noun",
+    "Pronoun",
+    "Adverb"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nThe novel is <u>loosely</u> based on his childhood in England.",
+   "options": [
+    "Verb",
+    "Adverb",
+    "Noun",
+    "Adjective"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Identify the part of speech of the underlined word/phrase in the sentence.\nSince children have so much homework to do their <u>playtime</u> is very limited.",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Pronoun",
+    "Noun"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KG"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nAnother version of the play based on the text was re-enacted successfully after the prosecution and eventual ________ of enacting the play in public theatre by the Government.",
+   "options": [
+    "prescription",
+    "proscription",
+    "proscribing",
+    "screening"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nRavi remembers the year when there was a ________ flood.",
+   "options": [
+    "ravage",
+    "devastating",
+    "salubrious",
+    "ameliorative"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nDavis is not sure whether he should ________ the forest guest house after dark.",
+   "options": [
+    "stay",
+    "leave",
+    "left",
+    "leaves"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThey ________ as responsible people do during the difficult situation.",
+   "options": [
+    "behaves",
+    "behaved",
+    "behaving",
+    "belief"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nCriminal law has taken long ________ in facilitating access to justice for women by making various provisions.",
+   "options": [
+    "stand",
+    "strides",
+    "aside",
+    "walk"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nMany laws have been made to deal with the problems of ________ against women.",
+   "options": [
+    "offences",
+    "terror",
+    "criminals",
+    "difficulties"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nA person purchasing goods and services for commercial purposes will also not come under the ________ of this act.",
+   "options": [
+    "review",
+    "view",
+    "limits",
+    "purview"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nThe emergence of a sovereign Indian nation was ________ on the notion of equality.",
+   "options": [
+    "promised",
+    "looked",
+    "premised",
+    "depend"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nIn Manipur, the most important piece of literary work that continues to ________ a sense of patriotism is 'Khongjom Parva'.",
+   "options": [
+    "instil",
+    "install",
+    "installs",
+    "installed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank.\nWomen's autobiographies in the post-Independence period can be seen as ________ of their literary interest.",
+   "options": [
+    "subsistence",
+    "insistence",
+    "evidence",
+    "dependence"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : was gradually engulfing the society with its concomitant\nQ : one could not overlook the diminishing religiosity which\nR : while plays with mythological content continued to be in vogue\nS : implication for the stage from the third decade of the twentieth century",
+   "options": [
+    "P Q R S",
+    "R Q P S",
+    "Q P S R",
+    "Q R P S"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : defends private property, emphasizes the virtues of competition\nQ : but also as an ideology in its own right, specifically one that\nR : and suggests that general prosperity will result from the pursuit of self-interest\nS : capitalism, for instance, is sometimes treated not merely as an economic system",
+   "options": [
+    "P Q R S",
+    "S R Q P",
+    "S Q P R",
+    "Q R S P"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the equality provisions in the Constitution\nQ : nor are they confined to individuals as bearers of rights\nR : are not merely anti-discriminatory, based on the assumption of neutrality\nS : of the state towards all citizens",
+   "options": [
+    "P R S Q",
+    "S Q R P",
+    "P R Q S",
+    "R Q S P"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : learning-teaching process continued seamlessly\nQ : but it took it in its stride, pulling through enough\nR : innovations to ensure that the\nS : the pandemic year was a challenge for the university",
+   "options": [
+    "P Q R S",
+    "Q P R S",
+    "S Q R P",
+    "S P Q R"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : proscribed at the slightest hint of any seditious intent\nQ : the Dramatic Performances Act effectively marked the end of direct\nR : political activism what little had been demonstrated\nS : in the Bengali public theatre although some plays continued to be",
+   "options": [
+    "S P R Q",
+    "S R Q P",
+    "Q S P R",
+    "Q R S P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : moderation and compromise may mean that multiparty\nQ : a final problem is that the tendency towards\nR : are unable to offer clear ideological alternatives\nS : systems are so dominated by the political centre that they",
+   "options": [
+    "P Q R S",
+    "Q P S R",
+    "S P Q R",
+    "S Q R P"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : even after an offence has been committed\nQ : provisions for women still is dependent on the observations\nR : of the rules of procedure and evidence by the implementing agencies\nS : the criminal justice administration with all its favourable",
+   "options": [
+    "P S Q R",
+    "P Q S R",
+    "P R S Q",
+    "S Q R P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : similar contents to earn more revenues\nQ : the theatre management appreciated\nR : the popularity of such themes\nS : and emphasised staging plays with",
+   "options": [
+    "Q R S P",
+    "Q R P S",
+    "P Q R S",
+    "P S Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : the supreme court in its majesty\nQ : Article 21 which deals with the right to life\nR : and magnanimity has expounded\nS : profoundly the semantic sweep of",
+   "options": [
+    "P S R Q",
+    "S P Q R",
+    "S Q R P",
+    "P R S Q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  },
+  {
+   "q": "Rearrange the jumbled parts P, Q, R and S to form a meaningful sentence.\nP : of unpopular policies or a discredited leader or government\nQ : one of these is that in focussing on the legitimacy of a political\nR : in which political authority is challenged as a result\nS : regime or system of rule tells us little about the circumstances",
+   "options": [
+    "P Q R S",
+    "S P Q R",
+    "Q R P S",
+    "Q S R P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K6"
+  }
+ ]
+}

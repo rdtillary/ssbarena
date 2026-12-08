@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 9",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1009,
+ "questions": [
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe officer under suspension felt <u>intimated</u> by the committee members during his interrogation regarding the allegations against him.",
+   "options": [
+    "inculcated",
+    "intimidated",
+    "asphyxiated",
+    "annulled"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nAmongst them all, she was the only one with the <u>perquisite</u> to understand the complexity of the situation.",
+   "options": [
+    "perspicacity",
+    "perniciousness",
+    "peremptoriness",
+    "presumptuousness"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nAt the official function organised for the attending dignitaries, guests arrived in <u>scrumptious</u> attire for the banquet.",
+   "options": [
+    "synergistic",
+    "stentorian",
+    "sumptuous",
+    "scrimpy"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe lake atop the mountain has always been the <u>lyre</u> for intrepid hikers.",
+   "options": [
+    "link",
+    "line",
+    "life",
+    "lure"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe candidates went through an intensive <u>instruction</u> process before their absorption into the service.",
+   "options": [
+    "immersion",
+    "intimation",
+    "induction",
+    "unction"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe office memorandum directed personnel to <u>minimise</u> their consumption of office stationery by up to twenty percent.",
+   "options": [
+    "supervise",
+    "surmise",
+    "lower",
+    "reduce"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe announcement of an unexpected bonus led to great <u>tumult</u> among the staff.",
+   "options": [
+    "merriment",
+    "trepidation",
+    "upheaval",
+    "uproar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe <u>scurrilous</u> remarks in the article were met with great joy by the leadership of the company.",
+   "options": [
+    "laudatory",
+    "reviling",
+    "scathing",
+    "upbraiding"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nHis inappropriate behaviour earned <u>plaudits</u> from his colleagues.",
+   "options": [
+    "sanctimoniousness",
+    "triumph",
+    "opprobrium",
+    "banter"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Select the most appropriate option that is an improvement of the underlined word in the context of the sentence.\nThe <u>enormity</u> of the mountain range stunned the visitors to the hill station.",
+   "options": [
+    "eternity",
+    "enormousness",
+    "extremity",
+    "simulacrum"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K2"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The accusation of abatement to the crime / (b) that had been levelled at him / (c) was eventually not proven in court. / (d) No error",
+   "options": [
+    "The accusation of abatement to the crime",
+    "that had been levelled at him",
+    "was eventually not proven in court.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The unintentional mistakes / (b) made by the clerical staff / (c) was overlooked by the officer. / (d) No error",
+   "options": [
+    "The unintentional mistakes",
+    "made by the clerical staff",
+    "was overlooked by the officer.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The opening batsman was famous / (b) for the imperial stokes / (c) he played on the cricket field. / (d) No error",
+   "options": [
+    "The opening batsman was famous",
+    "for the imperial stokes",
+    "he played on the cricket field.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Each student was meant to receive / (b) an equal share of the scholarship but the eventual distribution / (c) was found to be iniquitous. / (d) No error",
+   "options": [
+    "Each student was meant to receive",
+    "an equal share of the scholarship but the eventual distribution",
+    "was found to be iniquitous.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) No one turned up / (b) to claim the stowed away piece of baggage / (c) which was discovered on the luggage compartment of the bus. / (d) No error",
+   "options": [
+    "No one turned up",
+    "to claim the stowed away piece of baggage",
+    "which was discovered on the luggage compartment of the bus.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Certain animals have a tendency / (b) to communicate only with / (c) its own species and none other. / (d) No error",
+   "options": [
+    "Certain animals have a tendency",
+    "to communicate only with",
+    "its own species and none other.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) As soon as the clock / (b) chimed to announce the hour at midnight / (c) she sprung up from her bed. / (d) No error",
+   "options": [
+    "As soon as the clock",
+    "chimed to announce the hour at midnight",
+    "she sprung up from her bed.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) There are people who are likely / (b) to fraternise with their / (c) own community yet none other. / (d) No error",
+   "options": [
+    "There are people who are likely",
+    "to fraternise with their",
+    "own community yet none other.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The mime show attracted / (b) a huge audience despite the high price of tickets / (c) which defied the purpose of the public event. / (d) No error",
+   "options": [
+    "The mime show attracted",
+    "a huge audience despite the high price of tickets",
+    "which defied the purpose of the public event.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each item has a sentence with three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) He was unable to recall / (b) where he had hanged his shirt / (c) after returning home from office. / (d) No error",
+   "options": [
+    "He was unable to recall",
+    "where he had hanged his shirt",
+    "after returning home from office.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the most appropriate preposition, determiner or phrasal verb for the blank space.\nThere is no truth in ________ claims even though they have been cleverly stated.",
+   "options": [
+    "thus",
+    "there",
+    "supposed",
+    "these"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition, determiner or phrasal verb for the blank space.\nThe bridge was intended to allow people to cross ________ to the other side of the river and get to work.",
+   "options": [
+    "on",
+    "over",
+    "across",
+    "down"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition, determiner or phrasal verb for the blank space.\nI shall not rest ________ I have gone to the bottom of this matter and found the truth.",
+   "options": [
+    "after",
+    "while",
+    "for",
+    "until"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition, determiner or phrasal verb for the blank space.\nThere are several reasons behind my choice of location ________ the family visit.",
+   "options": [
+    "to",
+    "in",
+    "for",
+    "from"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition, determiner or phrasal verb for the blank space.\nAll human beings ought to have a moral centre to fall back ________ in times of crisis.",
+   "options": [
+    "on",
+    "into",
+    "over",
+    "along"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used correctly.\nWords : Pare, Pair, Pear\n1. It is important to <u>pare</u> the branches of a tree to prevent excessive growth.\n2. The <u>pair</u> of trees looked identical from a distance.\n3. The <u>pear</u> tree was revered by the children of the locality for the bounty it offered each year.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used correctly.\nWords : Séance, Sconce, Scone\n1. Those who practise spiritualism are at times seen to participate in a <u>séance</u>.\n2. They enjoyed eating the <u>sconce</u> that were served to them in the exclusive club.\n3. The <u>scone</u> reading on the graph indicated the correct value output of the experiment.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used correctly.\nWords : Truism, Altruism\n1. That one has to reap what one sows is a <u>truism</u>.\n2. The <u>altruism</u> uttered by the seer covered the higher levels of spiritual knowledge.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used correctly.\nWords : Consequent, Consequence\n1. <u>Consequent</u> to the decisions taken by the committee a new set of procedures was brought into force.\n2. The past is of little <u>consequence</u> when one is willing to bravely face the challenges of the future.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Similar sounding words are given, followed by sentences wherein each one of these words has been used (underlined). Identify the sentences in which these words have been used correctly.\nWords : Seize, Cease, Crease\n1. The customs department decided to <u>seize</u> the consignment of contraband goods.\n2. To improve relations the two parties decided that the hostilities between them should <u>cease</u>.\n3. Military personnel are required to be attired in trousers with a knife-edge-like <u>crease</u>.\nIn which of the sentences given above has/have the words been used correctly ?",
+   "options": [
+    "1 and 2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  }
+ ]
+}

@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 2",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1002,
+ "questions": [
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : The word science originates from the Latin verb Scientia meaning \"to know\".\nS6 : By the middle of the twentieth century, science had become a truly international enterprise, with many cultures and countries contributing to its rapid growth.\nP : Science, in a broad sense, is as old as the human species.\nQ : From the sixteenth century onwards, great strides were also made in science in Europe.\nR : The early civilisations of Egypt, India, China, Greece, Mesopotamia and many others made vital contributions to its progress.\nS : The Sanskrit word Vijñāna and the Arabic word Ilm convey a similar meaning, namely knowledge.",
+   "options": [
+    "QPRS",
+    "SPRQ",
+    "SQRP",
+    "SQPR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : Britain was the first country to experience modern industrialisation.\nS6 : This gave people a wider choice of ways to spend their earnings and expanded the market for the sale of goods.\nP : Stability meant that the Kingdom had common laws, a single currency and a market that was not fragmented by local authorities levying taxes on goods that passed through their area, thus increasing their price.\nQ : It had been politically stable since the seventeenth century, with England, Wales and Scotland unified under a monarchy.\nR : By the end of the seventeenth century, money was widely used as the medium of exchange.\nS : As a consequence, a large section of the people received their income in the form of wages and salaries, rather than in goods.",
+   "options": [
+    "QPRS",
+    "QPSR",
+    "SQRP",
+    "SQPR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : William I had the land mapped, and distributed it in sections to one hundred eighty Norman nobles who had migrated with him to Britain.\nS6 : Thus, Anglo-Saxon peasants became tenants of various levels of landholders.\nP : They could not, however, use their knights for private warfare, which was forbidden in England.\nQ : They soon began to gift some of their own lands to knights who would serve them just as they in turn served the king.\nR : They were obliged to supply a certain number of knights to the king.\nS : These noble lords became the chief tenants of the king and were expected to give him military help.",
+   "options": [
+    "PRQS",
+    "PSQR",
+    "SQRP",
+    "SRQP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : In an economic sense, feudalism refers to a kind of system of agricultural production.\nS6 : Thus, feudalism went beyond economic aspects to cover the social and political aspects of life as well.\nP : In fact, the latter cultivated their own land as well as that of the lord.\nQ : It is based on the relationship between lords and peasants, who worked on the former's land.\nR : They also had judicial control over the peasants.\nS : The peasants also performed other labour for the lords, who in exchange provided military protection.",
+   "options": [
+    "QPSR",
+    "QSPR",
+    "SRQP",
+    "SQPR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : The Japanese empire was considered rich.\nS6 : Soon, other developments such as the increased use of money and the creation of a stock market in rice show that the economy was developing in new ways.\nP : However, paying for these imports with gold and silver strained the economy and led the Tokugawa to put restrictions on the export of precious metals.\nQ : Over time, the silk from Nishijin came to be known as the best in the world.\nR : They also took steps to develop the silk industry in Nishijin in Kyoto so as to reduce imports.\nS : This was because it imported luxury goods like silk from China and textiles from India.",
+   "options": [
+    "QPSR",
+    "QSPR",
+    "SPRQ",
+    "SQPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : A seasoned cricketer catches a cricket ball coming in with great speed far more easily than a novice, who can hurt his hands in the act.\nS6 : The conclusion is clear: force not only depends on the change in momentum, but also on how fast the change is brought about.\nP : The novice, on the other hand, keeps his hands fixed and tries to catch the ball almost instantly.\nQ : One reason is that the seasoned cricketer allows a longer time for his hands to stop the ball.\nR : Consequently, he needs to provide a much greater force to stop the ball instantly, and this hurts.\nS : He does this by drawing his hands backward in the act of catching the ball.",
+   "options": [
+    "RSQP",
+    "QPSR",
+    "RPSQ",
+    "QSPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : People fall down from staircases in different ways in different countries.\nS6 : This is because for the Americans, their home is usually the only place where they regularly use the stairs.\nP : They rely, instead, on the ease and safety of lifts and escalators which are ubiquitous in such places.\nQ : This is not because the Japanese are more reckless staircase users, but simply because Americans don't much use the stairs in public places.\nR : Staircase injuries, therefore, happen mostly in the home.\nS : For instance, someone in Japan is far more likely to be hurt in a staircase fall in an office, department store or railway station than is anyone in the United States.",
+   "options": [
+    "QPRS",
+    "SPQR",
+    "SQRP",
+    "SQPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : The lantana plant is not native to India.\nS6 : However, eradicating lantana is a long and arduous process which can only be carried out with a lot of technical expertise and financial commitment.\nP : Since then, it has spread over six lakh square kilometres, covering fifty percent of the country's natural areas.\nQ : Research also shows that the lantana has invaded most pasture lands in the country.\nR : It was introduced in the country as an ornamental plant by the British in the 1800s.\nS : A 2020 estimate by researchers shows that the plant occupies forty percent of forests, including tiger reserves.",
+   "options": [
+    "QSRP",
+    "RPSQ",
+    "RQSP",
+    "SQPR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : Biodiversity is crucial for the sustenance of life.\nS6 : After all, products that benefit customers must also positively impact the environment.\nP : Corporations have a social responsibility to help navigate discourses on biodiversity and leverage opportunities for sustainable development.\nQ : Conserving biodiversity requires the urgent collaboration between, and involvement of, individuals and corporations.\nR : Further, customers' demand for greener products can be a catalyst for sustainability.\nS : Redesigning manufacturing processes, adopting new technologies, and shifting to a paperless environment are ways to achieve such development.",
+   "options": [
+    "QPRS",
+    "SPQR",
+    "PQRS",
+    "QPSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "The first and sixth sentences of a passage are given as S1 and S6. Find the proper sequence of the four jumbled sentences P, Q, R and S.\nS1 : Among the momentous watersheds through which human beings have passed since their appearance over 100,000 years ago, none has been more profound in its consequences than the shift to agriculture.\nS6 : Unfortunately, such transformations disrupted delicate natural balances as humans sought enhanced control over their new modes of subsistence.\nP : They did this by purposefully transforming landscapes with their agricultural fields and pastures.\nQ : They lived much like the way in which their own hominid predecessors had lived for millions of years, as integral components of the Earth's ecosystems.\nR : However, with the invention of practices of agriculture, these new farmers and herders began manipulating their surroundings to an unprecedented degree.\nS : Before that, for countless generations, nearly all humans had lived as hunters and gatherers, dwelling together in small, stable, nomadic bands that operated in close harmony with nature.",
+   "options": [
+    "RPQS",
+    "PRQS",
+    "RQSP",
+    "SQRP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nMealy-mouthed",
+   "options": [
+    "Habituated to inflicting harsh words on others",
+    "Possessing exquisite culinary sensibilities",
+    "Lacking braveness to state things forthrightly",
+    "Exhibiting tendency for gluttony"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nLive in each other's pockets",
+   "options": [
+    "To have a lot of money that is shared with others",
+    "To exchange wealth readily with each other",
+    "To live by borrowing from each other",
+    "To spend too much time together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nPlay possum",
+   "options": [
+    "Pretend to be dead",
+    "Take big risks",
+    "Behave in a stupid way",
+    "Be excessively happy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nWork like a dog",
+   "options": [
+    "To work in the hope of reward",
+    "To work faithfully",
+    "To work very hard",
+    "To make a mess while working"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nOpen a can of worms",
+   "options": [
+    "To create suspense about how things will turn out",
+    "To spark a situation that creates problems and complications",
+    "To create trouble by saying the right thing at the wrong time",
+    "To create something without anyone knowing about it"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nMore than meets the eye",
+   "options": [
+    "A pleasant feast for the eyes beyond one's imagination",
+    "A beautiful spectacle unfolding before one's eyes",
+    "The disguised significance of something beyond the obvious",
+    "A pair of beautiful eyes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nHold the fort",
+   "options": [
+    "To reach high places",
+    "To breach all opposition",
+    "Be present at the precise moment when one is required",
+    "Be responsible on behalf of someone who is absent"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nIt's all Greek to me",
+   "options": [
+    "It is foreign to me",
+    "It appears classical to me",
+    "I can't understand it at all",
+    "It's frustrating because it is unfamiliar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nTo close ranks",
+   "options": [
+    "To engage in fierce competition",
+    "To stop communicating with one's colleagues",
+    "To stop hiring people for new jobs",
+    "To unite in order to defend a common interest"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the most appropriate meaning of the idiom/phrase.\nBe under a cloud",
+   "options": [
+    "To be the object of suspicion",
+    "To be filled with gloom",
+    "To operate as an undercover agent",
+    "To hide one's misdeeds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nTo him everything I did was considered <u>contemptuous</u>.",
+   "options": [
+    "condescending",
+    "patronising",
+    "arrogant",
+    "reverential"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nSocial media trends are <u>ephemeral</u>.",
+   "options": [
+    "everlasting",
+    "evanescent",
+    "transient",
+    "fleeting"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nAs a person Mohan is generally considered to be <u>parsimonious</u>.",
+   "options": [
+    "frugal",
+    "sparing",
+    "partisan",
+    "extravagant"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nRamesh has a <u>tempestuous</u> relationship with his neighbours.",
+   "options": [
+    "tumultuous",
+    "belligerent",
+    "tranquil",
+    "riotous"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nArvind had an <u>arduous</u> task to attend to.",
+   "options": [
+    "strenuous and exacting",
+    "onerous and overbearing",
+    "difficult and exacerbating",
+    "easy and effortless"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nMalaika has been in a <u>perpetual</u> dilemma since the time she heard the disturbing news.",
+   "options": [
+    "eternal",
+    "transitory",
+    "continuous",
+    "unceasing"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThey were <u>distraught</u> on receiving the news.",
+   "options": [
+    "flustered",
+    "composed",
+    "rattled",
+    "perturbed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nShe is considered to be <u>demure</u> by her family members.",
+   "options": [
+    "sedate",
+    "modest",
+    "brazen",
+    "solemn"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nWhat he got by way of a settlement was a <u>pittance</u>.",
+   "options": [
+    "bonanza",
+    "petty amount",
+    "instalment",
+    "miniscule amount"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHis academic papers often are viewed as being <u>ponderous</u>.",
+   "options": [
+    "profound",
+    "difficult",
+    "elegant",
+    "informative"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  }
+ ]
+}

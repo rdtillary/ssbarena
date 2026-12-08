@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 2",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1202,
+ "questions": [
+  {
+   "q": "A train P starts from station X for station Y and another train Q starts from station Y for station X at the same time. After passing each other, P takes 4 hours to reach Y and Q takes 1 hour to reach X. If the average speed of P is 60 km/h, then what is the average speed of Q ?",
+   "options": [
+    "72 km/h",
+    "80 km/h",
+    "96 km/h",
+    "120 km/h"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Without stoppages, a train travels at an average speed of 60 km/h and with stoppages it covers the same distance at an average speed of 48 km/h. How many minutes per hour does the train stop ?",
+   "options": [
+    "10 minutes",
+    "12 minutes",
+    "15 minutes",
+    "20 minutes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person goes downstream at x km/h and upstream at y km/h by the same boat. What is the ratio of speed of boat in still water to speed of water ?",
+   "options": [
+    "x/y",
+    "y/x",
+    "(x + y)/(x − y)",
+    "(x − y)/(x + y)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let Q = x² + bx + c. If the sum of the roots is equal to product of the roots of the equation Q = 0, then which of the following statements is/are correct ?\nI. Q can be a perfect square.\nII. Q is positive for all real values of x.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The ratio of the present age of X to that of Y is 4 : 5. k (less than 10) years ago, this ratio was 1 : 2. How many values of k are possible if the ages are expressed in complete years ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "27²⁷ − 9⁴⁰ − 3⁷⁹ is divisible by how many natural numbers less than 10 ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If the HCF of p and q (p > q) is G, then which of the following statements is/are correct ?\nI. HCF of p and (p + q) is G\nII. HCF of p, (p − q) is G\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "The HCF and LCM of two numbers p and q are 44 and 4620 respectively. When p is divided by 55, the quotient is 4 and remainder is 0. What is the value of q ?",
+   "options": [
+    "770",
+    "924",
+    "1155",
+    "2310"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "Let N be the greatest number that will divide 600, 631 and 724, leaving the same remainder. What is the value of N ?",
+   "options": [
+    "41",
+    "37",
+    "33",
+    "31"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the LCM of 3·6, 0·009, 0·27 ?",
+   "options": [
+    "5·4",
+    "10·8",
+    "16·2",
+    "21·6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the greatest possible speed at which a person can walk 13·3 km and 20·9 km so that the time (in hours) required in each case is a whole number ?",
+   "options": [
+    "1·7 km/h",
+    "1·9 km/h",
+    "2·1 km/h",
+    "2·3 km/h"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the sum of all the divisors of 256 ?",
+   "options": [
+    "511",
+    "510",
+    "256",
+    "255"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Consider the following statements :\nI. Two consecutive natural numbers are always co-prime.\nII. If m and n are relatively prime, then m × n is always even.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If log₁₀(80) = p, log₁₀(45) = q and log₁₀(216) = r, then what is log₁₀(384) equal to ?",
+   "options": [
+    "p + q + r",
+    "p − q + r",
+    "p − q − r",
+    "p + q − r"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the digit in the unit place of the number 1¹ × 3³ × 5⁵ × 7⁷ × 9⁹ ?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  }
+ ]
+}

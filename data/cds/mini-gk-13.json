@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "General Knowledge",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "General Knowledge Mini Test 13",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1113,
+ "questions": [
+  {
+   "q": "Which one among the following is <b>not</b> a micronutrient for plants ?",
+   "options": [
+    "Iron",
+    "Manganese",
+    "Magnesium",
+    "Chlorine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Xylem in the plants are responsible for the transport of :",
+   "options": [
+    "Water",
+    "Water and dissolved minerals",
+    "Gases",
+    "Food"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following hormones inhibits the growth activity in plants ?",
+   "options": [
+    "Auxins",
+    "Cytokinins",
+    "Abscisic acid",
+    "Gibberellins"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following category of biomolecules does Starch belong to ?",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Lipid",
+    "Nucleic acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a feature of Xerophytes ?",
+   "options": [
+    "Smaller leaves",
+    "Large number of stomata",
+    "Waxy cuticle",
+    "Stomata in pits"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Halophytes are the plants that grow on which one, among the following categories of soil ?",
+   "options": [
+    "Acidic soil",
+    "Saline soil",
+    "Black soil",
+    "Sandy soil"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> a part of vascular bundle in plants ?",
+   "options": [
+    "Phloem",
+    "Xylem",
+    "Cambium",
+    "Endodermis"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In which one among the following mediums would the speed of sound be maximum ?",
+   "options": [
+    "Distilled water",
+    "Sea water",
+    "Drinking water",
+    "Methanol"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which organelle in animal cells can digest foreign materials ?",
+   "options": [
+    "Endoplasmic reticulum",
+    "Lysosome",
+    "Golgi body",
+    "Mitochondria"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Photosynthesis that converts light energy into chemical energy by the plants, involves the use of green pigments of leaves called chlorophyll. The only structure in a leaf that hosts chlorophyll is :",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Chloroplast",
+    "Chromosome"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In which of the following colloids is the dispersing medium a liquid ?",
+   "options": [
+    "Mist",
+    "Foam",
+    "Jelly",
+    "Shaving cream"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The two isotopes of elemental chlorine are :",
+   "options": [
+    "³⁵₁₇Cl and ³⁶₁₇Cl",
+    "³⁴₁₇Cl and ³⁶₁₈Cl",
+    "³⁵₁₇Cl and ³⁷₁₈Cl",
+    "³⁵₁₇Cl and ³⁷₁₇Cl"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following metals is <b>not</b> stored under oil ?",
+   "options": [
+    "Sodium",
+    "Rubidium",
+    "Potassium",
+    "Lithium"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Potassium nitrate is <b>not</b> used :",
+   "options": [
+    "as a fertilizer",
+    "in medicine",
+    "in making gunpowder",
+    "as a preservative of meat products"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The surface of the concrete structure of a new construction is covered with straw/gunny bags by wetting. This is done to :",
+   "options": [
+    "prevent fast evaporation, until hydration has proceeded well",
+    "protect the concrete structure from contamination by dust particles",
+    "prevent development of any fungus on the surface",
+    "give smoother and cleaner surface over cement structure"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements for the gases mentioned below is <b>not</b> correct ?",
+   "options": [
+    "Hydrogen has 3 isotopes.",
+    "Helium is a commonly used gas in electric bulbs.",
+    "Oxygen is used to burn fuel in rocket engines in spacecraft.",
+    "Nitrogen can be used in gaseous form to replace air in food packaging."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Match List-I (Trade Name) with List-II (Chemical Name) and select the correct answer using the code given below the Lists :\nList-I : A. Bleaching powder, B. Baking soda, C. Washing soda, D. Plaster of Paris\nList-II : 1. Sodium bicarbonate, 2. Sodium carbonate, 10 water, 3. Calcium oxychloride, 4. Calcium sulphate, ½ water",
+   "options": [
+    "A-3, B-1, C-2, D-4",
+    "A-3, B-2, C-1, D-4",
+    "A-4, B-2, C-1, D-3",
+    "A-4, B-1, C-2, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements is <b>not</b> true for glass ?",
+   "options": [
+    "Sodium silicate is known as water glass.",
+    "Glass is also called super cooled liquid.",
+    "Crystallinity develops on cooling of the molten mass of the glass.",
+    "Coloured glasses can be made by adding different colouring materials."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following is responsible for determining the chemical properties of an element ?",
+   "options": [
+    "Protons",
+    "Electrons",
+    "Neutrons",
+    "Nucleus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following is used in bleaching of paper ?",
+   "options": [
+    "Chloride",
+    "Chlorobenzene",
+    "Ammonium chloride",
+    "Hydrochloric acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "X-rays can be used to :\n1. inspect welded joints between two metal parts of a machine.\n2. study structure of crystals.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following heat transfers is an example of convection ?",
+   "options": [
+    "Heating of food in a microwave oven",
+    "Boiling water in a pot on a gas stove",
+    "Feeling the warmth in sun",
+    "Heating a brass rod at one end and observing the temperature rise at the other end"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "The phenomenon of rainbow formation by water droplets involves :",
+   "options": [
+    "single refraction of sunlight",
+    "one internal reflection of sunlight",
+    "two internal reflections of sunlight",
+    "both refraction and internal reflection of sunlight"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Ozone hole is a region over :",
+   "options": [
+    "the Antarctic caused mainly by CFC gases.",
+    "the Antarctic caused mainly by carbon dioxide gas.",
+    "the Arctic caused mainly by CFC gases.",
+    "the Arctic caused mainly by carbon dioxide gas."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following are the major missions of Indian Space Research Organization in 2023 ?\n1. Chandrayaan-3\n2. Solar Mission Aditya-L1\n3. Liquid fuel powered rockets\n4. Solar powered rockets\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is the most appropriate reason for aircraft being equipped with conducting tyres ?",
+   "options": [
+    "They can transfer the charge accumulated on their surfaces during lightning",
+    "They can transfer the charge accumulated on their surfaces being rubbed by air particles",
+    "They can transfer the charge accumulated on their surfaces due to inflight operation of several gadgets",
+    "For preventing sparks while they land on the ground"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which of the following statements for persons suffering from presbyopia is/are correct ?\n1. They cannot distinguish colours.\n2. It usually develops with ageing.\n3. They wear either bi-focal lenses consisting of both concave and convex lenses or progressive lenses.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3",
+    "2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "A sound wave having frequency of 300 Hz is travelling in an unknown medium. Its wavelength is not known. It travels a distance equal to 150 times its wavelength in time t. The value of t is :",
+   "options": [
+    "0·5 s",
+    "1 s",
+    "1·5 s",
+    "2 s"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "<i>Mission Shakti</i> (DRDO) of India is related to which one among the following ?",
+   "options": [
+    "Launch of multiple satellites using single rocket",
+    "Launch of heavy satellites",
+    "Use of high power rockets in launching of satellites",
+    "Use of rocket to destroy an orbiting satellite"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "In Sun-Earth system, the Sun, the Earth and the Lagrange point L4 form :",
+   "options": [
+    "an isosceles triangle",
+    "an equilateral triangle",
+    "a straight line",
+    "a scalene triangle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  }
+ ]
+}

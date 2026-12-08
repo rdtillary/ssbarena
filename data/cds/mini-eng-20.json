@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 20",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1020,
+ "questions": [
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Compliment' and 'Complement'",
+   "options": [
+    "Compliment means to synthesise and complement means to praise",
+    "Compliment means to go well with and complement means to praise",
+    "Compliment means to praise and complement means to blend well with",
+    "Compliment means to blend well with and complement means to praise"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Deify' and 'Defy'",
+   "options": [
+    "Deify means to confer upon one the status of god and defy means to oppose",
+    "Deify means to oppose and defy means to confer upon one the status of god",
+    "Deify means to define and defy means to oppose",
+    "Deify means to deny and defy means to oppose"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Stationery' and 'Stationary'",
+   "options": [
+    "Stationery means standing still and stationary means immobile",
+    "Stationery means writing and office material and stationary means in station",
+    "Stationery means writing and office material and stationary means immobile",
+    "Stationery means standing still and stationary means writing and office material"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Complaisant' and 'Complacent'",
+   "options": [
+    "Complaisant means overconfident and complacent means eager to please",
+    "Complaisant means confident and complacent means overconfident",
+    "Complaisant means eager to please and complacent means to manifest universally",
+    "Complaisant means eager to please and complacent means overconfident"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Enquiry' and 'Inquiry'",
+   "options": [
+    "Enquiry means to seek information and inquiry means to investigate",
+    "Enquiry means to investigate and inquiry means to seek information",
+    "Enquiry means to seek information and inquiry means act of investiture",
+    "Enquiry means act of investiture and inquiry means to investigate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Masterful' and 'Masterly'",
+   "options": [
+    "Masterful means imperious and masterly means autocratic",
+    "Masterful means skilful and masterly means imperious",
+    "Masterful means leader-like and masterly means skilful",
+    "Masterful means imperious and masterly means highly skilful"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Boarder' and 'Border'",
+   "options": [
+    "Boarder means a food-and-lodge resident and border means boundary",
+    "Boarder means boundary and border means a food-and-lodge resident",
+    "Boarder means one who fits planks on the surfaces and border means boundary",
+    "Boarder means wider and border means one who fits planks on the surfaces"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Concurrent' and 'Consecutive'",
+   "options": [
+    "Concurrent means occurring at the same time and consecutive means occurring one after the other",
+    "Concurrent means occurring non-simultaneously and consecutive means occurring one after the other",
+    "Concurrent means occurring at the same time and consecutive means occurring thereafter",
+    "Concurrent means occurring thereafter and consecutive means occurring at the same time"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Epitaph' and 'Epithet'",
+   "options": [
+    "Epitaph means a tombstone and epithet means a phrase expressing an attribute",
+    "Epitaph means words written on a tombstone and epithet means a phrase expressing an attribute",
+    "Epitaph means unspoken words and epithet means a phrase expressing an attribute",
+    "Epitaph means words written on a tombstone and epithet means an epigram"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the option that most appropriately describes the meaning of both the words.\n'Discomfort' and 'Discomfit'",
+   "options": [
+    "Discomfort means disturb and discomfit means unfit",
+    "Discomfort means unease and discomfit means to embarrass",
+    "Discomfort means to embarrass and discomfit means unfit",
+    "Discomfort means unfit and discomfit means to make comfortable"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (Loan word) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Attaché, B. Aperitif, C. Avant-garde, D. Alibi\nList II : 1. New and experimental, 2. Proven fact of being elsewhere, 3. Diplomatic support staff, 4. A drink just before a meal",
+   "options": [
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-4, C-1, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (Loan word) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Sui generis, B. Facta non verba, C. Mutatis mutandis, D. Non sequitur\nList II : 1. Remaining same despite changes, 2. Conclusion not drawn from stated logic, 3. Nothing else like it, 4. Deeds not words",
+   "options": [
+    "A-3, B-4, C-1, D-2",
+    "A-3, B-1, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-2, B-1, C-4, D-3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (Loan word) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Connoisseur, B. Cul-de-sac, C. Dossier, D. Debris\nList II : 1. Scattered remains, 2. Collection of documents on someone or something, 3. Street with a closed end, 4. Expert in matters of taste",
+   "options": [
+    "A-1, B-2, C-3, D-4",
+    "A-1, B-3, C-2, D-4",
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-3, C-2, D-1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (Loan word) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Déjà vu, B. Faux pas, C. En route, D. Laissez-faire\nList II : 1. Policy of minimal governmental interference, 2. Feeling of having experienced the present, 3. Tactless remark or act, 4. During the course of a journey",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-3, D-1",
+    "A-2, B-3, C-4, D-1",
+    "A-1, B-4, C-3, D-2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Match List I (Loan word) with List II (Meaning) and select the correct answer using the code given below.\nList I : A. Façade, B. Liaison, C. Maisonette, D. Beret\nList II : 1. Principal front of a building, 2. Round flattish cap, 3. Diplomatic support staff, 4. Rooms with a separate entrance in a building",
+   "options": [
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-3, C-4, D-2",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the most appropriate meaning of the word borrowed into English from another language.\nAplomb",
+   "options": [
+    "Pride",
+    "Self-confidence",
+    "Determination",
+    "Arrogance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the most appropriate meaning of the word borrowed into English from another language.\nCondign",
+   "options": [
+    "Ingredients in culinary activities",
+    "Confined to one place",
+    "Punishment appropriate to wrong-doing",
+    "Formally arranged sit-down dinner"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the most appropriate meaning of the word borrowed into English from another language.\nIncommunicado",
+   "options": [
+    "Not wanting to or able to communicate",
+    "Breakdown and isolation",
+    "Communication across semantic barriers",
+    "Unbridged destinations"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the most appropriate meaning of the word borrowed into English from another language.\nGastronomy",
+   "options": [
+    "Study of cosmic gases or cosmic dust",
+    "Science of flatulence",
+    "Study of the digestive system",
+    "Art and science of fine food and eating"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Select the most appropriate meaning of the word borrowed into English from another language.\nExpatriate",
+   "options": [
+    "To remove from a settled location",
+    "Resident outside country of citizenship",
+    "Out of court settlement",
+    "To congregate outdoors"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate phrasal verb.\nShe was advised by her coach to ________ to form if she wanted to do well in the tournament.",
+   "options": [
+    "get on",
+    "get along",
+    "get done",
+    "get back"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate phrasal verb.\nShe said goodbye and ________ along the road.",
+   "options": [
+    "tripped out",
+    "tripped over",
+    "tripped off",
+    "tripped in"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate phrasal verb.\nThe team reported that they had ________ the contract with tooth and comb before forwarding its recommendation.",
+   "options": [
+    "pored over",
+    "plied over",
+    "poured over",
+    "run over"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate phrasal verb.\nThe boisterous crowd ________ with its merry-making even amidst pouring rain.",
+   "options": [
+    "played on",
+    "flowed on",
+    "carried on",
+    "carried out"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate phrasal verb.\nThe goons ________ the unsuspecting victims when the latter walked into the dark alley.",
+   "options": [
+    "set upon",
+    "set up",
+    "set along",
+    "set down"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K9"
+  },
+  {
+   "q": "Read the two sentences S1 and S2 and identify the correct use of the underlined word(s) in each.\nS1 : What is <u>especially</u> noticeable about the pair is that they always dress impeccably.\nS2 : Lunch is served late in the office, <u>specially</u> on days when there is a board meeting.",
+   "options": [
+    "S1 is right and S2 is wrong",
+    "S1 is wrong and S2 is right",
+    "Both S1 and S2 are wrong",
+    "Both S1 and S2 are right"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Read the two sentences S1 and S2 and identify the correct use of the underlined word(s) in each.\nS1 : The matter was resolved amicably <u>between</u> the group even though there were so many of them.\nS2 : <u>Among</u> them the two never have problems sharing what they have.",
+   "options": [
+    "S1 is right and S2 is wrong",
+    "S1 is wrong and S2 is right",
+    "Both S1 and S2 are wrong",
+    "Both S1 and S2 are right"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Read the two sentences S1 and S2 and identify the correct use of the underlined word(s) in each.\nS1 : We <u>shall</u> have to present ourselves before the Dean and explain our behaviour.\nS2 : They <u>will</u> need to get their act together if they wish to win the contract.",
+   "options": [
+    "S1 is right and S2 is wrong",
+    "S1 is wrong and S2 is right",
+    "Both S1 and S2 are wrong",
+    "Both S1 and S2 are right"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Read the two sentences S1 and S2 and identify the correct use of the underlined word(s) in each.\nS1 : I have not seen her <u>since</u> a long time.\nS2 : It has been a while <u>since</u> I saw her.",
+   "options": [
+    "S1 is right and S2 is wrong",
+    "S1 is wrong and S2 is right",
+    "Both S1 and S2 are wrong",
+    "Both S1 and S2 are right"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "KW"
+  },
+  {
+   "q": "Read the two sentences S1 and S2 and identify the correct use of the underlined word(s) in each.\nS1 : The teacher enquired whether there is <u>any</u> problem with the question paper.\nS2 : He asked her whether she had <u>some</u> pets at home.",
+   "options": [
+    "S1 is right and S2 is wrong",
+    "S1 is wrong and S2 is right",
+    "Both S1 and S2 are wrong",
+    "Both S1 and S2 are right"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "KW"
+  }
+ ]
+}

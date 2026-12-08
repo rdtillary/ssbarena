@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 38",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1238,
+ "questions": [
+  {
+   "q": "A flagstaff stands on the top of a vertical tower. The angle of elevation of the top of the flagstaff from a certain place on the same horizontal level with the base of the tower is found to be α. Advancing a distance d towards the tower in the same horizontal plane, the angle of elevation of the top of the flagstaff is observed to be β and that of the top of the tower is observed to be γ. Let H be the height of the top of the flagstaff from the base of the tower and h be the height of the tower.\n\nWhich one of the following is correct ?",
+   "options": [
+    "H tan γ − h tan β = 0",
+    "h tan γ − H tan β = 0",
+    "H tan γ − h tan α = 0",
+    "h tan γ − H tan α = 0"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "A flagstaff stands on the top of a vertical tower. The angle of elevation of the top of the flagstaff from a certain place on the same horizontal level with the base of the tower is found to be α. Advancing a distance d towards the tower in the same horizontal plane, the angle of elevation of the top of the flagstaff is observed to be β and that of the top of the tower is observed to be γ. Let H be the height of the top of the flagstaff from the base of the tower and h be the height of the tower.\n\nWhich one of the following is correct ?",
+   "options": [
+    "d = H(cot α − cot β)/2",
+    "d = H(tan α − tan β)/2",
+    "d = H(cot α − cot β)",
+    "d = H(tan α − tan β)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "AB is a straight road leading to the foot P of a tower of height h. Q is at distance x from P and R is at a distance y from Q (R is farther from P than Q; R, Q are on the same side). The angle of elevation of the top of the tower at Q is twice of that at R. (Use the formula tan 2θ = 2 tan θ/(1 − tan²θ))\n\nWhich one of the following is correct ?",
+   "options": [
+    "x = y",
+    "x < y",
+    "x > y",
+    "Cannot be concluded due to insufficient data"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "AB is a straight road leading to the foot P of a tower of height h. Q is at distance x from P and R is at a distance y from Q (R is farther from P than Q; R, Q are on the same side). The angle of elevation of the top of the tower at Q is twice of that at R. (Use the formula tan 2θ = 2 tan θ/(1 − tan²θ))\n\nWhich one of the following is correct ?",
+   "options": [
+    "h² = x² − y²",
+    "h² = x² + y²",
+    "h² = 2(y² − x²)",
+    "h² = y² − x²"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two parallel chords AB and CD of a circle are of lengths 60 cm and 80 cm respectively. They are on the same side of the centre O and 10 cm apart.\n\nWhat is the diameter of the circle ?",
+   "options": [
+    "120 cm",
+    "110 cm",
+    "100 cm",
+    "90 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Two parallel chords AB and CD of a circle are of lengths 60 cm and 80 cm respectively. They are on the same side of the centre O and 10 cm apart.\n\nIf the chord AB subtends an angle α and chord CD subtends an angle β at the centre O, then what is the value of tan(β/2) − tan(α/2) ?",
+   "options": [
+    "3/4",
+    "5/12",
+    "1/2",
+    "7/12"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let p = x⁴ − y²z², q = y⁴ − z²x², r = z⁴ − x²y².\n\nWhat is px² + qy² + rz² equal to ?",
+   "options": [
+    "(x² + y² + z²)(p + q + r)",
+    "−(x² + y² + z²)(p + q + r)",
+    "(y² + z² − x²)(r − q − p)",
+    "(x² + y² − z²)(p − q − r)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let p = x⁴ − y²z², q = y⁴ − z²x², r = z⁴ − x²y².\n\nWhat is x²(px² + qy² + rz²) + qr − p² equal to ?",
+   "options": [
+    "0",
+    "1",
+    "p + q + r",
+    "x² + y² + z²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A right conical cap just covers two spheres placed one above the other on a table such that it touches both the spheres. Let r be the radius of the smaller sphere and R be the radius of the bigger sphere. Let 2θ be the vertical angle of the cone.\n\nWhat is the height of the cone ?",
+   "options": [
+    "2r²/(R − r)",
+    "2R²/(R − r)",
+    "2(r² + R²)/(R − r)",
+    "(r² + R²)/(R − r)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A right conical cap just covers two spheres placed one above the other on a table such that it touches both the spheres. Let r be the radius of the smaller sphere and R be the radius of the bigger sphere. Let 2θ be the vertical angle of the cone.\n\nWhat is the radius of the base of the cone ?",
+   "options": [
+    "2r² tan θ/(R − r)",
+    "2R² tan θ/(R − r)",
+    "2(r² + R²) tan θ/(R − r)",
+    "(r² + R²) tan θ/(R − r)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A line segment AB is bisected at C and semi-circles S₁, S₂ and S₃ are drawn respectively on AB, AC and CB as diameters such that they all lie on same side of AB. A circle S is drawn touching internally S₁ and externally S₂ and S₃.\n\nIf r is the radius of S and R is the radius of S₂, then which one of the following is correct ?",
+   "options": [
+    "R = 3r",
+    "R = 2r",
+    "3R = 4r",
+    "2R = 3r"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A line segment AB is bisected at C and semi-circles S₁, S₂ and S₃ are drawn respectively on AB, AC and CB as diameters such that they all lie on same side of AB. A circle S is drawn touching internally S₁ and externally S₂ and S₃.\n\nIf m is the area of the circle S and n is the area of semi-circle S₁, then which one of the following is correct ?",
+   "options": [
+    "9m = 2n",
+    "9m = 4n",
+    "3m = 2n",
+    "7m = 3n"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let (x − a)(x − b)/[(x − ma)(x − mb)] = (x + a)(x + b)/[(x + ma)(x + mb)] ; m, a, b > 0.\n\nWhat is (x² + ab)/(x² + m²ab) equal to ?",
+   "options": [
+    "−1/m²",
+    "1/m²",
+    "2/m",
+    "1/m"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let (x − a)(x − b)/[(x − ma)(x − mb)] = (x + a)(x + b)/[(x + ma)(x + mb)] ; m, a, b > 0.\n\nWhat is x equal to ?",
+   "options": [
+    "±√(mab)",
+    "±√(ab)",
+    "±√(2mab)",
+    "±√(2ab)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The total monthly electricity bill for a house consists of the sum of two parts, one part is proportional to number of rooms and the other part is proportional to number of units consumed. ₹ 400 is the monthly electricity bill for a house with 8 rooms and consuming 240 units and ₹ 320 is the monthly electricity bill for a house with 6 rooms and consuming 200 units.\n\nWhat is the monthly electricity bill for a house with m rooms and consuming n units ?",
+   "options": [
+    "₹ (40m + n)",
+    "₹ (20m + n)",
+    "₹ (40m + n)/2",
+    "₹ (30m + n)/2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

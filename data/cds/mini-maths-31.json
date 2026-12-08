@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 31",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1231,
+ "questions": [
+  {
+   "q": "A bottle contains spirit and water in the ratio 1 : 4 and another identical bottle contains spirit and water in the ratio 4 : 1. In what ratio should the mixtures in the two bottles be mixed to get a new mixture in which the ratio of spirit to water is 1 : 3 ?",
+   "options": [
+    "5 : 1",
+    "6 : 1",
+    "10 : 1",
+    "11 : 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If 3 sin θ + 5 cos θ = 5, then what is the value of 5 sin θ − 3 cos θ ?",
+   "options": [
+    "−3",
+    "−2",
+    "5",
+    "8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following in respect of the polynomial x⁴ᵏ + x⁴ᵏ⁺² + x⁴ᵏ⁺⁴ + x⁴ᵏ⁺⁶ :\n1. The remainder is zero when the polynomial is divided by x² + 1.\n2. The remainder is zero when the polynomial is divided by x⁴ + 1.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the minimum value of (sin²A + 5 sin A + 1)/sin A for 0 < A ≤ π/2 ?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is 3/(1² × 2²) + 5/(2² × 3²) + 7/(3² × 4²) + ... equal to ?",
+   "options": [
+    "1",
+    "4",
+    "7",
+    "9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If 1/(a + 1/(b + 1/(c + 1/(d + 1/e)))) = 421/972, then what is the value of a × b × c × d × e ?",
+   "options": [
+    "720",
+    "480",
+    "360",
+    "60"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A cube whose edge is 14 cm long has on each of its faces a circle of 7 cm radius painted yellow. What is the total area of unpainted surface ? (Take π = 22/7)",
+   "options": [
+    "126 square cm",
+    "189 square cm",
+    "252 square cm",
+    "315 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "From a circular metal plate of radius 7 cm and thickness 0·16 mm, a sector is cut off containing an angle 150°. The remaining piece is moulded into a spherical bead of radius r. What is the value of r in cm ?",
+   "options": [
+    "0·35",
+    "0·7",
+    "1·05",
+    "1·4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The chord AB of a circle with centre at O is 2√3 times the height of the minor segment. If P is the area of the sector OAB and Q is the area of the minor segment of the circle, then what is the approximate value of P/Q ? (Take √3 = 1·7 and π = 3·14)",
+   "options": [
+    "1·4",
+    "1·7",
+    "2·2",
+    "2·6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the area of the region between two concentric circles, if the length of a chord of the outer circle touching the inner circle at a particular point of its circumference is 14 cm ? (Take π = 22/7)",
+   "options": [
+    "154 square cm",
+    "144 square cm",
+    "132 square cm",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a right-angled triangle ABC, AB = 15 cm, BC = 20 cm and AC = 25 cm. Further, BP is the perpendicular on AC. What is the difference in the area of triangles PAB and PCB ?",
+   "options": [
+    "40 square cm",
+    "42 square cm",
+    "45 square cm",
+    "48 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let the positive numbers a₁, a₂, a₃, ...., a₃ₙ be in GP. If P is the GM of a₁, a₂, a₃, ...., aₙ and Q is the GM of aₙ₊₁, aₙ₊₂, aₙ₊₃, ...., a₃ₙ, then what is the GM of 3n numbers ?",
+   "options": [
+    "P²Q",
+    "PQ²",
+    "√(PQ)",
+    "P^(1/3) Q^(2/3)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The cost price of y articles is equal to selling price of z articles. If y : z = 5 : 4, what is the profit percentage ?",
+   "options": [
+    "20%",
+    "25%",
+    "30%",
+    "40%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A sum of money invested at simple interest triples itself in 8 years and becomes n times in 20 years. What is the value of n ?",
+   "options": [
+    "5",
+    "6",
+    "7·5",
+    "9"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If the work done by x men in (x + 1) days is equal to the work done by (x + 5) men in (x − 2) days, then what is the value of x ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

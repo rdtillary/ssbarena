@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 23",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1023,
+ "questions": [
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Mutations are random changes to the base sequence of genes.\nS6 : Several mutations must occur in the same cell for it to become a tumour cell.\nP : This is why mutations in them can result in uncontrolled cell division and therefore tumour formation.\nQ : The few genes that can become cancer-causing after mutating are known as oncogenes.\nR : Most genes do not cause cancer if they mutate.\nS : In a normal cell oncogenes are involved in the control of cell cycle and cell division.",
+   "options": [
+    "R Q S P",
+    "Q R S P",
+    "Q S R P",
+    "R P Q S"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : For most people, writing is an everyday occurrence.\nS6 : Nearly all the document types that we use in our daily lives can be created in a word processor.\nP : A word processing software provides a general set of tools for entering, editing and formatting text.\nQ : Many application programs have been developed to make writing easier and smooth operation.\nR : One such most popular program is Word Processor.\nS : When computers have affected our life styles and work patterns, this activity is also not left out.",
+   "options": [
+    "S R Q P",
+    "S P Q R",
+    "S Q R P",
+    "S P R Q"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Social networking is the grouping of individuals into specific groups, like small rural communities or a neighbourhood subdivision etc.\nS6 : Depending on the social networking website, many of these online community members share a common interest such as hobbies, religion, or politics.\nP : Although social networking is possible in person, especially in universities, high schools or in the workplace, it is most popular online.\nQ : When it comes to online social networking, websites are commonly used.\nR : These websites are known as social sites.\nS : Social networking websites function like an online community of Internet users.",
+   "options": [
+    "P Q R S",
+    "P R Q S",
+    "P R S Q",
+    "S P Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The principles of enterprise capitalism have been extended far beyond the USA through the impact of economic globalisation.\nS6 : Such pressures have helped to shape what is sometimes called the 'new' political economy.\nP : Strong downward pressure has also been exerted on public spending, and particularly welfare budgets.\nQ : Moreover the need to promote product and labour flexibility has often led to trade union activity.\nR : Globalisation has promoted marketisation in a variety of ways.\nS : Governments reduce tax levels in the hope of attracting 'inward' investment.",
+   "options": [
+    "P Q S R",
+    "S P Q R",
+    "R P Q S",
+    "R S P Q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Traditional songs and music form the identity of the tribal culture.\nS6 : These tribal songs, on one hand, glorified their hero and on the other, inspired their fellow tribesman to participate in the freedom struggle.\nP : The tribal area of Chhatisgarh always resonated with the sound of traditional tribal songs and music.\nQ : They reflect tribals' natural spirit, unconditional love, and innate energy at every stage of their life.\nR : Initially, the tribal songs in their dialects, reverberated with the rebellion of their area, and then with the movement that was prevalent in the country.\nS : The forest areas and tribal settlements of Chhatisgarh, began the revolt against the British at the very beginning of the freedom struggle, much before the urban areas.",
+   "options": [
+    "Q P S R",
+    "Q R S P",
+    "S P R Q",
+    "S P Q R"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The social group wider than the family in the social structure of the Gond community is the clan.\nS6 : It is only the male who automatically takes the patronymic on birth, preserves it till death and it is carried forward by his children.\nP : The members of the clan believed that they have been descended from a common ancestor.\nQ : The clan among the Gonds is a unilateral group consisted of family members of which bear the same clan-name.\nR : The clan being patrilineal – a man passes on his clan name to his children\nS : The Gonds use the term '<i>Pari</i>' to express their group.",
+   "options": [
+    "R P Q S",
+    "S Q P R",
+    "S P Q R",
+    "R Q S P"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The equatorial zone is generally an area of abundant precipitation (over 200 centimetres annually).\nS6 : It is to be noted that a larger part of the precipitation in this region falls as heavy intermittent convective showers accompanied by thunder and lightning.\nP : The ascending air currents become intensified locally in the tropical storms that produce abundant precipitation in the Caribbean, the southwest Pacific Ocean, the Indian Ocean and the China Sea.\nQ : Over the land areas, most of the precipitation occurs from the thunderstorms that are very frequent and active in the equatorial regions.\nR : This high level of precipitation is due to the equatorial belt's high temperature, high humidity and highly unstable air.\nS : The trade winds from both the hemispheres converge and give rise to a general upward motion of air.",
+   "options": [
+    "R Q P S",
+    "R S P Q",
+    "S P Q R",
+    "P S R Q"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : The period branded as the era of the Industrial Revolution was essentially a period of transformation.\nS6 : This wage was however, not enough to keep the worker properly clothed or fed and thus, the Industrial Revolution could not solve the problem of distribution.\nP : A definite polarisation of industrial society between two main classes – capitalists and workers – was visible.\nQ : It marked the beginning of the final phase of the broader transformation from feudalism to capitalism and capitalism made its presence felt all over the Europe.\nR : Actual production in the factories was done by the workers but the workers had very little and so for survival, they were required to continuously sell this labour power for wages.\nS : In the capitalist mode of production the factories and heavy machineries were owned and controlled by the capitalist class.",
+   "options": [
+    "Q R S P",
+    "P R S Q",
+    "Q S P R",
+    "P S Q R"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : There exists a close relationship between meteorology and climatology.\nS6 : First, the meteorological aspect of this discipline examines the process of gain and loss of heat energy by the air layer near the ground, keeping in view the fact that the basic principles apply at any place on the globe. Second, climatological aspect of the discipline examines the global pattern of thermal environment.\nP : In other words, it is concerned with the study of the characteristics and behaviour of the atmosphere.\nQ : The function of climatology is two-fold.\nR : Climatology, on the other hand, is concerned with the discussion of the component elements of climate as well as the factors which determine and control its distribution.\nS : Meteorology, the physics of the lower atmosphere, studies the individual phenomenon of the atmosphere.",
+   "options": [
+    "S P R Q",
+    "S Q P R",
+    "R S Q P",
+    "R S P Q"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Each item consists of six sentences of a passage. The first and sixth sentences are given as S1 and S6. The middle four sentences have been jumbled up and labelled P, Q, R and S. Find the proper sequence of the four sentences.\nS1 : Europe was going through a political, social, economic, and cultural transformation in the eighteenth century.\nS6 : Great Britain emerged victorious in the contest for colonial supremacy in Europe and from that moment Britain concentrated more on her colonial possessions.\nP : Thereafter, the European continent had been free from bloody conflicts for about three decades.\nQ : This century saw far reaching changes which were to leave behind an enduring legacy.\nR : However, the Treaty of Paris could not bring peace to Europe forever.\nS : The Treaty of Paris (1763) brought an end to the Seven Years War.",
+   "options": [
+    "Q R S P",
+    "Q S P R",
+    "S P Q R",
+    "S Q P R"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K5"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nAmerican Independence was a great blow to the <u>invincible</u> image of Great Britain.",
+   "options": [
+    "vulnerable",
+    "impregnable",
+    "unbeatable",
+    "insurmountable"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe first step in precipitation is <u>condensation</u>.",
+   "options": [
+    "constriction",
+    "abridgement",
+    "recapitulation",
+    "evaporation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThis <u>ushered in</u> a large-scale social, economic, and political transformation.",
+   "options": [
+    "led",
+    "conducted",
+    "obstructed",
+    "directed"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe writer <u>obfuscated</u> the real issue with small details.",
+   "options": [
+    "mystified",
+    "obscured",
+    "illuminated",
+    "muddled"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe horror and <u>abomination</u> of the system of Sati in India was condemned thoroughly.",
+   "options": [
+    "abhorrence",
+    "termination",
+    "adoration",
+    "detestation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nHe was rebuked for his <u>infraction</u> of the discipline.",
+   "options": [
+    "transgression",
+    "observance",
+    "breach",
+    "acceptance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nIt is the general reaction of some people to <u>denounce</u> any new proposal by enthusiastic professionals.",
+   "options": [
+    "criticise",
+    "censure",
+    "comment",
+    "appreciate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThe emperor as a centralised entity indisputably went beyond regional conflicts and <u>fostered</u> a certain mode of elite culture.",
+   "options": [
+    "cultivated",
+    "endorsed",
+    "suppressed",
+    "incubated"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nFor the aspiring East India Company that looked at every opportunity for expansion and <u>self-aggrandisement</u>, the century had to be projected as one of instability.",
+   "options": [
+    "humility",
+    "exaggeration",
+    "upliftment",
+    "elevation"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Select the option that is opposite in meaning to the underlined word.\nThere was a combination of agrarian colonising tendencies with the <u>assertion</u> of local landlord power that was able to assimilate pioneer peasants.",
+   "options": [
+    "insistence",
+    "averment",
+    "statement",
+    "denial"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K4"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (81).",
+   "options": [
+    "constituent",
+    "components",
+    "pieces",
+    "ingredient"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (82).",
+   "options": [
+    "opposing",
+    "effecting",
+    "familiarising",
+    "influencing"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (83).",
+   "options": [
+    "wide",
+    "scanty",
+    "narrow",
+    "confine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (84).",
+   "options": [
+    "for",
+    "by",
+    "with",
+    "and"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (85).",
+   "options": [
+    "turns into",
+    "turn out",
+    "bogged down",
+    "bogged out"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (86).",
+   "options": [
+    "went",
+    "proceeds",
+    "precedes",
+    "undergoes"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (87).",
+   "options": [
+    "mobilised",
+    "mobilise",
+    "make",
+    "matured"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (88).",
+   "options": [
+    "threaten",
+    "bluster",
+    "blow",
+    "sustain"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (89).",
+   "options": [
+    "where",
+    "which",
+    "how",
+    "more"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Cloze test: select the most appropriate word for the numbered blank.\n\nObjectives, ideology, programmes, leadership, and organisation are important (81) ____ of social movements. They are interdependent, (82) ____ each other. The objectives of the movement change from (83) ____ articular local issues to broad aims (84) ____ social transformation. Sometimes a movement which begins with broad objectives may in the process get (85) ____ with one or two particular issues. Ideology also (86) ____ change. It provides direction for evolving strategies and programmes; and also keeps the participants together by developing feelings of 'we-ness'. Various strategies and programmes are evolved to (87) ____ the people. They (88) ____ the movement for a long period. Leadership (89) ____ initiates or emerges in the course of the growth of the movement plays a crucial role in (90) ____ ideology and objectives, evolving strategies and programmes and maintaining the spirit of the participant.\n\nChoose the word for blank (90).",
+   "options": [
+    "supersedes",
+    "assumption",
+    "articulating",
+    "supposition"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  }
+ ]
+}

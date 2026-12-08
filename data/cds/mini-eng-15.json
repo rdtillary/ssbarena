@@ -1,0 +1,372 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "English",
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "title": "English Mini Test 15",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1015,
+ "questions": [
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI saw Nandini ________ she was waiting for the bus.",
+   "options": [
+    "during",
+    "while",
+    "on",
+    "for"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nThis sauce has to be used ________ 23rd September.",
+   "options": [
+    "by",
+    "for",
+    "into",
+    "with"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI'll be working on this report ________ 10:30 p.m.",
+   "options": [
+    "during",
+    "since",
+    "until",
+    "in"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI have ________ energy left to complete the work.",
+   "options": [
+    "few",
+    "many",
+    "little",
+    "any"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI had ________ trouble finding the house.",
+   "options": [
+    "any",
+    "some",
+    "few",
+    "all"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\n________ of these officers are very well-trained.",
+   "options": [
+    "Much",
+    "Not",
+    "Most",
+    "One"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nI don't like going to ________ dentist.",
+   "options": [
+    "these",
+    "an",
+    "the",
+    "no article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nThey placed the African elephant ________ their endangered list.",
+   "options": [
+    "in",
+    "at",
+    "about",
+    "on"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\n________ travel industry is changing rapidly.",
+   "options": [
+    "An",
+    "A",
+    "The",
+    "no article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Select the most appropriate preposition or determiner for the blank space.\nShe is ________ MP from Rajasthan.",
+   "options": [
+    "any",
+    "a",
+    "an",
+    "no article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K7"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Everything / (b) what happened / (c) was because of my actions. / (d) No error",
+   "options": [
+    "Everything",
+    "what happened",
+    "was because of my actions.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Some people / (b) could write well / (c) while others didn't. / (d) No error",
+   "options": [
+    "Some people",
+    "could write well",
+    "while others didn't.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The police are working hard / (b) until they are able to / (c) arrest the culprits. / (d) No error",
+   "options": [
+    "The police are working hard",
+    "until they are able to",
+    "arrest the culprits.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Since he was going to live in South Korea for some time, / (b) he thought he should / (c) learn something about their culture. / (d) No error",
+   "options": [
+    "Since he was going to live in South Korea for some time,",
+    "he thought he should",
+    "learn something about their culture.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) The company's phenomenal success / (b) are largely due to / (c) the new director and his team. / (d) No error",
+   "options": [
+    "The company's phenomenal success",
+    "are largely due to",
+    "the new director and his team.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) I am owning / (b) two houses / (c) in Bengaluru. / (d) No error",
+   "options": [
+    "I am owning",
+    "two houses",
+    "in Bengaluru.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) A boy was injured / (b) in the accident and was taken / (c) onto hospital. / (d) No error",
+   "options": [
+    "A boy was injured",
+    "in the accident and was taken",
+    "onto hospital.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Mr. Malhotra is a historian / (b) who's books / (c) have won international acclaim. / (d) No error",
+   "options": [
+    "Mr. Malhotra is a historian",
+    "who's books",
+    "have won international acclaim.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) I hate it / (b) when I break / (c) in hives. / (d) No error",
+   "options": [
+    "I hate it",
+    "when I break",
+    "in hives.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Each sentence has three underlined parts labelled (a), (b) and (c). Determine whether there is an error in any underlined part. If there is no error, the answer is (d).\n(a) Either Vikas / (b) or his friends / (c) is going to cook dinner. / (d) No error",
+   "options": [
+    "Either Vikas",
+    "or his friends",
+    "is going to cook dinner.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K1"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe village headman was old and <u>cantankerous</u>.",
+   "options": [
+    "polite",
+    "ill-tempered",
+    "weak",
+    "serious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nPsychological problems among the youth can be attributed to the <u>pernicious</u> influence of the Internet.",
+   "options": [
+    "harmful",
+    "innocuous",
+    "positive",
+    "tricky"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nOur teacher told us not to be <u>verbose</u> while writing.",
+   "options": [
+    "exaggerate",
+    "short",
+    "informal",
+    "succinct"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThe actor narrated the story in a <u>resonant</u> voice.",
+   "options": [
+    "soft",
+    "harsh",
+    "deep",
+    "quivering"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "Select the option that is nearest in meaning to the underlined word.\nThey were fed-up with his <u>doltish</u> behaviour.",
+   "options": [
+    "wise",
+    "imbecilic",
+    "clever",
+    "precocious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Anarchism'\n1. Absence of government and/or authority\n2. Chaos and disorder in the absence of government",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Pristine'\n1. In the original condition\n2. In the defiled condition",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Enormity'\n1. The fact of something being serious and grave\n2. Abominable crime or sin",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Quotidian'\n1. To quote inaccurately\n2. Someone fond of quoting others",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "K3"
+  },
+  {
+   "q": "A word is given, followed by two suggested meanings. Identify the correct meaning of the word.\nWord : 'Immolate'\n1. To kill somebody or self by burning\n2. To kill somebody or self or an animal as an act of sacrifice",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "K3"
+  }
+ ]
+}

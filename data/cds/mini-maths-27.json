@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 27",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1227,
+ "questions": [
+  {
+   "q": "Consider the following statements :\nI. 61 divides 107¹⁰⁰ − 76¹⁰⁰\nII. 100 divides 67⁵ + 33⁵\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The average of the temperatures recorded at noontime from Monday to Sunday is 31°C. If the lowest temperature recorded is 30°C, then what is the maximum of temperature that is possible to record at noontime on any one of the days",
+   "options": [
+    "34°C",
+    "35°C",
+    "36°C",
+    "37°C"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "If (x + 1/yz) − (y + 1/zx) = (y + 1/zx) − (z + 1/xy) and x + z ≠ 2y, then what is xyz equal to ?",
+   "options": [
+    "−3",
+    "−1",
+    "1",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider the following statements in respect of p = n(n + 1)(n + 2)(n + 3) + 1, where n is a natural number :\nI. p is always odd\nII. p is a perfect square\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "What is the difference between the average of first 50 even natural numbers and the average of first 50 odd natural numbers ?",
+   "options": [
+    "0",
+    "0·5",
+    "1",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Three amounts x, y, z are such that y is the compound interest on x; and z is the compound interest on y. The rate of interest per annum and the time period in years are same. Which one of the following is correct ?",
+   "options": [
+    "x² = yz",
+    "y² = zx",
+    "z² = xy",
+    "x = yz"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "There are n concentric squares. The area of the innermost square is 1 unit and the distance between corresponding corners of any two consecutive squares is 1 unit. Consider the following statements :\nI. The diagonal of the nth square is 2n + √2 − 2\nII. The area included between nth square and (n − 1)th square is independent of n\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a rectangle ABCD, AC is one of the diagonals. If AC + AB = 3AD and AC − AD = 4 units, then what is the area of the triangle ?",
+   "options": [
+    "24 square unit",
+    "36 square unit",
+    "48 square unit",
+    "72 square unit"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The area of the circle circumscribing three identical circles touching each other is π(2 + √3)²/3 square cm. What is the radius of one of the smaller circles ?",
+   "options": [
+    "0·5 cm",
+    "1 cm",
+    "1·5 cm",
+    "√3 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a triangle ABC, AB = 21 cm, BC = 20 cm and CA = 13 cm. A perpendicular CD is drawn upon the longest side. What is the area of the triangle BCD ?",
+   "options": [
+    "96 square cm",
+    "84 square cm",
+    "80 square cm",
+    "72 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "There are two containers A and B. In container A, the ratio of milk and water is 1 : 3 and in container B, the ratio of milk and water is m : n. If the mixture in the containers A and B are mixed in the ratio 2 : 3 to get 20 litres of a mixture having milk and water in the ratio 3 : 7, then what is the value of m/n ?",
+   "options": [
+    "1/2",
+    "2/3",
+    "3/4",
+    "4/5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A cone, a hemisphere and a cylinder stand on equal base of radius r and have the same height. If the sum of volumes of cone, the hemisphere and the cylinder is equal to volume of a sphere of radius R, then what is R³/r³ equal to ?",
+   "options": [
+    "1·25",
+    "1·5",
+    "2",
+    "2·5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If x³ + px² + qx + r is an integer for all integral values of x, then consider the following statements :\nI. p must be an integer\nII. q must be an integer\nIII. r must be an integer\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I and II only",
+    "III only",
+    "I, II and III",
+    "None of the statements is correct"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "XYZ is a 3-digit number, where X, Y, Z are distinct non-zero digits. The difference between the two 3-digit numbers XYZ and YXZ is 90. How many possible values exist for the sum (X + Y) ?",
+   "options": [
+    "9",
+    "8",
+    "7",
+    "6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "How many times does the minute hand of a clock coincide with the second hand between 2·01 pm and 4·01 pm on the same day ?",
+   "options": [
+    "121",
+    "120",
+    "119",
+    "None of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  }
+ ]
+}

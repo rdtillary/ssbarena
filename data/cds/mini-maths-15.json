@@ -1,0 +1,192 @@
+{
+ "series_id": "cds-1-2027",
+ "paper": "Elementary Maths",
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "title": "Elementary Maths Mini Test 15",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1215,
+ "questions": [
+  {
+   "q": "A real number M is squared to give the value N. What is the minimum value of (M + N) ?",
+   "options": [
+    "−0·25",
+    "−0·50",
+    "0",
+    "0·25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the sum of all 3-digit numbers that give a remainder of 5 when they are divided by 50 ?",
+   "options": [
+    "9005",
+    "9540",
+    "9600",
+    "9640"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If the average of 64, 69, 72, 75, x lies between 62 and 76 (excluding 62 and 76), then what is the number of possible integer values of x ?",
+   "options": [
+    "68",
+    "69",
+    "70",
+    "71"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Let x, y, z be variables such that (x + y + z) = k, where k is a constant. If (x + z − y) × (x − z + y) is proportional to yz, then (y + z − x) is proportional to :",
+   "options": [
+    "x",
+    "y",
+    "yz",
+    "xz"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let p be the remainder when 7⁸⁴ is divided by 342 and q be the remainder when 7⁸⁴ is divided by 344. What is (p − q) equal to ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "N is the smallest 5-digit number which when divided by 2, 2², 2³, 2⁴, ..., 2ⁿ leaves a remainder 1. What is the value of n ?",
+   "options": [
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the minimum value of p for which 1/532900 + p²/266450 + p⁴/532900 is an integer ?",
+   "options": [
+    "729",
+    "243",
+    "27",
+    "1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If α and β are the roots of the equation x + a + b = abx/(ab + ax + bx), then what is (αβ + α + β) equal to ?",
+   "options": [
+    "ab + a + b",
+    "ab − a − b",
+    "a + b − ab",
+    "−(ab + a + b)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider a 2-digit number N. Let P be the product of the digits of the number. If P is added to square of the digit in the tens place of N, we get 84. If P is added to the square of the digit in the unit place of N, we get 60. What is the value of P + N ?",
+   "options": [
+    "100",
+    "110",
+    "115",
+    "120"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A mixture of 100 L contains kerosene and turpentine oil in the ratio 3 : 2. What is the minimum quantity of kerosene in litres (whole number) that should be mixed in the mixture so that the resulting mixture has 20% of kerosene ?",
+   "options": [
+    "10 L",
+    "20 L",
+    "25 L",
+    "Not possible"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A lamp is kept on a vertical pole. The height of the top of the lamp above the ground is 5√3/2 m. The perpendicular distances of the bottom of the pole from two adjacent walls meeting perpendicularly are 0·7 m and 2·4 m. What is the distance of the top of the lamp from the corner point of the walls on the ground ?",
+   "options": [
+    "3 m",
+    "5 m",
+    "6 m",
+    "7 m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "C is the centre of a circle of radius 20 cm. AB is a chord of length 32 cm. E is a point on AB such that CE = 13 cm. What is AE × EB equal to ?",
+   "options": [
+    "231 square cm",
+    "256 square cm",
+    "272 square cm",
+    "297 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The inside of a bowl is part of a sphere. When water is put into the bowl to a depth d, the water surface becomes a circle of radius 2d. What is the radius of the sphere ?",
+   "options": [
+    "2·5d",
+    "2·75d",
+    "3d",
+    "3·25d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a triangle ABC, AB = 2 cm, BC = 4 cm and AC = 3 cm. The bisector of angle A meets BC at D and the bisector of angle B meets AD at E. What is AE : ED equal to ?",
+   "options": [
+    "5 : 4",
+    "5 : 3",
+    "4 : 3",
+    "3 : 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a triangle ABC, the bisector of angle A cuts BC at D. If AB + AC = 10 cm and BD : DC = 3 : 1, then what is the length of AC ?",
+   "options": [
+    "2·5 cm",
+    "6 cm",
+    "7·5 cm",
+    "8 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  }
+ ]
+}
