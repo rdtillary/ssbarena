@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
+import { RichText } from '@/components/RichText';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -251,7 +252,7 @@ export default function MockTestPage() {
         })()}
         {test.questions.map((q: any, i: number) => (
           <div key={i} id={`q${i + 1}`} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-sm scroll-mt-4">
-            <p className="font-bold text-white whitespace-pre-wrap">{i + 1}. {q.q}</p>
+            <p className="font-bold text-white whitespace-pre-wrap">{i + 1}. <RichText text={q.q} /></p>
             {q.image && <img src={q.image} alt="Question figure" className="max-w-full rounded-lg bg-white" />}
             {q.options.map((o: string, k: number) => (
               <p
@@ -260,7 +261,7 @@ export default function MockTestPage() {
                   k === q.answer ? 'bg-emerald-500/15 text-emerald-300' : k === answers[i] ? 'bg-red-500/15 text-red-300' : 'text-slate-400'
                 }`}
               >
-                {LETTERS[k]}. {o}
+                {LETTERS[k]}. <RichText text={o} />
                 {k === q.answer && ' ✓'}
                 {k === answers[i] && ' (your answer)'}
               </p>
@@ -302,7 +303,7 @@ export default function MockTestPage() {
       <div className="grid lg:grid-cols-[minmax(0,1fr)_300px] gap-4 items-start">
         {/* Question: text, then the picture, then the four answers */}
         <section className="p-4 sm:p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
-          <p className="text-sm sm:text-base font-bold text-white whitespace-pre-wrap">Q{idx + 1}. {q.q}</p>
+          <p className="text-sm sm:text-base font-bold text-white whitespace-pre-wrap">Q{idx + 1}. <RichText text={q.q} /></p>
           {q.image && (
             <div className="rounded-xl bg-white p-2 flex justify-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -321,7 +322,7 @@ export default function MockTestPage() {
                   answers[idx] === k ? 'bg-amber-500 border-amber-500 text-slate-950 font-bold' : 'bg-slate-950 border-slate-800 hover:border-slate-600'
                 }`}
               >
-                {LETTERS[k]}. {o}
+                {LETTERS[k]}. <RichText text={o} />
               </button>
             ))}
           </div>

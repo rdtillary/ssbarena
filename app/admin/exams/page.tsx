@@ -35,9 +35,26 @@ export default function AdminExamsPage() {
     setTests(d.tests);
     setSales(d.sales);
   };
+  const [bundled, setBundled] = useState<{ title: string; questions: number; loaded: boolean }[]>([]);
+  const loadBundled = async () => {
+    const res = await fetch('/api/admin/exams/bundled', { cache: 'no-store' });
+    const d = await res.json().catch(() => ({}));
+    if (res.ok) setBundled(d.tests || []);
+  };
   useEffect(() => {
     load();
+    loadBundled();
   }, []);
+
+  const loadCdsPapers = async () => {
+    setBusy(true);
+    setMessage('Loading the CDS papers… this can take a minute.');
+    const res = await fetch('/api/admin/exams/bundled', { method: 'POST' });
+    const d = await res.json().catch(() => ({}));
+    setMessage(res.ok ? `Added ${d.added} papers to CDS 1 2027 (${d.sets} chapter sets) and ${d.copied} remixed papers to CDS 2 2027 (${d.sets2} chapter sets).` : `Error: ${d.error || 'Import failed'}`);
+    setBusy(false);
+    await Promise.all([load(), loadBundled()]);
+  };
 
   const call = async (method: string, body: string, ok: string) => {
     setBusy(true);
@@ -85,6 +102,21 @@ export default function AdminExamsPage() {
     <div className="space-y-4">
       <AdminHeader title="Exam Capsules" description={`Import timed tests. Imported tests are published automatically. Capsules sold: ${sales}`} />
       <Status message={message} />
+
+      {bundled.length > 0 && (
+        <div className="p-4 rounded-xl bg-slate-900 border border-amber-500/40 space-y-3">
+          <p className="text-sm font-bold text-white">CDS previous year papers ({bundled.filter((t) => t.loaded).length} of {bundled.length} on the site)</p>
+          <p className="text-xs text-slate-400">
+            Ready-made CDS papers with answers and chapter tags. One tap adds the new ones to CDS 1 2027, copies them remixed into CDS 2 2027 and builds the chapter-wise sets of both.
+          </p>
+          <ul className="text-xs text-slate-300 grid sm:grid-cols-2 gap-1">
+            {bundled.map((t) => <li key={t.title}>{t.loaded ? '✓' : '•'} {t.title} · {t.questions} Q</li>)}
+          </ul>
+          <button type="button" disabled={busy || bundled.every((t) => t.loaded)} onClick={loadCdsPapers} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black disabled:opacity-50">
+            {bundled.every((t) => t.loaded) ? 'All loaded' : `Load ${bundled.filter((t) => !t.loaded).length} new papers`}
+          </button>
+        </div>
+      )}
 
       <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
         <p className="text-sm font-bold text-white">Make a capsule from another</p>

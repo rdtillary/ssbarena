@@ -1,0 +1,1452 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS I 2026 · General Knowledge (PYQ)",
+ "paper": "General Knowledge",
+ "duration_minutes": 120,
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "is_free": false,
+ "sort_order": 146,
+ "questions": [
+  {
+   "q": "The central cytoplasmic region of a prokaryotic cell containing nucleic acids is called :",
+   "options": [
+    "Nucleus",
+    "Nucleoid",
+    "Nucleolus",
+    "Plastid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Nearly all infants benefit from milk, but most adults cannot properly digest milk. If an elderly person can still digest milk, his body is producing enough of which enzyme ?",
+   "options": [
+    "Cellulase",
+    "Amylase",
+    "Pectase",
+    "Lactase"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The antibiotic penicillin can kill invading bacteria without harming human cells because it targets bacterial :",
+   "options": [
+    "Cell wall",
+    "Plasma membrane",
+    "Ribosome",
+    "Chromosome"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A researcher is studying different types of cells. In which cell type will he/she encounter the highest number of lysosomes ?",
+   "options": [
+    "Pancreatic cell",
+    "Ovarian cell",
+    "Muscle cell in the thigh of a runner",
+    "White blood cell"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a function of the pigment carotenoid ?",
+   "options": [
+    "Responsible for yellow-orange hues of autumnal leaves",
+    "Protecting chlorophyll from photo-oxidation",
+    "Photoprotective role in our eyes",
+    "Reaction centre in the pigment system"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "A world chess champion has curly hair, attached earlobes and freckles. Which one of the following traits is <b>not</b> likely to be passed on to his/her offsprings ?",
+   "options": [
+    "Chess skills",
+    "Curly hair",
+    "Attached earlobes",
+    "Freckles"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "In humans, which chamber of the heart receives oxygen-rich blood from the lungs first ?",
+   "options": [
+    "Left atrium",
+    "Right atrium",
+    "Left ventricle",
+    "Right ventricle"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Consider the following statements with reference to manure and organic farming :\n1. Vermicompost is rich in organic matter and nutrients.\n2. Biofertilizers and bio-pesticides are not used in organic farming.\n3. Crop rotation is beneficial in controlling insects, pests and weeds.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Match List-I (Structure / Organelle) with List-II (Function) and select the answer using the codes given below the Lists :\nList-I: A. Mitochondria  B. Cytoskeleton  C. Smooth ER  D. Vacuoles\nList-II: 1. Maintenance of cell shape  2. Detoxification in liver cells  3. Storage of chemicals and cell enlargement  4. Cellular respiration\nCode (A B C D):",
+   "options": [
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 1 2 4",
+    "3 2 1 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one among the following pairs of diseases and their types is <b>not</b> correctly matched ?",
+   "options": [
+    "Polio – Viral disease",
+    "Athlete's foot – Fungal disease",
+    "Dengue fever – Non-viral disease",
+    "Whooping cough – Bacterial disease"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which one of the following statements qualitatively explains the second law of motion ?",
+   "options": [
+    "The rate of change of angular momentum of a body is equal to the applied force.",
+    "The rate of change of displacement of a body is directly proportional to the applied force.",
+    "The rate of change of acceleration of a body is directly proportional to the applied force.",
+    "The rate of change of momentum of a body is equal to the applied force."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following gives the triple point of water ?",
+   "options": [
+    "Temperature 273·16 K and Pressure 1 Pa",
+    "Temperature 273·16 K and Pressure 6·11 × 10⁻³ Pa",
+    "Temperature 0 K and Pressure 10³ Pa",
+    "Temperature 373 K and Pressure 6·11 × 10⁻³ Pa"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following has the least coefficient of thermal conductivity ?",
+   "options": [
+    "H₂",
+    "H₂O",
+    "Cu",
+    "Al"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following generation computers used microprocessors in their hardware technology ?",
+   "options": [
+    "Second Generation",
+    "Third Generation",
+    "Fourth Generation",
+    "Fifth Generation"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An X-ray beam can be deflected by :",
+   "options": [
+    "An electric field",
+    "A magnetic field",
+    "An electric as well as a magnetic field",
+    "Neither an electric field nor a magnetic field"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An object is placed at a distance of 15 cm in front of a concave mirror with a radius of curvature of 20 cm. Which one among the following statements is correct for the image formed ?",
+   "options": [
+    "The image is 30 cm from the mirror on the same side as the object.",
+    "The image is formed at a distance of 30 cm behind the mirror.",
+    "The image is 60 cm from the mirror on the same side as the object.",
+    "The image is formed at a distance of 60 cm behind the mirror."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following statements regarding the electrical resistivity of a conducting wire is correct ?",
+   "options": [
+    "The resistivity of the conductor increases if the length of the wire is increased.",
+    "The resistivity of the conductor decreases if the length of the wire is increased.",
+    "The resistivity of the conductor remains the same if the length of the wire is changed.",
+    "The resistivity of the conductor increases if the cross-sectional area of the wire is increased."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one among the following statements related to electric cells is correct ?",
+   "options": [
+    "A primary cell is rechargeable.",
+    "A secondary cell can be used only once.",
+    "The emf of a battery is the power provided by the battery per unit current.",
+    "The unit of emf is Joule."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "An object is launched horizontally from a height of 45 m above the ground with a speed of 10 m/s. The time at which the object will hit the ground is : (Take g = 10 m/s²)",
+   "options": [
+    "6 s",
+    "4 s",
+    "3 s",
+    "2 s"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Consider the following statements regarding waves :\n1. If the particles of a medium move along the direction of motion of the wave, the wave is called a longitudinal wave.\n2. If the particles of a medium move perpendicular to the direction of motion of the wave, the wave is called a transverse wave.\n3. Transverse waves may involve change in the shape of the medium, whereas longitudinal waves involve change in the density of the medium.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Match List-I (Symbol of Element) with List-II (Group of Element) and select the answer using the codes given below the Lists :\nList-I: A. Sm  B. Cs  C. Os  D. Np\nList-II: 1. Transition Elements  2. Alkali Metals  3. Actinoid Elements  4. Lanthanoid Elements\nCode (A B C D):",
+   "options": [
+    "4 2 1 3",
+    "4 1 2 3",
+    "3 1 2 4",
+    "3 2 1 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements regarding matter :\n1. Elements cannot be broken down into simpler substances.\n2. A compound has variable composition and can be broken down into elements.\n3. The solution of sulphur in carbon disulphide is an example of a homogeneous mixture.\nWhich of the statements given above is/are <b>not</b> correct ?",
+   "options": [
+    "2 only",
+    "1 and 3",
+    "3 only",
+    "1 and 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Concentrated H₂SO₄ is used as a dehydrating agent in esterification reaction.\n2. The hydrophilic part of soap is oil and it dissolves in water.\n3. Nickel is used as a catalyst in converting vegetable oil into fat.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following pairs is <b>not</b> correctly matched ?",
+   "options": [
+    "Nitrogen : Three unpaired electrons",
+    "Carbon : Tetravalent",
+    "Chlorine : Two stable isotopic forms",
+    "Helium : Diatomic gas"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Packaged foods are purged with nitrogen gas in order to prevent their oxidation.\n2. Tooth decay starts when pH of the mouth is lower than 5·5.\n3. The reactivity of metals decreases in the order : Mg > Fe > Zn.\nWhich of the statements given above is/are <b>not</b> correct ?",
+   "options": [
+    "2 and 3",
+    "1 and 3",
+    "1 and 2",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following pairs of compound and chemical formula is <b>not</b> correctly matched ?",
+   "options": [
+    "Bleaching powder : CaOCl₂",
+    "Soda ash : Na₂CO₃",
+    "Baking powder : NaHCl₂",
+    "Plaster of Paris : 2CaSO₄·H₂O"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements :\n1. The temporary hardness in water is due to the presence of bicarbonates of calcium.\n2. The permanent hardness in water is due to the presence of soluble chlorides and sulphates of calcium and magnesium.\n3. The permanent hardness in water is removed by adding Na₂CO₃ to water.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following statements regarding micelles is <b>not</b> correct ?",
+   "options": [
+    "Soap molecules are sodium or potassium salts of long-chain carboxylic acids.",
+    "Micelles precipitate out of solution because of ion-ion repulsion.",
+    "Grease gets collected in the centre of the micelle.",
+    "Soap micelles scatter light."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Consider the following statements regarding bases and alkalis :\n1. All bases dissolve in water.\n2. Bases which are soluble in water are called alkalis.\n3. An alkali is soapy to touch, bitter and corrosive.\n4. Addition of water to an alkali generates heat.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4",
+    "2, 3 and 4 only",
+    "1 and 2 only",
+    "3 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements relating to the Modern Periodic Table is/are correct ?\n1. The atomic radius increases on moving from left to right across a period.\n2. Germanium, Tellurium, and Copper are transition metals.\n3. The two isotopes of Chlorine occupy the same position in the periodic table.\n4. The metallic property of Ca, Ba, Be and Sr follows the order : Be < Ca < Sr < Ba.\nSelect the answer using the codes given below :",
+   "options": [
+    "3 only",
+    "1 and 4",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following computer languages is/are assembly language(s) ?\n1. Python\n2. Java\n3. x86\n4. MIPS\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "3 and 4 only",
+    "1, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a characteristic of flash memory ?",
+   "options": [
+    "It is an ultraviolet erasable programmable ROM.",
+    "It is an electrically erasable programmable ROM.",
+    "It retains data without power.",
+    "It is a non-volatile memory."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct with regard to the UNIX operating system ?",
+   "options": [
+    "It is written in C.",
+    "It is portable to a variety of computers.",
+    "It is a multi-user operating system.",
+    "It cannot be time-shared by several users."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "In MP3 compression scheme, 60 minutes of music can be stored in about :",
+   "options": [
+    "600 MB",
+    "200 MB",
+    "50 MB",
+    "10 MB"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Code Division Multiple Access (CDMA) technology is primarily used in :",
+   "options": [
+    "Mobile phone communication",
+    "X-ray",
+    "Artificial Intelligence",
+    "Colour Xerox"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following items comprises the major portion of Revenue Expenditure in Budget 2025 – 26 of the Union Government of India ?",
+   "options": [
+    "Pension",
+    "Interest Payments",
+    "Road Transport and Highways",
+    "Defence Services"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements with respect to Pradhan Mantri Fasal Bima Yojana (PMFBY) :\n1. PMFBY provides risk insurance to farmers against crop damage due to non-preventable natural risks.\n2. PMFBY provides risk coverage of ₹ 2 lakh in case of death of the insured.\n3. PMFBY ensures flow of credit to the agriculture sector.\n4. PMFBY provides risk coverage of ₹ 2 lakh for complete disability of the insured.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3",
+    "1 and 3",
+    "1 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements with respect to the Gender Inequality Index (GII) is/are correct ?\n1. GII reflects gender-based disadvantage in work participation, property and income dimensions.\n2. GII reflects gender-based disadvantage in reproductive health, empowerment and the labour market dimensions.\n3. The value of GII ranges from 0 to 1, with a GII of 0 indicating women and men faring equally in all dimensions.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The Multidimensional Poverty Index (MPI) is measured by :",
+   "options": [
+    "Measuring each person's overlapping deprivations across the indicators in the health, education and standard of living dimensions",
+    "Measuring each person's separate efficiencies across the indicators in the wealth, income and standard of living dimensions",
+    "Measuring each person's poverty on the indicators of health, happiness and ownership of vehicles",
+    "Measuring inequalities and deprivations in respect of wealth, income and standard of living dimensions"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The financial instruments that generate proceeds for investment in environmentally sustainable and climate-suitable projects are called as :",
+   "options": [
+    "Green Bonds",
+    "Carbon Bonds",
+    "Climate Credit Bonds",
+    "Social Impact Bonds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following sectors is included in the list of the Sunrise Sectors in India ?",
+   "options": [
+    "Manufacturing Sector",
+    "Food Processing Sector",
+    "Textile Sector",
+    "Services Sector"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following countries were the founding members of the South Asian Association for Regional Cooperation (SAARC), established in 1985 ?\n1. India\n2. Nepal\n3. Maldives\n4. Afghanistan\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Government of India has announced a 6-year Mission for Aatmanirbharta (Self-reliance) in Pulses with a special focus to ensure 100 percent procurement at MSP of :",
+   "options": [
+    "Urad, Soyabean and Masoor",
+    "Tur, Urad and Masoor",
+    "Masoor, Chana and Tur",
+    "Moong, Tur and Soyabean"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one among the following statements correctly defines the Infant Mortality Rate (IMR) ?",
+   "options": [
+    "IMR is the average number of infants born to a woman over her lifetime.",
+    "IMR is the average number of infants born in a year per 1000 deaths before attaining one year of age.",
+    "IMR is the number of deaths of infants under one year old per 1000 live births in a year.",
+    "IMR is the number of deaths of infants under one year of age per year."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following indexes is used to assess the state of governance across the States and UTs ?",
+   "options": [
+    "Sustainable Governance Index",
+    "E-Governance Index",
+    "Urban Governance Index",
+    "Good Governance Index"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Swami Vivekananda's speech in the World Parliament of Religions at Chicago in 1893 opened with which of the following words ?",
+   "options": [
+    "Sisters and brothers of America",
+    "Dear citizens of the world",
+    "Brothers and sisters of the world",
+    "Esteemed brothers and sisters"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Who among the following was called by Gandhiji as his <i>Rajya Guru</i> in May, 1915 ?",
+   "options": [
+    "Bal Gangadhar Tilak",
+    "Gopal Krishna Gokhale",
+    "G.G. Agarkar",
+    "Dadabhai Naoroji"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Swadeshi Movement, consider the following statements :\n1. The Swadeshi Movement had its genesis in the Anti-Partition movement, which was started to oppose the British decision to partition Bengal.\n2. Aurobindo Ghosh was in favour of extending the movement to the rest of India and carrying it beyond the programme of just Swadeshi and Boycott to a full-fledged political mass struggle.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Junagadh inscription of Rudradaman, consider the following statements :\n1. The script of this inscription is Kharosthi and the language is Prakrit.\n2. The inscription records the restoration of a reservoir called Sudarshana Lake.\n3. It is an undated inscription.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Bower Manuscript is known for being a valuable source on which one of the following subjects in ancient India ?",
+   "options": [
+    "Medicine",
+    "Mathematics",
+    "Astronomy",
+    "Chemistry"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following was the only Indian member to be present when the Vernacular Press Bill came up before the Legislative Council ?",
+   "options": [
+    "Jotendra Mohan Tagore",
+    "Peary Mohan Mukherjea",
+    "Dinshaw Petit",
+    "Dadabhai Naoroji"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "With reference to the Ranigumpha Cave (Odisha), consider the following statements :\n1. Ranigumpha Cave is plain and contains no murals or sculptures.\n2. Ranigumpha Cave is two-storeyed.\n3. Ranigumpha Cave consists of an oval courtyard.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Mesolithic site of Bagor is one of the most well-documented sites. It is located in :",
+   "options": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Haryana",
+    "Punjab"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Extensive pit-dwellings have been identified at the two Neolithic sites of :",
+   "options": [
+    "Piklihal and Maski",
+    "Chirand and Tekkalkota",
+    "Kodekal and Hallur",
+    "Burzahom and Gufkral"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "The Chalcolithic Ahar Culture has been identified in which of the following river systems ?",
+   "options": [
+    "Sarayu and Ganga river systems",
+    "Krishna and Tungabhadra river systems",
+    "Banas and Berach river systems",
+    "Brahmaputra and Meghna river systems"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one of the following is a Neolithic site ?",
+   "options": [
+    "Bhimbetka",
+    "Utnur",
+    "Adamgarh",
+    "Birbhanpur"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "During the period 100 BCE – 200 CE, valuable evidence of India's maritime trade links has been identified from which of the following sites on the Coromandel Coast ?",
+   "options": [
+    "Arikamedu",
+    "Tamralipti",
+    "Bharukachcha",
+    "Muchiri"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the Gupta administrative system :\n1. The Gupta kings assumed imperial titles such as Maharajadhiraja, Parama-bhattaraka and Parameshvara.\n2. The Gupta kings also connected themselves with the Gods through epithets such as Parama-daivata and Parama-bhagavata.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who was the author of the book of travels, called <i>Rihla</i>, written in Arabic, providing extremely rich and interesting details about India ?",
+   "options": [
+    "Al-Biruni",
+    "Ibn Battuta",
+    "François Bernier",
+    "Nizamuddin Ahmad"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The twelfth century witnessed the emergence of a new movement in Karnataka, led by Basavanna (1106-68 CE) who was a minister in the court of a Kalachuri ruler. His followers were known as :",
+   "options": [
+    "Virashaivas",
+    "Pushtimargis",
+    "Avadhoots",
+    "Nathpanthis"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "With reference to the Industrial Revolution, consider the following statements :\n1. The Industrial Revolution saw the replacement of handicrafts by power-driven machinery.\n2. The industrialised countries became dependent upon other countries for the supply of raw materials necessary for their industries.\n3. Large-scale production started with the help of machinery in factories.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "Which of the pairs of Ashokan inscription and location is/are correctly matched ?\n1. Jaugada : Karnataka\n2. Bahapur : New Delhi\n3. Rajula-Mandagiri : Andhra Pradesh\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "1, 2 and 3",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "With reference to the Indo-Roman trade in ancient India, the term <i>'aurei'</i> refers to :",
+   "options": [
+    "Perfume",
+    "Wine",
+    "Black Pepper",
+    "Coins"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "<i>Basohli</i>, a bold and intense style of miniature painting, is associated with which one of the following regions of India ?",
+   "options": [
+    "Bihar",
+    "Chhattisgarh",
+    "Madhya Pradesh",
+    "Himachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following factors was/were responsible for the rise of Magadha as the most powerful Mahajanapada during the 6th century BCE ?\n1. Region of productive agriculture\n2. Accessibility to iron-mines\n3. Availability of elephants in the region\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which of the following pairs of theories about origin of the Earth and their propounders is/are correctly matched ?\n1. Gaseous Hypothesis : Kant\n2. Binary Star Hypothesis : Russell\n3. Planetesimal Hypothesis : Chamberlin\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one among the following statements regarding igneous rock is correct ?",
+   "options": [
+    "When magma cools deep in the Earth's interior, it results in the formation of fine-grained igneous rocks.",
+    "Basalt is a type of intrusive igneous rock.",
+    "Most of the minerals of igneous rocks are silicates.",
+    "Extrusive igneous rocks often undergo lithification."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements regarding metamorphic rocks :\n1. Ortho-metamorphic rocks are formed from igneous rocks.\n2. Intense heat of the intruding magmas results in metamorphism of the surrounding rocks, a process known as dynamic metamorphism.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements regarding Volcanic Cones :\n1. During volcanic eruptions, acid lava cones are formed by highly viscous lavas.\n2. Viscous lavas have high mobility and can travel for long distances.\n3. Acid lavas result in the formation of high cones with steep slopes.\n4. Composite cones are the highest volcanic cones.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2, 3 and 4 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about Mechanical Weathering :\n1. More compact and highly consolidated rocks are least affected by freeze-thaw weathering.\n2. Shattering of rocks is more common in hot deserts.\n3. Crystalline rocks are often prone to exfoliation.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about the causes of ground surface inversion of temperature :\n1. Ground surface inversion is also termed as radiation inversion.\n2. The existence of negative lapse rate results in surface inversion.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List-I (Forest type) with List-II (Specie) and select the answer using the codes given below the Lists :\nList-I: A. Tropical Moist Forest  B. Littoral and Swamp Forest  C. Tropical Thorn Forest  D. Alpine Forest\nList-II: 1. Kail  2. Khair  3. Sonneratia  4. Rosewood\nCode (A B C D):",
+   "options": [
+    "4 3 2 1",
+    "4 2 3 1",
+    "1 2 3 4",
+    "1 3 2 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding the Northwestern Himalayas :\n1. Karewa formations in Kashmir consist of thick deposits of glacial clay and other materials embedded with moraines.\n2. Pangong Tso and Tso Moriri in Ladakh are freshwater lakes.\n3. River Jhelum exhibits meanders in the Kashmir Valley.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements about the types of drought in India :\n1. A meteorological drought occurs when the mean annual rainfall is less than 75%.\n2. Agricultural drought arises out of extreme moisture stress.\n3. Soil moisture drought is related to meteorological drought.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Match List-I (Forest Research Institute) with List-II (Location) and select the answer using the codes given below the Lists :\nList-I: A. Tropical Forest Research Institute  B. Rain Forest Research Institute  C. Himalayan Forest Research Institute  D. Forest Research Centre for Eco-Rehabilitation\nList-II: 1. Prayagraj  2. Jorhat  3. Jabalpur  4. Shimla\nCode (A B C D):",
+   "options": [
+    "1 2 4 3",
+    "1 4 2 3",
+    "3 2 4 1",
+    "3 4 2 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements about the Black Soils of India is/are correct ?\n1. Black Soils cover most of the Deccan Plateau.\n2. Also known as 'Regur', they are generally clayey, deep and impermeable.\n3. Since they are impermeable, rainfed crops do not grow well in Black Soils.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following rivers is also known by the name of \"Dihang\" in Northeast India ?",
+   "options": [
+    "Dikhow",
+    "Brahmaputra",
+    "Subansiri",
+    "Teesta"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "'Shipki La', a high altitude pass in the Himalayas, is located in :",
+   "options": [
+    "Chumbi Valley",
+    "Brahmaputra Valley",
+    "Satluj Valley",
+    "Teesta Valley"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "During chemical weathering, when minerals in feldspar change to kaolinite clays, the process is termed as :",
+   "options": [
+    "Carbonation",
+    "Chelation",
+    "Hydration",
+    "Oxidation"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one among the following pairs of National Parks and locations is <b>not</b> correctly matched ?",
+   "options": [
+    "Ranthambore : Rajasthan",
+    "Gir : Gujarat",
+    "Nandankanan : Odisha",
+    "Keibul Lamjao : Arunachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one among the following is the first and the oldest Government-owned coal mining company in India ?",
+   "options": [
+    "Neyveli Lignite Corporation Limited",
+    "Eastern Coalfields Limited",
+    "Singareni Collieries Company Limited",
+    "Mahanadi Coalfields Limited"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements regarding ocean currents :\n1. Difference in water density is the main cause for the formation of ocean currents.\n2. Density of water depends on temperature, salinity and pressure.\n3. As a rule, ocean waters move from areas of higher density to areas of lower density as a current.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "1, 2 and 3",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about the Sargasso Sea :\n1. It is the only sea without a land boundary.\n2. The Sargasso Sea records the lowest salinity in the Atlantic Ocean.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Match List-I (Type of Tide) with List-II (Characteristic) and select the answer using the codes given below the Lists :\nList-I: A. Spring Tides  B. Neap Tides  C. Apogean Tides  D. Equinoctial Spring Tides\nList-II: 1. Low tides caused when the Sun, Earth and Moon are in the position of quadrature  2. Occur when the Moon is the farthest from the Earth  3. Tides recurring at an interval of six months  4. Very high tides caused when the Sun, Moon and Earth are almost in the same line\nCode (A B C D):",
+   "options": [
+    "3 1 2 4",
+    "3 2 1 4",
+    "4 2 1 3",
+    "4 1 2 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following pairs of major sea ports of India and their characteristics are correctly matched ?\n1. Deendayal Port : Tidal Port\n2. Jawaharlal Nehru Port : Landlocked Port\n3. V.O. Chidambaranar Port : Artificial Deep-Sea Harbour\n4. Paradip Port : Natural Shallow Water Port\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 3 only",
+    "2 and 4 only",
+    "1, 2 and 3 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Consider the following statements about the position of the Chief of Defence Staff :\n1. He is the Head of the Department of Military Affairs within the Ministry of Defence.\n2. He is the Permanent Chairman of the Chiefs of Staff Committee.\n3. He does not exercise any military command over the three Service Chiefs.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Match List-I (Name of the Institution) with List-II (Type of Training) and select the answer using the codes given below the Lists :\nList-I: A. Indian Military Academy  B. National Defence Academy  C. National Defence College  D. Officers Training Academy\nList-II: 1. Training cadets for Short Service Commission  2. Training the persons joining the Army as officers  3. Training cadets of three services of Defence forces before inducting them into respective pre-commissioning training academies  4. Training of selected senior officers of the armed forces and civil service officers\nCode (A B C D):",
+   "options": [
+    "1 3 4 2",
+    "1 4 3 2",
+    "2 3 4 1",
+    "2 4 3 1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following statements about 'Saansad Adarsh Gram Yojana' (SAGY) is/are correct ?\n1. It comes under the Ministry of Parliamentary Affairs, Government of India.\n2. It was launched in 2014 on the birth anniversary of Jayaprakash Narayan.\n3. Mahatma Gandhi's vision of Gram Swaraj is the inspiration behind this scheme.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following former Presidents of India :\n1. Dr. Sarvepalli Radhakrishnan\n2. Dr. Zakir Hussain\n3. Neelam Sanjiva Reddy\nHow many of the above Presidents has/have also served as Vice-President of India ?",
+   "options": [
+    "None",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following statements regarding the Fundamental Rights of the Constitution of India is <b>not</b> correct ?",
+   "options": [
+    "They provide for equality of opportunity in matters of public employment.",
+    "They guarantee freedom of conscience and free profession, practice and propagation of religion.",
+    "They prohibit discrimination on the grounds only of religion, race and caste.",
+    "They are legally enforceable."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements regarding the amendment procedure under Article 368 of the Constitution of India :\n1. Constitutional amendment bills can be introduced in either House of the Parliament.\n2. Constitutional amendment bills should be passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting.\n3. All Constitutional amendment bills must be ratified by the Legislature of not less than one-half of the States.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 and 2 only",
+    "1 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements regarding the qualifications of a person for appointment as a Judge of the Supreme Court of India :\n1. The person has to be, for at least five years, a Judge of a High Court or of two or more such Courts in succession.\n2. The person has to be, for at least ten years, an advocate of a High Court or of two or more such Courts in succession.\n3. The person is, in the opinion of the Chief Justice of India, a distinguished jurist.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1, 2 and 3",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following pairs of Article and Provision with reference to the Constitution of India is <b>not</b> correctly matched ?",
+   "options": [
+    "Article 243A : Gram Sabha",
+    "Article 243B : Constitution of Panchayats",
+    "Article 243C : Composition of Panchayats",
+    "Article 243D : Election to the Panchayats"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements with regard to the UN Peacekeeping Operation :\n1. The power to authorize a Peacekeeping Operation is exclusively vested with the General Assembly.\n2. UN Peacekeeping Operations are deployed with the consent of the main parties to the conflict.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following items is <b>not</b> included in the State List of the Constitution of India ?",
+   "options": [
+    "Public Order",
+    "Economic and Social Planning",
+    "Land",
+    "Local Government"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one among the following pairs of Articles of the Constitution of India and special provisions given therein is <b>not</b> correctly matched ?",
+   "options": [
+    "Article 371A : Special provision with respect to the State of Nagaland",
+    "Article 371B : Special provision with respect to the State of Assam",
+    "Article 371C : Special provision with respect to the State of Manipur",
+    "Article 371D : Special provision with respect to the State of Sikkim"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following are administered under the Ministry of Defence, Government of India ?\n1. Territorial Army\n2. Hydrographic surveys and preparation of navigational charts\n3. National Cadet Corps\n4. All matters relating to Coast Guard Organization\nSelect the answer using the codes given below :",
+   "options": [
+    "1, 2, 3 and 4",
+    "1, 3 and 4 only",
+    "2 and 4 only",
+    "1 and 3 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Consider the following statements about the powers of the Governor of a State :\n1. The Governor has the power to appoint the Advocate-General.\n2. Advocate-General holds office during the pleasure of the Governor.\n3. The members of the State Public Service Commission are appointed by the Governor.\n4. The members of the State Public Service Commission can be removed by the President of India on the report of the Governor.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1, 2, 3 and 4",
+    "1, 3 and 4 only",
+    "2 and 4 only",
+    "1, 2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one of the following statements about BIMSTEC (Bay of Bengal Initiative for Multi-Sectoral, Technical and Economic Cooperation) is <b>not</b> correct ?",
+   "options": [
+    "Bangladesh, Bhutan, India, Myanmar, Nepal, Pakistan, Sri Lanka and Thailand are member-states of BIMSTEC.",
+    "Its secretariat is located in Dhaka.",
+    "India is the lead country of its security sector.",
+    "Thailand is the lead country of its connectivity sector."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct ?",
+   "options": [
+    "Chaudhary Charan Singh founded Bharatiya Kranti Dal.",
+    "Jagjivan Ram was a member of the Constituent Assembly.",
+    "Morarji Desai was the Prime Minister of India from 1977 to 1980.",
+    "Jayaprakash Narayan was the founder General Secretary of the Congress Socialist Party."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which one of the following Acts is correctly paired with the year of its enactment ?",
+   "options": [
+    "The Consumer Protection Act : 2012",
+    "The Right to Information Act : 2004",
+    "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act : 2006",
+    "The Protection of Children from Sexual Offences Act : 2010"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements related to the National Commission for Backward Classes is/are correct ?\n1. It is a constitutional body.\n2. The National Commission for Backward Classes Act, 1993 has been repealed.\n3. The Secretary, Ministry of Social Justice and Empowerment, Government of India heads the Commission.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following acts/behaviour shall amount to 'sexual harassment' as per the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 ?\n1. Verbal remarks of sexual nature\n2. Non-verbal conduct of sexual nature\n3. Physical conduct of sexual nature\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which among the following tribes inhabit the Andaman and Nicobar Islands ?\n1. Onge\n2. Jarawas\n3. Sentinelese\nSelect the answer using the codes given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Arrange the following dignitaries in the correct sequence with respect to their rank precedence, as per the 'Table of Precedence' approved by the President of India :\n1. Chief Justice of India\n2. Governors within their respective states\n3. Former Presidents\n4. Deputy Prime Minister\nSelect the answer using the codes given below :",
+   "options": [
+    "1, 3, 4, 2",
+    "2, 3, 4, 1",
+    "1, 2, 4, 3",
+    "2, 3, 1, 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about the 'SMART VILLAGE' project, launched by the Council of Scientific and Industrial Research (CSIR) is/are correct ?\n1. This is a pilot project, which focuses on the integrated village development.\n2. The distinctive aspect of this project is that CSIR is following the guiding principle of 'Land to Lab' in improving the condition of villages through indigenous technologies.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following measures has/have been undertaken by the Government of India for supporting the cotton exporters and the textile sector ?\n1. Credit Guarantee Scheme for Exporters (CGSE)\n2. RBI Trade Relief 2025\n3. Rebate of State and Central Taxes and Levies (RoSCTL) for cotton and cotton-based products\nSelect the answer using the codes given below :",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 3 only",
+    "2 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements about Government programmes/schemes is/are correct ?\n1. Skill Training of Rural Youth (STRY) is a programme meant for improving skills of the rural youth in different thematic areas of agriculture.\n2. Deendayal Antyodaya Yojana – National Rural Livelihoods Mission (DAY – NRLM) focuses on creating income generation opportunities for Self-Help Group (SHG) women.\n3. Start-up Village Entrepreneurship Programme (SVEP) is meant for creating an enabling rural business development ecosystem for supporting all women except for those engaged with Self-Help Groups (SHGs).\nSelect the answer using the codes given below :",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following schemes is <b>not</b> meant for the development of agriculture sector in India ?",
+   "options": [
+    "Pradhan Mantri Kisan Maandhan Yojana (PM-KMY)",
+    "Modified Interest Subvention Scheme (MISS)",
+    "PM SVANidhi",
+    "National Food Security and Nutrition Mission"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are <b>not</b> correct ?\n1. The 3rd WHO Global Summit on Traditional Medicine was held in New Delhi in December 2025.\n2. The theme for the 11th International Yoga Day 2025 was 'Yoga for One Earth, One Health'.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements about the bridges of India is <b>not</b> correct ?",
+   "options": [
+    "Atal Setu, also known as the Mumbai Trans Harbour Link, is India's longest sea bridge.",
+    "The Chenab bridge is the world's highest railway arch bridge.",
+    "The Bhupen Hazarika Setu is built over the Lohit river.",
+    "The New Pamban bridge is an arch bridge."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about India's Green Energy target is/are correct ?\n1. ONGC Green has set a plan to achieve 10 GW of green energy capacity by 2030.\n2. ONGC Green and IIM Nagpur have signed a Memorandum of Understanding (MoU), which aims at contributing to India's broader goal of achieving net zero emissions by 2050.\nSelect the answer using the codes given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "In which one of the following cities of India was the PESA (Panchayats (Extension to Scheduled Areas)) Mahotsav 2025 held ?",
+   "options": [
+    "Visakhapatnam",
+    "Kochi",
+    "Ranchi",
+    "Raipur"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The Sujalam Bharat App, launched in December 2025, aims at :",
+   "options": [
+    "Monitoring irrigation facilities being provided to farmers",
+    "Achieving the goal of cleaning river water",
+    "Resolving the grievances related to drinking water-supply in the NCT of Delhi",
+    "Transforming rural drinking water governance"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Operation Sagar Bandhu was launched by India to provide Search & Rescue and Humanitarian Assistance & Disaster Relief (HADR) support to which one of the following countries ?",
+   "options": [
+    "Thailand",
+    "Sri Lanka",
+    "Indonesia",
+    "Vietnam"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "India and New Zealand have signed a Free Trade Agreement (FTA) in December 2025. In which of the following areas has cooperation under the FTA been agreed upon between the two countries ?\n1. AYUSH\n2. Audio-Visual tourism\n3. Traditional knowledge system\n4. Horticulture\nSelect the answer using the codes given below :",
+   "options": [
+    "1, 2, 3 and 4",
+    "2 and 4 only",
+    "1 and 3 only",
+    "1, 3 and 4 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following statements is correct about the PM-MITRA scheme ?",
+   "options": [
+    "Its goal is to develop at least one energy park, in every state of India.",
+    "It aims at developing integrated textile parks in India.",
+    "Its goal is to open employment parks in every district of India.",
+    "It aims at opening agro parks in India."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Who, amongst the following, was <b>not</b> a part of the Indian Squash team that won the first ever World Cup title at the SDAT Squash World Cup 2025 ?",
+   "options": [
+    "Joshna Chinnappa",
+    "Anahat Singh",
+    "Abhay Singh",
+    "Arjun Erigaisi"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Defence Research and Development Organization (DRDO) and Rashtriya Raksha University (RRU) have signed a Memorandum of Understanding (MoU) in December 2025. Which of the following statements is/are correct in the context of this MoU ?\n1. This MoU aims to foster collaboration in the areas of training and technology support for defence and internal security.\n2. RRU is an institution of eminence under the Ministry of Education, Government of India.\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Who among the following has recently scripted history by becoming the first Indian cricketer to secure 100 wickets and 1000 runs in T20 Internationals ?",
+   "options": [
+    "Hardik Pandya",
+    "Ravindra Jadeja",
+    "Axar Patel",
+    "Washington Sundar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}

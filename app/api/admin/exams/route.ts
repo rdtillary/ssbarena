@@ -2,11 +2,16 @@ import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getSeries } from '@/lib/exams';
+import { examOf, getChapter, PAPERS } from '@/lib/chapters';
 
 export const dynamic = 'force-dynamic';
 
 const denied = () => NextResponse.json({ error: 'Unauthorized' }, { status: 403 });
 const bad = (error: string) => NextResponse.json({ error }, { status: 400 });
+const chapterFor = (code: unknown, seriesId: string) => {
+  const c = typeof code === 'string' && code.trim() ? getChapter(code.trim().toUpperCase()) : null;
+  return c && PAPERS[c.paper].exam === examOf(seriesId) ? c : null;
+};
 
 export async function GET() {
   if (!(await verifyAdmin())) return denied();
@@ -78,6 +83,8 @@ export async function POST(req: Request) {
       answer,
       explanation: String(q.explanation || ''),
       image: q.image ? String(q.image) : null,
+      // A chapter code from the import (CDS K1-R9, NDA A1-J9) is kept when it belongs to this exam.
+      ...(chapterFor(q?.chapter, t.series_id) ? { chapter: String(q.chapter).trim().toUpperCase() } : {}),
     });
   }
 

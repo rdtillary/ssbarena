@@ -1,0 +1,1212 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS I 2026 · Elementary Maths (PYQ)",
+ "paper": "Elementary Maths",
+ "duration_minutes": 120,
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "is_free": false,
+ "sort_order": 147,
+ "questions": [
+  {
+   "q": "If p + q + r = 0, then what is z^(p²/qr) × z^(q²/rp) × z^(r²/pq) equal to ?",
+   "options": [
+    "1",
+    "z",
+    "z²",
+    "z³"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the value of k for which (k² − 5k + 4)x² + (k² − 3k − 4)x + (k² − 4k) = 0 is an identity ?",
+   "options": [
+    "−1",
+    "0",
+    "1",
+    "4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If a²/(b² + c²) = b²/(c² + a²) = c²/(a² + b²), then what is the value of a⁴ + b⁴ + c⁴ equal to ?",
+   "options": [
+    "a²b² + b²c² + c²a²",
+    "2(a²b² + b²c² + c²a²)",
+    "3(a²b² + b²c² + c²a²)",
+    "4(a²b² + b²c² + c²a²)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 1/x = 1/p + 1/q, then what is [pq/(p² − q²)] × [(x + p)/(x − p) − (x + q)/(x − q)] equal to ?",
+   "options": [
+    "−2",
+    "−1",
+    "1",
+    "2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let P = 5⁵ × 15¹⁵ × 25²⁵ × 35³⁵ and Q = 10¹⁰ × 20²⁰ × 30³⁰ × 40⁴⁰. What is the number of consecutive zeros at the end of the sum (P + Q) ?",
+   "options": [
+    "100",
+    "65",
+    "50",
+    "Zero"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If (x − 5) is the HCF of x² − x − p and x² − qx − 10, then what is the value of (p + q) ?",
+   "options": [
+    "−23",
+    "−17",
+    "17",
+    "23"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The LCM and HCF of two polynomials p(x) and q(x) are (x + a)(x³ − a³) and (x² − ax + a²), respectively. If p(x) = x⁴ + a²x² + a⁴, then what is q(x) equal to ?",
+   "options": [
+    "x⁴ − 2a²x² + a⁴",
+    "x⁴ + 2a²x² + a⁴",
+    "x² − a²",
+    "x⁴ − a²x² + a⁴"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Which of the following expressions can divide both the polynomials x³ + 2x² − 5x + 2 and x³ + 4x² + x − 6 exactly ?\nI. x − 1\nII. x + 1\nIII. x + 2\nSelect the correct answer using the code given below :",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Eight men and 24 women can finish a piece of work in one day while 12 men and 18 women can also finish it in one day. What is the time taken by 24 men and 72 women to finish the work ?",
+   "options": [
+    "1/3 of a day",
+    "2/3 of a day",
+    "3 days",
+    "9/2 days"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "For what integral value of k, the system of equations kx − 5y + 6 = 0 and 4(k − 1)y − 12x + 3 = 0 has no solution ?",
+   "options": [
+    "4",
+    "3",
+    "1",
+    "No such value exists"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Seven times a two-digit positive number is equal to four times the number obtained by reversing the order of the digits. How many such two-digit numbers are there ?",
+   "options": [
+    "1",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "In what duration of time will ₹3300 become ₹3399 at 12% per annum interest compounded quarterly ?",
+   "options": [
+    "3 months",
+    "6 months",
+    "9 months",
+    "1 year"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If x varies directly as y, then which of the following is/are correct ?\nI. (x² + y²) varies directly as y².\nII. (x³/y⁴) varies directly as y.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "X can do a piece of work in 4 days and Y can do the same piece of work in 6 days. Which of the following statements is/are correct ?\nI. If X and Y work alternately starting with X, then the piece of work will be finished on the fifth day.\nII. If X and Y work alternately starting with Y, then the piece of work will be finished in less than 5 days.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "12 men working 8 hours a day can completely build a wall of length 100 m, breadth 20 cm and height 5 m in 10 days. How many days will 16 men working 10 hours a day require to build a wall of length 200 m, breadth 60 cm and height 5 m ?",
+   "options": [
+    "18",
+    "24",
+    "27",
+    "36"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A train P starts from station X for station Y and another train Q starts from station Y for station X at the same time. After passing each other, P takes 4 hours to reach Y and Q takes 1 hour to reach X. If the average speed of P is 60 km/h, then what is the average speed of Q ?",
+   "options": [
+    "72 km/h",
+    "80 km/h",
+    "96 km/h",
+    "120 km/h"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Without stoppages, a train travels at an average speed of 60 km/h and with stoppages it covers the same distance at an average speed of 48 km/h. How many minutes per hour does the train stop ?",
+   "options": [
+    "10 minutes",
+    "12 minutes",
+    "15 minutes",
+    "20 minutes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person goes downstream at x km/h and upstream at y km/h by the same boat. What is the ratio of speed of boat in still water to speed of water ?",
+   "options": [
+    "x/y",
+    "y/x",
+    "(x + y)/(x − y)",
+    "(x − y)/(x + y)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let Q = x² + bx + c. If the sum of the roots is equal to product of the roots of the equation Q = 0, then which of the following statements is/are correct ?\nI. Q can be a perfect square.\nII. Q is positive for all real values of x.\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The ratio of the present age of X to that of Y is 4 : 5. k (less than 10) years ago, this ratio was 1 : 2. How many values of k are possible if the ages are expressed in complete years ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "27²⁷ − 9⁴⁰ − 3⁷⁹ is divisible by how many natural numbers less than 10 ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If the HCF of p and q (p > q) is G, then which of the following statements is/are correct ?\nI. HCF of p and (p + q) is G\nII. HCF of p, (p − q) is G\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "The HCF and LCM of two numbers p and q are 44 and 4620 respectively. When p is divided by 55, the quotient is 4 and remainder is 0. What is the value of q ?",
+   "options": [
+    "770",
+    "924",
+    "1155",
+    "2310"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "Let N be the greatest number that will divide 600, 631 and 724, leaving the same remainder. What is the value of N ?",
+   "options": [
+    "41",
+    "37",
+    "33",
+    "31"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the LCM of 3·6, 0·009, 0·27 ?",
+   "options": [
+    "5·4",
+    "10·8",
+    "16·2",
+    "21·6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the greatest possible speed at which a person can walk 13·3 km and 20·9 km so that the time (in hours) required in each case is a whole number ?",
+   "options": [
+    "1·7 km/h",
+    "1·9 km/h",
+    "2·1 km/h",
+    "2·3 km/h"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the sum of all the divisors of 256 ?",
+   "options": [
+    "511",
+    "510",
+    "256",
+    "255"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Consider the following statements :\nI. Two consecutive natural numbers are always co-prime.\nII. If m and n are relatively prime, then m × n is always even.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If log₁₀(80) = p, log₁₀(45) = q and log₁₀(216) = r, then what is log₁₀(384) equal to ?",
+   "options": [
+    "p + q + r",
+    "p − q + r",
+    "p − q − r",
+    "p + q − r"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the digit in the unit place of the number 1¹ × 3³ × 5⁵ × 7⁷ × 9⁹ ?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Let P = N² where N is an odd integer. What is the remainder when P is divided by 8 ?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A reduction of 10% in the price of sugar enables a person to buy 6·2 kg more for ₹2790. What is the reduced price per kilogram ?",
+   "options": [
+    "₹50",
+    "₹48",
+    "₹45",
+    "₹42"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A single discount which is equivalent to a series of discounts p %, (p/2) %, (p/4) % is 31·6%. What is the value of p ?",
+   "options": [
+    "24%",
+    "20%",
+    "18%",
+    "16%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A locomotive engine can go 40 km/hr. Its speed gets reduced by a quantity that varies directly as the square root of the number of wagons attached. It is known that its speed becomes 16 km/hr if 36 wagons are attached. What is the smallest number of wagons with which the engine is unable to move ?",
+   "options": [
+    "100",
+    "81",
+    "64",
+    "49"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two numbers P and Q are such that P : Q = x : y. If 1 is added to both the numbers, the ratio becomes 7 : 10. If 3 is added to both the numbers, the ratio becomes 3 : 4. What is (x + y) : (x − y) equal to ?",
+   "options": [
+    "−5",
+    "−3",
+    "3",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "ABC is a triangle right-angled at C. A semicircle is drawn on AB as diameter. Let P be any point on AC produced such that AP = AB = 10 cm. Further, B and P are joined. If BC = 8 cm, then what is BP equal to ?",
+   "options": [
+    "4√5 cm",
+    "9 cm",
+    "10 cm",
+    "5√5 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "All possible groups of 3 distinct numbers from among A, B, C, D and E are formed. If the aggregate of sums of numbers of each group is 120, then what is the arithmetic mean of A, B, C, D and E ?",
+   "options": [
+    "4",
+    "5",
+    "10",
+    "20"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The arithmetic mean of 100 observations is 50. If 10 is added to each observation then what will be the new arithmetic mean ?",
+   "options": [
+    "50",
+    "55",
+    "60",
+    "65"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The sum of the deviations of a set of n numbers x₁, x₂, x₃, ..., xₙ measured from 15 is −90 and the sum of the deviations of the same numbers measured from −3 is 54. What is the arithmetic mean ?",
+   "options": [
+    "3·25",
+    "3·50",
+    "3·75",
+    "4·25"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "The numbers 59, 53, 51, 43, 36, (8x + 1), (x² + 1), 13, 12, 9, 7, 3 are written in descending order and their median is 25. What is/are the values of x ?",
+   "options": [
+    "−12 only",
+    "4 only",
+    "−12, 4",
+    "12, −4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "If cosθ/(1 − sinθ) + cosθ/(1 + sinθ) = 4, then which one of the following is a value of (tan²θ + cot²θ) ?",
+   "options": [
+    "5/3",
+    "10/3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "For 0 < θ < π/2, consider the following :\nI. (tan⁴θ + tan⁶θ)(cot⁴θ + cot⁶θ) = sec²θ cosec²θ\nII. (tanθ + sinθ)/(tanθ − sinθ) = cot²θ (secθ + 1)²\nWhich of the above is/are identities ?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If 3sinθ + 4cosθ = 5, then what is a value of 4tanθ + 3cotθ ?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "At a point on level ground, the tangent of the angle of elevation of the top of a tower is found to be 5/6. On walking 70 m towards the tower, the tangent of the angle of elevation of the top of the tower is found to be 9/8. What is the height of the tower ?",
+   "options": [
+    "225 m",
+    "270 m",
+    "300 m",
+    "330 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two persons are on diametrically opposite sides of a tower. They measure the angles of elevation of the top of the tower as 30° and 60° respectively. If the height of the tower is 100 m, what is the approximate distance between the two persons ?",
+   "options": [
+    "220 m",
+    "225 m",
+    "230 m",
+    "235 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "In a cyclic quadrilateral ABCD, the diagonal AC bisects the angle C. Which of the following statements is/are correct ?\nI. ∠ABD = ∠ADB\nII. The diagonal BD is parallel to the tangent of the circle at A\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let x be the length of a diagonal of a face of a cube and y be the length of a diagonal of the cube. If x + y = (5 + 2√6) units, then what is the total surface area of the cube ?",
+   "options": [
+    "6(x + y)",
+    "6xy",
+    "3(x + y)",
+    "3xy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a triangle in which AB = AC and D is any point on BC. Which of the following statements is/are correct ?\nI. AB² − AD² = CD × BD\nII. BC² + BD² − DC² = 2BD × BC\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B with sides BC = a, CA = b and AB = c. Let p be the length of the perpendicular from B to AC. Which of the following statements is/are correct ?\nI. p = ac/√(a² + c²)\nII. pb = ac\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is an equilateral triangle. Let PQRS be a square inscribed in it such that P is on AB and Q is on AC. Which of the following is/are correct ?\nI. AP : PB = 4 : 3\nII. √3 AB = (2 + √3) PQ\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The perimeter of a right-angled isosceles triangle is 20 units. If α is the area of the triangle, then",
+   "options": [
+    "15 < α < 16",
+    "16 < α < 17",
+    "17 < α < 18",
+    "18 < α < 19"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let O be the centre of a circle. Let A, B and C lie on the circle such that ∠ABC = 153°. What is the value of ∠AOC ?",
+   "options": [
+    "54°",
+    "52°",
+    "39°",
+    "27°"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quadrilateral ABCD, the diagonals intersect at O. Let the area of the triangle ABD be p. If AO : OC = m : n, then what is the area of the triangle BCD ?",
+   "options": [
+    "np/m",
+    "mp/n",
+    "n²p/m²",
+    "m²p/n²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let ABCD be a parallelogram and E be the midpoint of BC. The diagonal BD and line segment AE intersects at F. If BF = 2·4 cm, then what is BD equal to ?",
+   "options": [
+    "6·0 cm",
+    "6·4 cm",
+    "7·2 cm",
+    "8·4 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at C. Let P be the midpoint of BC. If AP = 4√13 cm and AB = 20 cm, then what is the perimeter of the triangle ABC ?",
+   "options": [
+    "40 cm",
+    "48 cm",
+    "50 cm",
+    "60 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. Points M and N trisect BC. If AM = 6 cm and AN = 9 cm, then what is AC equal to ?",
+   "options": [
+    "4√39 cm",
+    "2√39 cm",
+    "24 cm",
+    "20 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a triangle right-angled at B. If AC = (p + q)/2 and BC = (p − q)/2, then which of the following statements is/are correct ?\nI. The value of AB is equal to the geometric mean of p and q.\nII. The perimeter of the triangle is p(q + 1).\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A sphere of diameter 14 cm is dropped into a cylindrical vessel partly filled with water. The radius of the vessel is 14 cm. If the sphere is completely submerged in water, then how much will the level of water rise ?",
+   "options": [
+    "7/3 cm",
+    "8/3 cm",
+    "14/3 cm",
+    "16/3 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a quadrilateral with sides AB = 9 cm, BC = 40 cm, CD = 28 cm and DA = 15 cm and one of the diagonals AC = 41 cm. Which of the following statements is/are correct ?\nI. The vertices A, B, C and D of the quadrilateral lie on a circle.\nII. The area of triangle ACD is 126 cm².\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The minute hand of a clock is 15 cm long and sweeps an area of 15π cm² on the dial of the clock. How much angle does it describe during this period ?",
+   "options": [
+    "12°",
+    "18°",
+    "24°",
+    "30°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The diameter of a copper solid sphere is 6 cm. The sphere is melted and recast into a wire. If the diameter of the wire is 0·5 cm, then what is the length of the wire ?",
+   "options": [
+    "5·24 m",
+    "5·36 m",
+    "5·76 m",
+    "5·96 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A square and a rectangle have the same perimeter p and their areas differ by q units. What is the square of the difference between the length and breadth of the rectangle ?",
+   "options": [
+    "1·5q",
+    "2q",
+    "2·5q",
+    "4q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A triangle PQR is inscribed in a circle with its centre at O. A tangent PT is drawn at P such that ∠QPT = 36°. What is ∠POQ equal to ?",
+   "options": [
+    "36°",
+    "54°",
+    "72°",
+    "108°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABCD is a cyclic quadrilateral. AB and DC are produced to meet at P. Which of the following statements is/are correct ?\nI. ΔPAD is similar to ΔPBC\nII. ∠PAD + ∠PDA = ∠PBC + ∠PCB\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let O be the centre of a circle. Let the chords AB = 10 cm and CD = 24 cm be two parallel chords of the circle. The two chords are on opposite side of the centre and the distance between them is 17 cm. Let P be the midpoint of AB and Q be the midpoint of CD. Further, the points O and A, the points O and C, the points A and C are joined. Which of the statements given below is/are correct ?\nI. Area of triangle OAP is equal to area of triangle OCQ.\nII. Area of triangle OAC is equal to 102 cm².\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A metallic sheet of rectangular shape is 48 cm × 36 cm. From each corner a square of side x cm is cut off and an open box is made of the remaining sheet. If the box holds 5·12 litre of water, then what is the value of x ?",
+   "options": [
+    "6 cm",
+    "7·5 cm",
+    "8 cm",
+    "8·5 cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two triangles ABC right-angled at A and DBC right-angled at D are drawn such that AC and DB intersect at P. If AP = x, PC = y and BP = z, then what is (AC + BD) equal to ?",
+   "options": [
+    "(xy + yz + zx)/z",
+    "(xy + yz + zx + z²)/z",
+    "(xy + yz + zx + y²)/y",
+    "(xy + yz + zx + x²)/x"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a triangle ABC, AB = 18 cm, BC = 22 cm and AC = 15 cm. The bisector of ∠BAC intersects BC at D. What is (BD × DC) equal to ?",
+   "options": [
+    "121 cm²",
+    "120 cm²",
+    "117 cm²",
+    "96 cm²"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "The volume of a cube is 8 cm³ and is equal to the volume of a cuboid of length x, breadth y and height z, where x, y and z are natural numbers (x > y > z). Let n be the number of such cuboids with different dimensions. What is the value of n ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "More than 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let x, y, z (all prime) be the length, breadth and height respectively of a cuboid with x > y > z. The volume of the cuboid is 30k³ cubic units, where k is a natural number. What is the total surface area of the cuboid ?",
+   "options": [
+    "60 square units",
+    "62 square units",
+    "64 square units",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : A circle is inscribed in the equilateral triangle Δ. What is the radius of the circle ?\nStatement-I : Area of Δ is equal to 16√3 cm².\nStatement-II : Perimeter of Δ is 24 cm.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : ABCD is a quadrilateral in which AD = BC. What is ∠ABC + ∠ADC equal to ?\nStatement-I : AB is parallel to DC\nStatement-II : AD is not parallel to BC\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : ABCD is a quadrilateral such that AC bisects ∠A and ∠C. Is AB/DC equal to AD/BC ?\nStatement-I : AB is parallel to DC\nStatement-II : AD is parallel to BC\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : P, Q, R and S are respectively the mid-points of sides AB, BC, CD, DA of a rhombus ABCD. These points are joined to form a quadrilateral PQRS. Is the quadrilateral cyclic ?\nStatement-I : ∠ABC = 120°\nStatement-II : ∠BCD = 60°\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Two circles with radii p, q (p > q) in cm touch externally, where p, q are natural numbers and each greater than 1. What is the value of (p − q) ?\nStatement-I : The sum of their areas is 130π cm²\nStatement-II : The distance between the centres of the two circles is 14 cm\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is rⁿ less than 1, where r is a real number and n is a natural number ?\nStatement-I : 0 < r² < 1\nStatement-II : 0 < r³ < 2\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is (p² + q²) always composite number, where p and q are different prime numbers ?\nStatement-I : (p − q) is an odd integer\nStatement-II : (p + q) is an odd integer\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is (0·5)ⁿ + (0·5)⁻ⁿ always greater than 2, where n is an integer ?\nStatement-I : n is an even integer\nStatement-II : n is negative\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : LCM of three numbers p, q and r (p > q > r > 0) is 30 and their HCF is 5. What is the product of the three numbers ?\nStatement-I : p = 15\nStatement-II : q = 10\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Let XYZ be a 3-digit number and the difference between XYZ and ZYX is equal to PQR. Is (P + R) equal to Q ?\nStatement-I : P = 3\nStatement-II : R = 6\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the statements alone, but cannot be answered using the other statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question can be answered even without using both the Statements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "x⁴ + px³ + qx² + x + 6 is divisible by x² − x − 6.\nWhat is the value of p ?",
+   "options": [
+    "−2",
+    "−1",
+    "1",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "x⁴ + px³ + qx² + x + 6 is divisible by x² − x − 6.\nWhat is the value of q ?",
+   "options": [
+    "−7",
+    "−5",
+    "−3",
+    "−1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "16(x⁴ + 1/x⁴) − 257 = 0\nWhat is (x² + 1/x²) equal to ?",
+   "options": [
+    "25/16",
+    "21/16",
+    "19/4",
+    "17/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "16(x⁴ + 1/x⁴) − 257 = 0\nWhat is (x³ + 1/x³) equal to ?",
+   "options": [
+    "65/8",
+    "63/8",
+    "61/8",
+    "59/8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Let x = (√6 + √5)/(√6 − √5) and y = (√6 − √5)/(√6 + √5).\nWhat is (x² − y²) equal to ?",
+   "options": [
+    "22√30",
+    "44√30",
+    "66√30",
+    "88√30"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Let x = (√6 + √5)/(√6 − √5) and y = (√6 − √5)/(√6 + √5).\nWhat is (x² − xy + y²) equal to ?",
+   "options": [
+    "487",
+    "483",
+    "481",
+    "480"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "X is an alloy of copper and zinc. Y is an alloy containing 80% of copper, 4% of zinc and 16% of tin. A fused mass of X and Y is found to contain 74% of copper, 16% of zinc and 10% of tin.\nWhat is the percentage of copper in X ?",
+   "options": [
+    "60%",
+    "64%",
+    "66%",
+    "70%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "X is an alloy of copper and zinc. Y is an alloy containing 80% of copper, 4% of zinc and 16% of tin. A fused mass of X and Y is found to contain 74% of copper, 16% of zinc and 10% of tin.\nWhat is the percentage of zinc in X ?",
+   "options": [
+    "40%",
+    "36%",
+    "34%",
+    "30%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A person borrows a sum of ₹16,000 on simple interest at the beginning of a year. After 4 months, ₹24,000 more is borrowed at a rate of interest double the previous one. At the end of the year, the total interest on both the loans is ₹4800.\nWhat is the initial rate of interest per annum ?",
+   "options": [
+    "8%",
+    "10%",
+    "12%",
+    "16%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A person borrows a sum of ₹16,000 on simple interest at the beginning of a year. After 4 months, ₹24,000 more is borrowed at a rate of interest double the previous one. At the end of the year, the total interest on both the loans is ₹4800.\nWhat is the ratio of the interest on the first loan to the interest on the second loan ?",
+   "options": [
+    "1 : 2",
+    "2 : 3",
+    "3 : 4",
+    "4 : 5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "Let 12(tanθ + cotθ) = 25, where 45° < θ < 90°.\nWhat is a value of (sinθ − cosθ) ?",
+   "options": [
+    "−1/5",
+    "−2/5",
+    "1/5",
+    "2/5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Let 12(tanθ + cotθ) = 25, where 45° < θ < 90°.\nWhat is a value of (cosecθ + secθ) ?",
+   "options": [
+    "4",
+    "35/12",
+    "25/12",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "cosecθ − sinθ = p³ and secθ − cosθ = q³\nWhat is tanθ equal to ?",
+   "options": [
+    "p/q",
+    "q/p",
+    "pq",
+    "√(pq)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "cosecθ − sinθ = p³ and secθ − cosθ = q³\nWhat is p⁴q² + p²q⁴ equal to ?",
+   "options": [
+    "−2",
+    "−1",
+    "0",
+    "1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p sin²α + q cos²α = m and p cos²β + q sin²β = n\nWhat is tan²α equal to ?",
+   "options": [
+    "(m − q)/(p − m)",
+    "(m − p)/(q − m)",
+    "(m − q)/(m − p)",
+    "(m − p)/(m − q)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p sin²α + q cos²α = m and p cos²β + q sin²β = n\nWhat is cot²β equal to ?",
+   "options": [
+    "(n − q)/(p − n)",
+    "(n − p)/(q − n)",
+    "(n − p)/(n − q)",
+    "(n − q)/(n − p)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p + q cotθ = 3 cosecθ and q − p cotθ = 2 cosecθ\nWhat is p² + q² equal to ?",
+   "options": [
+    "5",
+    "7",
+    "10",
+    "13"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p + q cotθ = 3 cosecθ and q − p cotθ = 2 cosecθ\nWhat is tanθ equal to ?",
+   "options": [
+    "(2q + 3p)/(3q − 2p)",
+    "(2q − 3p)/(3q + 2p)",
+    "(3q + 2p)/(2q − 3p)",
+    "(3q − 2p)/(2q + 3p)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p = sinθ/(1 + cosθ + sinθ) and q = (1 + sinθ)/(1 + sinθ − cosθ)\nWhich one of the following is correct ?",
+   "options": [
+    "p − q = 0",
+    "2pq − 1 = 0",
+    "pq − 2 = 0",
+    "pq − 1 = 0"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "p = sinθ/(1 + cosθ + sinθ) and q = (1 + sinθ)/(1 + sinθ − cosθ)\nWhat is (p + 1/q)(q + 1/p) equal to ?",
+   "options": [
+    "1/2",
+    "17/4",
+    "9/2",
+    "21/4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  }
+ ]
+}
