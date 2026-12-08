@@ -12,6 +12,19 @@ export const EXAM_SERIES = [
     ssbValueInr: 399,
     ssbMonths: 4,
     language: 'English',
+    image: '/exams/nda-academy.jpg',
+  },
+  {
+    id: 'nda-2-2027',
+    title: 'UPSC NDA 2 2027 Mock Test Series',
+    short: 'NDA 2 2027',
+    examDate: '2027-09-05',
+    endsAt: '2027-09-05T23:59:59+05:30',
+    priceInr: 399,
+    ssbValueInr: 899,
+    ssbMonths: 9,
+    language: 'English',
+    image: '/exams/nda-2-academy.png',
   },
 ];
 
@@ -28,9 +41,5 @@ export interface MockTestInfo {
   is_free: boolean;
   attempt: { id: number; submitted: boolean; score: number | null } | null;
 }
-
-// PYQ: "PYQ", "previous year", "past paper", or a year in the name. Everything else is a mini mock.
-export const isPyqTest = (t: { title: string; paper: string }) =>
-  /pyq|previous[\s-]*year|past[\s-]*paper|\b(19|20)\d{2}\b/i.test(`${t.title} ${t.paper}`) && !/mini/i.test(t.title);
 
 export type SeriesInfo = ExamSeries & { owned: boolean; tests: MockTestInfo[] };
