@@ -1,0 +1,1212 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS I 2024 · Elementary Maths (PYQ)",
+ "paper": "Elementary Maths",
+ "duration_minutes": 120,
+ "marks_correct": 1,
+ "marks_wrong": 0.3333,
+ "is_free": false,
+ "sort_order": 159,
+ "questions": [
+  {
+   "q": "If a : b : c : d = √4 : √3 : √2 : √1, then what is the value of (−a² + b² + c² + d²)/(a² − b² + c² − d²) ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The speeds of four cars are 2u, 3u, 4u and xu and the time taken by them to cover the same distance is xt, 4t, 3t and 2t respectively, where x, u, t are real numbers. What is the value of x ?",
+   "options": [
+    "8",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If m : n = 1 : 2 and p : q = 3 : 4, then what is (2m + 4p) : (n + 3q) equal to ?",
+   "options": [
+    "1 : 1",
+    "1 : 3",
+    "2 : 1",
+    "2 : 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If the rate of interest is 5%, then what would be the difference between compound interest and simple interest received on ₹ 10,000 (each) after 3 years from now ?",
+   "options": [
+    "₹ 175·25",
+    "₹ 152·25",
+    "₹ 76·25",
+    "₹ 24·25"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A person bought a book at 3/4th of its listed price and sold it at 50% more than its listed price. What is the percentage of gain in the transaction ?",
+   "options": [
+    "20%",
+    "40%",
+    "75%",
+    "100%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If the difference between the interior and exterior angles of a regular polygon is 144°, then what is the number of sides of the polygon ?",
+   "options": [
+    "12",
+    "16",
+    "18",
+    "20"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "If the sum and product of the roots of a quadratic equation are 2 and −100 respectively, then which one of the following is correct ?",
+   "options": [
+    "There are infinitely many such equations having different roots.",
+    "There is only one such equation which is x² + 2x − 100 = 0.",
+    "There is only one such equation which is x² − 2x − 100 = 0.",
+    "There is no such equation."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If 2 is a zero of the polynomial p(x) = x³ + 3x² − 6x − a, then what is the sum of the squares of the other zeros of the polynomial ?",
+   "options": [
+    "10",
+    "17",
+    "21",
+    "37"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If t = cos 79°, then what is cosec 79° (1 − cos 79°) equal to ?",
+   "options": [
+    "√((1 + t)/(1 − t))",
+    "t/√(1 − t²)",
+    "√(1 − t²)/t",
+    "√((1 − t)/(1 + t))"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Suppose p(x) = x⁴ + a₃x³ + a₂x² + a₁x + a₀ and q(x) = x⁴ + b₃x³ + b₂x² + b₁x + b₀ are the polynomials. If α, β, γ, δ are zeros of p(x) and α, β, γ, λ are zeros of q(x), then what is [p(x) − q(x)] / [(x − α)(x − β)(x − γ)] equal to ?",
+   "options": [
+    "−λ + δ",
+    "λ − δ",
+    "λ + δ",
+    "−λ − δ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "If the equation x cos θ = x² + p has a real solution for every θ where 0 ≤ θ ≤ π/4, then which one of the following is correct ?",
+   "options": [
+    "p = 1/8",
+    "p ≤ 1/8",
+    "p ≥ 1/8",
+    "p ≤ 1/4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is the difference between the greatest value and the least value of cos²θ + 3 sin²θ + 2 ?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "ABC is a right-angled triangle, right-angled at B such that AB = 6 cm and BC = 8 cm. What is the perimeter of the square inscribed in the triangle ABC with maximum area ?",
+   "options": [
+    "24/7 cm",
+    "96/7 cm",
+    "24 cm",
+    "32 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the greatest value of k for which 2x² − 4x + k = 0 has real roots ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "Consider the following data :\n110, 41, 43, 95, 127, 99, 61, 92, 71, 93, 110, 36.\nIf 93 is replaced by 94, then consider the following statements :\n1. The difference between new median and old median is 1.\n2. The difference between new mean and old mean is less than 0·1.\n3. The difference between new mode and old mode is zero.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "What is the digit at the 100th place of number (225)⁴⁰ ?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If a, b, c, d are natural numbers, then how many possible remainders are there when 1ᵃ + 2ᵇ + 3ᶜ + 4ᵈ is divided by 10 ?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If n is a natural number, then what is the sum of all distinct remainders of 4ⁿ + 6ⁿ + 9ⁿ + 11ⁿ when divided by 10 for various values of n ?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "When the number (12345678910111213 ... 99100) is divided by 16, what will be the remainder ?",
+   "options": [
+    "15",
+    "12",
+    "4",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A, B, C, D can complete a work in 3, 6, 9, 12 hours respectively. Further, only one person can work at a time in each hour and nobody can work for two consecutive hours. It is not necessary to engage all. What is the minimum number of hours that they will take to finish the work ?",
+   "options": [
+    "36/25",
+    "12/5",
+    "4",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If p = ∛(a + √(a² + b³)) + ∛(a − √(a² + b³)), then what is p³ + 3bp equal to ?",
+   "options": [
+    "−2a",
+    "a",
+    "2a",
+    "3a"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A plank of wood 4·25 m long and 3·4 m wide is to be cut into square pieces of equal size. How many square pieces of largest size can be cut from the plank, if no wastage is allowed ?",
+   "options": [
+    "45",
+    "90",
+    "400",
+    "500"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the HCF of x⁴ − 13x²y² − 300y⁴, x³ − 4x²y − 4xy² − 5y³ and x³ − 125y³ ?",
+   "options": [
+    "x − 5y",
+    "x + 5y",
+    "x² + 5xy + 25y²",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "If HCF of 768 and x⁶y² is 32xy for natural numbers x ≥ 2, y ≥ 2, then what is the value of (x + y) ?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "What is the smallest natural number n such that (n + 1) × n × (n − 1) × (n − 2) × ... 3 × 2 × 1 is divisible by 910 ?",
+   "options": [
+    "91",
+    "90",
+    "13",
+    "12"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The expression 555⁷⁷⁷ + 777⁵⁵⁵ is divisible by which of the following ?\n1. 2\n2. 3\n3. 37\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "Consider the following statements :\n1. If (3m³ + 2m² + 5m + n)/m is not an integer, where m and n are integers, then n is not divisible by m.\n2. 5(8ᵐ) + 2³ᵐ is divisible by 48 for all whole numbers m.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "The sum of two positive numbers is 40. If the GM of these two numbers is lower than their AM by 20%, then what is the difference between the two numbers ?",
+   "options": [
+    "12",
+    "18",
+    "24",
+    "28"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "50 men can complete a work in 40 days. They begin the work together but a batch of 5 men left after each period of 10 days. What is the time to complete the work ?",
+   "options": [
+    "45 days",
+    "50 days",
+    "55 days",
+    "60 days"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If x = 1/(2 + 3/(4 + 5/(6 + 7/(8 + 9/10)))), then which one of the following is correct ?",
+   "options": [
+    "0 < x < 0·5",
+    "x = 0·5",
+    "0·5 < x < 1·0",
+    "x > 1·0"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R2"
+  },
+  {
+   "q": "A bottle contains spirit and water in the ratio 1 : 4 and another identical bottle contains spirit and water in the ratio 4 : 1. In what ratio should the mixtures in the two bottles be mixed to get a new mixture in which the ratio of spirit to water is 1 : 3 ?",
+   "options": [
+    "5 : 1",
+    "6 : 1",
+    "10 : 1",
+    "11 : 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If 3 sin θ + 5 cos θ = 5, then what is the value of 5 sin θ − 3 cos θ ?",
+   "options": [
+    "−3",
+    "−2",
+    "5",
+    "8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following in respect of the polynomial x⁴ᵏ + x⁴ᵏ⁺² + x⁴ᵏ⁺⁴ + x⁴ᵏ⁺⁶ :\n1. The remainder is zero when the polynomial is divided by x² + 1.\n2. The remainder is zero when the polynomial is divided by x⁴ + 1.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "What is the minimum value of (sin²A + 5 sin A + 1)/sin A for 0 < A ≤ π/2 ?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "What is 3/(1² × 2²) + 5/(2² × 3²) + 7/(3² × 4²) + ... equal to ?",
+   "options": [
+    "1",
+    "4",
+    "7",
+    "9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "If 1/(a + 1/(b + 1/(c + 1/(d + 1/e)))) = 421/972, then what is the value of a × b × c × d × e ?",
+   "options": [
+    "720",
+    "480",
+    "360",
+    "60"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A cube whose edge is 14 cm long has on each of its faces a circle of 7 cm radius painted yellow. What is the total area of unpainted surface ? (Take π = 22/7)",
+   "options": [
+    "126 square cm",
+    "189 square cm",
+    "252 square cm",
+    "315 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "From a circular metal plate of radius 7 cm and thickness 0·16 mm, a sector is cut off containing an angle 150°. The remaining piece is moulded into a spherical bead of radius r. What is the value of r in cm ?",
+   "options": [
+    "0·35",
+    "0·7",
+    "1·05",
+    "1·4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "The chord AB of a circle with centre at O is 2√3 times the height of the minor segment. If P is the area of the sector OAB and Q is the area of the minor segment of the circle, then what is the approximate value of P/Q ? (Take √3 = 1·7 and π = 3·14)",
+   "options": [
+    "1·4",
+    "1·7",
+    "2·2",
+    "2·6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "What is the area of the region between two concentric circles, if the length of a chord of the outer circle touching the inner circle at a particular point of its circumference is 14 cm ? (Take π = 22/7)",
+   "options": [
+    "154 square cm",
+    "144 square cm",
+    "132 square cm",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "In a right-angled triangle ABC, AB = 15 cm, BC = 20 cm and AC = 25 cm. Further, BP is the perpendicular on AC. What is the difference in the area of triangles PAB and PCB ?",
+   "options": [
+    "40 square cm",
+    "42 square cm",
+    "45 square cm",
+    "48 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let the positive numbers a₁, a₂, a₃, ...., a₃ₙ be in GP. If P is the GM of a₁, a₂, a₃, ...., aₙ and Q is the GM of aₙ₊₁, aₙ₊₂, aₙ₊₃, ...., a₃ₙ, then what is the GM of 3n numbers ?",
+   "options": [
+    "P²Q",
+    "PQ²",
+    "√(PQ)",
+    "P^(1/3) Q^(2/3)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "The cost price of y articles is equal to selling price of z articles. If y : z = 5 : 4, what is the profit percentage ?",
+   "options": [
+    "20%",
+    "25%",
+    "30%",
+    "40%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "A sum of money invested at simple interest triples itself in 8 years and becomes n times in 20 years. What is the value of n ?",
+   "options": [
+    "5",
+    "6",
+    "7·5",
+    "9"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "If the work done by x men in (x + 1) days is equal to the work done by (x + 5) men in (x − 2) days, then what is the value of x ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If (a + b) : (b + c) : (c + a) = 5 : 7 : 6, then what is the value of (a − b + c) : (a + b − c) ?",
+   "options": [
+    "1 : 1",
+    "2 : 3",
+    "3 : 1",
+    "4 : 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Let x be the compound interest at the end of 3 years on a sum of ₹ 1000 at the rate of 10% compounded annually and y be the simple interest at the end of 3 years on a sum of ₹ 1000 at the annual rate of 11%. What is the difference between x and y ?",
+   "options": [
+    "₹ 16",
+    "₹ 15",
+    "₹ 5",
+    "₹ 1"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R3"
+  },
+  {
+   "q": "In a quadrilateral ABCD, AB = 6 cm, BC = 18 cm, CD = 6 cm and DA = 10 cm. If the diagonal BD = x, then which one of the following is correct ?",
+   "options": [
+    "8 < x < 12",
+    "12 < x < 16",
+    "16 < x < 18",
+    "18 < x < 20"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quarter circle of radius R, a circle of radius r is inscribed. What is the ratio of R to r ?",
+   "options": [
+    "(√2 + 1) : 1",
+    "(√3 + 1) : 1",
+    "3 : 2",
+    "5 : 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a quadrilateral ABCD, AB = BC and CD = DA; AC and BD are diagonals such that AC = 6 cm and BD = 12 cm. What is the area of the quadrilateral ?",
+   "options": [
+    "24 square cm",
+    "30 square cm",
+    "36 square cm",
+    "40 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "If tan (3A) = cot (A − 22°), where 3A is an acute angle, then what is the value of A ?",
+   "options": [
+    "25°",
+    "27°",
+    "28°",
+    "30°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "If (sin θ − cos θ + 1)/(sin θ + cos θ − 1) = p sec θ + q tan θ, where 0 < θ < π/2, then what is p + q equal to ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "The angles of elevation of the top of a tower from two points A and B at a distance of x m and (x + 5) m from the base of the tower of height 6 m and in the same straight line with it are complementary. What is the value of x ?",
+   "options": [
+    "4 m",
+    "5 m",
+    "6 m",
+    "9 m"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Consider the following statements :\n1. In a triangle ABC, if sin A + sin B + sin C = 3√3/2, then the triangle can be equilateral.\n2. In a triangle ABC, if cos A + cos B + cos C = 3/2, then the triangle can be equilateral.\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two trains A and B leave Delhi for Hyderabad at 7:00 a.m. and 7:50 a.m. on the same day and travel at 80 kmph and 100 kmph respectively. After how many kilometers from Delhi will the two trains be together ?",
+   "options": [
+    "200/3 km",
+    "100 km",
+    "400/3 km",
+    "1000/3 km"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "The length, breadth and height of a cuboid are increased by 10%, 20% and 50% respectively. What is the percentage increase in volume of the cuboid ?",
+   "options": [
+    "100%",
+    "99%",
+    "98%",
+    "50%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "₹ 9400 is distributed among P, Q, R in such a way that if ₹ 93, ₹ 24, ₹ 55 are deducted from their respective shares, then they have money in the ratio 3 : 4 : 5. What is the share of P ?",
+   "options": [
+    "₹ 2307",
+    "₹ 2376",
+    "₹ 2508",
+    "₹ 2896"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "If P² varies as R and Q² varies as R, (P ≠ Q), then which of the following are correct ?\n1. P² + Q² varies as R.\n2. PQ varies as R.\n3. P² − Q² varies as R.\nSelect the correct answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "p number of men can finish a piece of work in q days. If there are 50% more men, then the work will be finished 12 days earlier. What is the value of q ?",
+   "options": [
+    "48",
+    "40",
+    "36",
+    "Cannot be determined due to insufficient data"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "What is the minimum value of ((a² + 3a + 1)/a)((b² + 3b + 1)/b) for a, b > 0 ?",
+   "options": [
+    "1",
+    "9",
+    "16",
+    "25"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R5"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet a, b, c and d be positive integers.\nQuestion : Which one of a, b, c, d is closest to the product abcd ?\nStatement-I : a > b > c\nStatement-II : c is not the smallest.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet mn = k, where m and n are prime numbers and k is an even number.\nQuestion : What is the value of mn − n + 1 ?\nStatement-I : m > n\nStatement-II : One of the numbers is 2.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : If p is a positive integer, then what is the remainder when pⁿ is divided by p + 1 ?\nStatement-I : n is even.\nStatement-II : p is even.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : Is xy positive ?\nStatement-I : x = ∛(−0·19683)\nStatement-II : y = ∛x\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R1"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nLet a, b and c be the sides of a triangle ABC.\nQuestion : Is the triangle equilateral ?\nStatement-I : a² + b² + c² = (ab + bc + ca)\nStatement-II : 3a² + 3b² + 4c² = 2ab + 4bc + 4ca\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nArea of a rectangle with length x and breadth y is P and area of a parallelogram (which is strictly not a rectangle) with adjacent sides of length x and y is Q.\nQuestion : Is P > Q ?\nStatement-I : x : y = 2 : 1\nStatement-II : The angle between the two adjacent sides of the parallelogram is 60°.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nA circle touches all the four sides AB, BC, CD, DA of a quadrilateral ABCD.\nQuestion : What is the perimeter of the quadrilateral ?\nStatement-I : AB + DC = 10 cm\nStatement-II : AD + BC = 10 cm\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : What is the ratio of the lengths of diagonals of a rhombus ?\nStatement-I : One diagonal of the rhombus is equal to its side.\nStatement-II : The longer diagonal of the rhombus is equal to √3 times its side.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nThe chord of a circle of radius R touches at a point on the circumference of a concentric circle of radius r. The length of the chord is 24 units.\nQuestion : What are the values of r and R ?\nStatement-I : r is an integer.\nStatement-II : R is an integer.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nP, Q, R, S are the mid-points of sides AB, BC, CD, DA respectively of a quadrilateral ABCD.\nQuestion : What is the difference in the area of the quadrilateral ABCD and the area of the quadrilateral PQRS ?\nStatement-I : Area of the quadrilateral ABCD is 100 square unit.\nStatement-II : Area of the quadrilateral PQRS is 50 square unit.\nWhich one of the following is correct in respect of the above Question and the Statements ?",
+   "options": [
+    "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone",
+    "The Question can be answered by using either Statement alone",
+    "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone",
+    "The Question cannot be answered even by using both the Statements together"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "In a pie-diagram (with radius 7 cm), the central angles of the sectors are in the ratio 2 : 3 : 7 : 5 : 1. (Take π = 22/7)\n\nIf P is the area of the smallest sector and Q is the area of the largest sector, then what is P + Q equal to ?",
+   "options": [
+    "88/3 square cm",
+    "77/3 square cm",
+    "149/6 square cm",
+    "616/9 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "In a pie-diagram (with radius 7 cm), the central angles of the sectors are in the ratio 2 : 3 : 7 : 5 : 1. (Take π = 22/7)\n\nIf p is the perimeter of the smallest sector, then what is the value of 9p ?",
+   "options": [
+    "142 cm",
+    "148 cm",
+    "156 cm",
+    "221 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nHow far from station Q will the two trains meet ?",
+   "options": [
+    "104 km",
+    "144 km",
+    "156 km",
+    "504 km"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nAt what time will the two trains meet ?",
+   "options": [
+    "5:28 a.m.",
+    "5:44 a.m.",
+    "4:56 a.m.",
+    "6:24 a.m."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "Two trains A and B started from stations P and Q respectively towards each other. Train A started at 7 p.m. at a speed of 60 km/hr and train B started at 4 a.m. (next day) at a speed of 90 km/hr. The distance between the two stations P and Q is 800 km.\n\nIf the lengths of the two trains A and B are 400 m and 500 m respectively, then what is the time taken by them to cross each other ?",
+   "options": [
+    "21·6 seconds",
+    "18·2 seconds",
+    "17·4 seconds",
+    "15·4 seconds"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R4"
+  },
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is the area of the square ?",
+   "options": [
+    "512/17 square cm",
+    "625/13 square cm",
+    "1024/17 square cm",
+    "1296/13 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is tan α + tan β equal to ?",
+   "options": [
+    "13/16",
+    "15/16",
+    "17/16",
+    "17/4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "A triangle CEF is drawn inside a square ABCD (A top-left, D top-right, B bottom-left, C bottom-right). E lies on side AD and F lies on side AB. Given : CF = 8 cm, EF = 6 cm and CE = 10 cm. α is the angle FCB (at C, between CF and CB) and β is the angle AEF (at E, between EA and EF).\n\nWhat is the area of triangle CDE ?",
+   "options": [
+    "416/17 square cm",
+    "312/13 square cm",
+    "208/17 square cm",
+    "156/13 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a circle with centre O, AC and BD being perpendicular diameters (A right, C left, B top, D bottom). Taking OC as a diameter, a smaller circle is drawn. The shaded region consists of the smaller circle and the two segments cut off by the chords AB and AD. Let OB = 7 cm. (Use π = 22/7)\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "38·5 square cm",
+    "48 square cm",
+    "52·5 square cm",
+    "66·5 square cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABCD is a circle with centre O, AC and BD being perpendicular diameters (A right, C left, B top, D bottom). Taking OC as a diameter, a smaller circle is drawn. The shaded region consists of the smaller circle and the two segments cut off by the chords AB and AD. Let OB = 7 cm. (Use π = 22/7)\n\nWhat is the ratio of the area of the shaded region to the area of the non-shaded region ?",
+   "options": [
+    "19/25",
+    "18/25",
+    "17/25",
+    "16/25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let two parallel line segments PQ = 5 cm and RS = 3 cm be perpendicular to a horizontal line AB (Q and S lie on AB). The point of intersection of PS and QR is M and MN is perpendicular to QS (N on QS).\n\nWhat is the length of MN ?",
+   "options": [
+    "3/8 cm",
+    "5/8 cm",
+    "9/8 cm",
+    "15/8 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Let two parallel line segments PQ = 5 cm and RS = 3 cm be perpendicular to a horizontal line AB (Q and S lie on AB). The point of intersection of PS and QR is M and MN is perpendicular to QS (N on QS).\n\nWhat is the ratio of the area of the quadrilateral PQNM to the area of the quadrilateral RSNM ?",
+   "options": [
+    "200/117",
+    "212/117",
+    "275/117",
+    "250/117"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nIf the people coming from a particular State belonging to S are 15% and 24,000 in number, then what is the total number of migrating people belonging to the age group B ?",
+   "options": [
+    "1·2 lac",
+    "1·25 lac",
+    "1·30 lac",
+    "1·50 lac"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nWhat is the maximum of differences between the number of people coming from different groups P, Q, R and S ?",
+   "options": [
+    "1·6 lac",
+    "1·8 lac",
+    "2·4 lac",
+    "2·6 lac"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Pie-Chart-I shows the people migrating to Delhi from different Indian States (P, Q and R are three different States and S is the combined group of other States) : P 40%, Q 30%, R 10%, S 20%. Pie-Chart-II indicates the different age groups A, B, C and D of these migrating people for each State : A 50%, B 15%, C 15%, D 20%.\n\nWhat is the difference between number of people coming from R having age group A and those coming from Q having age group D ?",
+   "options": [
+    "6,000",
+    "8,000",
+    "12,000",
+    "18,000"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R9"
+  },
+  {
+   "q": "Consider two identical rectangles ABCD and BEDF (they share the diagonal BD and overlap). Let AB = 1 cm and BC = 2 cm.\n\nWhat is the area of the overlapping region ?",
+   "options": [
+    "8/5 square cm",
+    "5/4 square cm",
+    "4/5 square cm",
+    "3/4 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical rectangles ABCD and BEDF (they share the diagonal BD and overlap). Let AB = 1 cm and BC = 2 cm.\n\nWhat is the area of the non-overlapping region ?",
+   "options": [
+    "3/4 square cm",
+    "11/4 square cm",
+    "3/2 square cm",
+    "5/4 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is AB + BC equal to ?",
+   "options": [
+    "10 cm",
+    "12 cm",
+    "13 cm",
+    "14 cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is the radius of the circle with centre at O₁ ?",
+   "options": [
+    "4 − √5",
+    "1 + √5",
+    "2 + √5",
+    "3 − √5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "ABC is a right-angled triangle with ∠ABC = 90°. The centre of the incircle of the given triangle is at O, whose radius is 2 cm. Two more circles with centres at O₁ and O₂ touch this circle and the two sides (circle O₁ near vertex A touches AB and AC; circle O₂ near vertex C touches BC and AC). The incircle touches AC at M. Further, MA : MC = 2 : 3.\n\nWhat is the radius of the circle with centre at O₂ ?",
+   "options": [
+    "5 − √10",
+    "1 + 2√5",
+    "(22 − 4√10)/9",
+    "(22 − 2√10)/9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of triangle EOF ?",
+   "options": [
+    "12·5√3 square cm",
+    "6·25√3 square cm",
+    "12·5 square cm",
+    "6·25 square cm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of trapezium AEFB ?",
+   "options": [
+    "30 square cm",
+    "25 square cm",
+    "20 square cm",
+    "18·75 square cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider two identical semicircles and one circle inscribed in a rectangle ABCD of length 10 cm (A bottom-left, B bottom-right, C top-right, D top-left; O is the mid-point of DC). One semicircle has diameter DC and the other has diameter AB. The circle touches DC at O and AB. The two semicircles meet at E and F, which lie on the circle at the level of its centre. The lens-shaped region EPFQ common to the two semicircles is shaded. (Take π = 3·14 and √2 = 1·4)\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "14·75 square cm",
+    "14·25 square cm",
+    "7·225 square cm",
+    "7·625 square cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Consider a circle of area 9π square unit and an equilateral triangle ABC drawn such that vertex A is the topmost point of the circle and the base BC lies on the tangent to the circle at its lowest point. The shaded region is the part of the circle outside the triangle together with the part of the triangle outside the circle.\n\nWhat is the length of the side of the triangle ABC ?",
+   "options": [
+    "2√3 unit",
+    "4√3 unit",
+    "6√3 unit",
+    "8√3 unit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "R7"
+  },
+  {
+   "q": "Consider a circle of area 9π square unit and an equilateral triangle ABC drawn such that vertex A is the topmost point of the circle and the base BC lies on the tangent to the circle at its lowest point. The shaded region is the part of the circle outside the triangle together with the part of the triangle outside the circle.\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "6(π + √3) square unit",
+    "3(π + 2√3) square unit",
+    "1·5(3π + 8√3) square unit",
+    "6(π + 2√3) square unit"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂.\n\nWhat is the sum of the areas of the two circles ?",
+   "options": [
+    "17π square unit",
+    "16·75π square unit",
+    "16·5π square unit",
+    "16·25π square unit"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂.\n\nWhich one of the following is correct in respect of angle θ ?",
+   "options": [
+    "0 < θ < 30°",
+    "30° < θ < 45°",
+    "45° < θ < 60°",
+    "60° < θ < 90°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "R6"
+  },
+  {
+   "q": "Two circles with centres at O₁ and O₂ touching each other are placed inside a rectangle ABCD of sides 9 cm (AB) and 8 cm (BC). The larger circle (centre O₁) touches AB, CD and DA; the smaller circle (centre O₂) touches AB and BC. P is the foot of the perpendicular from O₁ on AB and θ = ∠PO₁O₂ (in degrees). The shaded region lies between AB (from P to the point where the smaller circle touches AB), the larger circle and the smaller circle.\n\nWhat is the area of the shaded region ?",
+   "options": [
+    "(240 − 10π − πθ)/24 square unit",
+    "(240 − 6π − πθ)/24 square unit",
+    "(120 − 12π − πθ)/24 square unit",
+    "(240 − 12π − πθ)/24 square unit"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let ABCD be the diameter of a circle of radius 6 cm. The lengths AB, BC and CD are equal. Semi-circles are drawn with AB and BD as diameters, both on the lower side of ABCD. The shaded region is the part of the lower half of the circle lying outside both semi-circles.\n\nWhat is the ratio of the area of the shaded region to that of the non-shaded region ?",
+   "options": [
+    "2 : 7",
+    "2 : 5",
+    "3 : 5",
+    "5 : 8"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "R8"
+  },
+  {
+   "q": "Let ABCD be the diameter of a circle of radius 6 cm. The lengths AB, BC and CD are equal. Semi-circles are drawn with AB and BD as diameters, both on the lower side of ABCD. The shaded region is the part of the lower half of the circle lying outside both semi-circles.\n\nWhat is the perimeter of the shaded region ?",
+   "options": [
+    "24π cm",
+    "18π cm",
+    "15π cm",
+    "12π cm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "R8"
+  }
+ ]
+}

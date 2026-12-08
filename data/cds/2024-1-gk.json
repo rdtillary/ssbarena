@@ -1,0 +1,1452 @@
+{
+ "series_id": "cds-1-2027",
+ "title": "CDS I 2024 · General Knowledge (PYQ)",
+ "paper": "General Knowledge",
+ "duration_minutes": 120,
+ "marks_correct": 0.8333,
+ "marks_wrong": 0.2778,
+ "is_free": false,
+ "sort_order": 158,
+ "questions": [
+  {
+   "q": "Consider the following statements about the Jorwe culture of the Deccan :\n1. It covers, practically, the whole of modern Maharashtra except the coastal Konkan district.\n2. The Pravara-Godavari valleys seem to have been the nuclear zone.\n3. The large sites of this culture yield evidence of shifting agriculture.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about Madurai, the capital city of the Pandya kingdom :\n1. It has been described in <i>Maduraikkanchi</i> as a large grand city, enclosed by walls on three sides and the Vaigai river on the fourth side.\n2. The <i>Arthashastra</i> mentions it as a centre of fine cotton textiles.\n3. Other literary sources describe it as a major craft centre.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about Sawai Jai Singh's astronomical work :\n1. He learnt of the accuracy of European observations, and obtained de La Hire's tables from which he reproduced a refraction table.\n2. His astronomers also developed a telescope of their own to observe the lunar phases of Venus.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "<i>Man Kautuhal</i>, a work on music, was prepared under the aegis of",
+   "options": [
+    "Raja Man Singh of Gwalior",
+    "Tansen",
+    "Meera Bai",
+    "Amir Khusrau"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Consider the following statements regarding the Sugamya Bharat Abhiyan :\n1. This programme is initiated by the Department of Empowerment of Persons with Disabilities, Ministry of Social Justice and Empowerment.\n2. It aims to develop an inclusive society for persons with disabilities.\n3. It has provisions of pension for persons with disabilities.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one among the following was <b>not</b> a part of the action programme of the Non-Cooperation Movement?",
+   "options": [
+    "The Congress organisation was to reach down to the village and the Mohalla level",
+    "Boycott of government affiliated schools and colleges",
+    "Taking control of the law and order machinery of the State by the Congress Working Committee",
+    "Surrender of titles and honours given by the government"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about the Mauryan State and the forest people :\n1. The forest people were subjected to new forms of political and economic dominance and the necessity to subordinate and assimilate them led to a change in the earlier attitude of excluding these people from imperial territory.\n2. The State recognised that the forest produce was the sole monopoly of the forest people.\n3. The State was concerned with the conservation of forests and to this end the burning of forests was prohibited.\n4. The forest people could be harnessed to serve the State and could be used as troops, spies and assassins.\nHow many of the above statements is/are correct?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "At which of the following places was diamond mining carried out during the Delhi Sultanate period?",
+   "options": [
+    "Awadh",
+    "Khambhat",
+    "Panna",
+    "Lakhnauti"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which one of the following statements is true for James Webb Space Telescope launched in December 2021?",
+   "options": [
+    "It orbits the Sun, about 15 lakh km away from the Earth.",
+    "It orbits the Earth, about 15 lakh km away.",
+    "It is stationary in space nearly 10 lakh km away from the Earth.",
+    "It revolves around the Moon nearly 3·5 lakh km away from the Earth."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following particles are subatomic particles?\n1. Electron\n2. Proton\n3. Neutron\n4. Muon\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "1, 2, 3 and 4",
+    "2 and 3 only",
+    "1, 2 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Qubit refers to a two-valued quantity used in",
+   "options": [
+    "classical computers",
+    "classical cryptography",
+    "quantum computers",
+    "lasers"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Photo 51 refers to an image of",
+   "options": [
+    "a crater on the Moon",
+    "DNA molecules",
+    "the virus responsible for COVID-19",
+    "the virus responsible for common cold"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The rest mass of Higgs boson is estimated to be close to",
+   "options": [
+    "0·5 MeV",
+    "900 MeV",
+    "100 GeV",
+    "1000 GeV"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following correctly describes the principle of the working of an atomic clock?",
+   "options": [
+    "Vibration of a small quartz crystal",
+    "Simple harmonic motion of atoms inside a crystal",
+    "Resonant frequency in cesium (or rubidium) atom",
+    "Excitation and de-excitation of hydrogen atoms"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Political analysis involves both normative and empirical approaches. Which of the following statements is/are correct about the two approaches?\n1. Knowledge acquired through the empirical approach is value-loaded.\n2. Knowledge acquired through the normative approach is objectively neutral.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which one amongst the following <b>cannot</b> be a feature of a 'totalitarian regime'?",
+   "options": [
+    "State control of the political and often personal realms of individual life",
+    "A monopoly of the means of mass communication",
+    "One-party State",
+    "Autonomy of civil society"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements are <b>not</b> correct?\n1. In world politics, 'hard power' can be exercised by both States and other actors involving use of threat or coercion.\n2. Globalisation is necessarily economic, not cultural.\n3. The term 'Washington Consensus' refers to a policy that seeks intervention in the market.\n4. 'Autarky' is generally understood as economic 'self-sufficiency'.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 4 only",
+    "2 and 3 only",
+    "2, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements :\n1. Under Part III of the Constitution of India, individuals can enforce rights guaranteed by this Part when they are violated by the action of a government authority.\n2. Under Part III of the Constitution of India, individuals can enforce rights guaranteed by this Part when they are violated by not only the action of a government authority, but also by its inaction.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements :\n1. The International Covenant on Civil and Political Rights (ICCPR) provides that everyone shall have the right to recognition everywhere as a person before the law.\n2. Although India agrees in principle with the ethos of ICCPR, it has not yet ratified it fully.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements with respect to the right to have a legal aid is/are correct?\n1. Under the Constitution of India, it is given under the Directive Principles of State Policy.\n2. It is the duty of the police to inform the nearest Legal Aid Committee immediately after the arrest of a person.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements as per the 'Universal Declaration of Human Rights' is/are correct?\n1. The Declaration provides that everyone has a right to seek and enjoy in other country's asylum from prosecution in respect of political crimes.\n2. The Declaration provides that everyone has the freedom from arbitrary deprival of nationality, except for the freedom to change nationality.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following UN organisations has been awarded with Nobel Prize twice?",
+   "options": [
+    "IPCC",
+    "IAEA",
+    "UNHCR",
+    "UNICEF"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements is/are correct about vaccination that provides protection against an infectious disease?\n1. It blocks the entry of the infectious agent into body.\n2. It produces antibodies against infection.\n3. It kills the infectious agent when it enters in the body.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which cells in human body have <b>no</b> nucleus?",
+   "options": [
+    "Muscle cells",
+    "Phagocytic cells",
+    "Red blood cells",
+    "Ciliated cells"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "The use of plastics has led to a number of environment-related problems. For this, which one of the following statements is correct?",
+   "options": [
+    "They are non-biodegradable.",
+    "They do not get released into water and food.",
+    "They do not have any biochemical synthesis activity.",
+    "They are harmless to humans."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Microbodies found to be present in plant and animal cells contain",
+   "options": [
+    "broken down membranes",
+    "enzymes",
+    "acidic fluids",
+    "waste metabolites"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "An antibacterial enzyme present in saliva and tears is called",
+   "options": [
+    "ribozyme",
+    "lipase",
+    "lysozyme",
+    "isomerase"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which set of vegetables is underground stem or modified stem of a plant?",
+   "options": [
+    "Potato, artichoke, round gourd",
+    "Onion, garlic, carrot",
+    "Potato, onion, garlic",
+    "Potato, garlic, turnip"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following indicators is/are used to observe the monetary transmission mechanism in the economy?\n1. Weighted average lending rate\n2. Weighted average domestic term deposit rate\n3. 1-year median MCLR\n4. SDF rate\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 and 4",
+    "4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements regarding instruments of monetary policy :\n1. Standing deposit facility (SDF) rate was introduced in April 2022.\n2. SDF rate replaced fixed reverse repo rate as the floor of the LAF corridor.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Consider the following statements regarding weightage of different articles in Wholesale Price Index (WPI) :\n1. Fuel and power have higher weightage in WPI than that of primary articles.\n2. Weightage of manufactured products in WPI is higher than that of fuel and power.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "If India enters into Free Trade Agreements (FTAs) with other nations, then the growth of exports of India would depend upon which of the following?\n1. Extent of tariff reduction vis-à-vis MFN tariffs\n2. Extent of relaxation in terms of rules of origin\n3. Extent of relaxation in sanitary and phytosanitary measures\n4. Level of infrastructure in India\n5. Income in nations with which India enters into FTAs\nSelect the correct answer using the code given below.",
+   "options": [
+    "1, 3 and 4 only",
+    "1, 2 and 4 only",
+    "2, 3 and 5 only",
+    "1, 2, 3, 4 and 5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following is an amphoteric oxide?",
+   "options": [
+    "MgO",
+    "P₄O₁₀",
+    "Na₂O",
+    "Al₂O₃"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "The correct order of octane number of butane, pentane, hexane and cyclohexane is",
+   "options": [
+    "butane > pentane > hexane > cyclohexane",
+    "butane > pentane > cyclohexane > hexane",
+    "butane > cyclohexane > pentane > hexane",
+    "cyclohexane > butane > pentane > hexane"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is the correct order of reactivity of Mg, Al, Zn and Fe with HCl?",
+   "options": [
+    "Mg > Al > Zn > Fe",
+    "Mg > Al > Fe > Zn",
+    "Zn > Fe > Mg > Al",
+    "Fe > Al > Zn > Mg"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Methanol is toxic because",
+   "options": [
+    "methanol coagulates the protoplasm",
+    "methanol gets oxidised to methanal in liver which coagulates the protoplasm",
+    "methanol gets oxidised to acetic acid in liver which coagulates the protoplasm",
+    "methanol gets oxidised to CO in liver which coagulates the protoplasm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Vinegar is",
+   "options": [
+    "5–8% solution of acetic acid in water",
+    "5–8% solution of carbonic acid in water",
+    "5–8% solution of ethanol in water",
+    "10–15% solution of propionic acid in water"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following is related to global dimming?",
+   "options": [
+    "Fall of atmospheric pressure due to increased particulates",
+    "Raise of atmospheric pressure due to increased particulates",
+    "Raise of temperature due to increased particulates",
+    "Fall of temperature due to increased particulates"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following is known as cetane?",
+   "options": [
+    "Hexadecane",
+    "Heptadecane",
+    "Octadecane",
+    "Nonadecane"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one among the following countries is <b>not</b> part of the Arabian Peninsula?",
+   "options": [
+    "Kuwait",
+    "Oman",
+    "Jordan",
+    "Yemen"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding continent of Antarctica is/are correct?\n1. It has the highest average elevation as compared to all other continents.\n2. Mount Vinson is the highest peak of this continent.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following biosphere reserves is spread over three States in India?",
+   "options": [
+    "Nilgiri",
+    "Achanakmar-Amarkantak",
+    "Seshachalam",
+    "Agasthyamalai"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which one of the following pairs is <b>not</b> correctly matched?",
+   "options": [
+    "Ramnagar Wildlife Sanctuary : Uttarakhand",
+    "Chakrashila Wildlife Sanctuary : Assam",
+    "Nahar Wildlife Sanctuary : Haryana",
+    "Kane Wildlife Sanctuary : Arunachal Pradesh"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements regarding coconut production in Lakshadweep is/are correct?\n1. Productivity per hectare is highest in India.\n2. Oil content in nuts is highest in the world.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements regarding barrier islands is/are correct?\n1. These are small chain of sand islands that form offshore, far from the coast.\n2. Lagoons or shallower marshes separate the barrier islands from the mainland.\n3. Such locations are hazardous for settlements because they are easily swept away by storms and hurricanes.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Identify the type of cloud on the basis of the given characteristics :\n1. High, thin, puffy white clouds of ice crystals that look like ripples\n2. They appear between 20000 feet and 40000 feet above the Earth's surface\n3. One of its types is called a 'mackerel sky' because the clouds resemble large fish scales, especially when they are coloured pink at sunset\nSelect the correct answer.",
+   "options": [
+    "Altostratus",
+    "Cirrostratus",
+    "Altocumulus",
+    "Cirrocumulus"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Identify the type of drainage pattern on the basis of the given characteristics :\n1. It represents the most common pattern of streams and their tributaries\n2. It occurs in areas of uniform rock type and regular slope\n3. A map, or aerial photograph, shows a pattern like the veins on a leaf—smaller streams join the main stream at an acute angle\nSelect the correct answer.",
+   "options": [
+    "Dendritic",
+    "Radial",
+    "Trellis",
+    "Centripetal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following regarding gateway city is/are correct?\n1. City whose physical location makes it a link between one country and others, or between one region and others\n2. A gateway city exercises control over a large area because it commands the entry and exit rights and powers for a particular country or region\n3. Most gateway cities are ports, many of which were formerly administrative centres for a colonial government\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which one of the following has been an important early Chola painting discovered at the Brihadisvara Temple, Thanjavur in 1931?",
+   "options": [
+    "Buddha with Chauri-bearers on either side",
+    "Shiva as Yoga-Dakshinamurti",
+    "Yakshi Kali",
+    "Parshvanatha with snake-hood on a lion-throne"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Consider the following statements about the initial development of railways in India by the British :\n1. Private financial investors for railways would get land free from the British Government in India.\n2. The investors would get a return of 5 percent on their capital from the government if they ran at a loss or secured inadequate profit.\n3. The railways would be jointly managed with the government.\nHow many of the above statements is/are correct?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Which of the following industries was most affected by the 'deindustrialisation' of India in the 19th century?",
+   "options": [
+    "Silk manufacture",
+    "Cotton textiles",
+    "Iron and steel",
+    "Woolen manufacture"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "Consider the following statements about the early phase of the National Movement in India :\n1. Ferozeshah Mehta, Badruddin Tyabji and others formed the Bombay Presidency Association.\n2. Surendranath Banerjee and his group planned an Indian National Conference at Calcutta.\n3. Allan Octavian Hume decided to create an all-India body as a rival to the above organisations to give vent to the grievances of the poor and marginalised Indians.\nHow many of the above statements is/are correct?",
+   "options": [
+    "1",
+    "2",
+    "All",
+    "None"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L3"
+  },
+  {
+   "q": "The Giant Metrewave Radio Telescope consists of",
+   "options": [
+    "a single parabolic antenna",
+    "multiple parabolic antennas",
+    "multiple circular antennas",
+    "a combination of circular and parabolic antennas"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which one of the following is the first commercial space station?",
+   "options": [
+    "Axiom Station",
+    "International Space Station",
+    "Galileo",
+    "Voyager 1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is <b>not</b> a ferromagnetic material?",
+   "options": [
+    "Cobalt",
+    "Iron",
+    "Silver",
+    "Ferric chloride"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "On a day when I am in hurry to go to office, I have a fixed quantity of rice which was just cooked and kept in a bowl. In order to cool it quickly, which one of the following is the best option?",
+   "options": [
+    "Let it be kept on the table in a room where there is no fan, no air conditioner",
+    "Let it be kept in a room with AC set at a temperature around 23 °C and a ceiling fan (or table fan) operating at slow speed",
+    "Let it be kept in a bowl of water (at room temperature) and operating a ceiling fan (or table fan) at full speed",
+    "Let it be kept in a bowl of water at room temperature only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P1"
+  },
+  {
+   "q": "Which of the following statements about 'Marrakech Partnership' is/are correct?\n1. It is an intergovernmental partnership for global climate action.\n2. It is not only an intergovernmental partnership for global climate action but also a collaboration between governments and other stakeholders like cities, businesses and investors.\n3. This partnership is guided by the 2030 Agenda for Sustainable Development.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "2 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements :\n1. In India, the Special Marriage Act protects an individual if one enters into an interreligious marriage.\n2. Right to marry a person of one's choice is an integral aspect of one's Fundamental Rights under Article 21 of the Constitution of India.\n3. The Universal Declaration of Human Rights also resonates marital rights of every adult consenting individuals.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3",
+    "1 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Which of the following statements about the International Court of Justice is/are correct?\n1. The Court consists of members, wherein two members cannot be nationals of the same State.\n2. The General Assembly and the Security Council proceed independently of one another to elect the members of the Court.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Consider the following statements regarding Bhoonidhi Vista :\n1. It is a data visualisation service of Bhoonidhi providing full resolution mosaicked data visualisation capability through Web Map Service.\n2. It is enabled for ResourceSat-2/2A, Sentinel 1 and 2 satellites.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following were objectives of the G20 Summit, 2023 under India's Presidency?\n1. Green development\n2. Accelerating progress on SDGs\n3. Women-led development\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "1 and 3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "The causal organism of dengue fever is a mosquito-borne virus which belongs to which one among the following categories?",
+   "options": [
+    "Flavi-ribo virus",
+    "Adenovirus",
+    "Vaccinia virus",
+    "Nipah virus"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "From which among the following are blood clotting factors released?",
+   "options": [
+    "RBCs",
+    "Eosinophils",
+    "Platelets",
+    "Monocytes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Pulse is felt due to the rhythmic contraction and relaxation of the",
+   "options": [
+    "chambers of heart",
+    "valves present in veins",
+    "aorta and main arteries",
+    "valves of heart"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "When eggs are heated, the transparent liquid portion around yolk turns solid and turbid white. This happens due to the thermal denaturation of",
+   "options": [
+    "fats",
+    "proteins",
+    "ribose sugar",
+    "carbohydrates"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "P3"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. GDP deflator captures the average price of an unchanging basket of commodities that constitutes the GDP of the country.\n2. GDP deflator can be used to measure the real GDP of the economy but not the inflation rate.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. A price index captures the change in the average price of a constant basket of commodities.\n2. If the price index takes values 100, 110 and 121 in three consecutive years respectively, then the inflation rates in the 2nd and 3rd years are 10% and 21% respectively.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Most of India's reserves is held in the form of foreign currency.\n2. There is no cost of holding foreign currency as reserves by a nation.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct?",
+   "options": [
+    "The market mechanism over-produces a good that generates positive externality.",
+    "A cap and trade of pollution permits can be used by the government to achieve the social optimum.",
+    "The optimal amount of subsidy in the case of an activity that produces a positive externality is the difference between the social benefit and the private benefit at the optimum.",
+    "Tragedy of Commons is an example of negative externality."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements regarding GST is <b>not</b> correct?",
+   "options": [
+    "Amendment 115 to the Constitution of India kept alcohol for human use and five petroleum products outside the ambit of GST.",
+    "Amendment 122 to the Constitution of India kept only alcohol for human use outside the ambit of GST.",
+    "Precious metals are taxed at a rate of 1% under GST.",
+    "Unworked diamond is taxed at a rate of 0·25%."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following statements with regard to the Report of Tendulkar Committee (2009) on poverty estimates is/are correct?\n1. The Committee had used an all-India urban poverty line basket as a reference to derive both rural and urban poverty levels.\n2. The Committee had anchored the poverty line to the official food calorie norms.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following components of Central Government taxes on petroleum products is/are <b>not</b> shareable with the States?\n1. Basic Excise Duty\n2. Additional Excise Duty\n3. Special Additional Excise Duty\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Level of per capita GDP depends upon which of the following?\n1. Proportion of population in the working age\n2. Work participation rate\n3. Per worker productivity\nSelect the correct answer using the code given below.",
+   "options": [
+    "3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which of the following are included in M1 definition of money for the Indian economy?\n1. Reserves\n2. Currency\n3. Time deposits\n4. Demand deposits\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 3 only",
+    "2 and 3",
+    "2 and 4",
+    "1, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Which one of the following statements is <b>not</b> correct for National Income Accounting for India?",
+   "options": [
+    "Imports are subtracted in calculating Gross Domestic Product.",
+    "Net factor payments earned from abroad are included in Gross Domestic Product.",
+    "Purchase and sale of second-hand goods are not included in Gross Domestic Product.",
+    "Inventories are included in Gross Domestic Capital Formation."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "Under normal downward sloping demand curve and fully elastic supply curve of a commodity, an exogenous decrease in demand would lead to",
+   "options": [
+    "increase in equilibrium price and quantity",
+    "decrease in equilibrium price and quantity",
+    "decrease in equilibrium quantity and no change in price",
+    "increase in equilibrium price and no change in quantity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "O1"
+  },
+  {
+   "q": "The correct order of atomic radius of Li, Na, Be and O is",
+   "options": [
+    "Na > Li > Be > O",
+    "Na > Be > Li > O",
+    "Be > Li > Na > O",
+    "O > Be > Li > Na"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following catalytic systems is used for the reduction of unsaturated hydrocarbon to saturated hydrocarbon?",
+   "options": [
+    "Copper and H₂",
+    "Iron and H₂",
+    "Zinc and H₂",
+    "Nickel and H₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which one of the following has the highest ionic character?",
+   "options": [
+    "BeF₃",
+    "SiO₂",
+    "NCl₃",
+    "K₂S"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "P2"
+  },
+  {
+   "q": "Which of the following statements regarding ice-cap climate is/are correct?\n1. In the Koeppen climate classification, the ice-cap climate is signified by the letters EF.\n2. It is the Earth's most severe climate, where the mean monthly temperature is never above 0 degree Celsius.\n3. This climate is found in the Pir Panjal and the Great Himalayas.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding the Industrial Revolution is/are correct?\n1. It was change of a society from a rural and agricultural lifestyle to one in which most people earned their living in the industrial or secondary sector of the economy.\n2. The first Industrial Revolution began in Germany in the early eighteenth century.\n3. During Industrial Revolution, technological advances in iron smelting, and later steel production, were accompanied by the invention of steam engine.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L4"
+  },
+  {
+   "q": "Which of the following statements regarding insolation is/are correct?\n1. Insolation is predominantly short-wave radiation, with wavelengths in the range of 0·39 micrometre to 0·76 micrometre.\n2. Insolation is evenly distributed across the Earth because of the Earth's curved surface.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which of the following statements regarding river meanders is/are correct?\n1. It is a U-shaped bend in a river.\n2. An extremely tight meander is called a gooseneck; it is likely to become a cutoff, or oxbow lake, after a flood.\n3. Tectonic uplift can cause a river to continue downcutting along its meandering course, producing incised or entrenched meanders.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "How can one determine the relative humidity on a particular day at a given place?",
+   "options": [
+    "If temperature is given",
+    "If absolute humidity is given",
+    "If both temperature and absolute humidity are given",
+    "If percentage of absolute humidity is given"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which greenhouse gas has maximum average residence time in the atmosphere?",
+   "options": [
+    "CFC",
+    "CH₄",
+    "N₂O",
+    "Water vapour"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "What does BW stand for as per the Koeppen climate classification?",
+   "options": [
+    "Steppe climate",
+    "Desert climate",
+    "Tundra climate",
+    "Mesothermal climate"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Which organisation publishes worldwide list of endangered species?",
+   "options": [
+    "The International Union for Conservation of Nature (IUCN)",
+    "The World Wide Fund for Nature (WWF)",
+    "The United Nations Environment Programme (UNEP)",
+    "The United Nations Development Programme (UNDP)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "On which among the following is National Waterway No. 2 situated?",
+   "options": [
+    "The Ganga, Haldia–Prayagraj",
+    "West Coast Canal, Kottapuram–Kollam",
+    "The Brahmaputra, Sadiya–Dhubri",
+    "Godavari and Krishna, Kakinada–Puducherry"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "What is culturable wasteland?",
+   "options": [
+    "Land that has been left fallow in last four years",
+    "Land that has been left fallow between one and two years",
+    "Land that has been left fallow for less than one year",
+    "Land that has been left fallow for more than five years"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "M2"
+  },
+  {
+   "q": "Which of the following statements is/are correct?\n1. Angular velocity for all locations on the Earth's surface is the same while linear velocity varies.\n2. Linear velocity is maximum at the equator and minimum at the poles.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "M1"
+  },
+  {
+   "q": "Consider the following statements about Rana Kumbha of Mewar :\n1. He wrote a commentary on Jayadeva's <i>Gitagovinda</i>.\n2. He wrote four dramas in which he is said to have made use of four provincial languages.\n3. He erected Kirtistambha in Chitor in commemoration of his victory over Gujarat.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1, 2 and 3",
+    "2 and 3 only",
+    "1 and 2 only",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Who among the following Chola kings encouraged the Sailendra ruler of Sri Vijaya to build a Buddhist Vihara in Negapatnam?",
+   "options": [
+    "Parantaka I",
+    "Rajaraja I",
+    "Rajendra I",
+    "Kulottunga I"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Who among the following was <b>not</b> a court poet of king Krishnadevaraya?",
+   "options": [
+    "Timmana",
+    "Dhurjati",
+    "Mallana",
+    "Siddheshvara"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "The royal portraits of Simhavishnu and Mahendravarman are found in which cave temple at Mamallapuram?",
+   "options": [
+    "Varaha Cave",
+    "Ramanuja Cave",
+    "Adivaraha Cave",
+    "Trimurti Cave"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "How many of the following statements about Bhakti poet Namdev is/are correct?\n1. He seems to have played a part in transmitting the southern Bhakti to northern India.\n2. He was a rigorous monotheist and opposed caste distinctions.\n3. He was a devout follower of Kabir.\nSelect the correct answer.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "How many of the following statements regarding medicine and related practices in medieval India is/are correct?\n1. Indian medicine of the Graeco-Arabic tradition (Tibb-i-Yunani) was almost identical in its practice with contemporary Persian medicine.\n2. Harvey's discovery of the circulation of blood was explained to a scholarly noble by European traveller Francois Bernier.\n3. The practice of smallpox inoculation was described in contemporary Yunani and Ayurvedic texts.\nSelect the correct answer.",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Which of the following statements about Virashaivism is/are correct?\n1. The Virashaivism traces its origin to the five great religious teachers—Renuka, Daruka, Ghantakarna, Dhenukarna and Vishvakarna.\n2. The Virashaiva philosophy is called Shaktivishishtadvaita—the non-duality of God.\n3. Ashtavarana are the eight rules of the Virashaivism to be observed by the followers.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "1 and 3 only",
+    "3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "L2"
+  },
+  {
+   "q": "Who propounded Kashmir Shaivism?",
+   "options": [
+    "Vasugupta",
+    "Abhinavagupta",
+    "Ramakantha",
+    "Ranganathacharya"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "L1"
+  },
+  {
+   "q": "Which one among the following is <b>not</b> under the jurisdiction of the Protection of Human Rights Act, 1993?",
+   "options": [
+    "The National Human Rights Commission",
+    "The State Human Rights Commission",
+    "The Human Rights Courts",
+    "The Human Rights Council"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "According to B. R. Ambedkar, which one among the following Articles is the 'heart and soul' of the Constitution of India?",
+   "options": [
+    "Article 15",
+    "Article 21",
+    "Article 23",
+    "Article 32"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following filed the Writ Petition that led to the famous verdict of the Supreme Court of India recognising the Right to Privacy as a Fundamental Right?",
+   "options": [
+    "Justice P. N. Bhagwati",
+    "Justice Rohinton Fali Nariman",
+    "Justice K. S. Puttaswamy",
+    "Justice Anil R. Dave"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Through the Forty Second Amendment to the Constitution of India, which of the following was/were inserted into its Preamble?\n1. 'Liberty of thought, expression and belief' was substituted by 'Liberty of thought, expression, belief, faith and worship'.\n2. The expression 'Unity of the Nation' was substituted by 'Unity and Integrity of the Nation'.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "As per the State List under the Seventh Schedule of the Constitution of India, the States have jurisdiction over agricultural land in connection with which of the following subjects?\n1. Taxes on agricultural income\n2. Duties in respect of succession of agricultural land\n3. Estate duty in respect of agricultural land\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "The 7th edition of the Indian Ocean Conference was held at",
+   "options": [
+    "Dhaka",
+    "New Delhi",
+    "Malé",
+    "Perth"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Match List I (Political idea) with List II (Thinker) and select the correct answer using the code given below.\nList I : A. Human beings, unlike all other objects, possess dignity, B. It is Swaraj when we learn to rule ourselves, C. Freedom implies not only emancipation from political bondage but also equal distribution of wealth, D. For me real freedom is freedom from fear\nList II : 1. Aung San Suu Kyi, 2. Subhas Chandra Bose, 3. Immanuel Kant, 4. Mahatma Gandhi",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-2, D-3",
+    "A-3, B-4, C-2, D-1",
+    "A-1, B-2, C-4, D-3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "N1"
+  },
+  {
+   "q": "Who among the following is the author of the book <i>Four Stars of Destiny : An Autobiography</i>?",
+   "options": [
+    "Sam Manekshaw",
+    "K. J. S. Dhillon",
+    "Bipin Rawat",
+    "Manoj Mukund Naravane"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "The Indian Army launched 'Operation Sarvashakti' to flush out terrorists in",
+   "options": [
+    "Myanmar",
+    "Manipur",
+    "Jammu and Kashmir",
+    "Chhattisgarh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which of the following cities were conferred with the cleanest city award under Swachh Survekshan Awards, 2023?",
+   "options": [
+    "Varanasi and Prayagraj",
+    "Indore and Surat",
+    "Prayagraj and Indore",
+    "Surat and Varanasi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which one of the following is an indigenous assault rifle developed by DRDO?",
+   "options": [
+    "Heckler",
+    "T91",
+    "Tikka",
+    "Ugram"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "With which one among the following sports is Yogesh Singh, who won a Gold Medal in an Asian Championship in 2024, associated?",
+   "options": [
+    "Badminton",
+    "Shooting",
+    "Archery",
+    "Wrestling"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Renowned classical singer Prabha Atre, who passed away recently, was an exponent of which one of the following Gharanas?",
+   "options": [
+    "Kirana Gharana",
+    "Patiala Gharana",
+    "Gwalior Gharana",
+    "Agra Gharana"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Who among the following was the first Indian Commander-in-Chief of the Indian Army of independent India?",
+   "options": [
+    "S. M. Srinagesh",
+    "K. M. Cariappa",
+    "K. S. Thimayya",
+    "K. S. Rajendrasinhji"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Which one of the following is an 'end-to-end secure mobile ecosystem' developed recently by the Indian Army?",
+   "options": [
+    "SANCHAR",
+    "VAIBHAV",
+    "SAMPARK",
+    "SAMBHAV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "chapter": "Q2"
+  },
+  {
+   "q": "Consider the following statements about the Regional Comprehensive Economic Partnership (RCEP) :\n1. It is a comprehensive free trade agreement between the ASEAN member States and ASEAN's free trade agreement partners.\n2. India opted out of RCEP.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Recently the Government of India entered into an agreement for a lithium exploration and mining project with which one among the following countries?",
+   "options": [
+    "Brazil",
+    "Australia",
+    "Argentina",
+    "Chile"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Consider the following statements about the Shanghai Cooperation Organisation (SCO) :\n1. One of the goals of SCO is to promote a new democratic, fair and rational international political and economic order.\n2. Iran is a permanent member of SCO.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about the ICC under-19 Men's Cricket World Cup, 2024 is/are correct?\n1. Australia won this title for the 4th time.\n2. It was organised in South Africa.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements with regard to Bharat Ratna Award is/are correct?\n1. It was instituted in the year 1972.\n2. The award does not carry any monetary grant.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about India's rank in the Global Innovation Index–2023, published by the World Intellectual Property Organisation, is/are correct?\n1. India has been placed at 40th rank.\n2. India has been on a rising trajectory over the period 2015–2023.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "chapter": "Q1"
+  },
+  {
+   "q": "Which of the following statements about 'Green Credit Initiative' is/are correct?\n1. It is a response to the challenge of climate change.\n2. It promotes plantations on wasteland and river catchment areas.\n3. It is a scheme of the Government of India to replace the kerosene oil with solar power used by the rural poor.\nSelect the correct answer using the code given below.",
+   "options": [
+    "1, 2 and 3",
+    "1 and 2 only",
+    "2 only",
+    "1 and 3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "chapter": "Q1"
+  }
+ ]
+}
