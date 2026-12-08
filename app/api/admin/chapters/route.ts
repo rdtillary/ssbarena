@@ -1,8 +1,9 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
-import { CHAPTERS, geminiPrompt, getChapter, isChapterTest, promptBody } from '@/lib/chapters';
+import { CHAPTERS, PAPERS, chapterLabel, examOf, geminiPrompt, getChapter, isChapterTest, paperOfTest, promptBody } from '@/lib/chapters';
 import { applyCode, planSets } from '@/lib/chapter-build';
+import { saveChapterSets as save } from '@/lib/chapter-save';
 import { askAI } from '@/lib/olq-ai';
 
 export const dynamic = 'force-dynamic';
@@ -25,34 +26,6 @@ async function loadAll(admin: any) {
   return { sources: rows.filter((t) => !isChapterTest(t)), sets: rows.filter(isChapterTest) };
 }
 
-async function save(admin: any, changed: any[], plan: ReturnType<typeof planSets>['plan'], remove: number[]) {
-  const check = ({ error }: any) => { if (error) throw new Error(error.message); };
-  for (const t of changed) {
-    check(await admin.from('mock_tests').update({ questions: t.questions }).eq('id', t.id));
-  }
-  for (const p of plan) {
-    const maths = p.chapter.paper === 'maths';
-    const row = {
-      paper: maths ? 'Mathematics' : 'GAT',
-      duration_minutes: Math.ceil(p.questions.length * (maths ? 1.25 : 1)),
-      marks_correct: maths ? 2.5 : 4,
-      marks_wrong: maths ? 0.8333 : 1.3333,
-      questions: p.questions,
-    };
-    if (p.id) {
-      // Old answers no longer line up with this set, so those attempts are cleared.
-      if (p.reset) check(await admin.from('mock_attempts').delete().eq('test_id', p.id));
-      check(await admin.from('mock_tests').update(row).eq('id', p.id));
-    } else {
-      check(await admin.from('mock_tests').insert({ ...row, series_id: p.series_id, title: p.title, is_free: false, is_published: true, sort_order: 500 }));
-    }
-  }
-  if (remove.length) {
-    check(await admin.from('mock_attempts').delete().in('test_id', remove));
-    check(await admin.from('mock_tests').delete().in('id', remove));
-  }
-}
-
 /** Asks the AI to sort the next unsorted questions of one test. */
 async function autoTag(admin: any, ids: number[], skip: number[]) {
   const { sources } = await loadAll(admin);
@@ -67,7 +40,7 @@ async function autoTag(admin: any, ids: number[], skip: number[]) {
     .slice(0, AUTO_BATCH);
   let raw: string;
   try {
-    raw = await askAI('You classify exam questions. Reply with JSON only.', geminiPrompt(promptBody(items)));
+    raw = await askAI('You classify exam questions. Reply with JSON only.', geminiPrompt(promptBody(items), examOf(test.series_id)));
   } catch (e: any) {
     const limited = /\(429\)/.test(e.message);
     return NextResponse.json({ error: String(e.message).slice(0, 300) }, { status: limited ? 429 : 400 });
@@ -81,12 +54,12 @@ async function autoTag(admin: any, ids: number[], skip: number[]) {
   }
   const reply = [{ ...test, questions: test.questions.map((q: any) => ({ ...q, chapter: undefined })) }];
   applyCode(JSON.stringify({ tests: [{ id: test.id, title: test.title, map }] }), reply);
-  const name = `${test.paper} ${test.title}`;
-  const paper = /math/i.test(name) ? 'maths' : /\bgat\b|general ability|english/i.test(name) ? 'gat' : null;
+  const exam = examOf(test.series_id);
+  const paper = paperOfTest(exam, test);
   let tagged = 0;
   for (const { n } of items) {
     const code = reply[0].questions[n - 1].chapter;
-    if (!code || (paper && getChapter(code)!.paper !== paper)) continue;
+    if (!code || PAPERS[getChapter(code)!.paper].exam !== exam || (paper && getChapter(code)!.paper !== paper)) continue;
     test.questions[n - 1] = { ...test.questions[n - 1], chapter: code };
     tagged++;
   }
@@ -109,6 +82,7 @@ export async function GET() {
       sets: sets.length,
       tests: sources.map((t) => ({
         id: t.id,
+        series_id: t.series_id,
         title: t.title,
         paper: t.paper,
         tagged: t.questions.filter((q: any) => q.chapter).length,
@@ -137,7 +111,7 @@ export async function POST(req: Request) {
     const { changed, tagged, warnings } = applyCode(String(code || ''), sources);
     const { plan, remove } = planSets(sources, sets);
     const perChapter = CHAPTERS.map((c) => ({
-      name: c.paper === 'gat' ? `${c.subject}: ${c.name}` : c.name,
+      name: `${PAPERS[c.paper].exam.toUpperCase()} · ${chapterLabel(c)}`,
       questions: plan.filter((p) => p.chapter.code === c.code).reduce((a, p) => a + p.questions.length, 0),
     })).filter((c) => c.questions);
     const reset = plan.filter((p) => p.reset).length + remove.length;

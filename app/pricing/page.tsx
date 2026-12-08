@@ -29,7 +29,7 @@ export default function PricingPage() {
         </div>
         {EXAM_SERIES.map((s) => (
           <div key={s.id} className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">
-            <h2 className="text-lg font-bold text-amber-400">{s.short} Test Series — ₹{s.priceInr} one-time</h2>
+            <h2 className="text-lg font-bold text-amber-400">{s.short} Capsule — ₹{s.priceInr} one-time</h2>
             <p className="text-xs text-slate-300">
               Timed written mock tests plus the SSB Pack (Pro features) at no extra cost, both until the end
               of the exam day, {s.examDate}. No auto-renewal. The Lifetime Pass mentor is not included.

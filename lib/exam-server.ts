@@ -34,7 +34,7 @@ export async function ownsSeries(admin: any, userId: string, seriesId: string) {
 }
 
 /**
- * Unlocks a paid test series and the free SSB Pack (Pro) until the exam.
+ * Unlocks a paid capsule and the free SSB Pack (Pro) until the exam.
  * Safe to call again: the verify route and the webhook both call it.
  */
 export async function grantExam(admin: any, userId: string, orderId: string, seriesId: string) {

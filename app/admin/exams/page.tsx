@@ -50,6 +50,19 @@ export default function AdminExamsPage() {
     return res.ok;
   };
 
+  const [copyFrom, setCopyFrom] = useState(EXAM_SERIES[0].id);
+  const [copyTo, setCopyTo] = useState(EXAM_SERIES[1]?.id || EXAM_SERIES[0].id);
+  const copyCapsule = async () => {
+    if (!confirm(`Copy every test of ${copyFrom} into ${copyTo}, remixed? Tests ${copyTo} already has are skipped.`)) return;
+    setBusy(true);
+    setMessage('Copying… this can take a minute.');
+    const res = await fetch('/api/admin/exams/copy', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ from: copyFrom, to: copyTo }) });
+    const d = await res.json().catch(() => ({}));
+    setMessage(res.ok ? `Copied ${d.copied} tests (${d.skipped} already there). ${d.sets} chapter sets ready.` : `Error: ${d.error || 'Copy failed'}`);
+    setBusy(false);
+    await load();
+  };
+
   const importFiles = async () => {
     setBusy(true);
     setMessage('');
@@ -70,12 +83,35 @@ export default function AdminExamsPage() {
 
   return (
     <div className="space-y-4">
-      <AdminHeader title="Exam Mock Tests" description={`Import timed tests. Imported tests are published automatically. Series sold: ${sales}`} />
+      <AdminHeader title="Exam Capsules" description={`Import timed tests. Imported tests are published automatically. Capsules sold: ${sales}`} />
       <Status message={message} />
+
+      <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
+        <p className="text-sm font-bold text-white">Make a capsule from another</p>
+        <p className="text-xs text-slate-400">
+          Copies every mini test and PYQ with the questions and options reordered and the mini tests renumbered, then builds its chapter sets.
+          Run it again after adding tests to the source: only new tests are copied.
+        </p>
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <select value={copyFrom} onChange={(e) => setCopyFrom(e.target.value)} className="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-slate-200">
+            {EXAM_SERIES.map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
+          </select>
+          <span className="text-slate-400">into</span>
+          <select value={copyTo} onChange={(e) => setCopyTo(e.target.value)} className="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-slate-200">
+            {EXAM_SERIES.map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
+          </select>
+          <button type="button" disabled={busy || copyFrom === copyTo} onClick={copyCapsule} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-black disabled:opacity-50">
+            Copy and remix
+          </button>
+        </div>
+      </div>
 
       <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
         <p className="text-xs text-slate-400">
           NDA Maths: 120 questions, 150 min, +2.5 / −0.8333. NDA GAT: 150 questions, 150 min, +4 / −1.3333.
+          <br />
+          CDS English and CDS GK: 120 questions, 120 min, +0.8333 / −0.2778 (paper: &quot;English&quot; or &quot;General Knowledge&quot;). CDS Elementary Maths: 100 questions, 120 min, +1 / −0.3333 (paper: &quot;Elementary Maths&quot;).
+          Use a series_id that starts with cds (cds-1-2027, cds-2-2027).
         </p>
         <input
           type="file"

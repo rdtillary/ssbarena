@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { AdminHeader, Status } from '@/components/AdminUi';
-import { geminiPrompt, promptBody } from '@/lib/chapters';
+import { examOf, geminiPrompt, promptBody } from '@/lib/chapters';
 
 const BATCH = 60;
 const btn = 'px-4 py-2 rounded-lg text-xs font-black disabled:opacity-50';
@@ -31,11 +31,13 @@ export default function AdminChaptersPage() {
   const pending = (chosen.length ? chosen : tests).flatMap((t) =>
     t.questions.map((q: any, i: number) => ({ t, q, n: i + 1 })).filter((x: any) => !x.q.chapter)
   );
-  const batch = pending.slice(0, BATCH);
+  // One exam per prompt, because NDA and CDS use different chapter lists.
+  const exam = pending.length ? examOf(pending[0].t.series_id || '') : 'nda';
+  const batch = pending.filter((x: any) => examOf(x.t.series_id || '') === exam).slice(0, BATCH);
 
   const copyPrompt = async () => {
     const body = promptBody(batch);
-    const text = geminiPrompt(body);
+    const text = geminiPrompt(body, exam);
     try {
       await navigator.clipboard.writeText(text);
       setShown('');

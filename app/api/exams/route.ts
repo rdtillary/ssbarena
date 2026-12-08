@@ -51,6 +51,6 @@ export async function GET() {
     return NextResponse.json({ series });
   } catch (e: any) {
     console.error('Loading exam series failed', e?.message);
-    return NextResponse.json({ error: 'Could not load the test series.' }, { status: 500 });
+    return NextResponse.json({ error: 'Could not load the capsules.' }, { status: 500 });
   }
 }

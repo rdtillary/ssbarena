@@ -1,9 +1,31 @@
-// Chapter list and approximate per-paper weightage (number of questions) for NDA.
-// Maths paper: 120 questions. GAT paper: 150 questions.
+// Chapter list and approximate per-paper weightage (number of questions), for NDA and CDS.
+// NDA: Maths 120 questions, GAT 150. CDS: English 120, General Knowledge 120, Elementary Maths 100.
 
-export type PaperKind = 'maths' | 'gat';
+export type ExamKind = 'nda' | 'cds';
+export type PaperKind = 'maths' | 'gat' | 'eng' | 'gk' | 'emaths';
 export interface Chapter { code: string; name: string; subject: string; paper: PaperKind; min: number; max: number }
 export interface Subject { name: string; paper: PaperKind; min: number; max: number; chapters: Chapter[] }
+
+/** Each paper: its exam, name, size and the marking used for its chapter sets. */
+export const PAPERS: Record<PaperKind, {
+  exam: ExamKind; label: string; questions: number; minutesPerQ: number; marksCorrect: number; marksWrong: number; bySubject: boolean;
+}> = {
+  maths: { exam: 'nda', label: 'Mathematics', questions: 120, minutesPerQ: 1.25, marksCorrect: 2.5, marksWrong: 0.8333, bySubject: false },
+  gat: { exam: 'nda', label: 'GAT', questions: 150, minutesPerQ: 1, marksCorrect: 4, marksWrong: 1.3333, bySubject: true },
+  eng: { exam: 'cds', label: 'English', questions: 120, minutesPerQ: 1, marksCorrect: 0.8333, marksWrong: 0.2778, bySubject: false },
+  gk: { exam: 'cds', label: 'General Knowledge', questions: 120, minutesPerQ: 1, marksCorrect: 0.8333, marksWrong: 0.2778, bySubject: true },
+  emaths: { exam: 'cds', label: 'Elementary Maths', questions: 100, minutesPerQ: 1.2, marksCorrect: 1, marksWrong: 0.3333, bySubject: false },
+};
+export const papersOf = (exam: ExamKind) => (Object.keys(PAPERS) as PaperKind[]).filter((k) => PAPERS[k].exam === exam);
+/** nda-1-2027 -> nda, cds-2-2027 -> cds. */
+export const examOf = (seriesId: string): ExamKind => (/^cds/i.test(seriesId) ? 'cds' : 'nda');
+
+/** Which paper a test belongs to, from its paper name and title. */
+export function paperOfTest(exam: ExamKind, t: { title: string; paper: string }): PaperKind | null {
+  const name = `${t.paper} ${t.title}`;
+  if (exam === 'nda') return /math/i.test(name) ? 'maths' : /\bgat\b|general ability|english/i.test(name) ? 'gat' : null;
+  return /math/i.test(name) ? 'emaths' : /\bgk\b|general knowledge|general studies/i.test(name) ? 'gk' : /english/i.test(name) ? 'eng' : null;
+}
 
 const subject = (paper: PaperKind, name: string, min: number, max: number, rows: [string, string, number, number][]): Subject => ({
   paper, name, min, max,
@@ -34,6 +56,25 @@ export const SUBJECTS: Subject[] = [
   subject('gat', 'Polity', 5, 10, [['H1', 'Polity', 5, 10]]),
   subject('gat', 'Economics', 0, 5, [['I1', 'Economics', 0, 5]]),
   subject('gat', 'Current Affairs', 5, 10, [['J1', 'Current Affairs', 5, 10]]),
+  // CDS (codes K to T, so they never clash with NDA codes).
+  subject('eng', 'English', 120, 120, [
+    ['K1', 'Spotting Errors', 15, 20], ['K2', 'Sentence Improvement', 10, 15], ['K3', 'Synonyms', 8, 10], ['K4', 'Antonyms', 8, 10],
+    ['K5', 'Ordering of Sentences', 10, 15], ['K6', 'Ordering of Words', 5, 10], ['K7', 'Fill in the Blanks', 15, 20],
+    ['K8', 'Reading Comprehension', 15, 20], ['K9', 'Idioms & Phrases', 3, 8],
+  ]),
+  subject('gk', 'History', 18, 25, [['L1', 'Ancient India', 3, 6], ['L2', 'Medieval India', 3, 6], ['L3', 'Modern India', 10, 14], ['L4', 'World History', 1, 3]]),
+  subject('gk', 'Geography', 15, 22, [['M1', 'World & Physical Geography', 8, 12], ['M2', 'Indian Geography', 7, 10]]),
+  subject('gk', 'Polity', 10, 15, [['N1', 'Polity', 10, 15]]),
+  subject('gk', 'Economics', 8, 12, [['O1', 'Economics', 8, 12]]),
+  subject('gk', 'Physics', 8, 12, [['P1', 'Physics', 8, 12]]),
+  subject('gk', 'Chemistry', 6, 10, [['P2', 'Chemistry', 6, 10]]),
+  subject('gk', 'Biology', 8, 12, [['P3', 'Biology', 8, 12]]),
+  subject('gk', 'Current Affairs & Defence', 15, 25, [['Q1', 'Current Affairs', 8, 15], ['Q2', 'Defence', 5, 10]]),
+  subject('emaths', 'Elementary Maths', 100, 100, [
+    ['R1', 'Number System', 8, 12], ['R2', 'HCF, LCM & Simplification', 4, 8], ['R3', 'Percentage, Profit & Interest', 8, 12],
+    ['R4', 'Ratio, Time & Work, Speed', 8, 12], ['R5', 'Algebra', 10, 15], ['R6', 'Trigonometry', 8, 12],
+    ['R7', 'Geometry', 12, 18], ['R8', 'Mensuration', 10, 14], ['R9', 'Statistics', 5, 8],
+  ]),
 ];
 
 export const CHAPTERS: Chapter[] = SUBJECTS.flatMap((s) => s.chapters);
@@ -42,12 +83,16 @@ export const getChapter = (code: string) => CHAPTERS.find((c) => c.code === code
 export const CHAPTER_PREFIX = 'Chapter-wise · ';
 export const SET_SIZE = 30;
 export const isChapterTest = (t: { title: string }) => t.title.startsWith(CHAPTER_PREFIX);
-export const setTitle = (c: Chapter, n: number) =>
-  `${CHAPTER_PREFIX}${c.paper === 'gat' && c.subject !== c.name ? `${c.subject}: ` : ''}${c.name} · Set ${String(n).padStart(2, '0')}`;
-export const parseSetTitle = (title: string) => {
+export const chaptersOf = (exam: ExamKind) => CHAPTERS.filter((c) => PAPERS[c.paper].exam === exam);
+export const subjectsOf = (paper: PaperKind) => SUBJECTS.filter((s) => s.paper === paper);
+/** "English: Spotting Errors" where a paper has several subjects, else just the chapter. */
+export const chapterLabel = (c: Chapter) => (PAPERS[c.paper].bySubject && c.subject !== c.name ? `${c.subject}: ${c.name}` : c.name);
+export const setTitle = (c: Chapter, n: number) => `${CHAPTER_PREFIX}${chapterLabel(c)} · Set ${String(n).padStart(2, '0')}`;
+/** Titles can repeat across exams (NDA and CDS both have Trigonometry), so the exam decides. */
+export const parseSetTitle = (title: string, exam: ExamKind) => {
   const m = /^Chapter-wise · (.+) · Set (\d+)$/.exec(title);
   if (!m) return null;
-  const c = CHAPTERS.find((x) => setTitle(x, Number(m[2])) === title);
+  const c = chaptersOf(exam).find((x) => setTitle(x, Number(m[2])) === title);
   return c ? { chapter: c, set: Number(m[2]) } : null;
 };
 
@@ -68,18 +113,25 @@ export function promptBody(items: { t: { id: number; title: string; paper: strin
 }
 
 /** The prompt pasted into Gemini. `body` is the list of tests (with questions, if exported). */
-export function geminiPrompt(body: string) {
-  const list = SUBJECTS.map((s) => `${s.name}: ${s.chapters.map((c) => `${c.code}=${c.name}`).join('; ')}`).join('\n');
-  return `You are classifying UPSC NDA questions into chapters.
+export function geminiPrompt(body: string, exam: ExamKind = 'nda') {
+  const list = SUBJECTS.filter((s) => PAPERS[s.paper].exam === exam)
+    .map((s) => `${s.name} (${PAPERS[s.paper].label} paper): ${s.chapters.map((c) => `${c.code}=${c.name}`).join('; ')}`)
+    .join('\n');
+  const rules = exam === 'nda'
+    ? `2. Maths papers use only A codes. GAT papers use only B to J codes.
+3. Judge by the question's content, not by its position in the paper.
+4. Maths: if nothing fits, use A11. GAT: choose the closest chapter (general knowledge / defence / sports / awards = J1).`
+    : `2. English papers use only K codes. General Knowledge papers use only L to Q codes. Elementary Maths papers use only R codes.
+3. Judge by the question's content, not by its position in the paper.
+4. GK: choose the closest chapter (awards / sports / persons in news = Q1; armed forces, exercises, weapons = Q2). Maths: if nothing fits, use R1.`;
+  return `You are classifying UPSC ${exam.toUpperCase()} questions into chapters.
 
 CHAPTER CODES (use only these):
 ${list}
 
 RULES
 1. Classify EVERY question listed below, and only those. Each question number gets exactly one code.
-2. Maths papers use only A codes. GAT papers use only B to J codes.
-3. Judge by the question's content, not by its position in the paper.
-4. Maths: if nothing fits, use A11. GAT: choose the closest chapter (general knowledge / defence / sports / awards = J1).
+${rules}
 5. Use the question numbers exactly as shown. Never invent, renumber or skip. "…" means the text was shortened.
 6. Copy each test's title and id exactly as given.
 7. If you do not have the actual questions of a test, do NOT guess: leave that test out and tell me its name.

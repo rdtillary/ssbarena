@@ -55,7 +55,7 @@ export default function SeriesPage() {
       </Link>
       {error && <p className="text-xs text-red-300">{error}</p>}
       {!series && !error && <p className="text-xs text-slate-400">Loading…</p>}
-      {series && !s && <p className="text-sm text-slate-300">Test series not found.</p>}
+      {series && !s && <p className="text-sm text-slate-300">Capsule not found.</p>}
       {s && (
         <>
           <SeriesCard s={s} detail={false} onBought={reload} />
