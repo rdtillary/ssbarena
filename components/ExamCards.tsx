@@ -4,7 +4,6 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { GraduationCap, Languages, Zap, ShieldCheck } from 'lucide-react';
 import { SeriesInfo, seriesOpen } from '@/lib/exams';
-import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
 import { isPhoneLogin } from '@/lib/login-id';
 
@@ -77,9 +76,8 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
 export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; detail?: boolean; onBought?: () => void | Promise<void> }) {
   const [more, setMore] = useState(false);
   const { buy, busy, message } = useBuySeries(s, onBought || (() => {}));
-  const full = s.tests.filter((t) => !isChapterTest(t));
-  const papers = Array.from(new Set(full.map((t) => t.paper)));
-  const free = full.filter((t) => t.is_free).length;
+  const papers = Array.from(new Set(s.tests.map((t) => t.paper)));
+  const free = s.tests.filter((t) => t.is_free).length;
   const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
 
   return (
@@ -87,8 +85,8 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
       <div className="relative h-52 sm:h-56 overflow-hidden group">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/exams/nda-academy.jpg"
-          alt="National Defence Academy, Khadakwasla"
+          src={s.image}
+          alt={`${s.short} exam centre`}
           className="absolute inset-0 w-full h-full object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-700"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/55 to-slate-950/20" />
@@ -105,7 +103,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
           <p className="text-[10px] font-black tracking-[0.2em] text-amber-400 uppercase">Written Exam • Mock Series</p>
           <h3 className="mt-1 text-lg font-black text-white leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">{s.title}</h3>
           <p className="mt-1 text-xs font-semibold text-slate-300">
-            {full.length} Total Tests · Exam {examDay(s.examDate)}
+            {s.tests.length} Total Tests · Exam {examDay(s.examDate)}
           </p>
         </div>
         <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent" />
@@ -118,13 +116,12 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         <ul className="py-3 space-y-1.5 text-xs text-slate-300 list-disc pl-4">
           {papers.map((p) => (
             <li key={p}>
-              {full.filter((t) => t.paper === p).length} {p} Mock Tests
+              {s.tests.filter((t) => t.paper === p).length} {p} Mock Tests
             </li>
           ))}
           {free > 0 && <li className="text-emerald-400 font-semibold">{free} free tests to try</li>}
           {!s.tests.length && <li>Tests are being added</li>}
-          {s.tests.length > full.length && <li>Chapter-wise tests for Mathematics and GAT</li>}
-          {more && full.map((t) => <li key={t.id}>{t.title}</li>)}
+          {more && s.tests.map((t) => <li key={t.id}>{t.title}</li>)}
         </ul>
 
         <div className="mt-auto rounded-xl bg-slate-950 border border-slate-800 p-3 text-xs space-y-1.5">
