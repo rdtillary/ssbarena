@@ -33,6 +33,10 @@ import { WatSection } from '@/components/WatSection';
 import { TatSection } from '@/components/TatSection';
 import { SrtSection } from '@/components/SrtSection';
 import { ExamSection } from '@/components/ExamCards';
+import { PlansSection } from '@/components/home/PlansSection';
+import { FreePlanBar } from '@/components/home/FreePlanBar';
+import { LockedPreview } from '@/components/home/LockedPreview';
+import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
 
 type Tab = 'home' | 'exam' | 'ssb';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -60,6 +64,9 @@ export default function HomePage() {
   const [dbOirSets, setDbOirSets] = useState<{ id: number; title: string; is_free: boolean }[]>([]);
   const [authOpen, setAuthOpen] = useState(false);
   const [proOpen, setProOpen] = useState(false);
+  const [proPlan, setProPlan] = useState<'monthly' | 'lifetime'>('monthly');
+  // False until the profile has loaded, so Pro users never see a flash of upsell.
+  const [loaded, setLoaded] = useState(false);
 
   const isAdmin =
     user?.email &&
@@ -67,6 +74,14 @@ export default function HomePage() {
     user.email.toLowerCase() === process.env.NEXT_PUBLIC_ADMIN_EMAIL.toLowerCase();
 
   const loadData = async () => {
+    try {
+      await fetchData();
+    } finally {
+      setLoaded(true);
+    }
+  };
+
+  const fetchData = async () => {
     const { data: dbScenarios } = await supabase
       .from('ppdt_scenarios')
       .select('*')
@@ -148,6 +163,14 @@ export default function HomePage() {
   const attemptedPpdtIds = new Set(
     attempts.filter((a) => a.attempt_type === 'PPDT').map((a) => Number(a.scenario_id))
   );
+
+  const openCheckout = (plan: 'monthly' | 'lifetime' = 'monthly') => {
+    setProPlan(plan);
+    setProOpen(true);
+  };
+
+  const scrollToPlans = () =>
+    document.getElementById('plans')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
   const handleSaveTarget = async (code: string, date: string) => {
     setCentre(code);
@@ -253,6 +276,20 @@ export default function HomePage() {
     })),
   ];
 
+  // Free-plan progress: free PPDT pictures and OIR sets the user has tried.
+  const freePpdt = scenarios.filter((s) => s.is_free);
+  const freeOirTitles = new Set(oirList.filter((o) => o.is_free).map((o) => o.title));
+  const triedOirTitles = new Set(
+    attempts.filter((a) => a.attempt_type === 'OIR').map((a) => a.scenario_title)
+  );
+  const freeUsed =
+    freePpdt.filter((s) => attemptedPpdtIds.has(s.id)).length +
+    Array.from(freeOirTitles).filter((t) => triedOirTitles.has(t)).length;
+  const freeTotal = freePpdt.length + freeOirTitles.size;
+  const lockedPpdt = scenarios.filter((s) => !s.is_free);
+  const lockedCount = lockedPpdt.length + oirList.filter((o) => !o.is_free).length;
+  const showUpsell = loaded && !isPro;
+
   const slides = [
     heroSlide,
     ...candidateChunks.map((chunk, i) => <RecommendedSlide key={i} candidates={chunk} />),
@@ -291,7 +328,7 @@ export default function HomePage() {
             {isPro ? (
               <button
                 type="button"
-                onClick={() => setProOpen(true)}
+                onClick={() => openCheckout()}
                 title="Manage subscription"
                 className="px-3 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold flex items-center gap-1 hover:bg-emerald-500/25"
               >
@@ -299,10 +336,10 @@ export default function HomePage() {
               </button>
             ) : (
               <button
-                onClick={() => setProOpen(true)}
+                onClick={() => openCheckout()}
                 className="px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black transition flex items-center gap-1"
               >
-                <Sparkles className="w-3.5 h-3.5" /> Pro ₹{PRO_PRICE_INR}/mo
+                <Sparkles className="w-3.5 h-3.5" /> Go Pro
               </button>
             )}
 
@@ -330,12 +367,28 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
+            {showUpsell && (
+              <FreePlanBar
+                used={freeUsed}
+                total={freeTotal}
+                lockedCount={lockedCount}
+                onUpgrade={scrollToPlans}
+              />
+            )}
             <ExamSection />
             <section className="space-y-3">
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}
             </section>
+            {showUpsell && <LockedPreview locked={lockedPpdt} onUnlock={() => openCheckout('monthly')} />}
             <Carousel slides={slides} />
+            {showUpsell && (
+              <PlansSection
+                onMonthly={() => openCheckout('monthly')}
+                onLifetime={() => openCheckout('lifetime')}
+                onCapsules={() => openTab('exam')}
+              />
+            )}
             {reporting}
             <Testimonials />
           </>
@@ -371,7 +424,7 @@ export default function HomePage() {
               </h2>
               {!isPro && (
                 <button
-                  onClick={() => setProOpen(true)}
+                  onClick={() => openCheckout()}
                   className="text-xs font-bold text-amber-400 hover:underline"
                 >
                   Unlock all for ₹{PRO_PRICE_INR}/month →
@@ -421,7 +474,7 @@ export default function HomePage() {
 
                     {locked ? (
                       <button
-                        onClick={() => setProOpen(true)}
+                        onClick={() => openCheckout()}
                         className="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-bold flex items-center gap-1.5 shrink-0"
                       >
                         <Lock className="w-3.5 h-3.5" /> Unlock
@@ -456,11 +509,11 @@ export default function HomePage() {
           </section>
         )}
 
-        {activeTab === 'ssb' && drill === 'tat' && <TatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'tat' && <TatSection isPro={isPro} onUnlock={() => openCheckout()} />}
 
-        {activeTab === 'ssb' && drill === 'wat' && <WatSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'wat' && <WatSection isPro={isPro} onUnlock={() => openCheckout()} />}
 
-        {activeTab === 'ssb' && drill === 'srt' && <SrtSection isPro={isPro} onUnlock={() => setProOpen(true)} />}
+        {activeTab === 'ssb' && drill === 'srt' && <SrtSection isPro={isPro} onUnlock={() => openCheckout()} />}
 
         {activeTab === 'ssb' && drill === 'oir' && (
           <section className="space-y-3">
@@ -487,7 +540,7 @@ export default function HomePage() {
                     </div>
                     {locked ? (
                       <button
-                        onClick={() => setProOpen(true)}
+                        onClick={() => openCheckout()}
                         className="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-bold flex items-center gap-1.5 shrink-0"
                       >
                         <Lock className="w-3.5 h-3.5" /> Unlock
@@ -577,6 +630,14 @@ export default function HomePage() {
       </main>
 
       {/* Outside <main>: its entrance animation would stop the button floating on screen. */}
+      <HomeUpsellNudge
+        enabled={showUpsell && activeTab === 'home' && !proOpen && !authOpen}
+        triedCount={attempts.length}
+        onSeePlans={() => {
+          if (activeTab !== 'home') openTab('home');
+          setTimeout(scrollToPlans, 50);
+        }}
+      />
       {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
       <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-3 h-14">
@@ -606,6 +667,7 @@ export default function HomePage() {
         proUntil={proUntil}
         onSuccess={loadData}
         onRequireAuth={() => setAuthOpen(true)}
+        initialPlan={proPlan}
       />
     </div>
   );
