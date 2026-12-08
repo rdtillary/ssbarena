@@ -60,7 +60,7 @@ export const SUBJECTS: Subject[] = [
   subject('eng', 'English', 120, 120, [
     ['K1', 'Spotting Errors', 15, 20], ['K2', 'Sentence Improvement', 10, 15], ['K3', 'Synonyms', 8, 10], ['K4', 'Antonyms', 8, 10],
     ['K5', 'Ordering of Sentences', 10, 15], ['K6', 'Ordering of Words', 5, 10], ['K7', 'Fill in the Blanks', 15, 20],
-    ['K8', 'Reading Comprehension', 15, 20], ['K9', 'Idioms & Phrases', 3, 8],
+    ['K8', 'Reading Comprehension', 15, 20], ['K9', 'Idioms & Phrases', 3, 8], ['KR', 'Sentence Relationship (S1, S2)', 0, 10], ['KG', 'Parts of Speech', 0, 10], ['KW', 'Word Usage & Confusables', 0, 15],
   ]),
   subject('gk', 'History', 18, 25, [['L1', 'Ancient India', 3, 6], ['L2', 'Medieval India', 3, 6], ['L3', 'Modern India', 10, 14], ['L4', 'World History', 1, 3]]),
   subject('gk', 'Geography', 15, 22, [['M1', 'World & Physical Geography', 8, 12], ['M2', 'Indian Geography', 7, 10]]),
