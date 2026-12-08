@@ -2,12 +2,14 @@
 
 import React, { useEffect, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
-import { SUBJECTS, PaperKind, parseSetTitle } from '@/lib/chapters';
+import { PAPERS, PaperKind, examOf, papersOf, parseSetTitle, subjectsOf } from '@/lib/chapters';
 import { MockTestInfo } from '@/lib/exams';
 import { ChapterStats, WeightageChart } from '@/components/WeightageChart';
 
 export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests: MockTestInfo[]; row: (t: MockTestInfo) => React.ReactNode }) {
-  const [paper, setPaper] = useState<PaperKind>('maths');
+  const exam = examOf(seriesId);
+  const kinds = papersOf(exam);
+  const [paper, setPaper] = useState<PaperKind>(kinds[0]);
   const [stats, setStats] = useState<ChapterStats | null>(null);
   const [open, setOpen] = useState('');
 
@@ -18,12 +20,12 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
       .catch(() => {});
   }, [seriesId]);
 
-  const sets = tests.map((t) => ({ t, p: parseSetTitle(t.title) })).filter((x) => x.p);
+  const sets = tests.map((t) => ({ t, p: parseSetTitle(t.title, exam) })).filter((x) => x.p);
 
   return (
     <div className="space-y-3">
-      <div role="tablist" className="grid grid-cols-2 gap-2">
-        {([['maths', 'Mathematics Chapter-wise'], ['gat', 'GAT Chapter-wise']] as const).map(([key, label]) => (
+      <div role="tablist" className={`grid gap-2 ${kinds.length === 3 ? 'grid-cols-3' : 'grid-cols-2'}`}>
+        {kinds.map((key) => [key, `${PAPERS[key].label} Chapter-wise`] as const).map(([key, label]) => (
           <button
             key={key}
             type="button"
@@ -43,7 +45,7 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
       {!sets.some((x) => x.p!.chapter.paper === paper) && (
         <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">Coming soon.</p>
       )}
-      {SUBJECTS.filter((s) => s.paper === paper).flatMap((s) => s.chapters).map((c) => {
+      {subjectsOf(paper).flatMap((s) => s.chapters).map((c) => {
         const mine = sets.filter((x) => x.p!.chapter.code === c.code).sort((a, b) => a.p!.set - b.p!.set);
         if (!mine.length) return null;
         const questions = mine.reduce((a, x) => a + x.t.question_count, 0);
@@ -52,7 +54,7 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
           <div key={c.code} className="rounded-xl bg-slate-900 border border-slate-800">
             <button type="button" aria-expanded={open === c.code} onClick={() => setOpen(open === c.code ? '' : c.code)} className="w-full p-4 flex items-center justify-between gap-3 text-left">
               <span>
-                {paper === 'gat' && <span className="block text-[10px] font-black uppercase tracking-wider text-slate-500">{c.subject}</span>}
+                {PAPERS[paper].bySubject && <span className="block text-[10px] font-black uppercase tracking-wider text-slate-500">{c.subject}</span>}
                 <span className="block text-sm font-bold text-white">{c.name}</span>
                 <span className="block text-[11px] text-slate-400">{questions} questions · {mine.length} set{mine.length === 1 ? '' : 's'}{done ? ` · ${done} done` : ''}</span>
               </span>

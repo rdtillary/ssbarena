@@ -3,7 +3,8 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { GraduationCap, Languages, Zap, ShieldCheck } from 'lucide-react';
-import { SeriesInfo, seriesOpen } from '@/lib/exams';
+import { FALLBACK_EXAM_IMAGE, SeriesInfo, seriesOpen } from '@/lib/exams';
+import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
 import { isPhoneLogin } from '@/lib/login-id';
 
@@ -20,7 +21,7 @@ const loadRazorpay = () =>
     document.body.appendChild(script);
   });
 
-/** Opens Razorpay checkout for a test series. Used by the home card and the series page. */
+/** Opens Razorpay checkout for a capsule. Used by the home card and the capsule page. */
 export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
@@ -44,7 +45,7 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
         amount: order.amount,
         currency: order.currency,
         name: 'SSB Arena',
-        description: `${s.short} Test Series + SSB Pack till exam`,
+        description: `${s.short} Capsule + SSB Pack till exam`,
         prefill: !email ? {} : isPhoneLogin(email) ? { contact: email.split('@')[0] } : { email },
         theme: { color: '#F59E0B' },
         modal: { ondismiss: () => setBusy(false) },
@@ -76,8 +77,11 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
 export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; detail?: boolean; onBought?: () => void | Promise<void> }) {
   const [more, setMore] = useState(false);
   const { buy, busy, message } = useBuySeries(s, onBought || (() => {}));
-  const papers = Array.from(new Set(s.tests.map((t) => t.paper)));
-  const free = s.tests.filter((t) => t.is_free).length;
+  // Chapter-wise sets are counted on their own line, not as full mock tests.
+  const full = s.tests.filter((t) => !isChapterTest(t));
+  const chapterSets = s.tests.length - full.length;
+  const papers = Array.from(new Set(full.map((t) => t.paper)));
+  const free = full.filter((t) => t.is_free).length;
   const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
 
   return (
@@ -87,6 +91,9 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         <img
           src={s.image}
           alt={`${s.short} exam centre`}
+          onError={(e) => {
+            if (!e.currentTarget.src.endsWith(FALLBACK_EXAM_IMAGE)) e.currentTarget.src = FALLBACK_EXAM_IMAGE;
+          }}
           className="absolute inset-0 w-full h-full object-cover object-center scale-105 group-hover:scale-110 transition-transform duration-700"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/55 to-slate-950/20" />
@@ -100,10 +107,10 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
           </span>
         </div>
         <div className="absolute bottom-0 inset-x-0 p-4">
-          <p className="text-[10px] font-black tracking-[0.2em] text-amber-400 uppercase">Written Exam • Mock Series</p>
+          <p className="text-[10px] font-black tracking-[0.2em] text-amber-400 uppercase">Written Exam • Capsule</p>
           <h3 className="mt-1 text-lg font-black text-white leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">{s.title}</h3>
           <p className="mt-1 text-xs font-semibold text-slate-300">
-            {s.tests.length} Total Tests · Exam {examDay(s.examDate)}
+            {full.length} Full Tests{chapterSets ? ` + ${chapterSets} Chapter Sets` : ''} · Exam {examDay(s.examDate)}
           </p>
         </div>
         <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-400/60 to-transparent" />
@@ -116,17 +123,18 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         <ul className="py-3 space-y-1.5 text-xs text-slate-300 list-disc pl-4">
           {papers.map((p) => (
             <li key={p}>
-              {s.tests.filter((t) => t.paper === p).length} {p} Mock Tests
+              {full.filter((t) => t.paper === p).length} {p} Mock Tests
             </li>
           ))}
           {free > 0 && <li className="text-emerald-400 font-semibold">{free} free tests to try</li>}
           {!s.tests.length && <li>Tests are being added</li>}
-          {more && s.tests.map((t) => <li key={t.id}>{t.title}</li>)}
+          {chapterSets > 0 && <li>{chapterSets} chapter-wise practice sets</li>}
+          {more && full.map((t) => <li key={t.id}>{t.title}</li>)}
         </ul>
 
         <div className="mt-auto rounded-xl bg-slate-950 border border-slate-800 p-3 text-xs space-y-1.5">
           <p className="flex justify-between gap-2 text-slate-300">
-            <span>Written test series (till exam)</span>
+            <span>Written exam capsule (till exam)</span>
             <span className="font-black text-white">₹{s.priceInr}</span>
           </p>
           <p className="flex justify-between gap-2 text-slate-300">
@@ -168,7 +176,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
                   s.owned ? 'bg-amber-500 hover:bg-amber-400 text-slate-950' : 'bg-slate-800 hover:bg-slate-700 text-white'
                 }`}
               >
-                {s.owned ? 'Open Test Series' : 'View Test Series'}
+                {s.owned ? 'Open Capsule' : 'View Capsule'}
               </Link>
               <button
                 type="button"
@@ -203,7 +211,7 @@ export function useSeries() {
       setSeries(d.series);
       setError('');
     } catch (e: any) {
-      setError(e.message || 'Could not load the test series.');
+      setError(e.message || 'Could not load the capsules.');
     }
   };
   useEffect(() => {
@@ -217,14 +225,14 @@ export function ExamSection() {
   const visible = (series || []).filter((s) => s.owned || seriesOpen(s));
   return (
     <section className="space-y-3">
-      <h2 className="text-lg font-black text-white">Exam Test Series</h2>
+      <h2 className="text-lg font-black text-white">Exam Capsules</h2>
       {error && (
         <p className="text-xs text-red-300">
           {error} <button type="button" onClick={reload} className="underline font-bold">Retry</button>
         </p>
       )}
-      {!series && !error && <p className="text-xs text-slate-400">Loading test series…</p>}
-      {series && !visible.length && <p className="text-xs text-slate-400">New test series coming soon.</p>}
+      {!series && !error && <p className="text-xs text-slate-400">Loading capsules…</p>}
+      {series && !visible.length && <p className="text-xs text-slate-400">New capsules coming soon.</p>}
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {visible.map((s) => (
           <SeriesCard key={s.id} s={s} onBought={reload} />

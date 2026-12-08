@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { X, Sparkles } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { PRO_PRICE_INR } from '@/lib/config';
+import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { AuthModal } from '@/components/AuthModal';
 
@@ -33,6 +33,7 @@ function UpsellPopup({ show }: { show: boolean }) {
   const [dismissed, setDismissed] = useState(false);
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
+  const [plan, setPlan] = useState<'monthly' | 'lifetime'>('monthly');
 
   const load = async () => {
     try {
@@ -77,15 +78,28 @@ function UpsellPopup({ show }: { show: boolean }) {
             <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-400 text-xs font-semibold mb-3">
               <Sparkles className="w-3.5 h-3.5" /> GO PRO
             </div>
-            <h2 className="text-xl font-black text-white">Take Pro to practice more!</h2>
+            <h2 className="text-xl font-black text-white">Good work. Keep the momentum going.</h2>
             <p className="text-slate-400 text-sm mt-2">
-              Unlock every PPDT, OIR, WAT, SRT, TAT and Lecturette set. Practice more, get selected.
+              Unlock every PPDT, OIR, TAT, WAT, SRT and Lecturette set, with OLQ reports on your answers.
             </p>
             <button
-              onClick={() => setCheckoutOpen(true)}
+              onClick={() => {
+                setPlan('monthly');
+                setCheckoutOpen(true);
+              }}
               className="mt-5 w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-base transition"
             >
-              Get Pro for ₹{PRO_PRICE_INR}
+              SSB Pack ₹{PRO_PRICE_INR}/month
+            </button>
+            <button
+              onClick={() => {
+                setPlan('lifetime');
+                setCheckoutOpen(true);
+              }}
+              className="mt-2 w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition"
+            >
+              Everything, forever: ₹{LIFETIME_PRICE_INR} once
+              <span className="block text-xs font-medium text-slate-400">Includes every exam capsule</span>
             </button>
             <button
               onClick={() => setDismissed(true)}
@@ -108,6 +122,7 @@ function UpsellPopup({ show }: { show: boolean }) {
         proUntil={proUntil}
         onSuccess={load}
         onRequireAuth={() => setAuthOpen(true)}
+        initialPlan={plan}
       />
     </>
   );

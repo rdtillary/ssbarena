@@ -20,6 +20,8 @@ interface Props {
   proUntil?: string | null;
   onSuccess: () => void;
   onRequireAuth: () => void;
+  /** Plan selected when the modal opens. Defaults to monthly. */
+  initialPlan?: 'monthly' | 'lifetime';
 }
 
 interface SubInfo {
@@ -35,6 +37,7 @@ export function ProCheckoutModal({
   proUntil = null,
   onSuccess,
   onRequireAuth,
+  initialPlan = 'monthly',
 }: Props) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -84,13 +87,13 @@ export function ProCheckoutModal({
     if (!open) return;
     setError('');
     setNotice('');
-    setPlan('monthly');
+    setPlan(initialPlan);
     setMentor(null);
     if (userEmail) {
       loadSub();
       loadMentor();
     } else setSub(null);
-  }, [open, userEmail]);
+  }, [open, userEmail, initialPlan]);
 
   if (!open) return null;
 
@@ -347,7 +350,7 @@ export function ProCheckoutModal({
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-                Every exam mock test &amp; test series unlocked, nothing locked, ever
+                Every exam capsule &amp; mock test unlocked, nothing locked, ever
               </li>
             </>
           )}

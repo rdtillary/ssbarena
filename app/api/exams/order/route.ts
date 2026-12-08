@@ -12,7 +12,7 @@ export async function POST(req: Request) {
   const { seriesId } = await req.json().catch(() => ({}));
   const series = getSeries(String(seriesId || ''));
   if (!series || !seriesOpen(series)) {
-    return NextResponse.json({ error: 'This test series is not on sale.' }, { status: 400 });
+    return NextResponse.json({ error: 'This capsule is not on sale.' }, { status: 400 });
   }
 
   const keyId = process.env.RAZORPAY_KEY_ID;
@@ -24,7 +24,7 @@ export async function POST(req: Request) {
   try {
     const admin = createAdminSupabase();
     if (await ownsSeries(admin, user.id, series.id)) {
-      return NextResponse.json({ error: 'You already own this test series.' }, { status: 409 });
+      return NextResponse.json({ error: 'You already own this capsule.' }, { status: 409 });
     }
     const { count } = await admin
       .from('mock_tests')

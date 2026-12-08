@@ -8,3 +8,7 @@ export const LIFETIME_PRICE_INR = 999;
 // Only set this if Pro was genuinely sold at this price before.
 // When set, it is shown struck through next to the current price.
 export const ORIGINAL_PRICE_INR: number | null = null;
+
+// Lowest price of an exam capsule (written-exam mocks + SSB Pack till the exam).
+// Used on the home page plans section; each capsule's own price lives with the capsule.
+export const CAPSULE_FROM_PRICE_INR = 199;
