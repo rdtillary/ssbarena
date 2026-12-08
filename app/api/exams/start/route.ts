@@ -16,7 +16,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Test not found.' }, { status: 404 });
     }
     if (!test.is_free && !adminUser && !(await ownsSeries(admin, user.id, test.series_id))) {
-      return NextResponse.json({ error: 'Buy the test series to open this test.', seriesId: test.series_id }, { status: 402 });
+      return NextResponse.json({ error: 'Buy the capsule to open this test.', seriesId: test.series_id }, { status: 402 });
     }
 
     const { data: last, error: lastErr } = await admin

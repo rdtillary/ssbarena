@@ -1,11 +1,12 @@
 import React from 'react';
-import { SUBJECTS, PaperKind, Chapter } from '@/lib/chapters';
+import { PAPERS, PaperKind, Chapter, subjectsOf } from '@/lib/chapters';
 
 export interface ChapterStats { bank: Record<string, number>; pyqAvg: Record<string, number>; papers: Record<PaperKind, number> }
 
 const TONES: Record<string, string> = {
   Mathematics: '#fbbf24', English: '#fbbf24', Physics: '#38bdf8', Chemistry: '#34d399', Biology: '#a3e635',
   Geography: '#2dd4bf', History: '#fb923c', Polity: '#a78bfa', Economics: '#f472b6', 'Current Affairs': '#f87171',
+  'Current Affairs & Defence': '#f87171', 'Elementary Maths': '#fbbf24',
 };
 const range = (min: number, max: number) => (min === max ? `${min}` : `${min}–${max}`);
 const mid = (c: { min: number; max: number }) => (c.min + c.max) / 2;
@@ -51,25 +52,26 @@ function Spider({ points }: { points: Point[] }) {
 
 /** Chapter weightage: a spider graph, then one bar per chapter, biggest first. */
 export function WeightageChart({ paper, stats }: { paper: PaperKind; stats: ChapterStats | null }) {
-  const subjects = SUBJECTS.filter((s) => s.paper === paper);
+  const subjects = subjectsOf(paper);
+  const meta = PAPERS[paper];
   const chapters = subjects.flatMap((s) => s.chapters);
-  const papers = stats?.papers[paper] || 0;
+  const papers = stats?.papers?.[paper] || 0;
   const avg = (code: string) => (papers ? stats!.pyqAvg[code] || 0 : null);
   // Real previous year numbers when we have them, otherwise the middle of the expected range.
   const value = (c: Chapter) => avg(c.code) ?? mid(c);
   const scale = Math.max(...chapters.map(value));
 
-  // Maths has one point per chapter; GAT has too many chapters, so one point per subject.
-  const points: Point[] = paper === 'maths'
+  // Single-subject papers have one point per chapter; GAT and GK have too many chapters, so one point per subject.
+  const points: Point[] = !meta.bySubject
     ? chapters.map((c) => ({ name: c.name.replace('Matrices & Determinants', 'Matrices & Det.'), expected: mid(c), avg: avg(c.code) }))
     : subjects.map((s) => ({ name: s.name, expected: mid(s), avg: papers ? round(s.chapters.reduce((a, c) => a + avg(c.code)!, 0)) : null }));
 
   return (
     <figure className="rounded-2xl border border-white/10 bg-gradient-to-b from-[#111a2e] to-[#0a0f1d] p-4 sm:p-6">
       <figcaption>
-        <h2 className="text-lg sm:text-xl font-black text-white">{paper === 'maths' ? 'Mathematics' : 'GAT'} chapter weightage</h2>
+        <h2 className="text-lg sm:text-xl font-black text-white">{meta.label} chapter weightage</h2>
         <p className="mt-1 text-xs text-slate-400">
-          Paper has {paper === 'maths' ? 120 : 150} questions. {papers ? `Based on ${papers} previous year paper${papers === 1 ? '' : 's'}.` : 'Showing expected numbers for now.'}
+          Paper has {meta.questions} questions. {papers ? `Based on ${papers} previous year paper${papers === 1 ? '' : 's'}.` : 'Showing expected numbers for now.'}
         </p>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-300">
           <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-amber-400" /> Expected</span>
@@ -82,7 +84,7 @@ export function WeightageChart({ paper, stats }: { paper: PaperKind; stats: Chap
       <h3 className="mt-4 text-sm font-black text-white">Study the top chapters first</h3>
       {subjects.map((s) => (
         <section key={s.name} className="mt-3">
-          {paper === 'gat' && (
+          {meta.bySubject && (
             <h4 className="mb-1 flex justify-between text-[11px] font-black uppercase tracking-wider" style={{ color: TONES[s.name] }}>
               <span>{s.name}</span><span className="text-slate-400">{range(s.min, s.max)} Qs</span>
             </h4>

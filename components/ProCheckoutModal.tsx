@@ -347,7 +347,7 @@ export function ProCheckoutModal({
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-                Every exam mock test &amp; test series unlocked, nothing locked, ever
+                Every exam capsule &amp; mock test unlocked, nothing locked, ever
               </li>
             </>
           )}

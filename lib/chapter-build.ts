@@ -1,5 +1,5 @@
 // Pure logic: read Gemini's code, tag questions, and lay out the chapter sets.
-import { CHAPTERS, SET_SIZE, getChapter, parseSetTitle, setTitle, Chapter } from '@/lib/chapters';
+import { CHAPTERS, PAPERS, SET_SIZE, examOf, getChapter, parseSetTitle, setTitle, Chapter } from '@/lib/chapters';
 
 export interface SourceTest { id: number; series_id: string; title: string; questions: any[] }
 export interface SetRow { id: number; series_id: string; title: string; questions: any[] }
@@ -42,7 +42,9 @@ export function applyCode(text: string, tests: SourceTest[]) {
     const seen = new Map<number, string>();
     for (const [rawCode, spec] of Object.entries(e.map || {})) {
       const code = rawCode.trim().toUpperCase();
-      if (!getChapter(code)) { warnings.push(`${test.title}: unknown chapter code "${rawCode}".`); continue; }
+      const ch = getChapter(code);
+      if (!ch) { warnings.push(`${test.title}: unknown chapter code "${rawCode}".`); continue; }
+      if (PAPERS[ch.paper].exam !== examOf(test.series_id)) { warnings.push(`${test.title}: "${code}" is not a ${examOf(test.series_id).toUpperCase()} chapter, skipped.`); continue; }
       for (const part of String(Array.isArray(spec) ? spec.join(',') : spec).split(',')) {
         if (!part.trim()) continue;
         const m = /^\s*(\d+)\s*(?:[-–]\s*(\d+))?\s*$/.exec(part);
@@ -76,7 +78,7 @@ export function planSets(sources: SourceTest[], existing: SetRow[]) {
   const pool = new Map<string, Map<string, any>>(); // series|code -> question key -> question
   for (const t of [...sources].sort((a, b) => a.id - b.id)) {
     t.questions.forEach((q, i) => {
-      if (!q.chapter || !getChapter(q.chapter)) return;
+      if (!q.chapter || !getChapter(q.chapter) || PAPERS[getChapter(q.chapter)!.paper].exam !== examOf(t.series_id)) return;
       const k = `${t.series_id}|${q.chapter}`;
       if (!pool.has(k)) pool.set(k, new Map());
       // The same question in two papers appears once.
@@ -88,7 +90,7 @@ export function planSets(sources: SourceTest[], existing: SetRow[]) {
 
   const groups = new Set(Array.from(pool.keys()));
   for (const r of existing) {
-    const p = parseSetTitle(r.title);
+    const p = parseSetTitle(r.title, examOf(r.series_id));
     if (p) groups.add(`${r.series_id}|${p.chapter.code}`);
   }
 
@@ -98,8 +100,8 @@ export function planSets(sources: SourceTest[], existing: SetRow[]) {
     const [series_id, code] = g.split('|');
     const chapter = CHAPTERS.find((c) => c.code === code)!;
     const rows = existing
-      .filter((r) => r.series_id === series_id && parseSetTitle(r.title)?.chapter.code === code)
-      .sort((a, b) => parseSetTitle(a.title)!.set - parseSetTitle(b.title)!.set);
+      .filter((r) => r.series_id === series_id && parseSetTitle(r.title, examOf(series_id))?.chapter.code === code)
+      .sort((a, b) => parseSetTitle(a.title, examOf(series_id))!.set - parseSetTitle(b.title, examOf(series_id))!.set);
     const fresh = new Map(Array.from(pool.get(g)?.values() || []).map((q) => [q.src as string, q]));
     const ordered: any[] = [];
     for (const old of rows.flatMap((r) => r.questions)) {
@@ -116,7 +118,7 @@ export function planSets(sources: SourceTest[], existing: SetRow[]) {
       const reset = Boolean(row && row.questions.some((q, i) => questions[i]?.src !== q.src));
       plan.push({ id: row?.id ?? null, series_id, chapter, title, questions, reset });
     }
-    rows.filter((r) => parseSetTitle(r.title)!.set > count).forEach((r) => remove.push(r.id));
+    rows.filter((r) => parseSetTitle(r.title, examOf(series_id))!.set > count).forEach((r) => remove.push(r.id));
   }
   return { plan, remove };
 }

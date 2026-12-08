@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { getChapter, isChapterTest, PaperKind } from '@/lib/chapters';
+import { PAPERS, PaperKind, examOf, getChapter, isChapterTest } from '@/lib/chapters';
 import { isPyqTest } from '@/lib/exams';
 
 export const dynamic = 'force-dynamic';
@@ -22,15 +22,16 @@ export async function GET(req: Request) {
 
     const bank: Record<string, number> = {};
     const pyqSum: Record<string, number> = {};
-    const papers: Record<PaperKind, number> = { maths: 0, gat: 0 };
+    const papers: Record<PaperKind, number> = { maths: 0, gat: 0, eng: 0, gk: 0, emaths: 0 };
+    const exam = examOf(series);
     for (const t of data || []) {
-      const codes = (t.questions as any[]).map((q) => q.chapter).filter((c) => c && getChapter(c)) as string[];
+      const codes = (t.questions as any[]).map((q) => q.chapter).filter((c) => c && getChapter(c) && PAPERS[getChapter(c)!.paper].exam === exam) as string[];
       if (isChapterTest(t)) {
         codes.forEach((c) => (bank[c] = (bank[c] || 0) + 1));
       } else if (isPyqTest(t) && codes.length >= (t.questions as any[]).length * 0.9) {
         // Only (almost) fully tagged papers count, so the average is not pulled down.
         const kind = getChapter(codes[0])!.paper;
-        if (codes.length < (kind === 'maths' ? 100 : 125)) continue;
+        if (codes.length < PAPERS[kind].questions * 0.83) continue;
         papers[kind]++;
         codes.forEach((c) => (pyqSum[c] = (pyqSum[c] || 0) + 1));
       }
