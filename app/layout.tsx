@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { Footer } from '@/components/Footer';
 import { ReferralClaim } from '@/components/ReferralClaim';
@@ -7,11 +7,19 @@ import { AuthGate } from '@/components/onboarding/AuthGate';
 import { ActivityTracker } from '@/components/ActivityTracker';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
 import { DownloadAppButton } from '@/components/DownloadAppButton';
+import { ServiceWorker } from '@/components/ServiceWorker';
 
 export const metadata: Metadata = {
   title: 'SSB Arena — SSB Simulator for PPDT, OIR & Lecturette',
   description:
     'The SSB simulator: real 30-second PPDT perception, paper story writing, 1-minute voice narration with live transcription, timed OIR speed drills, Lecturette assessment and OLQ analysis.',
+  applicationName: 'SSB Arena',
+  appleWebApp: { capable: true, title: 'SSB Arena', statusBarStyle: 'black-translucent' },
+  icons: { icon: [{ url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }] },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#090D16',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -20,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-screen flex flex-col bg-[#090D16] text-slate-100 antialiased">
         <ReferralClaim />
         <VisitTracker />
+        <ServiceWorker />
         <div className="flex-1">
           <AuthGate>
             {children}

@@ -13,3 +13,12 @@ next-env.d.ts
 
 .DS_Store
 *.tsbuildinfo
+
+# Android (Play Store app): build output and signing keys - never commit keys
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+*.jks
+*.keystore
+!mobile/signing/debug.keystore

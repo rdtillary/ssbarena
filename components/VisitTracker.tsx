@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import { isInstalledApp } from '@/lib/play-app';
 
 // Sends one anonymous "visit" per browser session.
 export function VisitTracker() {
@@ -9,8 +10,7 @@ export function VisitTracker() {
       if (window.location.pathname.startsWith('/admin')) return;
 
       // Inside the installed app, also count the device (once per session).
-      const cap = (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor;
-      if (cap?.isNativePlatform?.() && !sessionStorage.getItem('ssb_app_logged')) {
+      if (isInstalledApp() && !sessionStorage.getItem('ssb_app_logged')) {
         let device = localStorage.getItem('ssb_visitor_id');
         if (!device) {
           device = crypto.randomUUID();

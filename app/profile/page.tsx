@@ -272,6 +272,12 @@ export default function ProfilePage() {
                 ))}
               </div>
             )}
+
+            <p className="pt-4 text-center text-[11px] text-slate-500">
+              <Link href="/delete-account" className="underline hover:text-red-400">
+                Delete my account
+              </Link>
+            </p>
           </>
         )}
       </main>

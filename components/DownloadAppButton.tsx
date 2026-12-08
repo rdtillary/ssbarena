@@ -3,16 +3,17 @@
 import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Download, X } from 'lucide-react';
+import { isInstalledApp } from '@/lib/play-app';
 
 export function DownloadAppButton() {
   const pathname = usePathname();
   const [showApk, setShowApk] = useState(false);
   const [open, setOpen] = useState(false);
 
-  // Offer the APK only in a browser, not inside the Android app itself.
+  // Offer the APK only in a browser, never inside an installed app
+  // (Google Play does not allow an app to offer another APK download).
   useEffect(() => {
-    const cap = (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor;
-    setShowApk(!cap?.isNativePlatform?.());
+    setShowApk(!isInstalledApp());
   }, []);
 
   // Hidden on WAT, TAT and SRT drills so it never covers the word or the Next button.
