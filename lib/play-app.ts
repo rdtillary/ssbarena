@@ -20,9 +20,24 @@ export function isPlayApp(): boolean {
   }
 }
 
+// True inside the old sideloaded APK (the "Download App" Capacitor wrapper). Besides
+// window.Capacitor, which only exists when the app could add its script to the page (not on
+// a page a service worker served), it checks window.androidBridge, which the app's WebView
+// always provides.
+export function isOldApkApp(): boolean {
+  if (typeof window === 'undefined') return false;
+  const w = window as { Capacitor?: { isNativePlatform?: () => boolean }; androidBridge?: unknown };
+  return Boolean(w.Capacitor?.isNativePlatform?.()) || typeof w.androidBridge !== 'undefined';
+}
+
+// True in any Android WebView: the old APK, and in-app browsers such as Instagram's.
+// Their user agent has "; wv)". The service worker is kept out of all of them.
+export function isAndroidWebView(): boolean {
+  if (typeof window === 'undefined') return false;
+  return /;\s*wv\)/.test(navigator.userAgent) || isOldApkApp();
+}
+
 // True inside either installed Android app: the old sideloaded Capacitor APK or the Play app.
 export function isInstalledApp(): boolean {
-  if (typeof window === 'undefined') return false;
-  const cap = (window as { Capacitor?: { isNativePlatform?: () => boolean } }).Capacitor;
-  return Boolean(cap?.isNativePlatform?.()) || isPlayApp();
+  return isOldApkApp() || isPlayApp();
 }
