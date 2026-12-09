@@ -3,8 +3,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useParams } from 'next/navigation';
 import Link from 'next/link';
-import { ArrowLeft, AlertTriangle, CheckCircle2, Share2 } from 'lucide-react';
+import { ArrowLeft, AlertTriangle, CheckCircle2 } from 'lucide-react';
 import { ProUpsellMarker } from '@/components/ProUpsellPopup';
+import { ResultScorecard } from '@/components/ResultScorecard';
 import { createClient } from '@/lib/supabase/client';
 import { DEFAULT_OIR_SETS } from '@/lib/seed-data';
 import { OIRSet } from '@/lib/types';
@@ -134,15 +135,7 @@ export default function OIRDrillPage() {
     0
   );
 
-  const shareOnWhatsApp = () => {
-    const timeUsed = oirSet.duration_seconds - totalSecondsLeft;
-    const mins = Math.floor(timeUsed / 60);
-    const secs = timeUsed % 60;
-    const text = encodeURIComponent(
-      `🎯 SSB Arena OIR Drill Score: ${score}/${questions.length} in ${mins}m ${secs}s!\nCan you beat my OIR speed? Practice free: ${window.location.origin}`
-    );
-    window.open(`https://wa.me/?text=${text}`, '_blank');
-  };
+  const secondsUsed = oirSet.duration_seconds - totalSecondsLeft;
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-6 space-y-5">
@@ -240,13 +233,11 @@ export default function OIRDrillPage() {
                 Score: {score} / {questions.length}
               </h2>
             </div>
-            <button
-              onClick={shareOnWhatsApp}
-              className="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black flex items-center gap-1.5"
-            >
-              <Share2 className="w-4 h-4" /> Challenge Group on WhatsApp
-            </button>
           </div>
+
+          <ResultScorecard
+            data={{ kind: 'OIR', correct: score, total: questions.length, secondsUsed, title: oirSet.title }}
+          />
 
           <div className="space-y-3">
             {questions.map((q, idx) => {

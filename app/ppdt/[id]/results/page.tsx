@@ -9,6 +9,8 @@ import { DEFAULT_PPDT_SCENARIOS } from '@/lib/seed-data';
 import { PPDTScenario, UserAttempt } from '@/lib/types';
 import { OlqAnalysis } from '@/components/OlqAnalysis';
 import { RecommendationMeter } from '@/components/RecommendationMeter';
+import { ResultScorecard } from '@/components/ResultScorecard';
+import { OLQS } from '@/lib/olq';
 
 const BREAKDOWN_LABELS: Record<string, [string, number]> = {
   heroClarity: ['Hero clarity', 10],
@@ -105,6 +107,23 @@ export default function PPDTResultsPage() {
           totalScore={att.total_score}
           maxScore={att.max_score}
           recommendation={att.payload.recommendation}
+        />
+      )}
+
+      {att.total_score > 0 && (
+        <ResultScorecard
+          data={{
+            kind: 'PPDT',
+            olqAverage: att.payload?.olq?.scores
+              ? Math.round(OLQS.reduce((sum, q) => sum + (att.payload.olq.scores[q] ?? 0), 0) / OLQS.length)
+              : null,
+            olqScores: att.payload?.olq?.scores,
+            totalScore: att.total_score,
+            storyScore: att.story_score,
+            narrationScore: att.narration_score,
+            recommendationLevel: att.payload?.recommendation?.level,
+            title: scenario.title,
+          }}
         />
       )}
 

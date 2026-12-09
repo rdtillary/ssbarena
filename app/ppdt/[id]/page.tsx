@@ -20,6 +20,8 @@ import { HazyProjectorCanvas } from '@/components/HazyProjectorCanvas';
 import { VoiceWave } from '@/components/VoiceWave';
 import { OlqAnalysis } from '@/components/OlqAnalysis';
 import { RecommendationMeter } from '@/components/RecommendationMeter';
+import { ResultScorecard } from '@/components/ResultScorecard';
+import { OLQS } from '@/lib/olq';
 import { PICTURE_KEY, readPlan, writePlan } from '@/lib/custom-test';
 
 type Phase =
@@ -1051,6 +1053,20 @@ export default function PPDTSimulatorPage() {
                   {report.recommendation && (
                     <RecommendationMeter totalScore={report.totalScore} maxScore={60} recommendation={report.recommendation} />
                   )}
+                  <ResultScorecard
+                    data={{
+                      kind: 'PPDT',
+                      olqAverage: report.olq
+                        ? Math.round(OLQS.reduce((sum, q) => sum + (report.olq!.scores[q] ?? 0), 0) / OLQS.length)
+                        : null,
+                      olqScores: report.olq?.scores,
+                      totalScore: report.totalScore,
+                      storyScore: report.storyScore,
+                      narrationScore: report.narrationScore,
+                      recommendationLevel: report.recommendation?.level,
+                      title: scenario.title,
+                    }}
+                  />
                   {report.olq && <OlqAnalysis olq={report.olq} />}
 
                   {scenario.recommended_story && <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
