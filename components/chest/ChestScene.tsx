@@ -16,6 +16,7 @@ export type ChestSceneHandle = {
 type Props = {
   front: HTMLCanvasElement;
   back: HTMLCanvasElement;
+  inner: HTMLCanvasElement;
   frontNormal: HTMLCanvasElement;
   backNormal: HTMLCanvasElement;
   onInteract?: () => void;
@@ -29,7 +30,7 @@ const SEG_X = 40;
 const SEG_Y = 52;
 
 export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScene(
-  { front, back, frontNormal, backNormal, onInteract, onShadow, className },
+  { front, back, inner, frontNormal, backNormal, onInteract, onShadow, className },
   ref
 ) {
   const host = useRef<HTMLDivElement>(null);
@@ -93,11 +94,17 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
     };
     const frontMap = tex(front, true);
     const backMap = tex(back, true);
+    const innerMap = tex(inner, true);
     const frontN = tex(frontNormal, false);
     const backN = tex(backNormal, false);
 
-    const geo = new THREE.PlaneGeometry(W, H, SEG_X, SEG_Y);
-    const base = Float32Array.from(geo.attributes.position.array as Float32Array);
+    // Two panels of the same shape, front and back, joined over the shoulders like the real bib.
+    const D = 0.3; // gap between the panels (the wearer's body)
+    const frontGeo = new THREE.PlaneGeometry(W, H, SEG_X, SEG_Y);
+    const backGeo = new THREE.PlaneGeometry(W, H, SEG_X, SEG_Y);
+    backGeo.rotateY(Math.PI); // faces backwards, reads correctly from behind
+    const frontBase = Float32Array.from(frontGeo.attributes.position.array as Float32Array);
+    const backBase = Float32Array.from(backGeo.attributes.position.array as Float32Array);
     const mat = (map: THREE.Texture, nm: THREE.Texture, side: THREE.Side) =>
       new THREE.MeshStandardMaterial({
         map,
@@ -111,31 +118,51 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
         alphaToCoverage: true,
         transparent: false,
       });
-    const frontMat = mat(frontMap, frontN, THREE.FrontSide);
-    const backMat = mat(backMap, backN, THREE.BackSide);
+    const mats = [
+      mat(frontMap, frontN, THREE.FrontSide),
+      mat(innerMap, backN, THREE.BackSide),
+      mat(backMap, backN, THREE.FrontSide),
+      mat(innerMap, backN, THREE.BackSide),
+    ];
     const bib = new THREE.Group();
-    bib.add(new THREE.Mesh(geo, frontMat), new THREE.Mesh(geo, backMat));
+    const body = new THREE.Group();
+    body.position.z = D / 2; // spin around the middle of the bib
+    body.add(
+      new THREE.Mesh(frontGeo, mats[0]),
+      new THREE.Mesh(frontGeo, mats[1]),
+      new THREE.Mesh(backGeo, mats[2]),
+      new THREE.Mesh(backGeo, mats[3])
+    );
+    bib.add(body);
     scene.add(bib);
 
-    // ---- cloth shape: wraps round a chest, straps fall back over the shoulders, soft wrinkles ----
-    const pos = geo.attributes.position as THREE.BufferAttribute;
+    // ---- cloth shape: wraps round a chest, straps meet over the shoulders, soft wrinkles ----
     let spinVel = 0;
-    const shape = (t: number) => {
+    const panel = (geo: THREE.PlaneGeometry, base: Float32Array, back: boolean, t: number) => {
+      const pos = geo.attributes.position as THREE.BufferAttribute;
       const sway = reduced ? 0 : 1;
+      const trail = Math.max(-0.12, Math.min(0.12, spinVel * 0.9));
       for (let i = 0; i < pos.count; i++) {
         const x = base[i * 3];
         const y = base[i * 3 + 1];
         const v = (H / 2 - y) / H; // 0 top .. 1 bottom
-        let z = -0.75 * x * x; // chest curve
-        if (v < 0.36) z -= Math.pow((0.36 - v) / 0.36, 2) * 0.16; // straps lean back over shoulders
-        z += 0.006 * Math.sin(x * 13 + y * 4) + 0.004 * Math.sin(y * 21 - x * 6);
+        let z = back ? -D + 0.5 * x * x : -0.6 * x * x; // chest and back curves
+        z += (back ? -1 : 1) * (0.006 * Math.sin(x * 13 + y * 4) + 0.004 * Math.sin(y * 21 - x * 6));
+        if (v < 0.36) {
+          const w = Math.pow((0.36 - v) / 0.36, 2); // straps rise to meet over the shoulder
+          z = z * (1 - w) - (D / 2) * w;
+        }
         const flow = v * v;
         z += sway * flow * (0.012 * Math.sin(t * 1.4 + x * 5 + y * 2) + 0.006 * Math.sin(t * 2.3 - x * 9));
-        z -= Math.max(-0.12, Math.min(0.12, spinVel * 0.9)) * x * Math.abs(x) * (0.4 + v); // edges trail when spun
+        z -= trail * x * Math.abs(x) * (0.4 + v); // edges trail when spun
         pos.setZ(i, z);
       }
       pos.needsUpdate = true;
       geo.computeVertexNormals();
+    };
+    const shape = (t: number) => {
+      panel(frontGeo, frontBase, false, t);
+      panel(backGeo, backBase, true, t);
     };
     shape(0);
 
@@ -337,15 +364,16 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
       window.removeEventListener('pointerup', up);
       window.removeEventListener('pointercancel', up);
       api.current = null;
-      geo.dispose();
-      [frontMat, backMat].forEach((m) => m.dispose());
-      [frontMap, backMap, frontN, backN, envTex].forEach((t) => t.dispose());
+      frontGeo.dispose();
+      backGeo.dispose();
+      mats.forEach((m) => m.dispose());
+      [frontMap, backMap, innerMap, frontN, backN, envTex].forEach((t) => t.dispose());
       pmrem.dispose();
       renderer.dispose();
       renderer.domElement.remove();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [front, back, frontNormal, backNormal]);
+  }, [front, back, inner, frontNormal, backNormal]);
 
   return <div ref={host} className={className} />;
 });

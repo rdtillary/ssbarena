@@ -11,7 +11,7 @@ import { download, poster, shareFile, toBlob, type PosterInfo } from './share';
 import type { ChestSceneHandle } from './ChestScene';
 
 
-type Canvases = { front: HTMLCanvasElement; back: HTMLCanvasElement; frontNormal: HTMLCanvasElement; backNormal: HTMLCanvasElement; base: HTMLCanvasElement };
+type Canvases = { front: HTMLCanvasElement; back: HTMLCanvasElement; inner: HTMLCanvasElement; frontNormal: HTMLCanvasElement; backNormal: HTMLCanvasElement; base: HTMLCanvasElement };
 
 export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => void; onGoPro: () => void }) {
   const chest = useChest();
@@ -45,10 +45,12 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
       const front = mk();
       paintFront(front, base, []);
       const back = mk();
-      paintBack(back, no, pro);
-      const frontNormal = paintNormal(Math.round(width / 2), no, pro, false);
-      const backNormal = paintNormal(Math.round(width / 2), no, pro, true);
-      setCv({ front, back, frontNormal, backNormal, base });
+      paintBack(back, 'outer');
+      const inner = mk();
+      paintBack(inner, 'inner');
+      const frontNormal = paintNormal(Math.round(width / 2), no, pro);
+      const backNormal = paintNormal(Math.round(width / 2), '', false);
+      setCv({ front, back, inner, frontNormal, backNormal, base });
     })();
     return () => {
       off = true;

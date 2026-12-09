@@ -597,58 +597,54 @@ function inkLayer(w: number, h: number) {
   return inkCanvas;
 }
 
-/** The back: same number (real bibs carry it on both sides) and a small woven label. Drawn mirrored. */
-export function paintBack(canvas: HTMLCanvasElement, no: string, pro: boolean) {
+/** The back panel: plain cloth with SSB ARENA printed across the back ("outer"), or the plain inside ("inner"). */
+export function paintBack(canvas: HTMLCanvasElement, mode: 'outer' | 'inner') {
   const ctx = canvas.getContext('2d')!;
   const k = canvas.width / BIB_W;
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-  ctx.setTransform(-k, 0, 0, k, canvas.width, 0);
+  ctx.setTransform(k, 0, 0, k, 0, 0);
   ctx.save();
   ctx.clip(bibPath());
-  cloth(ctx, 99);
-  ctx.fillStyle = 'rgba(0,0,0,0.035)';
-  ctx.fillRect(0, 0, BIB_W, BIB_H);
+  cloth(ctx, mode === 'outer' ? 99 : 41);
+  if (mode === 'inner') {
+    ctx.fillStyle = 'rgba(120,110,95,0.06)';
+    ctx.fillRect(0, 0, BIB_W, BIB_H);
+  }
   hem(ctx);
-  drawNumberPatch(ctx, no, false);
-  // woven brand label at the back neck
-  ctx.save();
-  ctx.translate(500, 520);
-  ctx.shadowColor = 'rgba(0,0,0,0.25)';
-  ctx.shadowBlur = 4;
-  ctx.fillStyle = '#111827';
-  ctx.beginPath();
-  ctx.roundRect(-92, -26, 184, 52, 5);
-  ctx.fill();
-  ctx.shadowColor = 'transparent';
-  ctx.strokeStyle = '#f59e0b';
-  ctx.lineWidth = 1.5;
-  ctx.setLineDash([4, 3]);
-  ctx.strokeRect(-84, -19, 168, 38);
-  ctx.setLineDash([]);
-  ctx.fillStyle = '#fbbf24';
-  ctx.font = '400 26px ChestNumber, sans-serif';
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('SSB ARENA', 0, 1);
-  ctx.restore();
-  if (pro) {
-    ctx.fillStyle = '#b3141c';
-    ctx.font = '400 22px ChestNumber, sans-serif';
+  if (mode === 'outer') {
     ctx.textAlign = 'center';
-    ctx.fillText('PRO', 500, 580);
+    ctx.textBaseline = 'middle';
+    ctx.font = '400 118px ChestNumber, sans-serif';
+    ctx.globalCompositeOperation = 'multiply';
+    ctx.fillStyle = '#16213d';
+    spacedText(ctx, 'SSB', 500, 790, 18);
+    ctx.fillText('ARENA', 500, 930);
+    ctx.globalCompositeOperation = 'source-over';
   }
   ctx.restore();
 }
 
+function spacedText(ctx: CanvasRenderingContext2D, text: string, cx: number, y: number, spacing: number) {
+  const chars = text.split('');
+  const widths = chars.map((c) => ctx.measureText(c).width);
+  let x = cx - (widths.reduce((a, b) => a + b, 0) + spacing * (chars.length - 1)) / 2;
+  ctx.textAlign = 'left';
+  chars.forEach((c, i) => {
+    ctx.fillText(c, x, y);
+    x += widths[i] + spacing;
+  });
+  ctx.textAlign = 'center';
+}
+
 /** Height map (patches raised, stitches sunk, weave) turned into a tangent-space normal map. */
-export function paintNormal(width: number, no: string, pro: boolean, mirrored: boolean) {
+export function paintNormal(width: number, no: string, pro: boolean) {
   const h = document.createElement('canvas');
   h.width = width;
   h.height = Math.round((width * BIB_H) / BIB_W);
   const ctx = h.getContext('2d')!;
   const k = width / BIB_W;
-  ctx.setTransform(mirrored ? -k : k, 0, 0, k, mirrored ? width : 0, 0);
+  ctx.setTransform(k, 0, 0, k, 0, 0);
   ctx.fillStyle = '#808080';
   ctx.fillRect(0, 0, BIB_W, BIB_H);
   ctx.save();
@@ -669,7 +665,8 @@ export function paintNormal(width: number, no: string, pro: boolean, mirrored: b
   // raised patches
   ctx.filter = `blur(${1.5 * k}px)`;
   ctx.fillStyle = '#c8c8c8';
-  const L = numberLayout(ctx, no, pro && !mirrored);
+  if (no) {
+  const L = numberLayout(ctx, no, pro);
   ctx.font = `400 ${L.size}px ChestNumber, 'Arial Black', Impact, sans-serif`;
   ctx.textBaseline = 'middle';
   let x = 500 - L.w / 2;
@@ -677,7 +674,8 @@ export function paintNormal(width: number, no: string, pro: boolean, mirrored: b
     ctx.fillText(ch, x, L.cy + L.size * 0.02);
     x += ctx.measureText(ch).width + 14;
   }
-  if (pro && !mirrored) ctx.fill(crossPath());
+  }
+  if (no && pro) ctx.fill(crossPath());
   ctx.filter = 'none';
   ctx.setLineDash([]);
 
