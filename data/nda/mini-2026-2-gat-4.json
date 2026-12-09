@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-II GAT Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1364,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q091.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "In humans, the exit of partially digested food from the stomach into the small intestine is regulated by which one of the following structures/processes ?",
+   "options": [
+    "Peristalsis",
+    "Muscular walls of stomach",
+    "Sphincter muscle",
+    "Villi in small intestine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q093.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following is not a part of the hindbrain of human beings ?",
+   "options": [
+    "Medulla",
+    "Pons",
+    "Corpus callosum",
+    "Cerebellum"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q095.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q096.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "A flower typically is composed of :",
+   "options": [
+    "Stomata, Cotyledon, Petals, Sepals",
+    "Carpels, Sepals, Petals, Cambium",
+    "Carpels, Stamens, Petals, Sepals",
+    "Petals, Sepals, Perianth, Root cap"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following organelles is found in both prokaryotic and eukaryotic cells ?",
+   "options": [
+    "Nucleus",
+    "Mitochondria",
+    "Ribosome",
+    "Golgi complex"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following is not a connective tissue in the human body ?",
+   "options": [
+    "Cardiac muscle",
+    "Cartilage",
+    "Blood",
+    "Bone"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following is not a characteristic of an insect-pollinated plant ?",
+   "options": [
+    "Brightly coloured and fragrant flowers",
+    "Light and small pollen grains",
+    "Sticky and/or spiny pollen grains",
+    "Presence of nectar in a flower"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Consider the following States :\nI. Tripura\nII. Chhattisgarh\nIII. Assam\nIV. Odisha\nHow many of the States given above have jute mills ?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following is classified under the physical processes of weathering ?",
+   "options": [
+    "Water pressure",
+    "Oxidation",
+    "Carbonation",
+    "Hydration"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q103.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q104.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q105.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q106.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q107.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "The Hawaiian volcanoes are the most famous examples of :",
+   "options": [
+    "Flood basalt provinces",
+    "Calderas",
+    "Composite volcanoes",
+    "Shield volcanoes"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q109.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q110.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q111.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q112.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "In the southern hemisphere, trade winds blow from :",
+   "options": [
+    "North-East to South-West",
+    "South-East to North-West",
+    "North-West to South-East",
+    "South-West to North-East"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following statements regarding the structure of the atmosphere :\nI. The average height of the troposphere is higher nearer the poles than at the equator.\nII. The mesosphere contains the ozone layer.\nIII. Radio waves transmitted from the Earth are reflected to the Earth by the ionosphere.\nIV. In the mesosphere, temperature decreases with an increase in altitude.\nWhich of the statements given above are correct ?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "III and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following oceanic currents :\nI. Oyashio\nII. Canaries\nIII. Labrador\nIV. Kuroshio\nV.  Benguela\nVI. Alaska VII. Humboldt\nHow many of the above are Pacific Ocean currents ?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q116.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "A prolonged period of inadequate rainfall marked with mal-distribution of the same over time and space is known as :",
+   "options": [
+    "Agricultural drought",
+    "Hydrological drought",
+    "Ecological drought",
+    "Meteorological drought"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which group of landlocked states shares a boundary with Madhya Pradesh ?",
+   "options": [
+    "Rajasthan, Uttar Pradesh, Chhattisgarh, Maharashtra and Gujarat only",
+    "Rajasthan, Uttar Pradesh, Jharkhand and Chhattisgarh only",
+    "Rajasthan, Uttar Pradesh, Jharkhand, Chhattisgarh, Maharashtra and Gujarat",
+    "Rajasthan, Uttar Pradesh and Chhattisgarh only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q119.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q120.png",
+   "chapter": "F1"
+  }
+ ]
+}

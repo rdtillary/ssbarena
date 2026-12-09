@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-II GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1363,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q061.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q062.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "Two conducting wires made of the same material have lengths L and 1·2 L. If the volume of the longer wire is half that of the shorter wire, then what is the electric resistance of the longer wire in comparison with the shorter wire ?",
+   "options": [
+    "288% larger",
+    "200% larger",
+    "188% larger",
+    "108% larger"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q064.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q065.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q066.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q067.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "Two astronauts X and Y float in deep space far from external forces. Initially, they are at rest relative to one another. X throws a tool towards Y. Consider the two astronauts and the tool as one system.\nWhich one of the following statements is correct ?",
+   "options": [
+    "The centre of mass of the system moves towards Y.",
+    "X moves and the centre of mass of the system follows him.",
+    "The centre of mass follows the tool.",
+    "The centre of mass remains fixed."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q069.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q070.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q071.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q072.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q073.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q074.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q075.png",
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q076.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q077.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q078.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "In a dry test tube, 2 mL of HCl (0·1 N) is taken. To this, 4 mL of NaOH (0·1 N) is added. The solution is stirred well, followed by the addition of 2 drops of phenolphthalein. What will be the colour of the solution ?",
+   "options": [
+    "Colourless",
+    "Red",
+    "Pink",
+    "Blue"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q080.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q081.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q082.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q083.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All four -A)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q084.png",
+   "chapter": "D4"
+  },
+  {
+   "q": "What are the approximate percentages by mass of nitrogen and hydrogen respectively in urea ?",
+   "options": [
+    "43% and 5%",
+    "47% and 5%",
+    "43% and 7%",
+    "47% and 7%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Coconut oil upon hydrolysis with potassium hydroxide gives :",
+   "options": [
+    "Free fatty acids and sodium hydroxide",
+    "Glycerol and sodium salts of fatty acids",
+    "Glycol and potassium salts of fatty acids",
+    "Glycerol and potassium salts of fatty acids"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q087.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q088.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q089.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All four -A)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q090.png",
+   "chapter": "D5"
+  }
+ ]
+}

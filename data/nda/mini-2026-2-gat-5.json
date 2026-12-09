@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-II GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1365,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q121.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "Shortughai, a Harappan trading post in Afghanistan, was important to the Harappans for the possible supply of :",
+   "options": [
+    "Conch shells",
+    "Iron",
+    "Copper",
+    "Lapis lazuli and camel"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q123.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q124.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Which one of the following inscriptions records the history of a guild of silk weavers ?",
+   "options": [
+    "The Hathigumpha inscription",
+    "The Mandasor inscription",
+    "The Kudumiyamalai inscription",
+    "The Udayagiri Cave inscription"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q126.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q127.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q128.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q129.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q130.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All four"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q131.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q132.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q133.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q134.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following Five-Year Plan documents was titled as ‘Towards Faster and More Inclusive Growth’ ?",
+   "options": [
+    "Eighth Plan",
+    "Ninth Plan",
+    "Tenth Plan",
+    "Eleventh Plan"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q136.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one of the following is neither a constitutional nor a statutory body ?",
+   "options": [
+    "Finance Commission",
+    "NITI Aayog",
+    "National Green Tribunal",
+    "Union Public Service Commission"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one of the following committees recommended constitutional recognition for local bodies ?",
+   "options": [
+    "K. Hanumanthaiah Committee",
+    "Veerappa Moily Committee",
+    "P.K. Thungon Committee",
+    "Kasturirangan Committee"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q139.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q140.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q141.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Ramanujan Fellowship is an initiative of the Department of Science & Technology, Government of India. It was launched under the:",
+   "options": [
+    "Research, Development and Innovation Fund",
+    "Anusandhan National Research Foundation",
+    "National Quantum Mission",
+    "National Supercomputing Mission"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q144.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which two countries signed a $ 2·6 billion uranium supply agreement in March 2026 ?",
+   "options": [
+    "India and Russia",
+    "India and Canada",
+    "India and Australia",
+    "Australia and Canada"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q146.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q147.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q148.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q149.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-gat/q150.png",
+   "chapter": "J1"
+  }
+ ]
+}

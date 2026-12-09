@@ -1,0 +1,1572 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "Mathematics",
+ "title": "NDA 2026-II Mathematics Paper I",
+ "duration_minutes": 150,
+ "marks_correct": 2.5,
+ "marks_wrong": 0.8333,
+ "is_free": false,
+ "sort_order": 35,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q001.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q002.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q003.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/4",
+    "1/2",
+    "1",
+    "2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q004.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q005.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q006.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q007.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q008.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q009.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/2",
+    "1",
+    "3/2",
+    "2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q010.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/4",
+    "1/2",
+    "1",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q011.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q012.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1",
+    "4/5",
+    "3/5",
+    "1/2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q013.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/2",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q014.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q015.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q016.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q017.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q018.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q019.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q020.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q021.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q022.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q023.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "256",
+    "244",
+    "232",
+    "220"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q024.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q025.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q026.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q027.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q028.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q029.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q030.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "AP",
+    "GP",
+    "HP",
+    "Neither in AP nor in GP nor in HP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q031.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q032.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q033.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "2",
+    "4",
+    "8",
+    "16"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q034.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q035.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q036.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q037.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q038.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q039.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q040.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q041.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q042.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q043.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q044.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q045.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q046.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q047.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q048.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q049.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q050.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q051.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q052.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q053.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q054.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "3 units",
+    "14/5 units",
+    "13/5 units",
+    "2 units"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q055.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q056.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q057.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q058.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q059.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q060.png",
+   "chapter": "A7"
+  },
+  {
+   "q": "",
+   "options": [
+    "81",
+    "84",
+    "87",
+    "90"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q061.png",
+   "chapter": "A8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q062.png",
+   "chapter": "A8"
+  },
+  {
+   "q": "",
+   "options": [
+    "9 square units",
+    "12 square units",
+    "15 square units",
+    "18 square units"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q063.png",
+   "chapter": "A8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q064.png",
+   "chapter": "A8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q065.png",
+   "chapter": "A8"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q066.png",
+   "chapter": "A3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q067.png",
+   "chapter": "A3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q068.png",
+   "chapter": "A3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q069.png",
+   "chapter": "A3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q070.png",
+   "chapter": "A3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q071.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q072.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q073.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q074.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q075.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q076.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/3 square unit",
+    "2/3 square unit",
+    "1 square unit",
+    "4/3 square units"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q077.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q078.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q079.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q080.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q081.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q082.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q083.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q084.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q085.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q086.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q087.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q088.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q089.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q090.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q091.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q092.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q093.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q094.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "32 square units",
+    "24 square units",
+    "16 square units",
+    "12 square units"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q095.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q096.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q097.png",
+   "chapter": "A5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q098.png",
+   "chapter": "A6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q099.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q100.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "125",
+    "100",
+    "50",
+    "25"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q101.png",
+   "chapter": "A9"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q102.png",
+   "chapter": "A9"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q103.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q104.png",
+   "chapter": "A9"
+  },
+  {
+   "q": "",
+   "options": [
+    "5/1296",
+    "7/324",
+    "7/1296",
+    "5/324"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q105.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/3",
+    "2/3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q106.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q107.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q108.png",
+   "chapter": "A9"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q109.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "15%",
+    "20%",
+    "25%",
+    "30%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q110.png",
+   "chapter": "A9"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q111.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q112.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q113.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "0.88",
+    "0.84",
+    "0.28",
+    "0.16"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q114.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q115.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q116.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "14/75",
+    "15/76",
+    "16/75",
+    "16/15"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q117.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "5/84",
+    "1/14",
+    "1/7",
+    "19/84"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q118.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "5/21",
+    "10/21",
+    "11/21",
+    "17/21"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q119.png",
+   "chapter": "A10"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-2-maths/q120.png",
+   "chapter": "A10"
+  }
+ ]
+}
