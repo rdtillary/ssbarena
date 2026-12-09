@@ -41,3 +41,9 @@ export function isAndroidWebView(): boolean {
 export function isInstalledApp(): boolean {
   return isOldApkApp() || isPlayApp();
 }
+
+// Razorpay hides UPI inside an app's WebView unless told the app can open UPI apps.
+// The old APK opens upi:// links in the phone's UPI apps, so UPI is turned on there.
+export function razorpayAppOptions(): { webview_intent?: boolean } {
+  return isOldApkApp() ? { webview_intent: true } : {};
+}

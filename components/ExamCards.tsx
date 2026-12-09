@@ -6,6 +6,7 @@ import { GraduationCap, Languages, Zap, ShieldCheck, ChevronLeft, ChevronRight }
 import { FALLBACK_EXAM_IMAGE, SeriesInfo, seriesOpen } from '@/lib/exams';
 import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
+import { razorpayAppOptions } from '@/lib/play-app';
 import { isPhoneLogin } from '@/lib/login-id';
 
 const examDay = (d: string) =>
@@ -42,6 +43,7 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
       const checkout = new window.Razorpay({
         key: order.keyId,
         order_id: order.orderId,
+        ...razorpayAppOptions(),
         amount: order.amount,
         currency: order.currency,
         name: 'SSB Arena',

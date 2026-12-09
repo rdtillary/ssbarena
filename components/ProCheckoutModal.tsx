@@ -5,6 +5,7 @@ import React, { useEffect, useState } from 'react';
 import { X, CheckCircle2, ShieldCheck, Sparkles } from 'lucide-react';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
 import { createClient } from '@/lib/supabase/client';
+import { razorpayAppOptions } from '@/lib/play-app';
 
 declare global {
   interface Window {
@@ -131,6 +132,7 @@ export function ProCheckoutModal({
       const options = {
         key: data.keyId,
         subscription_id: data.subscriptionId,
+        ...razorpayAppOptions(),
         name: 'SSB Arena',
         description: `Pro Subscription: ₹${priceInr}/month (autopay, cancel any time)`,
         prefill: isPhoneLogin(userEmail) ? { contact: userEmail!.split('@')[0] } : { email: userEmail },
@@ -195,6 +197,7 @@ export function ProCheckoutModal({
       const rzp = new window.Razorpay({
         key: data.keyId,
         order_id: data.orderId,
+        ...razorpayAppOptions(),
         amount: data.amount,
         currency: data.currency,
         name: 'SSB Arena',
