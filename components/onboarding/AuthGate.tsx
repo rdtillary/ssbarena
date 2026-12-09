@@ -8,7 +8,8 @@ import { OnboardingQuiz } from './OnboardingQuiz';
 import './onboarding.css';
 
 // Legal and contact pages stay public (payment providers need to be able to read them).
-const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact'];
+// /start is the Instagram link-in-bio page: people see what they get before signing up.
+const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start'];
 
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {

@@ -348,10 +348,57 @@ function GrowthChart({ growth }: { growth: Growth }) {
   );
 }
 
+type Campaigns = {
+  ready: boolean;
+  rows: { key: string; source: string; medium: string; campaign: string; visitors: number; signups: number; pro: number }[];
+};
+
+// Visits and sign-ups from links with utm_ tags (Instagram bio, ManyChat DMs, reels).
+function CampaignTable({ campaigns }: { campaigns: Campaigns }) {
+  return (
+    <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+      <p className="text-xs font-bold text-white">Campaign links, last 60 days</p>
+      <p className="text-[10px] text-slate-500 mb-3">From links like /start?utm_source=instagram&amp;utm_campaign=ppdt</p>
+      {!campaigns.ready && (
+        <p className="text-xs text-amber-400 mb-2">Run the signup_sources SQL in Supabase to count sign-ups per link.</p>
+      )}
+      {campaigns.rows.length === 0 ? (
+        <p className="text-xs text-slate-400">No visits from tagged links yet.</p>
+      ) : (
+        <div className="overflow-x-auto">
+          <table className="w-full text-xs">
+            <thead>
+              <tr className="text-left text-[10px] uppercase text-slate-400">
+                <th className="py-1 pr-2">Source / medium</th>
+                <th className="py-1 pr-2">Campaign</th>
+                <th className="py-1 pr-2 text-right">Visitors</th>
+                <th className="py-1 pr-2 text-right">Sign-ups</th>
+                <th className="py-1 text-right">Pro now</th>
+              </tr>
+            </thead>
+            <tbody>
+              {campaigns.rows.map((r) => (
+                <tr key={r.key} className="border-t border-slate-800 text-slate-200">
+                  <td className="py-1.5 pr-2">{[r.source, r.medium].filter(Boolean).join(' / ') || '-'}</td>
+                  <td className="py-1.5 pr-2 font-bold text-white">{r.campaign || '-'}</td>
+                  <td className="py-1.5 pr-2 text-right">{r.visitors}</td>
+                  <td className="py-1.5 pr-2 text-right text-amber-400 font-bold">{r.signups}</td>
+                  <td className="py-1.5 text-right text-emerald-400 font-bold">{r.pro}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function AdminUserData({ view }: { view: 'analytics' | 'recordings' }) {
   const [growth, setGrowth] = useState<Growth | null>(null);
   const [stats, setStats] = useState<Stats | null>(null);
   const [app, setApp] = useState<{ ready: boolean; downloads: number; downloaders: number; appDevices: number } | null>(null);
+  const [campaigns, setCampaigns] = useState<Campaigns | null>(null);
   const [recs, setRecs] = useState<Item[]>([]);
   const [legacy, setLegacy] = useState<Item[]>([]);
   const [total, setTotal] = useState(0);
@@ -373,6 +420,7 @@ export function AdminUserData({ view }: { view: 'analytics' | 'recordings' }) {
       if (!res.ok) throw new Error(d.error || 'Could not load data');
       setStats(d.stats);
       setApp(d.app || null);
+      setCampaigns(d.campaigns || null);
       setGrowth(d.growth || null);
       setRecs(d.recordings || []);
       setLegacy(d.legacy || []);
@@ -503,6 +551,7 @@ export function AdminUserData({ view }: { view: 'analytics' | 'recordings' }) {
           </div>
 
           {growth && <GrowthChart growth={growth} />}
+          {campaigns && <CampaignTable campaigns={campaigns} />}
         </>
       )}
 

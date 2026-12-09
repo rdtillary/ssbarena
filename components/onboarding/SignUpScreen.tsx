@@ -1,10 +1,11 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createClient } from '@/lib/supabase/client';
 import { toLoginEmail } from '@/lib/login-id';
 import { Logo } from '@/components/Logo';
 import { StudentCounter } from '@/components/home/StudentCounter';
+import { isMetaInAppBrowser } from '@/lib/utm';
 
 export function SignUpScreen() {
   const [isSignUp, setIsSignUp] = useState(true);
@@ -12,6 +13,9 @@ export function SignUpScreen() {
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState('');
+  // Google blocks its sign-in inside Instagram's and Facebook's in-app browsers.
+  const [inApp, setInApp] = useState(false);
+  useEffect(() => setInApp(isMetaInAppBrowser()), []);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -46,7 +50,8 @@ export function SignUpScreen() {
   const google = async () => {
     await createClient().auth.signInWithOAuth({
       provider: 'google',
-      options: { redirectTo: `${window.location.origin}/` },
+      // Come back to the page that asked for sign-in, such as the free PPDT from an Instagram link.
+      options: { redirectTo: `${window.location.origin}${window.location.pathname}` },
     });
   };
 
@@ -93,8 +98,17 @@ export function SignUpScreen() {
           </button>
         </form>
 
-        <div className="ob-or">OR</div>
-        <button className="ob-button plain" type="button" onClick={google}>Continue with Google</button>
+        {inApp ? (
+          <p className="ob-sub" style={{ marginTop: 14 }}>
+            Google sign-in does not work inside Instagram. Sign up above with your mobile number, or open
+            this page in Chrome to use Google.
+          </p>
+        ) : (
+          <>
+            <div className="ob-or">OR</div>
+            <button className="ob-button plain" type="button" onClick={google}>Continue with Google</button>
+          </>
+        )}
         <button
           className="ob-link"
           type="button"

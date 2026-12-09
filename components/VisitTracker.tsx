@@ -2,8 +2,10 @@
 
 import { useEffect } from 'react';
 import { isInstalledApp } from '@/lib/play-app';
+import { captureUtm, utmQuery } from '@/lib/utm';
 
-// Sends one anonymous "visit" per browser session.
+// Sends one anonymous "visit" per browser session, plus one for each campaign link
+// (a URL with utm_ tags) opened in that session. Campaign visits keep their tags in the path.
 export function VisitTracker() {
   useEffect(() => {
     try {
@@ -25,17 +27,21 @@ export function VisitTracker() {
         }).catch(() => {});
       }
 
-      if (sessionStorage.getItem('ssb_visit_logged')) return;
+      const utm = captureUtm();
+      const utmKey = utm ? `ssb_visit_utm_${utmQuery(utm)}` : '';
+      if (sessionStorage.getItem('ssb_visit_logged') && (!utm || sessionStorage.getItem(utmKey))) return;
       let id = localStorage.getItem('ssb_visitor_id');
       if (!id) {
         id = crypto.randomUUID();
         localStorage.setItem('ssb_visitor_id', id);
       }
       sessionStorage.setItem('ssb_visit_logged', '1');
+      if (utm) sessionStorage.setItem(utmKey, '1');
+      const path = utm ? `${window.location.pathname}?${utmQuery(utm)}` : window.location.pathname;
       fetch('/api/track', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ visitor_id: id, path: window.location.pathname }),
+        body: JSON.stringify({ visitor_id: id, path }),
         keepalive: true,
       }).catch(() => {});
     } catch {}

@@ -186,8 +186,65 @@ export async function GET(req: Request) {
     appDevices: devices('app_open'),
   };
 
+  // ---- campaign links (utm-tagged visits and the sign-ups they brought), last 60 days ----
+  const since = new Date(now - 60 * DAY).toISOString();
+  type Row = { key: string; source: string; medium: string; campaign: string; visitors: Set<string>; signups: number; pro: number };
+  const byKey = new Map<string, Row>();
+  const row = (source: string, medium: string, campaign: string) => {
+    const key = `${source}|${medium}|${campaign}`;
+    let r = byKey.get(key);
+    if (!r) byKey.set(key, (r = { key, source, medium, campaign, visitors: new Set(), signups: 0, pro: 0 }));
+    return r;
+  };
+  for (let from = 0; ; from += 1000) {
+    const { data } = await admin
+      .from('site_visits')
+      .select('visitor_id, path')
+      .like('path', '%utm_%')
+      .gte('created_at', since)
+      .order('id')
+      .range(from, from + 999);
+    for (const v of data || []) {
+      const q = new URLSearchParams(String(v.path || '').split('?')[1] || '');
+      row(q.get('utm_source') || '', q.get('utm_medium') || '', q.get('utm_campaign') || '').visitors.add(v.visitor_id);
+    }
+    if (!data || data.length < 1000) break;
+  }
+  // Fails until the signup_sources SQL has been run.
+  const { data: srcRows, error: srcError } = await admin
+    .from('signup_sources')
+    .select('user_id, utm_source, utm_medium, utm_campaign')
+    .gte('created_at', since)
+    .limit(20000);
+  if (!srcError && srcRows?.length) {
+    const ids = srcRows.map((r: any) => r.user_id);
+    const paying = new Set<string>();
+    for (let i = 0; i < ids.length; i += 500) {
+      const { data: pros } = await admin
+        .from('profiles')
+        .select('id')
+        .in('id', ids.slice(i, i + 500))
+        .eq('is_pro', true)
+        .or(`pro_expires_at.is.null,pro_expires_at.gt.${new Date(now).toISOString()}`);
+      (pros || []).forEach((p: any) => paying.add(p.id));
+    }
+    for (const r of srcRows as any[]) {
+      const c = row(r.utm_source || '', r.utm_medium || '', r.utm_campaign || '');
+      c.signups++;
+      if (paying.has(r.user_id)) c.pro++;
+    }
+  }
+  const campaigns = {
+    ready: !srcError,
+    rows: Array.from(byKey.values())
+      .map(({ visitors, ...r }) => ({ ...r, visitors: visitors.size }))
+      .sort((a, b) => b.signups - a.signups || b.visitors - a.visitors)
+      .slice(0, 50),
+  };
+
   return NextResponse.json({
     app,
+    campaigns,
     growth: { days: growthDays, totalUsers: totalUsers || 0, activePro: activePro || 0, proReady: !proError },
     stats: {
       totalVisits: totalVisits || 0,
