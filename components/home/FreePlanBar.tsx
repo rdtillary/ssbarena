@@ -37,11 +37,23 @@ export function FreePlanBar({ used, total, lockedCount, onUpgrade }: Props) {
             style={{ width: `${Math.max(pct, 4)}%` }}
           />
         </div>
-        {lockedCount > 0 && (
-          <p className="mt-2 text-xs text-slate-400">
-            {lockedCount}+ more PPDT pictures and OIR sets are waiting in Pro.
-          </p>
-        )}
+        <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+          <span className="text-xs font-bold text-amber-400">Pro unlocks:</span>
+          {[
+            lockedCount > 0 ? `${lockedCount}+ PPDT & OIR sets` : 'All PPDT & OIR sets',
+            'TAT, WAT & SRT mocks',
+            'CSSS & OPAM',
+            'Lecturette feedback',
+            '15-OLQ report',
+          ].map((f) => (
+            <span
+              key={f}
+              className="px-2 py-0.5 rounded-full border border-slate-700 bg-slate-800/70 text-[11px] font-semibold text-slate-300 whitespace-nowrap"
+            >
+              {f}
+            </span>
+          ))}
+        </div>
       </div>
       <button
         type="button"
