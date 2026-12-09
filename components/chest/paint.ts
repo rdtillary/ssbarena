@@ -77,7 +77,7 @@ type Box = { x: number; y: number; w: number; h: number };
 
 function numberLayout(ctx: CanvasRenderingContext2D, no: string, pro: boolean) {
   const digits = no.length;
-  let size = digits <= 2 ? 440 : digits === 3 ? 340 : 300;
+  let size = digits === 1 ? 430 : digits === 2 ? 370 : digits === 3 ? 290 : 280;
   ctx.font = `400 ${size}px ChestNumber, 'Arial Black', Impact, sans-serif`;
   let w = ctx.measureText(no).width + (digits - 1) * 14;
   const maxW = 790;
@@ -268,8 +268,8 @@ const BASE_SLOTS: Slot[] = [
   { kind: 'body', x: 40, y: 675, w: 330, h: 165 },
   { kind: 'body', x: 630, y: 675, w: 330, h: 165 },
   { kind: 'body', x: 200, y: 1180, w: 600, h: 100 },
-  { kind: 'body', x: 30, y: 860, w: 175, h: 300 },
-  { kind: 'body', x: 795, y: 860, w: 175, h: 300 },
+  { kind: 'body', x: 25, y: 850, w: 165, h: 320 },
+  { kind: 'body', x: 810, y: 850, w: 165, h: 320 },
   { kind: 'body', x: 385, y: 565, w: 230, h: 230 },
 ];
 
@@ -281,7 +281,7 @@ function slotsFor(numberBox: Box, pro: boolean, need: number) {
   // Split the biggest body slots until every writing has a home.
   let guard = 0;
   while (slots.length < need && guard++ < 12) {
-    const body = slots.filter((s) => s.kind === 'body' && Math.max(s.w, s.h) > 150);
+    const body = slots.filter((s) => s.kind === 'body' && Math.max(s.w, s.h) > 300);
     if (!body.length) break;
     const big = body.sort((a, b) => b.w * b.h - a.w * a.h)[0];
     slots = slots.filter((s) => s !== big);
@@ -303,7 +303,7 @@ export function layout(writings: ResolvedWriting[], no: string, pro: boolean, se
   const c = document.createElement('canvas').getContext('2d')!;
   const L = numberLayout(c, no, pro);
   const r = rng(seed * 7919 + Number(no) * 31 + 17);
-  const list = writings.slice(0, 14);
+  const list = writings.slice(0, 10);
   const slots = slotsFor(L.box, pro, list.length);
   // shuffle slots
   for (let i = slots.length - 1; i > 0; i--) {
@@ -407,7 +407,7 @@ function drawText(g: CanvasRenderingContext2D, p: Placed, reveal: number) {
 
   // pick the line count that gives the biggest letters
   let best = { lines: [text], size: 10 };
-  for (let n = 1; n <= 3; n++) {
+  for (let n = 1; n <= 4; n++) {
     const lines = wrap(text, n);
     if (lines.length !== n && n > 1) continue;
     g.font = FONT_CSS[p.font](100);

@@ -45,44 +45,58 @@ export const firstName = (full: string) => {
   return clean.length >= 2 ? clean.slice(0, 10) : '';
 };
 
+// Mostly Hindi and Hinglish, with the war cries of Indian Army regiments, the way candidates fill their bibs.
+const HI: PenFont[] = ['kalam'];
 export const WRITINGS: WritingDef[] = [
   { id: 'name', badge: 'first_step', label: 'Your name', prefer: 'strap', fonts: CAPS, text: (c) => firstName(c.name) || null },
-  { id: 'founder', badge: 'founder', label: "FOUNDING CADET '26", fonts: CAPS, text: () => "FOUNDING CADET '26" },
-  { id: 'spark', badge: 'officer_spark', label: 'FUTURE OFFICER', fonts: CAPS, text: () => 'FUTURE OFFICER' },
-  { id: 'story', badge: 'storyteller', label: 'SEE. THINK. WRITE.', fonts: ANY, text: () => 'SEE. THINK. WRITE.' },
-  { id: 'gd', badge: 'gd_ready', label: 'GD KA SHER', fonts: CAPS, text: () => 'GD KA SHER' },
+  { id: 'jaihind', badge: 'enlisted', label: 'जय हिन्द', fonts: HI, text: () => 'जय हिन्द' },
+  { id: 'founder', badge: 'founder', label: "Pehla Batch '26", fonts: ANY, text: () => "Pehla Batch '26" },
+  { id: 'fauji', badge: 'officer_spark', label: 'Fauji banna hai!', fonts: ANY, text: () => 'Fauji banna hai!' },
+  { id: 'kahani', badge: 'storyteller', label: 'Kahani me dum hai', fonts: ANY, text: () => 'Kahani me dum hai' },
+  { id: 'gd', badge: 'gd_ready', label: 'GD ka sher', fonts: CAPS, text: () => 'GD KA SHER' },
   { id: 'ppdt5', badge: 'ppdt_5', label: '5× PPDT', fonts: CAPS, text: (c) => `${Math.max(5, c.stats.ppdt)}× PPDT` },
-  { id: 'ppdt15', badge: 'ppdt_15', label: 'PPDT VETERAN', fonts: CAPS, text: () => 'PPDT VETERAN' },
-  { id: 'olq', badge: 'olq', label: '15 OLQs', fonts: ANY, text: () => 'ALL 15 OLQs' },
+  { id: 'para', badge: 'ppdt_15', label: 'बलिदान परम धर्म (Para)', fonts: HI, text: () => 'बलिदान परम धर्म' },
+  { id: 'olq', badge: 'olq', label: 'OLQ me dum hai', fonts: ANY, text: () => 'OLQ me dum hai' },
   { id: 'olq70', badge: 'olq_70', label: 'OLQ score', fonts: CAPS, text: (c) => `OLQ ${Math.round(c.stats.best_olq ?? 70)}%` },
-  { id: 'oir', badge: 'oir', label: 'OIR READY', fonts: CAPS, text: () => 'OIR READY' },
+  { id: 'recommended', badge: 'olq_70', label: 'Recommended hoke aana hai', fonts: ANY, text: () => 'Recommended hoke aana hai' },
+  { id: 'dimaag', badge: 'oir', label: 'Dimaag ki batti on', fonts: ANY, text: () => 'Dimaag ki batti on' },
   { id: 'bolt', badge: 'oir_5', label: 'Lightning doodle', doodle: 'bolt' },
-  { id: 'wat', badge: 'wat', label: 'WORDS ARE WEAPONS', fonts: ANY, text: () => 'WORDS ARE WEAPONS' },
-  { id: 'srt', badge: 'srt', label: 'SITUATION? HANDLED.', fonts: ANY, text: () => 'SITUATION? HANDLED.' },
-  { id: 'tat', badge: 'tat', label: 'EVERY STORY NEEDS A HERO', fonts: ANY, text: () => 'EVERY STORY NEEDS A HERO' },
+  { id: 'shabd', badge: 'wat', label: 'Shabd hi shastra', fonts: ANY, text: () => 'Shabd hi shastra' },
+  { id: 'srt', badge: 'srt', label: 'Situation? Sambhal lenge', fonts: ANY, text: () => 'Situation? Sambhal lenge' },
+  { id: 'madras', badge: 'srt', label: 'Veera Madrasi, Adi Kollu! (Madras)', fonts: CAPS, text: () => 'Veera Madrasi, Adi Kollu!' },
+  { id: 'hero', badge: 'tat', label: 'Har kahani ka hero main', fonts: ANY, text: () => 'Har kahani ka hero main' },
+  { id: 'mahar', badge: 'lecturette', label: 'Bolo Hindustan ki Jai! (Mahar)', fonts: CAPS, text: () => 'Bolo Hindustan ki Jai!' },
   { id: 'mic', badge: 'lecturette', label: 'Mic doodle', doodle: 'mic' },
-  { id: 'mock', badge: 'mock', label: 'EXAM READY', fonts: CAPS, text: () => 'EXAM READY' },
-  { id: 'allround', badge: 'all_round', label: 'ALL ROUNDER', fonts: CAPS, text: () => 'ALL ROUNDER' },
-  { id: 'target', badge: 'tests_10', label: 'Target doodle', doodle: 'target' },
+  { id: 'maratha', badge: 'mock', label: 'Chhatrapati Shivaji Maharaj ki Jai (Maratha LI)', fonts: CAPS, text: () => 'Bol Shri Chhatrapati Shivaji Maharaj ki Jai!' },
+  { id: 'jat', badge: 'all_round', label: 'Jat Balwan, Jai Bhagwan (Jat)', fonts: CAPS, text: () => 'Jat Balwan, Jai Bhagwan!' },
+  { id: 'nihal', badge: 'tests_10', label: 'Jo Bole So Nihal (Sikh)', fonts: CAPS, text: () => 'Jo Bole So Nihal, Sat Sri Akal!' },
+  { id: 'raja', badge: 'tests_50', label: 'Raja Ramchandra ki Jai (Raj Rif)', fonts: CAPS, text: () => 'Raja Ramchandra ki Jai!' },
   { id: 'crown', badge: 'tests_50', label: 'Crown doodle', doodle: 'crown' },
-  { id: 'legend', badge: 'tests_50', label: 'ARENA LEGEND', fonts: CAPS, text: () => 'ARENA LEGEND' },
+  { id: 'thakna', badge: 'streak_3', label: 'Thakna mana hai', fonts: ANY, text: () => 'Thakna mana hai' },
   { id: 'flame', badge: 'streak_3', label: 'Flame doodle', doodle: 'flame' },
-  { id: 'streak7', badge: 'streak_7', label: 'DAYS NON-STOP', fonts: CAPS, text: (c) => `${Math.max(7, c.stats.best_streak)} DAYS NON-STOP` },
-  { id: 'rukna', badge: 'streak_30', label: 'रुकना मना है', fonts: ['kalam'], text: () => 'रुकना मना है' },
-  { id: 'jaihind', badge: 'days_5', label: 'JAI HIND', fonts: CAPS, text: () => 'JAI HIND' },
+  { id: 'gorkha', badge: 'streak_7', label: 'Jai Mahakali, Ayo Gorkhali (Gorkha)', fonts: CAPS, text: () => 'Jai Mahakali, Ayo Gorkhali!' },
+  { id: 'dilmange', badge: 'streak_30', label: 'Yeh Dil Maange More!', fonts: CAPS, text: () => 'Yeh Dil Maange More!' },
+  { id: 'rukna', badge: 'streak_30', label: 'रुकना मना है', fonts: HI, text: () => 'रुकना मना है' },
+  { id: 'bharat', badge: 'days_5', label: 'भारत माता की जय', fonts: HI, text: () => 'भारत माता की जय' },
   { id: 'flag', badge: 'days_5', label: 'Flag doodle', doodle: 'flag' },
+  { id: 'garhwal', badge: 'fit', label: 'Badri Vishal Lal ki Jai (Garhwal)', fonts: CAPS, text: () => 'Badri Vishal Lal ki Jai!' },
   { id: 'dumbbell', badge: 'fit', label: 'Dumbbell doodle', doodle: 'dumbbell' },
-  { id: 'iron', badge: 'fit_7', label: 'फ़ौलादी इरादे', fonts: ['kalam'], text: () => 'फ़ौलादी इरादे' },
-  { id: 'tasks', badge: 'tasks', label: 'Tick doodle', doodle: 'check' },
-  { id: 'star', badge: 'enlisted', label: 'Star doodle', doodle: 'star' },
+  { id: 'iron', badge: 'fit_7', label: 'फ़ौलादी इरादे', fonts: HI, text: () => 'फ़ौलादी इरादे' },
+  { id: 'dogra', badge: 'fit_7', label: 'Jwala Mata ki Jai (Dogra)', fonts: CAPS, text: () => 'Jwala Mata ki Jai!' },
+  { id: 'kumaon', badge: 'tasks', label: 'Kalika Mata ki Jai (Kumaon)', fonts: CAPS, text: () => 'Kalika Mata ki Jai!' },
+  { id: 'veer', badge: 'pro', label: 'वीर भोग्या वसुन्धरा', fonts: HI, text: () => 'वीर भोग्या वसुन्धरा' },
 ];
 
-export const MAX_WRITINGS = 14;
+export const MAX_WRITINGS = 10;
 
 export const badgeHint = (badgeId: string) => {
   const b = BADGES.find((x) => x.id === badgeId);
   return b ? b.hint : '';
 };
+
+// Which writings go on first when there are more than fit: name, war cries and Hindi, then Hinglish, then doodles.
+const weight = (w: WritingDef) =>
+  w.id === 'name' ? 9 : /\(/.test(w.label) || /[\u0900-\u097F]/.test(w.label) ? 5 : w.doodle ? 1 : /\d/.test(w.label) ? 2 : 3;
 
 export type ResolvedWriting = WritingDef & { value: string | null };
 
@@ -91,7 +105,8 @@ export function earnedWritings(c: ChestCtx): ResolvedWriting[] {
   const ok = new Set(earnedBadges(c.stats).map((b) => b.id));
   return WRITINGS.filter((w) => ok.has(w.badge))
     .map((w) => ({ ...w, value: w.text ? w.text(c) : null }))
-    .filter((w) => w.doodle || w.value);
+    .filter((w) => w.doodle || w.value)
+    .sort((a, b) => weight(b) - weight(a));
 }
 
 // ---- Small deterministic random ----
@@ -193,4 +208,4 @@ export const DEMO: { no: number; pro: boolean; ctx: ChestCtx } = {
   },
 };
 
-export const DEMO_HIDDEN = ['story', 'olq', 'oir', 'ppdt5', 'wat', 'star', 'flag', 'mock'];
+export const DEMO_HIDDEN = ['kahani', 'olq', 'dimaag', 'ppdt5', 'flag', 'founder'];

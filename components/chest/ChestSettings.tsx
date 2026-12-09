@@ -6,13 +6,15 @@ import { Check, Eye, EyeOff, Lock, PenLine, Shuffle } from 'lucide-react';
 import { MAX_WRITINGS, WRITINGS, badgeHint, savePrefs } from '@/lib/chest';
 import { useChest } from './useChest';
 import { loadChestFonts } from './paint';
+import { ChestPaywall } from './ChestPaywall';
 
 /** Profile card: choose which earned writings show on the chest number, and reshuffle where they sit. */
-export function ChestSettings() {
+export function ChestSettings({ onGoPro }: { onGoPro: () => void }) {
   const chest = useChest();
   const { status, earned, prefs, uid, supabase, no, pro } = chest;
   const [saving, setSaving] = useState(false);
   const [note, setNote] = useState('');
+  const [paywall, setPaywall] = useState(false);
   useEffect(() => {
     loadChestFonts();
   }, []);
@@ -24,6 +26,7 @@ export function ChestSettings() {
   const locked = WRITINGS.filter((w) => !earnedIds.has(w.id));
 
   const save = async (next: typeof prefs) => {
+    if (!pro) return setPaywall(true);
     chest.setPrefs(next);
     setSaving(true);
     const ok = await savePrefs(supabase, uid, next);
@@ -38,6 +41,8 @@ export function ChestSettings() {
   };
 
   return (
+    <>
+    <ChestPaywall open={paywall} onClose={() => setPaywall(false)} onGoPro={onGoPro} />
     <div id="chest" className="scroll-mt-20 space-y-3 rounded-2xl border border-slate-800 bg-slate-900 p-4">
       <div className="flex items-start justify-between gap-3">
         <div>
@@ -45,7 +50,7 @@ export function ChestSettings() {
             <PenLine className="h-4 w-4 text-sky-400" /> Chest number {no}
             {pro && <span className="text-red-400">+</span>}
           </h2>
-          <p className="mt-0.5 text-[11px] text-slate-400">Work hard to get writings on this chest number. Every badge you earn writes something new on it.</p>
+          <p className="mt-0.5 text-[11px] text-slate-400">Work hard to get writings on this chest number. Every badge you earn writes something new on it.{!pro && ' Choosing and shuffling them needs Pro.'}</p>
         </div>
         <Link href="/" className="shrink-0 rounded-lg bg-amber-500 px-3 py-1.5 text-[11px] font-black text-slate-950">
           View
@@ -130,5 +135,6 @@ export function ChestSettings() {
         </div>
       )}
     </div>
+    </>
   );
 }

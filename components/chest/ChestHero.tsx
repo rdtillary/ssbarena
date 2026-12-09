@@ -1,11 +1,11 @@
 'use client';
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { Download, Instagram, Lock, PenLine, Plus, Share2, Sparkles } from 'lucide-react';
 import { WRITINGS, badgeHint, displayName } from '@/lib/chest';
 import { SITE_URL } from '@/lib/seo-pages';
 import { useChest } from './useChest';
+import { ChestPaywall } from './ChestPaywall';
 import { BIB_H, BIB_W, layout, loadChestFonts, paintBack, paintBase, paintFront, paintNormal, type Placed } from './paint';
 import { download, poster, shareFile, toBlob, type PosterInfo } from './share';
 import type { ChestSceneHandle } from './ChestScene';
@@ -213,6 +213,12 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
     }
   };
 
+  const [paywall, setPaywall] = useState(false);
+  const customize = () => {
+    if (pro) window.location.href = '/profile#chest';
+    else setPaywall(true);
+  };
+
   const next = useMemo(() => {
     const have = new Set(earned.map((w) => w.badge));
     const w = WRITINGS.find((x) => !have.has(x.badge));
@@ -221,6 +227,8 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
   const total = new Set(WRITINGS.map((w) => w.id)).size;
 
   return (
+    <>
+    <ChestPaywall open={paywall} onClose={() => setPaywall(false)} onGoPro={onGoPro} />
     <section className="chest-hero relative overflow-hidden rounded-3xl border border-slate-800 bg-[radial-gradient(120%_80%_at_30%_0%,#1a2236_0%,#0b111d_55%,#080b13_100%)]">
       <div className="pointer-events-none absolute inset-0 opacity-[0.07] [background-image:repeating-linear-gradient(135deg,#fff_0_1px,transparent_1px_22px)]" />
       <div className="relative grid items-center md:grid-cols-[1.05fr_1fr]">
@@ -340,15 +348,26 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
           </div>
 
           {!guest && status === 'ready' && (
+            <button
+              type="button"
+              onClick={customize}
+              className="flex w-full items-center justify-center gap-2 rounded-xl border border-sky-500/40 bg-gradient-to-r from-sky-600/20 to-blue-700/20 py-2.5 text-[13px] font-black text-sky-100 transition hover:border-sky-400"
+            >
+              <PenLine className="h-4 w-4" /> Customize your chest number
+              {!pro && <span className="rounded-full bg-red-600 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-white">Pro</span>}
+            </button>
+          )}
+
+          {!guest && status === 'ready' && (
             <div className="space-y-3">
               <div>
                 <div className="flex items-center justify-between text-[11px] font-bold">
                   <span className="text-slate-300">
                     {earned.length}/{total} writings earned
                   </span>
-                  <Link href="/profile#chest" className="text-amber-400 hover:text-amber-300">
+                  <button type="button" onClick={customize} className="text-amber-400 hover:text-amber-300">
                     Customize
-                  </Link>
+                  </button>
                 </div>
                 <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-slate-800">
                   <div
@@ -375,6 +394,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
         </div>
       </div>
     </section>
+    </>
   );
 }
 

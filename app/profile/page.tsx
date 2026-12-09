@@ -186,7 +186,7 @@ export default function ProfilePage() {
 
             {stats && <PointsStrip stats={stats} />}
 
-            <ChestSettings />
+            <ChestSettings onGoPro={() => setProOpen(true)} />
 
             <ReferFriendCard signedIn />
 
