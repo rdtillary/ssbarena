@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Check, Eye, EyeOff, Lock, PenLine, Shuffle } from 'lucide-react';
-import { MAX_WRITINGS, WRITINGS, badgeHint, savePrefs } from '@/lib/chest';
+import { MAX_WRITINGS, REGIMENTS, WRITINGS, badgeHint, regimentFor, savePrefs } from '@/lib/chest';
 import { useChest } from './useChest';
 import { loadChestFonts } from './paint';
 import { ChestPaywall } from './ChestPaywall';
@@ -79,6 +79,37 @@ export function ChestSettings({ onGoPro }: { onGoPro: () => void }) {
           </span>
         </div>
       )}
+
+      <label className="flex items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/5 px-3 py-2">
+        <span className="min-w-0">
+          <span className="block text-[12px] font-black text-amber-200">Your regiment</span>
+          <span className="block truncate text-[10px] text-slate-400">One regiment per chest number. Its war cry goes on your bib.</span>
+        </span>
+        <select
+          value={regimentFor({ ...chest.ctx, regiment: prefs.regiment }, Number(no) || 0).id}
+          disabled={saving}
+          onChange={(e) => save({ ...prefs, regiment: e.target.value })}
+          onMouseDown={(e) => {
+            if (!pro) {
+              e.preventDefault();
+              setPaywall(true);
+            }
+          }}
+          onTouchStart={(e) => {
+            if (!pro) {
+              e.preventDefault();
+              setPaywall(true);
+            }
+          }}
+          className="max-w-[46%] shrink-0 rounded-lg border border-slate-700 bg-slate-950 px-2 py-1.5 text-[12px] font-bold text-white"
+        >
+          {REGIMENTS.map((r) => (
+            <option key={r.id} value={r.id}>
+              {r.name}
+            </option>
+          ))}
+        </select>
+      </label>
 
       <div className="grid gap-1.5 sm:grid-cols-2">
         {WRITINGS.filter((w) => earnedIds.has(w.id)).map((w) => {

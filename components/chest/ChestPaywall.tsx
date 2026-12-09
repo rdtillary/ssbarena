@@ -9,7 +9,7 @@ import { PRO_PRICE_INR } from '@/lib/pricing';
 export function ChestPaywall({ open, onClose, onGoPro }: { open: boolean; onClose: () => void; onGoPro: () => void }) {
   if (!open || typeof document === 'undefined') return null;
   const perks = [
-    'Choose which writings and war cries go on your bib',
+    'Pick your regiment and which writings go on your bib',
     'Shuffle where they are written, as often as you like',
     'The red + sewn on above your number',
     'Plus every PPDT, OIR, WAT, SRT and TAT set in the SSB Pack',

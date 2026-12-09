@@ -103,7 +103,10 @@ export function useChest() {
     };
   }, [load, supabase]);
 
-  const earned = useMemo(() => earnedWritings(data.ctx), [data.ctx]);
+  const earned = useMemo(
+    () => earnedWritings({ ...data.ctx, regiment: data.prefs.regiment, no: Number(data.no) || 0 }),
+    [data.ctx, data.prefs.regiment, data.no]
+  );
   const shown = useMemo(() => earned.filter((w) => !data.prefs.hidden.includes(w.id)).slice(0, MAX_WRITINGS), [earned, data.prefs.hidden]);
 
   return { ...data, supabase, earned, shown, setPrefs: (prefs: ChestPrefs) => setData((d) => ({ ...d, prefs })), reload: load };

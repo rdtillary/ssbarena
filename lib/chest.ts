@@ -6,7 +6,7 @@ import { BADGES, earnedBadges, type MemberStats } from '@/lib/gamification';
 export type Doodle = 'star' | 'flame' | 'bolt' | 'crown' | 'target' | 'mic' | 'dumbbell' | 'flag' | 'check' | 'heart';
 export type PenFont = 'kalam' | 'kalamBold' | 'architects' | 'caveat' | 'shadows';
 
-export type ChestCtx = { name: string; stats: MemberStats };
+export type ChestCtx = { name: string; stats: MemberStats; regiment?: string; no?: number };
 
 export type WritingDef = {
   id: string;
@@ -45,17 +45,37 @@ export const firstName = (full: string) => {
   return clean.length >= 2 ? clean.slice(0, 10) : '';
 };
 
-// Mostly Hindi and Hinglish, with the war cries of Indian Army regiments, the way candidates fill their bibs.
+// One regiment per chest number: its war cry is the only regimental line on the bib.
+export const REGIMENTS = [
+  { id: 'sikh', name: 'Sikh Regiment', cry: 'Jo Bole So Nihal, Sat Sri Akal!' },
+  { id: 'gorkha', name: 'Gorkha Rifles', cry: 'Jai Mahakali, Ayo Gorkhali!' },
+  { id: 'rajrif', name: 'Rajputana Rifles', cry: 'Raja Ramchandra ki Jai!' },
+  { id: 'jat', name: 'Jat Regiment', cry: 'Jat Balwan, Jai Bhagwan!' },
+  { id: 'dogra', name: 'Dogra Regiment', cry: 'Jwala Mata ki Jai!' },
+  { id: 'garhwal', name: 'Garhwal Rifles', cry: 'Badri Vishal Lal ki Jai!' },
+  { id: 'kumaon', name: 'Kumaon Regiment', cry: 'Kalika Mata ki Jai!' },
+  { id: 'maratha', name: 'Maratha Light Infantry', cry: 'Bol Shri Chhatrapati Shivaji Maharaj ki Jai!' },
+  { id: 'madras', name: 'Madras Regiment', cry: 'Veera Madrasi, Adi Kollu, Adi Kollu!' },
+  { id: 'mahar', name: 'Mahar Regiment', cry: 'Bolo Hindustan ki Jai!' },
+  { id: 'rajput', name: 'Rajput Regiment', cry: 'Bol Bajrang Bali ki Jai!' },
+  { id: 'para', name: 'Parachute Regiment', cry: 'बलिदान परम धर्म' },
+];
+
+export const regimentFor = (c: ChestCtx, no: number) =>
+  REGIMENTS.find((r) => r.id === c.regiment) || REGIMENTS[(no * 7 + 3) % REGIMENTS.length];
+
+// Mostly Hindi and Hinglish, with one Indian Army regiment's war cry, the way candidates fill their bibs.
 const HI: PenFont[] = ['kalam'];
 export const WRITINGS: WritingDef[] = [
   { id: 'name', badge: 'first_step', label: 'Your name', prefer: 'strap', fonts: CAPS, text: (c) => firstName(c.name) || null },
   { id: 'jaihind', badge: 'enlisted', label: 'जय हिन्द', fonts: HI, text: () => 'जय हिन्द' },
   { id: 'founder', badge: 'founder', label: "Pehla Batch '26", fonts: ANY, text: () => "Pehla Batch '26" },
   { id: 'fauji', badge: 'officer_spark', label: 'Fauji banna hai!', fonts: ANY, text: () => 'Fauji banna hai!' },
+  { id: 'warcry', badge: 'storyteller', label: "Your regiment's war cry", fonts: ['kalamBold', 'kalam'], text: (c) => regimentFor(c, c.no ?? 0).cry },
   { id: 'kahani', badge: 'storyteller', label: 'Kahani me dum hai', fonts: ANY, text: () => 'Kahani me dum hai' },
   { id: 'gd', badge: 'gd_ready', label: 'GD ka sher', fonts: CAPS, text: () => 'GD KA SHER' },
   { id: 'ppdt5', badge: 'ppdt_5', label: '5× PPDT', fonts: CAPS, text: (c) => `${Math.max(5, c.stats.ppdt)}× PPDT` },
-  { id: 'para', badge: 'ppdt_15', label: 'बलिदान परम धर्म (Para)', fonts: HI, text: () => 'बलिदान परम धर्म' },
+  { id: 'ustaad', badge: 'ppdt_15', label: 'PPDT ka ustaad', fonts: ANY, text: () => 'PPDT ka ustaad' },
   { id: 'olq', badge: 'olq', label: 'OLQ me dum hai', fonts: ANY, text: () => 'OLQ me dum hai' },
   { id: 'olq70', badge: 'olq_70', label: 'OLQ score', fonts: CAPS, text: (c) => `OLQ ${Math.round(c.stats.best_olq ?? 70)}%` },
   { id: 'recommended', badge: 'olq_70', label: 'Recommended hoke aana hai', fonts: ANY, text: () => 'Recommended hoke aana hai' },
@@ -63,28 +83,26 @@ export const WRITINGS: WritingDef[] = [
   { id: 'bolt', badge: 'oir_5', label: 'Lightning doodle', doodle: 'bolt' },
   { id: 'shabd', badge: 'wat', label: 'Shabd hi shastra', fonts: ANY, text: () => 'Shabd hi shastra' },
   { id: 'srt', badge: 'srt', label: 'Situation? Sambhal lenge', fonts: ANY, text: () => 'Situation? Sambhal lenge' },
-  { id: 'madras', badge: 'srt', label: 'Veera Madrasi, Adi Kollu! (Madras)', fonts: CAPS, text: () => 'Veera Madrasi, Adi Kollu!' },
   { id: 'hero', badge: 'tat', label: 'Har kahani ka hero main', fonts: ANY, text: () => 'Har kahani ka hero main' },
-  { id: 'mahar', badge: 'lecturette', label: 'Bolo Hindustan ki Jai! (Mahar)', fonts: CAPS, text: () => 'Bolo Hindustan ki Jai!' },
-  { id: 'mic', badge: 'lecturette', label: 'Mic doodle', doodle: 'mic' },
-  { id: 'maratha', badge: 'mock', label: 'Chhatrapati Shivaji Maharaj ki Jai (Maratha LI)', fonts: CAPS, text: () => 'Bol Shri Chhatrapati Shivaji Maharaj ki Jai!' },
-  { id: 'jat', badge: 'all_round', label: 'Jat Balwan, Jai Bhagwan (Jat)', fonts: CAPS, text: () => 'Jat Balwan, Jai Bhagwan!' },
-  { id: 'nihal', badge: 'tests_10', label: 'Jo Bole So Nihal (Sikh)', fonts: CAPS, text: () => 'Jo Bole So Nihal, Sat Sri Akal!' },
-  { id: 'raja', badge: 'tests_50', label: 'Raja Ramchandra ki Jai (Raj Rif)', fonts: CAPS, text: () => 'Raja Ramchandra ki Jai!' },
+  { id: 'mic', badge: 'lecturette', label: 'Mic pe aag', fonts: ANY, text: () => 'Mic pe aag' },
+  { id: 'micdoodle', badge: 'lecturette', label: 'Mic doodle', doodle: 'mic' },
+  { id: 'exam', badge: 'mock', label: 'Exam? Phod denge', fonts: ANY, text: () => 'Exam? Phod denge' },
+  { id: 'fanmaula', badge: 'all_round', label: 'Har fan maula', fonts: ANY, text: () => 'Har fan maula' },
+  { id: 'mehnat', badge: 'tests_10', label: 'Mehnat rang layegi', fonts: ANY, text: () => 'Mehnat rang layegi' },
+  { id: 'baadshah', badge: 'tests_50', label: 'Arena ka baadshah', fonts: CAPS, text: () => 'ARENA KA BAADSHAH' },
   { id: 'crown', badge: 'tests_50', label: 'Crown doodle', doodle: 'crown' },
   { id: 'thakna', badge: 'streak_3', label: 'Thakna mana hai', fonts: ANY, text: () => 'Thakna mana hai' },
   { id: 'flame', badge: 'streak_3', label: 'Flame doodle', doodle: 'flame' },
-  { id: 'gorkha', badge: 'streak_7', label: 'Jai Mahakali, Ayo Gorkhali (Gorkha)', fonts: CAPS, text: () => 'Jai Mahakali, Ayo Gorkhali!' },
+  { id: 'nobreak', badge: 'streak_7', label: 'Din gin, no break', fonts: ANY, text: (c) => `${Math.max(7, c.stats.best_streak)} din, no break` },
   { id: 'dilmange', badge: 'streak_30', label: 'Yeh Dil Maange More!', fonts: CAPS, text: () => 'Yeh Dil Maange More!' },
   { id: 'rukna', badge: 'streak_30', label: 'रुकना मना है', fonts: HI, text: () => 'रुकना मना है' },
   { id: 'bharat', badge: 'days_5', label: 'भारत माता की जय', fonts: HI, text: () => 'भारत माता की जय' },
   { id: 'flag', badge: 'days_5', label: 'Flag doodle', doodle: 'flag' },
-  { id: 'garhwal', badge: 'fit', label: 'Badri Vishal Lal ki Jai (Garhwal)', fonts: CAPS, text: () => 'Badri Vishal Lal ki Jai!' },
+  { id: 'fithit', badge: 'fit', label: 'Fit hai toh hit hai', fonts: ANY, text: () => 'Fit hai toh hit hai' },
   { id: 'dumbbell', badge: 'fit', label: 'Dumbbell doodle', doodle: 'dumbbell' },
   { id: 'iron', badge: 'fit_7', label: 'फ़ौलादी इरादे', fonts: HI, text: () => 'फ़ौलादी इरादे' },
-  { id: 'dogra', badge: 'fit_7', label: 'Jwala Mata ki Jai (Dogra)', fonts: CAPS, text: () => 'Jwala Mata ki Jai!' },
-  { id: 'kumaon', badge: 'tasks', label: 'Kalika Mata ki Jai (Kumaon)', fonts: CAPS, text: () => 'Kalika Mata ki Jai!' },
-  { id: 'veer', badge: 'pro', label: 'वीर भोग्या वसुन्धरा', fonts: HI, text: () => 'वीर भोग्या वसुन्धरा' },
+  { id: 'kaam', badge: 'tasks', label: 'Kaam pehle, aaram baad', fonts: ANY, text: () => 'Kaam pehle, aaram baad' },
+  { id: 'seva', badge: 'pro', label: 'सेवा परमो धर्मः', fonts: HI, text: () => 'सेवा परमो धर्मः' },
 ];
 
 export const MAX_WRITINGS = 10;
@@ -96,7 +114,7 @@ export const badgeHint = (badgeId: string) => {
 
 // Which writings go on first when there are more than fit: name, war cries and Hindi, then Hinglish, then doodles.
 const weight = (w: WritingDef) =>
-  w.id === 'name' ? 9 : /\(/.test(w.label) || /[\u0900-\u097F]/.test(w.label) ? 5 : w.doodle ? 1 : /\d/.test(w.label) ? 2 : 3;
+  w.id === 'name' ? 9 : w.id === 'warcry' ? 8 : /[\u0900-\u097F]/.test(w.label) ? 5 : w.doodle ? 1 : /\d/.test(w.label) ? 2 : 3;
 
 export type ResolvedWriting = WritingDef & { value: string | null };
 
@@ -130,26 +148,34 @@ export function hashStr(s: string) {
 
 // ---- Preferences (profiles.chest_hidden / chest_seed, or this device until the SQL is run) ----
 
-export type ChestPrefs = { hidden: string[]; seed: number };
+export type ChestPrefs = { hidden: string[]; seed: number; regiment?: string };
+
+// The chosen regiment rides along in chest_hidden as 'reg:<id>' so no extra column is needed.
+const unpack = (hidden: string[], seed: number): ChestPrefs => ({
+  hidden: hidden.filter((h) => !h.startsWith('reg:')),
+  seed,
+  regiment: hidden.find((h) => h.startsWith('reg:'))?.slice(4),
+});
+const pack = (p: ChestPrefs) => [...p.hidden, ...(p.regiment ? [`reg:${p.regiment}`] : [])];
 
 const localKey = (uid: string) => `ssb_chest_prefs_${uid}`;
 
 export function readPrefs(profile: any, uid: string): ChestPrefs {
   if (profile && Array.isArray(profile.chest_hidden)) {
-    return { hidden: profile.chest_hidden, seed: Number(profile.chest_seed) || 0 };
+    return unpack(profile.chest_hidden, Number(profile.chest_seed) || 0);
   }
   try {
     const p = JSON.parse(localStorage.getItem(localKey(uid)) || 'null');
-    if (p && Array.isArray(p.hidden)) return { hidden: p.hidden, seed: Number(p.seed) || 0 };
+    if (p && Array.isArray(p.hidden)) return unpack(p.hidden, Number(p.seed) || 0);
   } catch {}
   return { hidden: [], seed: 0 };
 }
 
 export async function savePrefs(supabase: any, uid: string, prefs: ChestPrefs) {
   try {
-    localStorage.setItem(localKey(uid), JSON.stringify(prefs));
+    localStorage.setItem(localKey(uid), JSON.stringify({ hidden: pack(prefs), seed: prefs.seed }));
   } catch {}
-  const { error } = await supabase.from('profiles').update({ chest_hidden: prefs.hidden, chest_seed: prefs.seed }).eq('id', uid);
+  const { error } = await supabase.from('profiles').update({ chest_hidden: pack(prefs), chest_seed: prefs.seed }).eq('id', uid);
   if (typeof window !== 'undefined') window.dispatchEvent(new CustomEvent('chest-prefs', { detail: prefs }));
   return !error;
 }
