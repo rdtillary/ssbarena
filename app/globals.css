@@ -259,3 +259,12 @@ main { animation: fadeUp 0.6s ease both; }
 @media (prefers-reduced-motion: reduce) {
   .nudge-in { animation: none; }
 }
+
+/* Home student counter: slot-machine reels */
+.slot-number { display: inline-flex; font-size: 1.5rem; line-height: 1; font-weight: 900; color: #fbbf24; font-variant-numeric: tabular-nums; text-shadow: 0 0 12px rgba(251, 191, 36, 0.45); }
+.slot-reel { display: inline-block; height: 1em; overflow: hidden; padding: 0 0.04em; border-radius: 4px; background: linear-gradient(#0b1120, #1e293b 50%, #0b1120); margin: 0 1px; }
+.slot-strip { display: flex; flex-direction: column; transition-property: transform; transition-timing-function: cubic-bezier(0.15, 0.85, 0.3, 1.08); }
+.slot-strip > span { height: 1em; display: block; text-align: center; }
+.slot-sep { align-self: flex-end; color: #fbbf24; }
+.student-counter { box-shadow: 0 0 24px rgba(251, 191, 36, 0.12); }
+@media (prefers-reduced-motion: reduce) { .slot-strip { transition-duration: 0s !important; } }

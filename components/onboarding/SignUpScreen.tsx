@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { createClient } from '@/lib/supabase/client';
 import { toLoginEmail } from '@/lib/login-id';
 import { Logo } from '@/components/Logo';
+import { StudentCounter } from '@/components/home/StudentCounter';
 
 export function SignUpScreen() {
   const [isSignUp, setIsSignUp] = useState(true);
@@ -51,6 +52,7 @@ export function SignUpScreen() {
 
   return (
     <main className="ob">
+      <div className="mb-4"><StudentCounter /></div>
       <div className="ob-card ob-in">
         <div className="ob-brand"><Logo /></div>
         <h1 className="ob-title">{isSignUp ? 'Create your account' : 'Welcome back'}</h1>

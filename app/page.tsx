@@ -37,6 +37,7 @@ import { PlansSection } from '@/components/home/PlansSection';
 import { FreePlanBar } from '@/components/home/FreePlanBar';
 import { LockedPreview } from '@/components/home/LockedPreview';
 import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
+import { StudentCounter } from '@/components/home/StudentCounter';
 
 type Tab = 'home' | 'exam' | 'ssb';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -367,6 +368,7 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
+            <StudentCounter />
             {showUpsell && (
               <FreePlanBar
                 used={freeUsed}

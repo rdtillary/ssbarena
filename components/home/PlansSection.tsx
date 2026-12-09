@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React from 'react';
+import { useSiteStats } from '@/lib/use-site-stats';
 import { Check, Crown, Mic, GraduationCap, Sparkles, Users } from 'lucide-react';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR, CAPSULE_FROM_PRICE_INR } from '@/lib/pricing';
 
@@ -25,13 +26,7 @@ type Plan = {
 /** Three plans side by side. Shown on the home page to users without Pro. */
 export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
   // Real number of active Pro users (cached on the server for an hour). Null hides the line.
-  const [proCount, setProCount] = useState<number | null>(null);
-  useEffect(() => {
-    fetch('/api/pro-count')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => setProCount(typeof d?.count === 'number' ? d.count : null))
-      .catch(() => {});
-  }, []);
+  const proCount = useSiteStats()?.pro ?? null;
 
   const plans: Plan[] = [
     {
