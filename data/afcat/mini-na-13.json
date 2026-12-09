@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 13",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1213,
+ "questions": [
+  {
+   "q": "Average of 10 numbers is 30. Later on it was observed that numbers 17, 24 are wrongly taken as 71, 42. What is the correct average?",
+   "options": [
+    "22.8",
+    "32.4",
+    "30.2",
+    "34.5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If 49 litres of a milk solution has 63% milk in it, then how much milk should be added to make the concentration of milk 70% in the solution?",
+   "options": [
+    "11 13/30 litres",
+    "14 7/30 litres",
+    "12 11/30 litres",
+    "13 1/30 litres"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A thief committed a crime and escaped from the spot at a speed of 12 m/h. A Security guard started chasing him 20 minutes after the thief started running and caught him in the next 20 minutes. What is the speed (in m/h) of the Security guard?",
+   "options": [
+    "24",
+    "30",
+    "32",
+    "36"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "If a path of width 5 m is constructed just outsides a rectangular garden of dimensions 75 m x 55 m, then the area of the path is",
+   "options": [
+    "1500 m²",
+    "1800 m²",
+    "1400 m²",
+    "1200 m²"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A grass hopper tries to climb a slippery wall 3.4 m high. Every time the grass hopper jumps 36 cm, slides down 20 cm. What is the number of jumps required for the grasshopper to climb the wall",
+   "options": [
+    "17",
+    "19",
+    "20",
+    "24"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "On throwing two dice, the probability that sum of the numbers on the faces is 7 or 11, is -",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q036.png",
+   "chapter": "U5"
+  },
+  {
+   "q": "Two trains, one 152.5 m long and the other 157.5 m long, coming from opposite directions crossed each other in 9.3 seconds. The combined speed of the two trains every hour would then be:",
+   "options": [
+    "130 km/hr",
+    "125 km/hr",
+    "115 km/hr",
+    "120 km/hr"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The average mark of a student in 5 subjects is 70. Later, the mark in one subject was increased by 19.5, and the mark in another subject was decreased by 8.5. Find the correct average of marks.",
+   "options": [
+    "72",
+    "72.2",
+    "76",
+    "73.5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A hollow sphere of outer curved surface area of 324π cm² is made from 684π cm³ of metal. Find the thickness of the hollow sphere.",
+   "options": [
+    "2 cm",
+    "3 cm",
+    "4 cm",
+    "5 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of money becomes 3 times in 10 years at the rate of compound interest (compounded annually). In how many years will it become 81 times?",
+   "options": [
+    "40 years",
+    "30 years",
+    "35 years",
+    "50 years"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  }
+ ]
+}

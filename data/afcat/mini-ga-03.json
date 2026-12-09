@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 3",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1003,
+ "questions": [
+  {
+   "q": "Who is hosting Exercise Desert Flag-10, which involves the participation of the Indian Air Force and several other countries' air forces?",
+   "options": [
+    "Saudi Arabia",
+    "Qatar",
+    "United Arab Emirates",
+    "United Kingdom"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Consider the following statements : (A) International Day are designated by the UN General Assembly . (B) Proposal for designation of International Day can be made only by the permanent members of the UN Security Council . Choose the correct answer from the codes given below :",
+   "options": [
+    "Only (A) is correct .",
+    "Only (B) is correct .",
+    "Both (A) and (B)' are correct .",
+    "Neither (A) nor (B) is correct ."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "How many teams will compete in the Men’s and Women’s cricket tournaments at LA 2028?",
+   "options": [
+    "Four teams",
+    "Five teams",
+    "Six teams",
+    "Seven teams"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What name has been given to the tiger corridor area connecting the Kawal Tiger Reserve in Telangana with the Tadoba-Andhari Tiger Reserve in Maharashtra?",
+   "options": [
+    "Kawal-Tadoba-Andhari Tiger Conservation Zone",
+    "Kumram Bheem Conservation Reserve",
+    "Asifabad Tiger Corridor",
+    "Tadoba Wildlife Corridor"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Arrange the following events in correct chronological order: 1. Cripps Mission 2. Mountbatten’s Plan 3. Royal Indian Navy Mutiny Select from the correct code below:",
+   "options": [
+    "1-2-3",
+    "1-3-2",
+    "3-1-2",
+    "2-3-1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which one of the following pairs (Folk dance Place of Origin) is not correctly matched?",
+   "options": [
+    "Yakshagana - Rajasthan",
+    "Kaikottikal-Kerala",
+    "Koli-Maharashtra",
+    "Himachali - Kullu Valley"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Who was recently appointed as a part-time member of the 16th Finance Commission, after Ajay Narayan Jha resignation?",
+   "options": [
+    "NK Singh",
+    "YV Reddy",
+    "Arvind Panagariya",
+    "T Rabi Sankar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following statements regarding the Comptroller Auditor General is INCORRECT?",
+   "options": [
+    "He certifies the net proceeds of any tax or duty, which is final.",
+    "He conducts audits of expenditure on behalf of the parliament.",
+    "His legal and regulatory audits are discretionary, but his propriety audit is obligatory.",
+    "Secret services expenditure is outside the purview of CAG."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Zaid crops are typically sown after the harvest of",
+   "options": [
+    "Rabi crops",
+    "Kharif crops",
+    "Summer crops",
+    "Autumn crops"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding Balukhand-Konark Wildlife Sanctuary: 1. It is located in the state of Andhra Pradesh. 2. Olive Ridley sea turtles have been observed nesting along the coastal areas of this sanctuary. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following represents absolute zero temperature?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q031.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "Under whose presidency was the 11th BRICS Labour & Employment Ministers’ Meeting 2025 held?",
+   "options": [
+    "Bangladesh",
+    "Brazil",
+    "South Africa",
+    "Russia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who was the first person to conduct a systematic study of chromosomes during division and called this process mitosis?",
+   "options": [
+    "Antonie van Leeuwenhoek",
+    "Thomas Hunt Morgan",
+    "Walther Flemming",
+    "Friedrich Miescher"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "which of the following constitutional bodies was established under \"Article 338\" of the Indian Constitution?",
+   "options": [
+    "National Commission for Scheduled Castes",
+    "National Human Rights Commission",
+    "National Commission for Women",
+    "National Commission for Minorities"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following is a global biodiversity \"hot spot\"?",
+   "options": [
+    "Western Ghats",
+    "Indo-Gangetic Plain",
+    "Thar Desert",
+    "Malabar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q035.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the Rafale-M fighter jets: 1. The Rafale-M is a sixth-generation fighter aircraft designed for carrier-based operations. 2. The Rafale-M jets are capable of carrying out anti-ship missions but cannot deliver nuclear payloads. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Write the names of the pores present in the leaves through which exchange of gases takes place during respiration.",
+   "options": [
+    "Lenticels",
+    "Vacuoles",
+    "Xylem",
+    "Stomata"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which two European ships are visiting Mumbai under EUNAVFOR? (June 2025)",
+   "options": [
+    "HMS Queen Elizabeth & FS Charles de Gaulle",
+    "ESPS Reina Sofia & ITS Antonio Marceglia",
+    "BNS Leopold I & FGS Brandenburg",
+    "INS Vikrant & ITS Cavour"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Who is the author of Lords of the Deccan: Southern India from the Chalukyas to the Cholas?",
+   "options": [
+    "Anirudh Kanisetti",
+    "K.K. Aziz",
+    "Romila Thapar",
+    "S. Irfan Habib"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which exercise did the Indian Air Force conducted involving Rafale jets and complex ground attack missions in April 2025?",
+   "options": [
+    "Vayu Shakti",
+    "Gagan Shakti",
+    "Aakraman",
+    "Garuda"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Who has been appointed Chairman of the Economic Advisory Council to the Prime Minister (EAC- PM)? (June 2025)",
+   "options": [
+    "Suman Bery",
+    "Raghuram Rajan",
+    "S. Mahendra Dev",
+    "Arvind Subramanian"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the rows given in the table in the image. In which of the above rows the given information is correctly matched?",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "2 and 3 only",
+    "1 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q042.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "To whom did President Droupadi Murmu confer the 58th Jnanpith Award?",
+   "options": [
+    "Jagadguru Rambhadracharya and Gulzar",
+    "Amitabh Bachchan and Javed Akhtar",
+    "Rabindranath Tagore and Vikram Seth",
+    "Shashi Tharoor and Arundhati Roy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the following statements regarding the Himalayan Yak: 1. The Himalayan Yak is endemic to the Tibetan Plateau and the adjacent high-altitude regions of India. 2. The Wild Yak is listed as Critically Endangered under the IUCN Red List. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q044.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Which Indian state plans to establish its first tiger safari in the Barwadih Western Forest Range, aimed at housing rescued and orphaned tigers to boost tourism and conservation?",
+   "options": [
+    "Madhya Pradesh",
+    "Odisha",
+    "Chhattisgarh",
+    "Jharkhand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 8",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1108,
+ "questions": [
+  {
+   "q": "Select the most appropriate synonym of the given word. Acrimonious",
+   "options": [
+    "Bitter",
+    "Sweet",
+    "Harmonious",
+    "Pleasant"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Taciturn",
+   "options": [
+    "Garrulous",
+    "Loquacious",
+    "Silent",
+    "Talkative"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Acerbic",
+   "options": [
+    "Sweet",
+    "Sharp",
+    "Harsh",
+    "Caustic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Dissemble",
+   "options": [
+    "Reveal",
+    "Conceal",
+    "Feign",
+    "Pretend"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Perspicacious",
+   "options": [
+    "Ignorant",
+    "Insightful",
+    "Astute",
+    "Perceptive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. A person who takes care of a museum.",
+   "options": [
+    "Curator",
+    "Custodian",
+    "Caretaker",
+    "Conservator"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. A person who has long experience in a particular field.",
+   "options": [
+    "Novice",
+    "Veteran",
+    "Amateur",
+    "Apprentice"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the meaning of the highlighted phrase/Idiom- I am going to stay at home because I am feeling under the weather today.",
+   "options": [
+    "unhappy",
+    "depressed",
+    "irritated",
+    "sick"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the correct answer from the given options- The teacher said to the students, “Take back your books”. (Change into indirect speech)",
+   "options": [
+    "The teacher asked the students to take back your books.",
+    "The teacher asked the students to take back their books.",
+    "The teacher told the students to take back books.",
+    "The teacher ordered the students to take back your books."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Fill in the blank spaces in the given sentence choosing correct answer from the given options- “ ………………………. tiger is ……………. fierce wild animal”.",
+   "options": [
+    "a , the",
+    "the, a",
+    "a, a",
+    "the, the"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Choose the correct option: They made me laugh. (Change into passive voice)",
+   "options": [
+    "They were made to laugh by me.",
+    "They made too laugh by me.",
+    "I was made to laugh.",
+    "I were made to laugh by them."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. Any portion of the underground rhizome when broken of (1)/ is capable of producing a new plant; hence the (2)/ difficulty of eradicating them when once established. (3)/ No Error (4)",
+   "options": [
+    "No Error",
+    "Any portion of the underground rhizome when broken of",
+    "difficulty of eradicating them when once established.",
+    "is capable of producing a new plant; hence the"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following question, some parts of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'. Neither the severe earthquake or the subsequent famine could demoralise the people of the country.",
+   "options": [
+    "could demoralise the people of the country.",
+    "Neither the severe earthquake",
+    "or the subsequent famine",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. The Egyptian mongoose is mainly ______, although it sometimes hunts during the day.",
+   "options": [
+    "avarice",
+    "substantial",
+    "nocturnal",
+    "pliant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "The question below consists of a set of labelled sentences. Out of four options given, select the most logical order of the sentences which form a paragraph. The pivotal engineering and scientific success of the Twentieth century was the Manhattan Project. P. The only cloud hanging over the impressive achievement of the atomic researchers and engineers is what their success truly meant; hundreds of thousands of innocent lives obliterated. Q. The Manhattan Project assimilated concepts and leaders from all scientific fields and engineering disciplines to construct the first two atomic bombs. R. The presence of communication amid scientific minds was equally important to the success of the Manhattan Project as scientific intellect was. S. From the study of nuclear physics and chemistry to the practical engineering and processing of uranium 235 and plutonium 239 and the final construction of the weapons, scientific knowledge grew at an exponential rate to critical levels. Yet this grave definition of success cannot diminish the impressive collaboration and efficiency of the Manhattan Project.",
+   "options": [
+    "QSPR",
+    "QSRP",
+    "QPRS",
+    "QPSR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Some parts of a sentence have been jumbled up, and labelled P, Q, R and 5. Select the option that gives the correct sequence in which these parts can be rearranged to form a meaningful and grammatically correct sentence. The cacophony of deafening noises P. memories I have from Q. is one of the more vivid R. my time I S. served in the pre-Iraq war.",
+   "options": [
+    "QPSR",
+    "QPSP",
+    "QPRS",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "The question below consist of a set of labelled sentences. Out of four options given, select the most logical order of the sentences which form a paragraph. Google's history began in 1995 when Larry Page met Sergey Brin. P. At the time Larry Page was a Ph.D. student at Stanford University, and Sergey was considering studying there. Q. In 1996 Larry and Sergey began working on a search engine called BackRub. R. This engine worked on the Stanford servers for more than a year which eventually clogged up the bandwidth and hence Google.com was registered on September 15th, 1997. S. The name came from the algorithms ranking for how many \"back-links\" a page has. Google, is a play on words of \"googol\" which is a mathematical term for the number 1 followed by 100 zeros. It is rumoured that this reflects the founders' mission to organize the infinite amount of information on the internet.",
+   "options": [
+    "PQSR",
+    "PQRS",
+    "PSQR",
+    "PRSQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "innovative",
+    "comprehensive",
+    "vitally",
+    "academic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "designed",
+    "proposed",
+    "required",
+    "suggested"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "growth",
+    "decline",
+    "stagnation",
+    "decrease"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "competition",
+    "collaboration",
+    "isolation",
+    "secrecy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "immersive",
+    "limited",
+    "temporary",
+    "expansive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "avoid",
+    "experience",
+    "ignore",
+    "analyze"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "design",
+    "access",
+    "avoid",
+    "exit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "interactive",
+    "static",
+    "isolated",
+    "crowded"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat is the primary goal of arms control?",
+   "options": [
+    "To enhance military capabilities of global powers.",
+    "To reduce and regulate weapons through international agreements.",
+    "To increase economic benefits from military expenditures.",
+    "To solely focus on the disarmament of nuclear weapons."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhich treaty is NOT mentioned in the passage as being related to nuclear non-proliferation or arms reduction?",
+   "options": [
+    "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+    "Strategic Arms Limitation Talks (SALT)",
+    "Strategic Arms Reduction Treaty (START)",
+    "Comprehensive Nuclear-Test-Ban Treaty (CTBT)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat role do transparency and confidence-building measures play in arms control?",
+   "options": [
+    "They primarily enforce economic sanctions on non-compliant countries.",
+    "They encourage states to reduce their overall military spending.",
+    "They foster trust through the sharing of military capabilities and intentions.",
+    "They allow countries to expand their military presence globally."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nAccording to the passage, which mechanism is crucial for ensuring compliance with arms control agreements?",
+   "options": [
+    "Unilateral military interventions",
+    "Diplomatic negotiations without verification",
+    "Verification mechanisms, including satellite surveillance and on- site inspections",
+    "Increased arms production to maintain balance of power"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat is a significant challenge to successful arms control as mentioned in the passage?",
+   "options": [
+    "The lack of interest in military affairs by global leaders.",
+    "The geopolitical rivalries and interests of military-industrial complexes.",
+    "The reduction of military budgets in developed nations.",
+    "The unilateral disarmament efforts by nuclear powers."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  }
+ ]
+}

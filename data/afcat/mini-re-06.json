@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 6",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1306,
+ "questions": [
+  {
+   "q": "Aman, Binni, Chitra and Dinesh are four friends. Average age of Aman and Chitra is 35 yr and that of Binni and Dinesh is 40 yr. Average age of Binni, Chitra and Dinesh is 40 yr. The sum of the ages of Aman and Dinesh is equal to that of Binni and Chitra. Find out the ages (in yr) of Aman, Binni, Chitra and Dinesh.",
+   "options": [
+    "20, 30, 40, 50",
+    "20, 25, 30, 35",
+    "30,35, 40, 45",
+    "30, 40, 50, 60"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q060.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If the first half of the English alphabet series is reversed and remaining half alphabets are kept in original order, which letter would be the seventh letter to the left of the tenth letter from the right end? 1 D 2. N 3.",
+   "options": [
+    "D",
+    "N",
+    "B",
+    "A"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q061.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "In a code language, ‘FASHION’ is coded as ‘FAITHIED’, then how will ‘FAMOUS’ be coded in the same code language?",
+   "options": [
+    "FACEBI",
+    "GMRSAC",
+    "LFWORE",
+    "EKCFDB"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q062.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If ‘p’ means ‘-‘, ‘q’ means ‘+’, ‘r’ means ‘+’ and ‘s’ means ‘x’, then 18 p6q4s6r2=?",
+   "options": [
+    "12",
+    "26",
+    "128",
+    "24"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the jumbled word which is different from the three other alternatives.",
+   "options": [
+    "BURAD",
+    "LESTEN",
+    "SGKOLLEG",
+    "NAMZAO"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q065.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that will fill in the blank and complete the given series. 420, 462, 506, 552, 600, 650,",
+   "options": [
+    "700",
+    "704",
+    "698",
+    "702"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. AD, EK, JQ, PV, WZ,?",
+   "options": [
+    "EC",
+    "IG",
+    "FH",
+    "CG"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "‘kilogram’ is related to ‘Unit of mass’ in the same way as ‘kilobyte’ is related to",
+   "options": [
+    "Unit of Speed",
+    "Unit of Data",
+    "Unit of time",
+    "Unit of weight"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a family of eight members, Monika is the daughter of Geetika and wife of Sunmain. Sunmain has no child. Monika is the sister of Dhruv who is the son of Hitesh. Geetika is the daughter of Kashvi who is the wife of Ayush and Lovi is the daughter of Dhruv. Which of the following statements is true?",
+   "options": [
+    "Dhruv is the brother of Sunmain.",
+    "Hitesh is the grandfather of Sunmain.",
+    "Hitesh is the father-in-law of Monika.",
+    "Geetika is married to Hitesh."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Arun is facing North-West. He first turns 90° in the clockwise direction and then another 180° in the anticlockwise direction. Later he turns 90° again in the anticlockwise direction. Which direction is he facing now?",
+   "options": [
+    "South",
+    "West",
+    "South-East",
+    "South-West"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

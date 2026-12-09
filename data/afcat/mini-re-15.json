@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 15",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1315,
+ "questions": [
+  {
+   "q": "In each of the following questions, find out the alternative which will replace the question mark. Horse : Stable :: ? : ?",
+   "options": [
+    "Dog : Byre",
+    "Eagle : Igloo",
+    "Pig : Sty",
+    "Cow : Kennel"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Commander",
+    "Major",
+    "Brigadier",
+    "Captain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Trident",
+    "Triumph",
+    "Tripod",
+    "Triangle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, select a figure from amongst the four alternatives, which when placed in the blank space of figure (x) would complete the pattern.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q079.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each of the following questions, select a figure from amongst the four alternatives, which when placed in the blank space of figure (x) would complete the pattern.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q080.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of the following questions consists of five figures marked 1, 2, 3, 4 and 5 called the problem figures followed by four other figures marked a, b, c and d called the Answer figures. Select a figure from amongst the Answer figures which will continue the same series as established by the five figures.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q081.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of the following questions consists of two sets of figures. Figures 1, 2, 3 and 4 constitute the problem set while figure a, b, c and d constitute the Answer set. There is a definite relationship between figures (1) and (2). Establish a similar relationship between figures (3) and (4) by selecting a suitable figure from the Answer set that would replace the question mark (?) in fig. (4)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q082.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each problem, out of the four figures marked (a, (b, (c and (d three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q083.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each problem, out of the four figures marked (a, (b, (c and (d three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q084.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of these questions given below contains three elements. These elements may or may not have some inter-linkage. Each group of elements may fit into one of these diagrams at (A), (B), (C) or (D). you have to indicate the group of elements which correctly fits into the diagrams. Which of the following diagrams indicates the best relation between Cat, Mammal and Parrot?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q085.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Which of the following diagrams indicates the best relation between World, Asia and Nepal?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q086.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From the given answer figures, select the one in which the question figure is hidden/embedded. Question Figure Answer Figures",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q087.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "In the following questions, select the number which can be placed at the sign of question mark (?) from the given alternatives.",
+   "options": [
+    "108",
+    "112",
+    "118",
+    "120"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q088.png",
+   "chapter": "V1"
+  }
+ ]
+}

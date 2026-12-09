@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 6",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1106,
+ "questions": [
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Keep one's word.",
+   "options": [
+    "To hide something",
+    "Do not say any word",
+    "To keep one's promise",
+    "Keep talking"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Parts of the following sentence have been given as options. Select the option that contains an error. One of the student forgot to submit one of the assignments, causing concern among the faculty members.",
+   "options": [
+    "to submit one of the assignments",
+    "One of the student forgot",
+    "causing concern among the faculty members",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The word opposite in meaning to 'Eminent' is ____________.",
+   "options": [
+    "Unimportant",
+    "Important",
+    "Very important",
+    "Useless"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Choose the word nearest in meaning to the underlined word in the following sentence: He spoke impromptu on the occasion.",
+   "options": [
+    "eloquently",
+    "without preparation",
+    "without enthusiasm",
+    "with great force"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. Neither teachers or the principal revolted against the new education policy.",
+   "options": [
+    "the new education policy.",
+    "the principal revolted against",
+    "No error",
+    "Neither teachers or"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Direction: Choose the word opposite in meaning to the given word. ABUNDANT",
+   "options": [
+    "Short",
+    "Limited",
+    "Petty",
+    "Meagre"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction: Select the appropriate synonym for the underlined word. There are actually many different versions of \"Cinderella.\"",
+   "options": [
+    "Problems",
+    "Features",
+    "Variations",
+    "Signals"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction: Select the most appropriate option to fill in the blank. What customs officials are asking for are not things that their own personal titles.",
+   "options": [
+    "advocate",
+    "accede",
+    "acerbic",
+    "aggrandize"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In each of the following questions, a sentence has been broken into parts and the parts have been scrambled and numbered. Choose the correct order of these parts from the given alternatives. I. in a masterly way II. Munshi Premchand’s works, especially fiction, III. have been analysed and critiqued IV. in the next chapter",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q009.png",
+   "chapter": "T6"
+  },
+  {
+   "q": "Direction: Select the one which is synonymous with the bold/underlined word: He is facing charges of grand theft by embezzlement and forgery.",
+   "options": [
+    "Dominating",
+    "Authentic",
+    "Counterfeit",
+    "Extensive"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction : In the following sentence choose the antonym to the underlined word: We should strive for the country's development.",
+   "options": [
+    "Retrogression",
+    "Transgression",
+    "Impurity",
+    "Progress"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Out of the four alternatives, choose the one which can be substituted for the given phrase. The part of a theatre stage in front of the curtain.",
+   "options": [
+    "Proscenium",
+    "Honorarium",
+    "Pandemonium",
+    "Opprobrium"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the pair that best expresses the relationship similar to that expressed in the pair given below: Doctor : Hospital",
+   "options": [
+    "Advocate : Paint",
+    "Scientist : Laboratory",
+    "Mechanic : Court",
+    "Artist : Case"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the most appropriate option to fill in the blank. Slightly bitter oranges to remove the red color which covers their skins.",
+   "options": [
+    "grace",
+    "grate",
+    "great",
+    "grade"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange these parts which are labelled P, Q, R and S to produce the correct sentence. Choose the proper sequence. School closures P: education at home Q: parents in charge of R: have left many S: overseeing their children’s",
+   "options": [
+    "RPQS",
+    "QSRP",
+    "RQSP",
+    "PSRQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. To call in question",
+   "options": [
+    "Show indifference",
+    "Take a resolute stand",
+    "Challenge",
+    "Dislike the arrangement"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the pair that best expresses the relationship similar to that expressed in the pair given below: Human : Mammals",
+   "options": [
+    "Whale : Reptiles",
+    "Snake : Amphibians",
+    "Frog : Aquatic",
+    "Crocodile : Reptiles"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Identify the segment that contains a grammatical error. If there is no error, select 'No error.' The NCGG has been / set up to assist in / bring about governance reforms through studies.",
+   "options": [
+    "set up to assist in",
+    "bring about governance reforms through studies.",
+    "The NCGG has been",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Choose the incorrectly spelt word.",
+   "options": [
+    "Brinjal",
+    "Mouse",
+    "Sliede",
+    "Blink"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q019.png",
+   "chapter": "T2"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. The absence of P. data on the migrant workers was Q. formulating effective policy decisions and R. preventing the governments from S. strategies for the welfare of migrant workers",
+   "options": [
+    "QPRS",
+    "RPQS",
+    "PSRQ",
+    "PRQS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Get the picture",
+   "options": [
+    "To control something",
+    "To understand what’s happening",
+    "To buy something",
+    "To watch with own eyes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the correctly spelt word.",
+   "options": [
+    "HEIRARCHY",
+    "APPAULLING",
+    "PESTILLENTIAL",
+    "MALODOROUS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. The government has failed (1) / to clear the misconceptions (2) / between the people (3) /. No error (4) 1; 2 2. A 3. 4 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q023.png",
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. People were quite prepared that day the demolition of the Supertech Twin Towers in NOIDA.",
+   "options": [
+    "at",
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Read the following passage carefully and answer the question given below: Firefighters are often asked to speak to school and community groups about the importance of fire safety, particularly fire prevention and detection. Because smoke detectors reduce the risk of dying in a fire by half, firefighters often provide audiences with information on how to install these protective devices in their homes. Specially, they tell them these things: A smoke detector should be placed on each floor of a home. While sleeping people are in particular danger of an emergent fire, and there must be a detector outside each sleeping area. A good site for a detector would be a hallway that runs between living spaces and bedrooms. Because of the dead-air space that might be missed by turbulent hot air bouncing around above a fire, smoke detectors should be installed either on the ceiling at least four inches from the nearest wall, or high on a wall at least four, but no further than twelve inches from the ceiling. Detectors should not be mounted near windows, exterior doors, or other places where drafts might direct the smoke away from the unit. Nor should they be placed in kitchens and garages, where cooking and gas fumes are likely to cause false alarms. What is the main focus of this passage?",
+   "options": [
+    "How firefighters carry out their responsibilities.",
+    "The proper installation of home smoke detectors",
+    "The detection of dead-air space on walls and ceiling",
+    "How smoke detectors prevent fires in homes."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Where a smoke detector must always be placed?",
+   "options": [
+    "outside at least one of the bedrooms on any levels of the home.",
+    "outside all bedrooms in a home.",
+    "in all hallways of a home.",
+    "in kitchens where fires are most likely to start."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Why a smoke detector should not be installed near a window?",
+   "options": [
+    "Outside fumes may trigger a false alarm.",
+    "A draft may create dead-air space.",
+    "A draft may pull smoke away from from the detector.",
+    "Outsider noise may muffle the should of the detector."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q027.png",
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the passage and answer the questions that follow. In 1864 the Northern Territory was added to the dominion of South Australia, (X)__ from Adelaide, an expedition was despatched by sea to the shores of Van Diemen’s Gulf, to form a new settlement. After many difficulties, caused chiefly (Y)__ the disputes between the first Government Resident, or Superintendent, and the officers under him, a branch colony was successfully founded (Z)__ Port Darwin, opposite Melville Island. Select the most appropriate word from the options against___(X)___",
+   "options": [
+    "and",
+    "from",
+    "through",
+    "for"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q028.png",
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate word from the options against__(Y)___",
+   "options": [
+    "for",
+    "by",
+    "at",
+    "from"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate word from the options against___(Z)___",
+   "options": [
+    "at",
+    "in",
+    "from",
+    "for"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  }
+ ]
+}

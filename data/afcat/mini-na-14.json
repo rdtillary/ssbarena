@@ -1,0 +1,129 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 14",
+ "duration_minutes": 11,
+ "is_free": false,
+ "sort_order": 1214,
+ "questions": [
+  {
+   "q": "Acontainer contains 40 litres of milk. From this container, 4 litres of milk were taken out and replaced by water. This process was repeated further two times. How much milk is now contained by the container?",
+   "options": [
+    "31.5 liter",
+    "32 liter",
+    "29.16 liter",
+    "28 liter"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Harshit and Aditya open a coaching class. The capital of Aditya was 3/2 times that of Harshit. After 6 months Aditya withdraws 3/4\" of his capital and after 9 months Harshit withdraw half of the capital. At the end of the year, if profit incurred is Rs. 121800. Find the amount received by Harshit.",
+   "options": [
+    "Rs. 56500",
+    "Rs. 58800",
+    "Rs. 57400",
+    "Rs. 58300"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If the compound ratio of ratios (x : 2) and (9 : y) is 3 : 4, then find the compound ratio of ratios (x + y) : 5 and 2 : y.",
+   "options": [
+    "3:20",
+    "7:15",
+    "9:10",
+    "2:5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The brother is elder to his sister by 7 years. Five years ago, the product of their ages was 30, what is the present age of the brother?",
+   "options": [
+    "15 years",
+    "8 years",
+    "10 years",
+    "3 years"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Simplify the expression shown in the image.",
+   "options": [
+    "29/2",
+    "27/2",
+    "31/2",
+    "25/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q046.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A ola cab driver leaves Lucknow at 7 : 30 A.M. and expects to reach a place 500 km from Lucknow at 07: 30 P.M. At 12 : 30 he finds that he has covered only 30% of the distance. By how much he has to increase the speed of the ola cab for maintaining his schedule?",
+   "options": [
+    "30 km/hour",
+    "20 km/hour",
+    "50 km/hour",
+    "40 km/hour"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Find the value of 'x' from the equation shown in the image.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q048.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "X can do 1/5 of a work in 10 days. Y can do 60% of the work in 60 days and Z do 1/3 of the work in 12 days. Who will from given options complete the work first? 1 Xx 2. Y 3. Z 4. Xand Z together",
+   "options": [
+    "X",
+    "Y",
+    "Z",
+    "X and Z together"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A boat goes 20 km upstream and 44 km downstream in 8 hours. In 5 hours, it goes 15 km upstream and 22 km downstream. Determine the speed of the boat in still water.",
+   "options": [
+    "6km/h",
+    "10km/h",
+    "8km/h",
+    "7km/h"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  }
+ ]
+}

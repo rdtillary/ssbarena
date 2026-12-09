@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": true,
+ "sort_order": 1101,
+ "questions": [
+  {
+   "q": "Read the sentence to find out whether there is any grammatical error in it. The error, if any, will be part of the sentence. Spot the error from the given options. The chairperson of the ethics committee, (a)/ as well as several senior advisors, were present (b)/ during the confidential deliberations that followed the inquiry. (c)/ No error (d)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the option that best completes the analogy. CONSTITUTION : GOVERNANCE :: ________ : INTERPRETATION",
+   "options": [
+    "Lexicon",
+    "Archive",
+    "Canon",
+    "Grammar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the correct one-word substitute for the given group of words. A remedy or solution believed to cure all diseases or resolve all problems.",
+   "options": [
+    "Palliative",
+    "Panacea",
+    "Succor",
+    "Elixir"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "An idiom is given below, followed by four possible meanings. Select the option that best conveys the meaning of the idiom. To throw the helve after the hatchet",
+   "options": [
+    "To act impulsively without regard for long-term consequences",
+    "To abandon a task midway due to excessive difficulty",
+    "To worsen a situation by incurring further loss after an initial failure",
+    "To escalate a dispute by responding with disproportionate force"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence with a fixed beginning and a fixed ending. The middle portion of the sentence is divided into four parts labelled P, Q, R and S. These four parts are given in a jumbled order. Arrange P, Q, R and S in the correct sequence to form a meaningful and grammatically correct sentence. Choose the correct combination from the options given. To address the reviewer’s concerns,________________________________________________ coherence of the dissertation significantly. P) too many theoretical directions Q) the scholar revised two core arguments, R) simultaneously could weaken the overall S) yet acknowledged that pursuing",
+   "options": [
+    "R P Q S",
+    "S P R Q",
+    "P S R Q",
+    "Q S P R"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following sentence, choose the option that expresses the antonym of the underlined word. The narrative presents an archetypal hero whose journey conforms precisely to established mythic patterns rather than deviating into idiosyncratic or experimental forms of characterisation.",
+   "options": [
+    "fortuitous",
+    "anomalous",
+    "immutable",
+    "recondite"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "In the following question, a complex sentence is given. Choose the option that best transforms it into a simple sentence without altering its meaning, logical emphasis, or syntactic correctness. Though the theoretical framework appeared robust, anomalies in empirical observations necessitated a reassessment of the underlying assumptions and methodological approach.",
+   "options": [
+    "The theoretical framework appeared robust, but anomalies in empirical observations necessitated reassessment of the underlying assumptions and methodological approach.",
+    "The theoretical framework appeared robust, and anomalies in empirical observations necessitated reassessment of the underlying assumptions and methodological approach.",
+    "Robust theoretical framework notwithstanding, anomalies in empirical observations necessitated reassessment of the underlying assumptions and methodological approach.",
+    "Appearing robust, anomalies in empirical observations necessitated reassessment of the underlying assumptions and methodological approach."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Choose the option which best replaces the given group of words. The practice of gaining advantage through flattery or excessive compliance",
+   "options": [
+    "Normativity",
+    "Sycophancy",
+    "Equivocation",
+    "Consequentialism"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the best one word substitute for the given group of words. Someone who demands strict compliance with rules even when it is unnecessary",
+   "options": [
+    "Martinet",
+    "Disciplinarian",
+    "Dogmatic",
+    "Iconoclast"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence. The missing part of the sentence has been split into four parts. All four parts are jumbled up and labelled P, Q, R, S. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. Postcolonial literary criticism has repeatedly challenged the neutrality of narrative voice _______________________________________________ within texts long regarded as formally objective. P. revealing how stylistic transparency can function as ideological concealment Q. when imperial epistemologies are naturalised as universal experience R. through close attention to perspective, silence, and narrative authority S. rather than as an absence of mediation",
+   "options": [
+    "P – R – Q – S",
+    "Q – R – P – S",
+    "R – Q – P – S",
+    "R – P – S – Q"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Read the sentence to find out whether there is any error in it. The error, if any, will be in one part of the sentence. Spot the error from the given options. The analyst cautioned against excessive (A) reliance on anecdotal indicators masquerading (B) as statistically representative evidence. (C) No Error (D)",
+   "options": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate homonyms to complete the sentence. ______ the researcher went _____ a _____ review, she deliberately _____the outdated assumptions aside.",
+   "options": [
+    "Though /through / thorough / threw",
+    "Through / thorough /threw / though",
+    "Thorough / threw / though / through",
+    "Threw / though / through / thorough"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "An idiom is given below, followed by four possible meanings. Select the option that best conveys the meaning of the idiom. To ride on Shank's mare",
+   "options": [
+    "To move independently without external support",
+    "To undertake a journey without adequate preparation",
+    "To rely on personal effort rather than material resources",
+    "To travel on foot"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Read the sentence carefully and choose the option that best completes both blanks. Only one option fits the intended evaluative meaning in both blanks. In the final review the panel deliberately avoided ______ language while offering ______ criticism so that the assessment conveyed intellectual rigour without appearing dismissive or ideologically entrenched to the assessment conveyed intellectual rigour without appearing dismissive or ideologically entrenched to external evaluators.",
+   "options": [
+    "caustic / superficial",
+    "equivocal / judicious",
+    "acerbic / restrained",
+    "trenchant / measured"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Read the sentence carefully to find out whether there is any grammatical error in it. The error, if any, will be in one part of the sentence. Spot the error from the given options. The supervisor disapproved of the researcher submitting sensitive data (a)/ without proper authorisation (b)/ during the preliminary phase of the study. (c)/ no error (d)/",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following question, out of the given alternatives, choose the best one which expresses the synonym of the underlined word. The tribunal dismissed the preliminary indictment after the emergence of exculpatory evidence, whose probative force effectively dismantled the prosecution’s circumstantial narrative and undermined its inferential coherence.",
+   "options": [
+    "Tendentious",
+    "Premonitory",
+    "Duplicitous",
+    "Exonerative"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Read the sentence carefully and fill in the blanks with the most appropriate words. Only one option correctly completes both blanks. The committee objected to the ______ of critical data during peer review, arguing that such ______ compromised transparency and academic integrity across institutions.",
+   "options": [
+    "researcher’s withholding / behaviour",
+    "researchers withholding / behaviours",
+    "researcher’s withhold / behaviour",
+    "researcher withholding / behaviour"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence. The missing part of the sentence has been split into four parts. All four parts are jumbled up and labelled P, Q, R, S. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. In policy debates on artificial intelligence, ethical oversight is frequently invoked ______________________________________ that lack both enforcement authority and democratic accountability. P. as a compensatory gesture for rapid technological deployment Q. that remains largely procedural rather than substantively transformative R. allowing innovation to proceed without structural restraint S. while responsibility is dispersed across advisory frameworks",
+   "options": [
+    "S – P – Q – R",
+    "Q – P – S – R",
+    "P – Q – S – R",
+    "P – S – R – Q"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following sentence, a phrase has been underlined. You are required to replace it with the most appropriate idiom. Excessive justification in the report threatened entirely to spoil what was already attractive during the final evaluation process.",
+   "options": [
+    "to drop like flies",
+    "to sour the grapes",
+    "to throw the baby out with the bathwater",
+    "to take the gilt off the gingerbread"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Read the sentence carefully and choose the option that best completes both blanks. Only one option results in grammatically correct subject verb concord throughout. An understanding of how competing theoretical paradigms intersect, rather than their individual merits alone, ______ shaped the committee’s evaluation and ______ decisive in determining the final recommendation.",
+   "options": [
+    "has / was",
+    "have / were",
+    "have / was",
+    "has / were"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Choose the option that correctly transforms the given complex sentence into a simple sentence without changing its meaning. When the researcher realised that the data were inconsistent, she revised the analytical framework.",
+   "options": [
+    "The researcher revised the analytical framework as the data had been inconsistent.",
+    "The researcher revised the analytical framework because the data were inconsistent.",
+    "On realising the inconsistency of the data, the researcher revised the analytical framework.",
+    "The researcher revised the analytical framework while realising the data inconsistency."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following sentence, choose the option that expresses the antonym of the underlined word. The researcher responded with notable alacrity to methodological criticism, demonstrating an eagerness that contrasted sharply with the usual deliberative pace of academic revision.",
+   "options": [
+    "disinclination",
+    "buoyancy",
+    "exuberance",
+    "amelioration"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Read the sentence carefully and choose the option that best completes both blanks. Only one option correctly completes the sentence. Managers ____________criticism but decide to _________training programs so teams improve performance, resilience, morale, and accountability across departments during rapid organisational change.",
+   "options": [
+    "bristle among / beef between",
+    "bristle at / beef up",
+    "bristle in / beef upto",
+    "bristle on / beef on"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Choose the most appropriate one-word substitute for the given phrase from the options provided. Study of election trends",
+   "options": [
+    "phraseology",
+    "pyrology",
+    "posology",
+    "psephology"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Fill in the blanks with the most appropriate word from the options given for each number. Colonial administrations often __________ (1) indigenous customs, imposing foreign ideologies that __________ (2) existing social structures. These policies frequently __________ (3) nationalist movements, leaving enduring legacies of both resistance and adaptation throughout the subcontinent’s complex historical landscape, affecting generations in cultural, political, and social spheres.\n\nSelect the most appropriate option to fill in blank (1).",
+   "options": [
+    "valorized",
+    "subverted",
+    "extolled",
+    "perpetuated"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Fill in the blanks with the most appropriate word from the options given for each number. Colonial administrations often __________ (1) indigenous customs, imposing foreign ideologies that __________ (2) existing social structures. These policies frequently __________ (3) nationalist movements, leaving enduring legacies of both resistance and adaptation throughout the subcontinent’s complex historical landscape, affecting generations in cultural, political, and social spheres.\n\nSelect the most appropriate option to fill in blank (2).",
+   "options": [
+    "dislocated",
+    "enshrined",
+    "fortified",
+    "accentuated"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Fill in the blanks with the most appropriate word from the options given for each number. Colonial administrations often __________ (1) indigenous customs, imposing foreign ideologies that __________ (2) existing social structures. These policies frequently __________ (3) nationalist movements, leaving enduring legacies of both resistance and adaptation throughout the subcontinent’s complex historical landscape, affecting generations in cultural, political, and social spheres.\n\nSelect the most appropriate option to fill in blank (3).",
+   "options": [
+    "obliterated",
+    "mollified",
+    "engendered",
+    "obviated"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Read the given passage carefully and answer the questions that follow: Confidence and determination, though frequently invoked as personal virtues, operate less as innate endowments than as rigorously cultivated dispositions forged under conditions of uncertainty and resistance. Confidence, in its substantive sense, does not arise from the absence of doubt but from the disciplined capacity to act despite cognitive hesitation and anticipated failure. It is sustained by an internal economy of judgment wherein self- appraisal remains neither indulgently affirmative nor corrosively self-negating. Determination, closely allied yet conceptually distinct, functions as the temporal extension of confidence, manifesting not in episodic resolve but in the sustained endurance of purpose across protracted intervals of adversity. Where confidence enables initiation, determination secures continuation, converting provisional intent into durable praxis. Together, they constitute a dialectical apparatus through which individuals negotiate structural impediments, recalibrate objectives, and persist without succumbing to either reckless optimism or paralyzing self-doubt. Importantly, neither quality guarantees success; rather, they recalibrate the individual’s orientation toward failure, transforming it from a terminal verdict into a provisional datum within an iterative process of refinement. In social and professional contexts, confidence devoid of determination collapses into performative bravado, while determination without confidence risks degenerating into unreflective obstinacy. Their productive convergence lies in an adaptive equilibrium that balances assertive agency with reflective restraint. Thus, confidence and determination should be understood not as emotive states or motivational slogans but as ethically charged practices, continuously enacted, revised, and disciplined through action, setback, and reassessment.\n\nTwo statements labelled Assertion (A) and Reason (R) are given below. Read the statements carefully and select the correct option. Assertion (A): Confidence, as described in the passage, is compatible with the presence of doubt rather than dependent on its elimination. Reason (R): Confidence is presented as a regulated form of self-judgment that enables action even when certainty is incomplete.",
+   "options": [
+    "A is true, but R is false.",
+    "Both A and R are true, and R is the correct explanation of A.",
+    "Both A and R are true, but R is not the correct explanation of A.",
+    "A is false, but R is true."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage carefully and answer the questions that follow: Confidence and determination, though frequently invoked as personal virtues, operate less as innate endowments than as rigorously cultivated dispositions forged under conditions of uncertainty and resistance. Confidence, in its substantive sense, does not arise from the absence of doubt but from the disciplined capacity to act despite cognitive hesitation and anticipated failure. It is sustained by an internal economy of judgment wherein self- appraisal remains neither indulgently affirmative nor corrosively self-negating. Determination, closely allied yet conceptually distinct, functions as the temporal extension of confidence, manifesting not in episodic resolve but in the sustained endurance of purpose across protracted intervals of adversity. Where confidence enables initiation, determination secures continuation, converting provisional intent into durable praxis. Together, they constitute a dialectical apparatus through which individuals negotiate structural impediments, recalibrate objectives, and persist without succumbing to either reckless optimism or paralyzing self-doubt. Importantly, neither quality guarantees success; rather, they recalibrate the individual’s orientation toward failure, transforming it from a terminal verdict into a provisional datum within an iterative process of refinement. In social and professional contexts, confidence devoid of determination collapses into performative bravado, while determination without confidence risks degenerating into unreflective obstinacy. Their productive convergence lies in an adaptive equilibrium that balances assertive agency with reflective restraint. Thus, confidence and determination should be understood not as emotive states or motivational slogans but as ethically charged practices, continuously enacted, revised, and disciplined through action, setback, and reassessment.\n\nHow do confidence and determination function together within the framework outlined in the passage?",
+   "options": [
+    "By eliminating uncertainty through repeated affirmation",
+    "By balancing initiation of action with sustained endurance",
+    "By ensuring success through disciplined persistence",
+    "By prioritizing emotional assurance over reflective judgment"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage carefully and answer the questions that follow: Confidence and determination, though frequently invoked as personal virtues, operate less as innate endowments than as rigorously cultivated dispositions forged under conditions of uncertainty and resistance. Confidence, in its substantive sense, does not arise from the absence of doubt but from the disciplined capacity to act despite cognitive hesitation and anticipated failure. It is sustained by an internal economy of judgment wherein self- appraisal remains neither indulgently affirmative nor corrosively self-negating. Determination, closely allied yet conceptually distinct, functions as the temporal extension of confidence, manifesting not in episodic resolve but in the sustained endurance of purpose across protracted intervals of adversity. Where confidence enables initiation, determination secures continuation, converting provisional intent into durable praxis. Together, they constitute a dialectical apparatus through which individuals negotiate structural impediments, recalibrate objectives, and persist without succumbing to either reckless optimism or paralyzing self-doubt. Importantly, neither quality guarantees success; rather, they recalibrate the individual’s orientation toward failure, transforming it from a terminal verdict into a provisional datum within an iterative process of refinement. In social and professional contexts, confidence devoid of determination collapses into performative bravado, while determination without confidence risks degenerating into unreflective obstinacy. Their productive convergence lies in an adaptive equilibrium that balances assertive agency with reflective restraint. Thus, confidence and determination should be understood not as emotive states or motivational slogans but as ethically charged practices, continuously enacted, revised, and disciplined through action, setback, and reassessment.\n\nWhy does the passage reject the idea that confidence and determination inherently guarantee success?",
+   "options": [
+    "Because failure is described as irrelevant to personal development",
+    "Because success is portrayed as structurally inaccessible in most contexts",
+    "Because perseverance is shown to undermine adaptive judgment",
+    "Because both qualities are framed as situational and ethically constrained practices"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  }
+ ]
+}

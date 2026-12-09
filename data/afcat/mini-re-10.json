@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 10",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1310,
+ "questions": [
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q014.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Pointing towards Rita, Nikhil said, \"I am the only son of her mother's son.\" How is Rita related to Nikhil if Rita is a woman?",
+   "options": [
+    "Aunt",
+    "Niece",
+    "Mother",
+    "Cousin"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 11, 12, 14, 18, 26, 42, 74, 138, ?",
+   "options": [
+    "256",
+    "348",
+    "366",
+    "266"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If in a certain code language MICROWAVE is written as LIBSNXZWD, then how will POPULAR be written in that code language?",
+   "options": [
+    "QBIKVPAV",
+    "OPKVPAV",
+    "OPOVKBQ",
+    "KBQVOPA"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q017.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.",
+   "options": [
+    "RRU",
+    "RRX",
+    "RQV",
+    "RSW"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q018.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions: Find the missing number from the given responses.",
+   "options": [
+    "35",
+    "37",
+    "45",
+    "47"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q019.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "The time between 3 O' clock and 4 O' clock, when the minute hand is 4 minute spaces ahead of the hour hand, is",
+   "options": [
+    "22 min. past 3",
+    "21 7/11 min. past 3",
+    "20 8/11 min. past 3",
+    "20 2/11 min. past 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 6, 20, 76, 300, 1196, ?",
+   "options": [
+    "3000",
+    "3444",
+    "4700",
+    "4780"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From the given alternatives, select the best answer which has a same relationship as in the 1st pair. Camels : Caravan :: Frogs: ?",
+   "options": [
+    "Army",
+    "Troop",
+    "Herd",
+    "School"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Seven books — J, K, L, M, N, O and P are placed in a row facing north. N is placed at the extreme right position and adjacent to K. L is placed to the immediate left of the middle position of the row. M is to the left of L but not at any extreme end position. J is placed third to the right of M. O is placed between L and J. Which of the following statements is true?",
+   "options": [
+    "K is placed at the extreme left end.",
+    "L is placed adjacent to O.",
+    "O is not in the middle of the row.",
+    "K is placed between O and M."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 12, 8, 6, 5, 4.5, ?",
+   "options": [
+    "4.0",
+    "5.25",
+    "4.25",
+    "4.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q025.png",
+   "chapter": "V2"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1103,
+ "questions": [
+  {
+   "q": "Select the most appropriate synonym for the given word NULLIFY",
+   "options": [
+    "Perturb",
+    "Obstruct",
+    "Cancel",
+    "Oblige"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. RECKLESS",
+   "options": [
+    "brash",
+    "heedless",
+    "daring",
+    "cautious"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Congenial",
+   "options": [
+    "Trivial",
+    "Pleasant",
+    "Ignorant",
+    "Ethical"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Pacify",
+   "options": [
+    "Restore",
+    "Negate",
+    "Enrage",
+    "Amuse"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "__ In the following question, out of the four alternatives, select the alternative which is the best substitute of the phrase. A critical judge of any art and craft",
+   "options": [
+    "Kennel",
+    "Linguist",
+    "Connoisseur",
+    "Fervent"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the option that can be used as a one-word substitute for the given group of words. The study of skin",
+   "options": [
+    "Dermatology",
+    "Cytology",
+    "Congenital",
+    "Dementia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the option that can be used as a one-word substitute for the given group of words. Exceptionally clever or talented",
+   "options": [
+    "Indigenous",
+    "Studious",
+    "Assiduous",
+    "Ingenious"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 5.",
+   "options": [
+    "However",
+    "Nevertheless",
+    "Moreover",
+    "Therefore"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "Besides",
+    "Secondly",
+    "Therefore",
+    "Despite"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "Nevertheless",
+    "However"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "legalise",
+    "foresee",
+    "rescind",
+    "affect"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "Moreover",
+    "Therefore",
+    "Furthermore",
+    "However"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe most appropriate title for the above passage would be :",
+   "options": [
+    "The will to fight",
+    "The miracle of confronting danger",
+    "The change of nature",
+    "Courage and panic"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe author names three different ways in which a man may react to sudden danger. What are they?",
+   "options": [
+    "He may flee in panic, or fight back or stand still.",
+    "He may be paralysed with fear; seized with panic or act like an inferior animal.",
+    "He may be paralysed with fear, or seized with panic, or as if by miracle, become possessed of the necessary courage, and face the danger.",
+    "He may be paralysed with fear, run away or fight."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe distinction between 'inferior animals' and 'rational beings' is that :",
+   "options": [
+    "The former are incapable of fighting.",
+    "The latter are clever.",
+    "The latter are stronger.",
+    "The latter are capable of reasoning things out whereas the former cannot do so."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nExplain the phrase 'gather resolution from despair' :",
+   "options": [
+    "Find hope and courage",
+    "A state of utter hopelessness steels one to fight out the danger",
+    "Not to lose hope, but fight",
+    "Find courage to face the danger"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: In the following items, a sentence is given with a blank space that is required to be filled with a phrasal verb. Select the most appropriate response from the options provided and mark your response on the Answer Sheet accordingly. The new policy will be next month.",
+   "options": [
+    "carried on",
+    "carried out",
+    "carried over",
+    "carried in"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The teacher asked the students to stay during the exam.",
+   "options": [
+    "quite",
+    "quiet",
+    "quote",
+    "quit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The ancient Greeks and Romans used to worship natural as Gods and Goddesses.",
+   "options": [
+    "impulses",
+    "mixtures",
+    "instincts",
+    "elements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank and complete the expression. I begin to pronounce the sequence of words and numbers that will prevent her from giving him a piece of her",
+   "options": [
+    "mind",
+    "cake",
+    "art",
+    "music"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Carry the day",
+   "options": [
+    "Win a victory",
+    "Bear the burden",
+    "Lead an army",
+    "Lift a heavy load"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Kick the bucket",
+   "options": [
+    "To pass away",
+    "To retire from work",
+    "To complete a task",
+    "To start a new journey"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given phrase. Chip off the old block",
+   "options": [
+    "Someone who is very independent and doesn't rely on their family for support",
+    "Someone who is very similar to one or both of their parents, usually in terms of personality or behaviour",
+    "Someone who is very talented or successful and is considered a rising star.",
+    "Someone who is very different from their parents and tries to distance themselves from them."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. My brother-in-laws / have been staying / with us this past week / and they are driving me crazy.",
+   "options": [
+    "My brother-in-laws",
+    "have been staying",
+    "with us this past week",
+    "and they are driving me crazy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Identify the segment that contains a grammatical error. If / it will rain, / we will have / a tough time.",
+   "options": [
+    "If",
+    "a tough time",
+    "we will have",
+    "it will rain"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. By the time / I reached / the theatre, / the movie begun.",
+   "options": [
+    "I reached",
+    "the movie begun",
+    "the theatre",
+    "By the time"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Given below are four jumbled sentences. Pick the option that gives their correct order. P. Amongst all the cities of Japan, Hiroshima is the one that experiences earliest mornings. Q. It experiences the earliest sun rise amongst all the countries. R. According to the words of the Japanese envoy himself, that name was chosen because the country was so close to where the sun rises. S. Japan is also known as the land of the rising sun.",
+   "options": [
+    "SROP",
+    "PSQR",
+    "QPRS",
+    "SQRP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. P. despite pandemic-related travel complications, the Q. governments of India and France facilitated interactions R. NPCIL a binding techno-commercial offer on 22 April 2021 S. between EDF and NPCIL which allowed EDF to submit to",
+   "options": [
+    "RQSP",
+    "QRSP",
+    "RPSQ",
+    "PQSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. P. actually move so slowly that algae grows on their fur and Q. the forest from predators like nocturnal cats and harpy eagles R. this can give sloths a green colour that helps them hide in S. sloths live in tropical forests in South and Central America, and they",
+   "options": [
+    "PSQR",
+    "RQPS",
+    "SPRQ",
+    "SRQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. It is not uncommon P. for parents and others in a particular animal Q. group to teach their young through example how to R. of drought or other environmental change S. find food or water when it becomes scarce because",
+   "options": [
+    "PQSR",
+    "SPRQ",
+    "QSPR",
+    "PQRS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  }
+ ]
+}

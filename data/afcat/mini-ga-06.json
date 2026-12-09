@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 6",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1006,
+ "questions": [
+  {
+   "q": "Who is the 28th Chief of the Air Staff of India?",
+   "options": [
+    "Air Chief Marshal Rakesh Kumar Singh Bhadauria",
+    "Air Chief Marshal Vivek Ram Chaudhari",
+    "Air Chief Marshal Amar Preet Singh",
+    "Air Chief Marshal Anil Khosla"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following countries is a member of OPEC (Organization of the Petroleum Exporting Countries)?",
+   "options": [
+    "Brazil",
+    "India",
+    "The Democratic Republic of the Congo",
+    "Japan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following plantations are found in the tropical regions of the world ? (A) Rubber in Malaysia (B) Coffee in Brazil (C) Tea in India (D) Maize in Canada",
+   "options": [
+    "Only (A) and (C)",
+    "only (A), (B) and (C)",
+    "Only (A), (C) and (D)",
+    "Only (B), (C) and (D)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Article 368 of the Indian Constitution provides for how many types of amendments to the Constitution?",
+   "options": [
+    "One",
+    "Five",
+    "Seven",
+    "Two"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following is not a member of the United Nations (UNO) ?",
+   "options": [
+    "Taiwan",
+    "Montenegro",
+    "Macedonia",
+    "East Timor"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Match the following (List-1 with List-2) with the help of the code given in the image.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q056.png",
+   "chapter": "S6"
+  },
+  {
+   "q": "Which disease is also known as Hansen’s disease?",
+   "options": [
+    "Leprosy",
+    "Diarrhoea",
+    "Plague",
+    "Cholera"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Shankh Air, by Shankh Aviation, received a No Objection Certificate from Civil Aviation Ministry to start operations. The airline will operate Boeing 737-800NG aircraft, focusing on inter- and intra-state routes from hubs in and",
+   "options": [
+    "Delhi and Mumbai",
+    "Bengaluru and Hyderabad",
+    "Jaipur and Ahmedabad",
+    "Lucknow and Noida"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which types of pollution is responsible for Acid rains?",
+   "options": [
+    "Soil pollution",
+    "Air pollution",
+    "Water pollution",
+    "Noise pollution"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Konkan naval exercise is conducted between which two countries?",
+   "options": [
+    "India-Bangladesh",
+    "India-Sri Lanka",
+    "India-United Kingdom",
+    "India-China"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Air Force Commanders' Conference was held at which place?",
+   "options": [
+    "Lucknow",
+    "New Delhi",
+    "Mumbai",
+    "Pune"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "In which Indian state did the game of polo originated?",
+   "options": [
+    "Meghalaya",
+    "Rajasthan",
+    "Manipur",
+    "Punjab"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following is a Legal Tender in India?",
+   "options": [
+    "Government security",
+    "Commercial bills",
+    "Coins issued by the Government of India",
+    "Cheques issued by a recognised company"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Where is the Headquarter of United Nations?",
+   "options": [
+    "London",
+    "New York",
+    "Geneva",
+    "New Delhi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "When was the Eden Gardens Stadium, Kolkata established?",
+   "options": [
+    "1875",
+    "1864",
+    "1854",
+    "1885"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who built Jantar Mantar', the famous observatory, in Delhi?",
+   "options": [
+    "Emperor Akbar",
+    "Aurangzeb",
+    "Maharaja Jai Singh",
+    "Maharajah Churaman"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Pangsau Pass in the Himalayas joins",
+   "options": [
+    "Sikkim to China",
+    "Himachal Pradesh to Tibet",
+    "Uttarakhand to Tibet",
+    "Arunachal Pradesh to Myanmar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the Pinaka multi-barrel rocket Launcher (MBRL): 1. It is an indigenously developed rocket system of India. 2. The maximum range of the Pinaka rockets exceeds 150 km. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "The guided missile destroyer, ‘INS Surat' has recently been on the news. Under which project it was manufactured?",
+   "options": [
+    "PROJECT 17B",
+    "PROJECT 15A",
+    "PROJECT 75",
+    "PROJECT 15B"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Fruits stored in a cold chamber exhibit longer storage life because",
+   "options": [
+    "exposure to sunlight is prevented",
+    "concentration of carbon dioxide in the environment is increased",
+    "rate of respiration is decreased",
+    "there is an increase in humidity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "National Air Quality Index is a measure of which among the following pollutants?",
+   "options": [
+    "SO₂ and NO₂",
+    "CO and NH₃",
+    "Pb and PM (2.5, 10)",
+    "All of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q071.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "The interaction between the living organism with its environment is known as",
+   "options": [
+    "ecosystem",
+    "human environment",
+    "energy flow",
+    "food chain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The Women’s Asian Champions Trophy, 2024 took place in Rajgir, Bihar from 11th to 20th November 2024. What does the mascot 'Gudiya' for the Women’s Asian Champions Trophy, 2024 symbolize?",
+   "options": [
+    "Technological advancement and innovation",
+    "Resilience, strength, and natural heritage",
+    "Traditional crafts and cultural diversity",
+    "Economic development and sports tourism"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The indigenously developed Beyond Visual Range Air-to-Air Missile (BVRAAM) was successfully test-fired by the Indian Air Force in September 2018, the missile is named?",
+   "options": [
+    "Astra",
+    "Prahar",
+    "Brahmos",
+    "Dhanush"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What are the roles of the Chief of Defence Staff (CDS) as head of the Department of Military Affairs? 1. Chairs the Chiefs of Staff Committee on a permanent basis. 2. Hold operational command over all three Service Chiefs. 3. Serve as the main Military Advisor to the Defence Minister for tri-service issues. Select the correct answer using the code given below:",
+   "options": [
+    "1,2,and 3",
+    "land 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  }
+ ]
+}

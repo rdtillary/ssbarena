@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 8",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1008,
+ "questions": [
+  {
+   "q": "When was Kareena Kapoor Khan appointed as the National Ambassador of UNICEF India?",
+   "options": [
+    "March 2023",
+    "May 2024",
+    "January 2022",
+    "July 2021"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The Rampage missile, a recent addition to the Indian Air Force (IAF) and Indian Navy, is characterized as which of the following?",
+   "options": [
+    "A long-range, subsonic, air-to-air missile",
+    "A medium-range, supersonic, anti-ship missile",
+    "A long-range, supersonic, air-to-ground missile",
+    "A short-range, supersonic, surface-to-air missile"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What is one of the primary uses of the military version of the Il-76 aircraft?",
+   "options": [
+    "Aerial reconnaissance",
+    "Airborne early warning and control",
+    "Aerial refueling tanker or command center",
+    "Light tactical transport"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following is a subject under the State List in the Indian Constitution?",
+   "options": [
+    "Defence",
+    "Banking",
+    "Police",
+    "Foreign Affairs"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "The phrase \"Tamaso Ma Jyotirgamaya\" is part of which ancient Indian scripture?",
+   "options": [
+    "Rigveda",
+    "Yajurveda",
+    "Upanishads",
+    "Mahabharata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Kho-Kho is a traditional sport in India. How many players are there in a standard Kho-Kho team?",
+   "options": [
+    "7",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Where is the Indian Air Force (I.A.F.) Heritage Centre located?",
+   "options": [
+    "New Delhi",
+    "Chandigarh",
+    "Pune",
+    "Bengaluru"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What is the full form of the acronym \"SMART\"?",
+   "options": [
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Simple, Manageable, Accurate, Realistic, Timely",
+    "Strategic, Motivational, Actionable, Realistic, Timely",
+    "Structured, Measurable, Achievable, Reliable, Timely"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What does the acronym \"GST\" stand for in the context of Indian taxation?",
+   "options": [
+    "Goods and Supply Tax",
+    "Goods and Services Tax",
+    "General Sales Tax",
+    "Government Sales Tax"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Who was Vishakhadatta, and which famous Sanskrit play did he author?",
+   "options": [
+    "Shakuntala",
+    "Mudrarakshasa",
+    "Malavikagnimitram",
+    "Abhijnanashakuntalam"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "What is the gravitational force of Earth, and how does it affect objects?",
+   "options": [
+    "It attracts objects towards the center of the Earth.",
+    "It repels objects away from the Earth.",
+    "It has no effect on objects on Earth.",
+    "It only affects objects in space."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Who was the first Indian to win an Oscar, and for what achievement?",
+   "options": [
+    "Bhanu Athaiya for Costume Design",
+    "Satyajit Ray for Lifetime Achievement",
+    "A.R. Rahman for Best Original Score",
+    "Resul Pookutty for Sound Mixing"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is a food chain, and what does it represent in an ecosystem?",
+   "options": [
+    "A linear sequence of organisms where each is eaten by the next.",
+    "A random collection of animals and plants.",
+    "A cycle where all organisms are predators.",
+    "A group of species that do not interact with each other."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which of the following is a form of carbon material known for its exceptional strength and electrical conductivity?",
+   "options": [
+    "Diamond",
+    "Graphene",
+    "Carbon dioxide",
+    "Methane"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What is the name of the Chinese navigation satellite system that provides global positioning services?",
+   "options": [
+    "GPS",
+    "GLONASS",
+    "Galileo",
+    "BeiDou"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What was the \"Bagh Nakh\" used by Chhatrapati Shivaji Maharaj, and for what purpose was it famously used?",
+   "options": [
+    "A ceremonial sword used in royal rituals",
+    "A tiger claw weapon used in personal combat",
+    "A shield used in defensive battles",
+    "A spear used in warfare"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which Indian state will be the first to adopt a 10-year road safety action plan aimed at reducing road accidents by 50% by 2030, and what technological measure will be implemented as part of this plan?",
+   "options": [
+    "Maharashtra",
+    "Tamil Nadu",
+    "Rajasthan",
+    "Kerala"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is Amnesty International, and what is its primary focus?",
+   "options": [
+    "A global human rights organization",
+    "An environmental conservation group",
+    "A financial institution",
+    "A technology company"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is \"Project Ishan,\" and what is its primary objective?",
+   "options": [
+    "A government initiative to promote agriculture in South India",
+    "A development initiative focused on the Northeastern region of India",
+    "A cultural exchange program between India and Southeast Asia",
+    "A technology project aimed at enhancing digital literacy in rural areas"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What harmful substances are found in cigarette smoke?",
+   "options": [
+    "Nicotine, Tar, Carbon Monoxide",
+    "Oxygen, Water Vapor, Vitamin C",
+    "Calcium, Iron, Potassium",
+    "Sodium Chloride, Sucrose, Citric Acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What are the eight limbs of Yoga as described in the ancient text \"Yoga Sutras\" by Patanjali?",
+   "options": [
+    "Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi",
+    "Yama, Niyama, Pranayama, Asana, Pratyahara, Kundalini, Mudra, Samadhi",
+    "Pranayama, Asana, Niyama, Karma, Mantra, Dharana, Dhyana, Samadhi",
+    "Yama, Mudra, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Shakti"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "What is the purpose of the BHISHM Cube under Project Aarogya Maitri, and what technological advancements does it integrate for effective disaster response?",
+   "options": [
+    "To provide routine healthcare services using basic medical tools",
+    "To serve as a mobile educational unit with digital classrooms",
+    "To offer comprehensive medical support during disasters using AI and data analytics",
+    "To distribute food supplies in rural areas using automated drones"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "In which year and city was the first football tournament held during the Asian Games?",
+   "options": [
+    "1951, New Delhi",
+    "1954, Manila",
+    "1962, Jakarta",
+    "1966, Bangkok"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following rivers is correctly matched with its tributary?",
+   "options": [
+    "Ganga - Narmada",
+    "Yamuna - Chambal",
+    "Brahmaputra - Godavari",
+    "Indus - Krishna"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What is the primary role of an Air Traffic Controller (ATC)?",
+   "options": [
+    "To guide airplanes during takeoff and landing",
+    "To refuel airplanes on the ground",
+    "To repair and maintain aircraft",
+    "To provide in-flight meal services to passengers"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  }
+ ]
+}

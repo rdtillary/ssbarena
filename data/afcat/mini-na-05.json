@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 5",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1205,
+ "questions": [
+  {
+   "q": "A retail fruit vendor buys a score of apples for ₹400 and retails them for ₹264 at a dozen. What was his loss/gain per cent? (a score = 20 no's)",
+   "options": [
+    "10% profit",
+    "20% profit",
+    "10% loss",
+    "5% loss"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Acar can finish a certain journey in 10 hrs at a speed of 48 km/hr. In order to cover the same distance in 8 hrs, the speed of the car must be increased by:",
+   "options": [
+    "6km/h",
+    "7.5 km/h",
+    "12km/h",
+    "15 km/h"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The circumferential length of a circle of radius 7 cm is used to construct a square. The length of the side of the square is : (Take π = 22/7.)",
+   "options": [
+    "7 cm",
+    "11 cm",
+    "15 cm",
+    "22 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A cuboidal water tank contains 256 litres of water. Its depth is half of its length and its breadth is 1/4 of the difference between its length and depth. The length of the tank is ________.",
+   "options": [
+    "16 cm",
+    "18 cm",
+    "14 cm",
+    "12 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the difference between the compound interest and the simple interest on sum of money for 1 year compounded half - yearly at the rate of 8% per annum is Rs. 30, then find the sum.",
+   "options": [
+    "Rs. 17580",
+    "Rs. 17850",
+    "Rs. 18750",
+    "Rs. 78570"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If a + b = 40 and a² + b² = 116, find the value of a³ + b³.",
+   "options": [
+    "-1890",
+    "-25040",
+    "-25480",
+    "248"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Ais 50% more efficient than B. Working together, they can complete a job in 20 days. How long would B alone take to complete the same job?",
+   "options": [
+    "60 days",
+    "40 days",
+    "45 days",
+    "50 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A candidate was asked to multiply a number by 25. He mistakenly multiplied it by 52. His answer was 324 more than the expected answer. So which number was the candidate asked to multiply?",
+   "options": [
+    "12",
+    "15",
+    "25",
+    "32"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If x : y = 12 : 5 and z : y = 21 : 16, then find the value of x : z.",
+   "options": [
+    "20 : 63",
+    "63 : 20",
+    "64 : 35",
+    "48 : 35"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The ratio of the ages of the father and son is 7 : 3. If we multiply his age by the answer, we get 756. What will be the ratio of the ages of the father and the son after 6 years?",
+   "options": [
+    "5 : 2",
+    "11 : 7",
+    "2 : 1",
+    "13 : 9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

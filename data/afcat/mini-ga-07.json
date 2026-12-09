@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 7",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1007,
+ "questions": [
+  {
+   "q": "When was the WTO (World Trade Organisation) founded?",
+   "options": [
+    "1st January 1998",
+    "1st January 1993",
+    "1st January 1995",
+    "1st January 1991"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "After which of the following events Vallabhbhai Patel got the title of \"Sardar\"?",
+   "options": [
+    "Kheda Satyagraha",
+    "Dandi March",
+    "Bardoli Satyagraha",
+    "Champaran Satyagraha"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Match the following passes with the mountain ranges/regions they are located in (see the table).",
+   "options": [
+    "1.A,2.B,3.C,4.D",
+    "1.C,2.D,3.A,4.B",
+    "1.B,2.C,3.D,4.A",
+    "1.D, 2.B, 3.A, 4.C"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q053.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "What is the primary focus of the Udaiti Foundation's \"Close the Gender Gap (CGG)\" initiative?",
+   "options": [
+    "Environmental conservation",
+    "Promoting inclusive workplace policies and gender equality",
+    "Education reform",
+    "Healthcare improvement"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following is a rabi crop?",
+   "options": [
+    "Cotton",
+    "Jowar",
+    "Wheat",
+    "Chilly"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the Sufi movement: 1. Sufis were the fakirs who strived to attain the ikhlas. 2. They strictly followed the concept of pir-murshid, which was the Guru-Shishya tradition 3. They were one of the recipients of In a m. 4. The common feature among all Sufi was the acceptance of Sharia. Which of the statements given above is/are correct?",
+   "options": [
+    "1,2, and 4 only",
+    "2,3, and 4 only",
+    "1,2, and 3 only",
+    "lonly"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "How many members are there in the National Commission for Women?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "ABO blood groups were discovered by",
+   "options": [
+    "W. Harvey",
+    "Went",
+    "Landsteiner",
+    "Edward Jenner"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which of the following gases is used in tear gas?",
+   "options": [
+    "H₂S",
+    "SO₂",
+    "NH₃",
+    "Cl₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Match the following items of column (A) (Aircraft) to items of column (B) (Origin Country). I. SEPECAT Jaguar, II. Mirage 2000, III. Sukhoi Su-30MKI, IV. F-35A Lightning II; 1. United Kingdom, 2. USA, 3. Russia, 4. France",
+   "options": [
+    "I – 1, II – 4, III – 3, IV – 2",
+    "I – 2, II – 3, III – 1, IV – 4",
+    "I – 3, II – 1, III – 4, IV – 2",
+    "I – 2, II – 4, III – 1, IV – 3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Match List I (Policy) with List II (Year): (I) Wildlife Protection Act, (II) National Forest Policy, (III) National Environment Policy, (IV) Policy for the Abatement of Pollution; (i) 1992, (ii) 1972, (iii) 1988, (iv) 2006",
+   "options": [
+    "(I)-(ii), (II)-(iii), (III)-(iv), (IV)-(i)",
+    "(I)-(ii), (II)-(iii), (III)-(i), (IV)-(iv)",
+    "(I)-(ii), (II)-(iv), (III)-(iii), (IV)-(i)",
+    "(I)-(i), (II)-(iii), (III)-(iv), (IV)-(ii)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "A deadly earthquake has recently struck China. In which province of China, it has occured?",
+   "options": [
+    "Guangdong",
+    "Gansu",
+    "Guizhou",
+    "Jiangxi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Write the given four colors in the ascending order of their wavelength. Yellow, Red, Green, And Violet",
+   "options": [
+    "Violet, Green, Yellow, Red",
+    "Yellow, Red, Violet, Green",
+    "Green, Yellow, Red, Violet",
+    "Violet, Yellow, Red, Green"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "A financial institution can be a banking institution only when it",
+   "options": [
+    "performs both the functions of ‘accepting deposits’ and ‘advancing loans’",
+    "performs the function of ‘accepting deposits’ and not ‘advancing loans’",
+    "neither performs the function of ’accepting deposits’ nor of ‘advancing loans",
+    "performs the function of ‘advancing loans’ and not ‘accepting deposits’"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the following statement: 1. Chaparral vegetation is found in the Taiga climate 2. Lichens are predominantly found in the Tundra region 3. Mahogany is a timber species of Tropical Rainforest 4. Teak and Sal is a representative species of Moist Deciduous Forest Which of the statements given above is/are correct?",
+   "options": [
+    "lonly",
+    "1 and 3 only",
+    "2,3 and 4 only",
+    "1,3 and 4 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What is the architectural style of the Brihadisvara temple in Tamil Nadu?",
+   "options": [
+    "Gadaga",
+    "Nagara",
+    "Champa",
+    "Dravidian"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Match List I (Organization) with List II (Headquarter): I. Swadeshi Sevak Home, II. United India House, III. Yugantar Ashram, IV. INA or Azad Hind Fauj; a. Vancouver, b. Seattle, c. San Francisco, d. Rangoon",
+   "options": [
+    "I – a, II – b, III – c, IV – d",
+    "I – c, II – b, III – a, IV – d",
+    "I – a, II – c, III – b, IV – d",
+    "I – d, II – c, III – a, IV – b"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Where will the sixth edition of the India-Japan joint military exercise Dharma Guardian 2025 be held?",
+   "options": [
+    "Tokyo",
+    "Sapporo",
+    "Osaka",
+    "Mount Fuji"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which vitamin helps the body absorb calcium?",
+   "options": [
+    "Vitamin B",
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin C"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Who decides the disqualification of members of the State Legislative Assembly for matters other than those in the tenth schedule of the Constitution?",
+   "options": [
+    "Governor",
+    "Speaker Legislative Assembly",
+    "State Election Commission",
+    "High Court"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "In October 1943, Subhash Chandra Bose set up a provisional government of free India which was recognized by how many countries including Japan?",
+   "options": [
+    "4",
+    "5",
+    "10",
+    "9"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "What was the chief economic foundation of the triangular commerce between India, China, and England?",
+   "options": [
+    "Silk",
+    "Opium",
+    "Black pepper",
+    "More than one of the above"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which country has been confirmed as the host for the 2034 FIFA World Cup?",
+   "options": [
+    "Morocco",
+    "Portugal",
+    "Saudi Arabia",
+    "Qatar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following National Mission on climate change is associated with Ministry of Science and Technology? I. National Mission for Sustaining Himalayan Ecosystem. II. National Mission on Strategic knowledge for climate change.",
+   "options": [
+    "Both I and II",
+    "Only II",
+    "Neither I nor II",
+    "Only I"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following is correct target year of SDG, set up by UN?",
+   "options": [
+    "2040",
+    "2030",
+    "2035",
+    "2025"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  }
+ ]
+}

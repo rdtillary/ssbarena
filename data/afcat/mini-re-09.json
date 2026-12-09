@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 9",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1309,
+ "questions": [
+  {
+   "q": "Find the missing term in the given series.",
+   "options": [
+    "ZHL",
+    "YLV",
+    "ZIL",
+    "YIL"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q001.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions: Read the information given below carefully and answer the questions accordingly: A student walks 6 km in the West direction then he turns to his right and moves 8 km then he turns to his left and moves 9 km then turns to right and moves 12 km. Now in which direction is he from his starting point and how far?",
+   "options": [
+    "25 km in North west",
+    "15 km in North East",
+    "35 km in North East",
+    "45 km in South East"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "All 38 students of a class are standing in a straight row facing the north. Ashok is 16th from the right end, while Aruna is 19th from the left end. How many students stand between Ashok and Aruna?",
+   "options": [
+    "Four",
+    "One",
+    "Three",
+    "Two"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the alphabet, ABCDEFGHIJKLMNOPQRSTUVWXYZ, name the letter which is fifth to the right of the letter which is 9th from the right.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q004.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "If every alternate letter starting from the left end of the word VERNACULAR is written in capital letters, rest all are written in small letters, the new word thus formed is reversed, which letter will be fifth to the left of the letter third from the right?",
+   "options": [
+    "c",
+    "A",
+    "L",
+    "U"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following jumbled words is not an animal?",
+   "options": [
+    "LATHPEEN",
+    "TICRECK",
+    "FEFEOC",
+    "TAR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If '÷' means '-', '-' means '×', '×' means '+' and '+' means '÷', then, 20 × 60 ÷ 40 – 20 + 10 = ?",
+   "options": [
+    "80",
+    "0",
+    "40",
+    "60"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled-up letters in the correct sequence and find the odd one out.",
+   "options": [
+    "LTHOS",
+    "HHATEEC",
+    "PHDLINO",
+    "ULSIT"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the following information carefully and answer the question based on it. In the following figure, circle represents Holi, triangle represents Durga Puja, square represents Diwali and rectangle represents Google. Which set of letters represents only all festivals?",
+   "options": [
+    "F, I and D",
+    "I",
+    "F and I",
+    "E"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q009.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the figure that will come next in the following figure series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q010.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In a family of seven members, there are four generations and two married couples. Dk is the daughter of Cm who is married to Lm. Lm is the son of Mn. Po is the sister-in-law of Qs. Qs and Mn are sons of Zc. There are more females than male members in the family. How is Lm related to Qs?",
+   "options": [
+    "Niece",
+    "Nephew",
+    "Son",
+    "Daughter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Golu walks 15 m towards the east. He turns right and walks 28 m. He again turns right and walks 15 m. Finally, he moves 36 m after turning to the right. How far and in which direction is he from his starting position?",
+   "options": [
+    "64m, North",
+    "64m, South",
+    "8m, South",
+    "8m, North"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If each letter of the English alphabet is assigned an odd numerical value in increasing order, such as A= 1, B=3 and so on, then what will be the code of AIRINDIA?",
+   "options": [
+    "2771711173517",
+    "1173517177271",
+    "1173517277171",
+    "1172771735171"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

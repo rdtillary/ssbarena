@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 9",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1009,
+ "questions": [
+  {
+   "q": "Consider the following statements regarding the Operation Zindagi: 1. The goal of the rescue effort was to free laborers who were stranded in a tunnel that was still under construction at Silkyara. 2. The location of the Silkyara tunnel is in Uttarakhand. Which of the given statements is/are correct?",
+   "options": [
+    "1 Only",
+    "2 Only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which section of the Indian Constitution contains the anti-defection law?",
+   "options": [
+    "Seventh Schedule",
+    "Eighth Schedule",
+    "Ninth Schedule",
+    "Tenth Schedule"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "What are the lines that are created on a map to join locations where an earthquake is causing equal shaking strength called?",
+   "options": [
+    "Seismic Markings",
+    "Richter Lines",
+    "Isoseismic Lines",
+    "Tremor Connections"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What unit of measurement is used to calculate the separation between heavenly bodies?",
+   "options": [
+    "Metres",
+    "Miles",
+    "Kilometres",
+    "Light years"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What is the name of the lunar landing site of the Chandrayaan lander?",
+   "options": [
+    "Shiv Shakti Point",
+    "Ganga Point",
+    "Sadbhavana Point",
+    "Vikram Site"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which nation is the home of the C295 Airbus Company?",
+   "options": [
+    "France",
+    "Germany",
+    "Spain",
+    "United Kingdom"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "While incarcerated in ______, Pandit Nehru penned the book Discovery of India.",
+   "options": [
+    "Ahmednagar",
+    "Ahmedabad",
+    "Allahabad",
+    "Yerwada"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Where in India does the Bhagirathi River meet the Alaknanda River?",
+   "options": [
+    "Devprayag",
+    "Dehradun",
+    "Prayagraj",
+    "Champawat"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following countries participates in the joint military exercise known as \"Vajra Prahar\" with India?",
+   "options": [
+    "Australia",
+    "Saudi Arabia",
+    "USA",
+    "France"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "In August 2023, who was named Chairman and CEO of the Railway Board?",
+   "options": [
+    "Anil Kumar Lahoti",
+    "Jaya Varma Sinha",
+    "Vinod Kumar Yadav",
+    "VK Tripath"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Of the following, who does not belong to SAARC?",
+   "options": [
+    "Bhutan",
+    "Maldives",
+    "Indonesia",
+    "Afghanistan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which sport is connected to the Japan Challenge Tour?",
+   "options": [
+    "Tennis",
+    "Golf",
+    "Soccer",
+    "Swimming"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Ropar was situated on the banks of which river?",
+   "options": [
+    "Chenab",
+    "Sutlej",
+    "Indus",
+    "Ravi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "A ball bounces when it falls to the ground. This is in line with",
+   "options": [
+    "Newton’s first law of motion",
+    "Newton’s second law of motion",
+    "Newton’s third law of motion",
+    "The ball is elastic"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In which of the cities of Gujarat the New Greenfield Airport will be developed?",
+   "options": [
+    "Surat",
+    "Dholera",
+    "Ahmedabad",
+    "Jamnagar"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who was the founder of Tasvir Khana?",
+   "options": [
+    "Akbar",
+    "Humayun",
+    "Jahangir",
+    "Shahjahan"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which of the following Indian Navy Kalvari class submarines was put into service on January 23, 2023?",
+   "options": [
+    "INS Vagir",
+    "INS Vela",
+    "INS Vagsheer",
+    "INS Khanderi"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following was the Indian Air Force's first aircraft to be inducted in 1932?",
+   "options": [
+    "Havilland Tiger Moth",
+    "Westland Wapiti",
+    "Supermarine spitfire",
+    "Fairchild Packet"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following describes guided anti-tank missiles that are produced domestically?",
+   "options": [
+    "Amogha",
+    "Viraat",
+    "Jasmine",
+    "Dhruvastra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Of the following, who made the discovery of X-ray?",
+   "options": [
+    "Wilhelm Roentgen",
+    "Michael Faraday",
+    "John Napier",
+    "James Chadwick"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In 2023, India hosted the G20 summit. What was the G20 2023 theme?",
+   "options": [
+    "It’s Time for Wetlands Restoration",
+    "One Earth One Family One Future",
+    "Today's Era Is Not an Era of War",
+    "Uniting the World against Terrorism"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Where in India is the headquarters of the Indian Space Research Organization located?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Kolkata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The founder of the Brahmo Samaj was:",
+   "options": [
+    "Keshab Chandra Sen",
+    "Raja Rammohan Roy",
+    "Devendranath Tagore",
+    "Dayananda Saraswathi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which sport is the term \"fine leg,\" \"gully,\" and \"midwicket\" linked with?",
+   "options": [
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Volleyball"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following countries has the longest railway station platform in the world?",
+   "options": [
+    "India",
+    "USA",
+    "Japan",
+    "China"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  }
+ ]
+}

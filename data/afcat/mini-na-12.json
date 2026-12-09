@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 12",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1212,
+ "questions": [
+  {
+   "q": "A milk vendor purchases pure milk at Rs. 10 per litre. The dishonest vendor mixes the 250ml of water for every one litre of pure milk. Find the percentage gain if he sells the mixture at Rs. 12 per litre.",
+   "options": [
+    "44%",
+    "50%",
+    "55%",
+    "52%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a Lewis showroom, an offer is running “Buy 9 shirts get 3 shirts free”. How much percent discount is there?",
+   "options": [
+    "12.5%",
+    "13.5%",
+    "25%",
+    "27%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Anu spends 90% of her income. If her expenditure increase by 25% and saving increase by 30%, then by what percent does her salary increase?",
+   "options": [
+    "20%",
+    "22.5%",
+    "24%",
+    "25.5%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A person invested a total of Rs. 57,500 at 4%, 5% and 8% per annum simple interest. At the end of the year, he received equal interest in all the three cases. The amount invested at 5% was:",
+   "options": [
+    "Rs. 20,000",
+    "Rs. 25,000",
+    "Rs. 37,500",
+    "Rs. 20,750"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A shopkeeper buys an article for Rs. 360. He wants to make a gain of 25% on it after a discount of 10%. The marked price is",
+   "options": [
+    "Rs. 450",
+    "Rs. 500",
+    "Rs. 460",
+    "Rs. 486"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "In a 56 litres mixture, milk and water are in ratio 5 : 2. Some amount of milk is added to that mixture so that the ratio of milk and water becomes 7 : 2. Find the amount of milk in the final mixture.",
+   "options": [
+    "56 litre",
+    "48 liter",
+    "64 litre",
+    "72 litre"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A tap can fill a tank in 10 hours. After filling half the tank, four more similar taps are opened. What is the total time taken to fill the tank completely?",
+   "options": [
+    "5 hours 45 minutes",
+    "6 hours",
+    "5 hours 48 minutes",
+    "6 hours 45 minutes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Two numbers A and B are such that the sum of 5% of A and 4% of B is 2/3\" of the sum of 6% of A and 8% of B. The ratio A:B is 1 4:3 2. 3:4 3. 1:1 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q048.png",
+   "chapter": "U2"
+  },
+  {
+   "q": "Two persons A and B are travelling with the speeds of ratio 3 : 4. A takes 30 minutes more time than B to reach the distance. Then find the time taken by A to reach the distance.",
+   "options": [
+    "2 Hours",
+    "1 Hour",
+    "4 Hours",
+    "3 Hours"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "What is the correct descending order of the following ratios? 35, 7=1 =p» 2",
+   "options": [
+    "11/20 > 17/30 > 27/50 > 7/15",
+    "17/30 > 11/20 > 27/50 > 7/15",
+    "17/30 > 27/50 > 11/20 > 7/15",
+    "7/15 > 11/20 > 27/50 >17/30"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  }
+ ]
+}

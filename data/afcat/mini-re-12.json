@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 12",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1312,
+ "questions": [
+  {
+   "q": "X introduces Y saying, \"He is the husband of the grand daughter of the father of my father.\" How is Y related to X?",
+   "options": [
+    "Brother",
+    "Son",
+    "Brother - in - law",
+    "Nephew"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A is the mother of B. B is the sister of C. C is the father of D. D is the brother of E. E is the husband of F. F is the sister of G. How is C related to F?",
+   "options": [
+    "Mother",
+    "Sister",
+    "Father",
+    "Husband's father"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Find the next number in the following series: 3, 15, 45, 101, 191, ?",
+   "options": [
+    "320",
+    "321",
+    "322",
+    "323"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 543, 518, 495, 474, 455, ?",
+   "options": [
+    "444",
+    "442",
+    "440",
+    "438"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q093.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q094.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the figure from among the given options that can logically replace the question mark (?) in the following series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q095.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In any line Indra is 7th from left and Jaya is 5th from right. When they swap positions, Jaya is 19th from the right. Then what is the position of Indra from left?",
+   "options": [
+    "21st",
+    "19th",
+    "23rd",
+    "20th"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, if NATURE is coded as 'ERUTAN' and CIRCLE is coded as 'ELCRIC'\" then what will DANGER be coded as?",
+   "options": [
+    "RENAGD",
+    "REGNDA",
+    "RENGAD",
+    "REGNAD"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q097.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. Tiger : Cub :: Elephant : ?",
+   "options": [
+    "Foal",
+    "Calf",
+    "Puppy",
+    "Lamb"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In this question, two statements are given followed by two conclusions. Choose the conclusion(s) which best fit(s) logically. Statements: 1) All sides are lengths. 2) No length is breadth. Conclusions: I. All lengths are sides. II. No breadth is side.",
+   "options": [
+    "Only conclusion I follows",
+    "Both conclusions I and II follow",
+    "Only conclusion II follows",
+    "Neither conclusion I nor II follows"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the Venn diagram that best represents the relationship among the following classes: Cuisine, Italian, Language 2: Qo 35 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q100.png",
+   "chapter": "V2"
+  }
+ ]
+}

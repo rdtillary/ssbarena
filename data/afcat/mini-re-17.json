@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 17",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1317,
+ "questions": [
+  {
+   "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Uttar Pradesh: Sarus Crane :: Delhi : ?",
+   "options": [
+    "House Sparrow",
+    "Rake",
+    "Tractor",
+    "Wrench"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term is related to the third term. RAJAN : 69 :: ARUN : 70 : : ABHISHEK : ?",
+   "options": [
+    "110",
+    "130",
+    "127",
+    "128"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the correct combination of mathematical signs to sequentially replace the A sign and to balance the given equation. 60 A 15 A 3 A 16 A 7 A 21",
+   "options": [
+    "÷ ,× , – , + , =",
+    "× , + , – ,÷ =",
+    "× , ÷ , - , + , =",
+    "÷ , × , + , - ,="
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a code language, 'These birds eat insects .' is coded as '5537', 'I can not disclose the range ' coded as '133835', 'nights are dark' is coded as '634', . What is the code of ‘ Wishing everyone happy Deepawali’.?",
+   "options": [
+    "7859",
+    "5464",
+    "9775",
+    "7869"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which two signs should be interchanged to make the below equation mathematically correct? 64 – 8 × 2 +63 ÷ 49 =30",
+   "options": [
+    "+ and ÷",
+    "÷ and –",
+    "+ and ×",
+    "– and +"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Seven people, Ritika, Chaya , Komal, Tanu, Monika, Neha and Sobha are sitting in a straight row, facing north. Ritika sits second from the left. Only two people sit between Ritika and Komal. Only 3 people sit between Tanu and Neha and Tanu is an immediate neighbour of Ritika. Chaya is an immediate neighbour of Tanu and Monika is not an immediate neighbour of Komal. Who sits to the immediate right of Komal",
+   "options": [
+    "Chaya",
+    "Sobha",
+    "Ritika",
+    "Tanu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following numbers will replace the question mark (?) in the given series? 1 , 2 , 10 , 37 , 101 , ?",
+   "options": [
+    "236",
+    "348",
+    "248",
+    "544"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘P + Q’ means ‘P is the sister of Q’, ‘P – Q’ means ‘A is the father of B’, ‘P x Q’ means ‘A is the brother of B’ and ‘P & Q’ means ‘A is the son of B’. How is A related to E if A + B – C x D & E?",
+   "options": [
+    "Daughter",
+    "Sister",
+    "Mother’s sister",
+    "Husband’s sister"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 8 : 729 :: 12 : ? :: 15 : 4,096",
+   "options": [
+    "2367",
+    "2197",
+    "3437",
+    "3135"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following numbers will replace the question mark (?) in the given series? 5 : 61 :: 6 : ?",
+   "options": [
+    "96",
+    "91",
+    "97",
+    "85"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All birds are aeroplanes. All kites are aeroplanes. All aeroplanes are butterflies. Conclusions: I. All kites are butterflies. II. Some butterflies are birds. III. Some butterflies are kites.",
+   "options": [
+    "Only conclusions I and II follow",
+    "Only conclusions I and III follow",
+    "All conclusions follow",
+    "Only conclusions II and III follow."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q087.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Select the mirror image of the given figure when the mirror is placed to the right of the figure.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q088.png",
+   "chapter": "V3"
+  }
+ ]
+}

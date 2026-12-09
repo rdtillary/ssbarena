@@ -1,0 +1,155 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 16",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1216,
+ "questions": [
+  {
+   "q": "One of the diagonal of a rhombus is 70% of the other diagonal. What is the ratio of area of rhombus to the square of the length of the larger diagonal?",
+   "options": [
+    "3 : 10",
+    "3 : 20",
+    "7 : 20",
+    "7 : 10"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "In a bucket, paint and oil are in the ratio 7:5:24 litres of mixture is drawn off and 24 litres of oil is added. If the ratio of paint and oil be comes 1 : 1, then how many litres of paint was contained in the bucket initially?",
+   "options": [
+    "49",
+    "63",
+    "84",
+    "98"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Mukesh sells two shirts. The cost price of the first shirt is equal to the selling price of the second shirt. The first shirt is sold at a profit of 30% and the second shirt is sold at a loss of 30%. What is the ratio of the selling price of the first shirt to the cost price of the second shirt?",
+   "options": [
+    "91 : 100",
+    "100 : 91",
+    "31 : 50",
+    "50 : 31"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If 60% of total articles are sold at a loss of 50% and remaining articles are sold at a profit of 50%, then what will be the overall loss percentage?",
+   "options": [
+    "20",
+    "15",
+    "25",
+    "10"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "There were 24 students in a class. One of them, who was 18 years old, left the class and his place was filled up by a new comer. If the average of the class thereby, was lowered by one month, the age of the newcomer is",
+   "options": [
+    "14 years",
+    "15 years",
+    "16 years",
+    "17 years"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The average age of 9 students and their teacher is 16 years. The average age of the first four students is 19 years and that of the last five is 10 years. The teacher’s age is",
+   "options": [
+    "36 years",
+    "34 years",
+    "30 years",
+    "28 years"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "X and Y started a business by investing Rs. 171000 and Rs. 243000, respectively. If X’s share in the profit earned at the end of year is Rs. 3800, then what will be the total profit (in Rs.) earned by them together?",
+   "options": [
+    "9200",
+    "9600",
+    "8400",
+    "8800"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Rs 2,40,000 is taken as loan for three years compounded annually at 12.5% p.a. At the end of first year, the interest is revised to 12% p.a. The total amount to be repaid at the end of third year is:",
+   "options": [
+    "Rs 3,26,400",
+    "Rs 3,34,800",
+    "Rs 3,38,688",
+    "Rs 3,42,648"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The students of a class donated Rs.3,481 towards relief. Each student donated an amount equal to the number of students in the class. The number of students in the class is:",
+   "options": [
+    "49",
+    "59",
+    "61",
+    "51"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If it takes 42 days for a pond to get filled with rain water. If the level of water doubles each day. Then how long would it take to fill 1/16 of pond.",
+   "options": [
+    "38 days",
+    "39 days",
+    "32 days",
+    "8 days"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Ratio of present ages of P and Q is 9 : 4. The difference between their ages is 20 yr. What will be the sum (in yr) of their ages after 10 yr?",
+   "options": [
+    "62",
+    "66",
+    "72",
+    "76"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

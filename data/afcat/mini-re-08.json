@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 8",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1308,
+ "questions": [
+  {
+   "q": "The following question is based on the following alphabet series: ABCDEFGHIJKLMNOPQRSTUVWXYZ If every alternate letter starting from B is deleted from the given alphabet, which of the following will be the tenth letter from the right end?",
+   "options": [
+    "G",
+    "D",
+    "Q",
+    "H"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled-up letters in their natural sequence and find the odd one out.",
+   "options": [
+    "Menoubrle",
+    "Mocwos",
+    "Cabnarre",
+    "Syyend"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Vijay travels 10m toward the northeast and reaches point B. Then, he turns right, travels 10m, and reaches point C. Again, he turns right, travels 10m, and reaches point D. At last, he turns right and travels 20m to point E. With respect to his starting position, in which direction is point E?",
+   "options": [
+    "East",
+    "Southwest",
+    "Northwest",
+    "West"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Aclock runs 13 min faster for every hour. If at 9 PM it shows the correct time (9 PM), and then what will defective clock show the time at 4 AM?",
+   "options": [
+    "04:31 AM",
+    "04:31 PM",
+    "05:31 PM",
+    "05:31AM"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, 'ANNUAL' is written as 'CPRYGR' and ‘AMOUNT? is written as ‘COSYTZ’. How will 'AGENDA' be written in that language?",
+   "options": [
+    "CIIRHE",
+    "CHRJG",
+    "CIKTJG",
+    "CIGPFC"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the related letters from the given alternatives. PEACE : NHDAH: : OTHER: ?",
+   "options": [
+    "RREGP",
+    "RRFHP",
+    "RREHP",
+    "RRFHQ"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which one of the following diagrams correctly depicts brinjal, food, vegetable?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q095.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the number which can be placed at the sign of the question mark (?) from the given alternatives.",
+   "options": [
+    "41",
+    "51",
+    "61",
+    "40"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q096.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Manish started from point P and walked 18 km towards north and reached at point Q. He then took left turn and walked 5 km and reach at point R. Again he took left turn and walked 5 km and reached at point S. Again take a left turn and walked 5 km and reached at point T. How far is he from point P to point T?",
+   "options": [
+    "5km",
+    "13km",
+    "18km",
+    "23km"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Six persons A, B, C, D, E and F are sitting in a straight line (not necessarily in the same order) facing north. B is sitting at the extreme Right corner. A is sitting third to the left of B. E is sitting Between A and C. D is sitting third to the left of C. F is sitting immediate left of D. Who is sitting between A and F?",
+   "options": [
+    "D",
+    "C",
+    "B",
+    "None of above"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Complete the series. 11, 3, 14, 5, 18, 8, 23, 13, ?",
+   "options": [
+    "28",
+    "29",
+    "19",
+    "27"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘FLOAT?’ is written as ‘WONZI and ‘TRIBE’ is written as ‘DUHEW’. How will ‘GARDEN’ be written in that language?",
+   "options": [
+    "QZQGDJ",
+    "QZUHDJ",
+    "QZUGDIJ",
+    "QDUGHJ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

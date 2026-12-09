@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 18",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1218,
+ "questions": [
+  {
+   "q": "If the diameter of a hemisphere is 21 cm, then what is the volume (in cm³) of hemisphere?",
+   "options": [
+    "2810",
+    "1250.5",
+    "1725.25",
+    "2425.5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "The average age of 120 members of a society is 60.7 yr. By addition of 30 new members, the average age becomes 56.3 yr. What is the average age (in yr) of newly joined members?",
+   "options": [
+    "36.5",
+    "37.2",
+    "38.3",
+    "38.7"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "What number should be added to each of 4, 16, 18 and 58 so that the resulting numbers will be in proportion in the given order?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If then find the value of x which satisfies the equation.",
+   "options": [
+    "–1",
+    "–7",
+    "1",
+    "7"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q064.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Calculate the total numbers of prime factors in the expression",
+   "options": [
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q065.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A group of boys has an average weight of 36 kg. One boy weighing 42 kg leaves the group and another boy weighing 30 kg joins the group. If the average now becomes 35.7 kg, then how many boys are there in the group?",
+   "options": [
+    "30",
+    "32",
+    "40",
+    "56"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A tall rectangular vessel is half filled with water. The base dimension of the vessel is 62 cm × 45 cm. A heavy metal cube of edge 15 cm is dropped into the vessel. The rise in level of the vessel is:",
+   "options": [
+    "1.21 cm",
+    "1.15 cm",
+    "1.07 cm",
+    "1 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of Rs. 13,440 was distributed in two parts. The first part given on loan at 4% per annum for three years while the second part at 6% for 5 years. If interests accrued on both the parts were equal, then what was the difference between the parts?",
+   "options": [
+    "Rs. 3840",
+    "Rs. 3640",
+    "Rs. 9600",
+    "Rs. 5760"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "O is the center of a circle with diameter 20 cm. T is a point outside the circle and TA is a tangent to a circle. If OT is 14.5 cm. What is the length (in cm) of the tangent TA?",
+   "options": [
+    "10 cm",
+    "10.5 cm",
+    "11.25 cm",
+    "12 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the increase in the percentage of the consumption of a sugar is 35% so that overall budget does not change, then the price of the sugar falls by :",
+   "options": [
+    "26.92%",
+    "25.92%",
+    "25%",
+    "30%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  }
+ ]
+}

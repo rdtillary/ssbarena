@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 9",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1209,
+ "questions": [
+  {
+   "q": "The volume of rectangular block is 12288 m°. Its dimension are in the ratio of 4 : 3: 2. If the entire surface is polished at the rate 2 paise per m’,then find the total cost of polishing",
+   "options": [
+    "Rs. 33.28",
+    "Rs. 11.14",
+    "Rs. 66.56",
+    "Rs. 44.42"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Tom travelled 285 km in 6 hours. In his total travelling, he travelled the first part by bus at 40 km/hr and the remaining part by train at 55 km/hr. How much distance has he travelled by train?",
+   "options": [
+    "165 km",
+    "155km",
+    "135km",
+    "120km"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Find the value of the expression shown in the image.",
+   "options": [
+    "4 3/17",
+    "3 2/17",
+    "5 3/13",
+    "3 2/13"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q028.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Out of a class of 200 people, 50 people’s average marks is 40, and the remaining 150 people’s average is 60. Find the people’s weighted average.",
+   "options": [
+    "150",
+    "200",
+    "50",
+    "55"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Ashopkeeper sold an article at a 26% profit. On selling it for 2,250 more, he would get a profit of 41%. If this article is sold at 12% profit, then the selling price would be:",
+   "options": [
+    "₹16,800",
+    "₹15,000",
+    "₹16,120",
+    "₹15,800"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Mira can complete a piece of work in 20 days, Nina in 30 days and Sima in 40 days. Mira and Sima worked together for 4 days and then Mira was replaced by Nina. In how many days, altogether, was the work completed?",
+   "options": [
+    "16",
+    "14",
+    "18",
+    "20"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A and B are two stations 420 km apart. A train starts from A at 11 am and travels towards B at the speed of 70 kmph. Another train starts from B at 12 noon and travels towards A at the speed of 30 kmph. At what time do they meet?",
+   "options": [
+    "2pm",
+    "1.30pm",
+    "3.30pm",
+    "3pm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The ratio of marks of A and B is 3 : 4 and the ratio of marks of B and C is 4: 5. If the difference in the marks of C and A is 30, then how much marks does B get?",
+   "options": [
+    "52",
+    "60",
+    "56",
+    "64"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Radhika requested the cashier of a bank to get her coins in lieu of her cheque worth ₹1,845. Cashier gave her a packet containing ₹5, ₹10 and ₹20 coins in the ratio of 3 : 5 : 7. What is the total worth of the smallest coin received by her?",
+   "options": [
+    "₹125",
+    "₹135",
+    "₹105",
+    "₹145"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a class with a certain number of students, if one student weighing 30 kg is added, then the average weight of the class increases by 1 kg. If one more student weighing 30 kg is added, then the average weight of the class increases by 1.5 kg over the original average. What is the original average weight (in kg) of the class?",
+   "options": [
+    "26.5",
+    "27",
+    "25.5",
+    "24"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

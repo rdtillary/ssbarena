@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 6",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1206,
+ "questions": [
+  {
+   "q": "Simplify: 48 -3[5+8 {4-4(9-2)+6} -12]+3",
+   "options": [
+    "160",
+    "216",
+    "199",
+    "276"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "When a positive number is decreased by 4, it is equal to 21 times the reciprocal of the number. Find the number.",
+   "options": [
+    "7",
+    "5",
+    "4",
+    "9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If x is inversely proportional to y, and y = 14 when x = 8, find the value of x, when y = 28.",
+   "options": [
+    "1",
+    "7",
+    "4",
+    "12"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A number is increased by 30% and then decreased by 30%. Finally, the number:",
+   "options": [
+    "is decreased by 10%",
+    "is increased by 9%",
+    "does not change",
+    "is decreased by 9%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The third proportional to 0.13 and 0.52 is:",
+   "options": [
+    "1.45",
+    "3.12",
+    "2.65",
+    "2.08"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The ratio of males and females of a village is 5 : 3. If there are 800 males in the village, the females are:",
+   "options": [
+    "488",
+    "840",
+    "240",
+    "480"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a n alloy proportion of Zinc, Copper and Lead is 2 : 3 : 1. In another alloy the proportion of Zinc, Copper and Lead is 5 : 4: 3. A third alloy is prepared by mixing both alloys in same quantity. The proportion of Lead, Copper and Zinc in the third alloy will be.",
+   "options": [
+    "7:7:4",
+    "9: 10:5",
+    "6:7:4",
+    "5:10:9"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A watch dealer sells watches at Rs.212568 per watch. However, he is forced to give two successive discounts of 15% and 20% respectively. What is the marked price? (In Rs.)",
+   "options": [
+    "313600",
+    "311600",
+    "312600",
+    "314600"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Which of the following fractions is the largest? 11/12, 12/13, 13/14, 14/15",
+   "options": [
+    "14/15",
+    "13/14",
+    "12/13",
+    "11/12"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "The speed of a boat in still water is 25 km/h. The speed of the stream is 3 km/h. Let the boat take a total of x hours to travel 112 km downstream and then 44 km upstream, and the boat takes a total y hours to travel 112 km upstream and then 44 km downstream. Find the value of x + y in hours.",
+   "options": [
+    "915/77",
+    "475/77",
+    "975/77",
+    "775/77"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 4",
+ "duration_minutes": 13,
+ "is_free": false,
+ "sort_order": 1204,
+ "questions": [
+  {
+   "q": "A and B together can complete a task in 12 days. If A alone can finish it in 20 days, how long will B alone take to finish the task?",
+   "options": [
+    "15 days",
+    "18 days",
+    "24 days",
+    "30 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "The ratio of the number of students in three classes A, B and C are 3 : 7: 8. If ten students are transferred from C to B, B will have 80 students. Find the total number of students in the three classes.",
+   "options": [
+    "150",
+    "160",
+    "180",
+    "210"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A shopkeeper has 3 different qualities of Milk. 493 litters of 1st quality, 551 litters of 2nd quality and 609 litters of 3rd quality. Find the least possible number of bottles of equal size in which different Milk of different qualities can be filled without mixing?",
+   "options": [
+    "68",
+    "49",
+    "57",
+    "39"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q037.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Mohan sold 153 chairs and had a gain equal to the selling price of 68 chairs. What is his profit percentage?",
+   "options": [
+    "80%",
+    "90%",
+    "85%",
+    "75%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The average weight of Chetan, Vipul and Mohan is 46 kg. If the average weight of Chetan and Vipul be 40 kg and that of Vipul and Mohan be 44 kg, then the weight of Vipul (in kg) is:",
+   "options": [
+    "40",
+    "30",
+    "50",
+    "45"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If the simple interest on a sum at 5% per annum for 3 years is Rs. 1,200. Find the compound interest on the same sum for the same time and at the same rate of interest.",
+   "options": [
+    "Rs. 1,361",
+    "Rs. 1,240",
+    "Rs. 1,261",
+    "Rs. 1,440"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A, B, and C, when each works alone, can do a piece of work in 9 days, 12 days and 18 days, respectively. They all started the work together, but A and C both left after 3 days. In how many days was the total work completed?",
+   "options": [
+    "6",
+    "3",
+    "5/2",
+    "9/5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A bag contains 5 black. 3 white and 2 red balls. Three balls are drawn in succession. What is the probability that the first ball is red, the second ball is black and the third ball is white?",
+   "options": [
+    "1/24",
+    "3/10",
+    "1/10",
+    "1/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "The ratio between the original price of a movie ticket and increased price of the movie ticket is 10 : 13. What is the increase in the revenue of the cinema hall, if the original price of the movie ticket was ₹250 and total 3600 tickets were sold as per the maximum capacity of the cinema hall that is 3600 persons?",
+   "options": [
+    "₹2,70,000",
+    "₹1,28,000",
+    "₹82,000",
+    "₹1,98,000"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Due to water crisis, 15% of the initial population left a town, and 60% of the remaining left the town for pursuing jobs. If 3400 people currently inhabit the town, what is the ratio of initial population to present population?",
+   "options": [
+    "56:22",
+    "50:17",
+    "55:24",
+    "52:18"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Present age of Saksham is one third of his father's present age. 5 years ago Saksham's father's age was half the age of Saksham's grandfather. If Saksham's grandfather will celebrate his 88th birthday after 3 years, then what is the present age (in years) of Saksham?",
+   "options": [
+    "18",
+    "15",
+    "16",
+    "20"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

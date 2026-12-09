@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 3",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1203,
+ "questions": [
+  {
+   "q": "Junior bought a new plot which need to be fenced immediately, due to this the length and the breadth of the rectangular working place is reduced by 3% respectively. Find the % decrease in the area.",
+   "options": [
+    "4.96%",
+    "5.96%",
+    "5.91%",
+    "4.84%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "What annual installment will discharge a debt of Rs. 3,658 due in four years at 12% simple interest per annum?",
+   "options": [
+    "Rs. 825",
+    "Rs. 725",
+    "Rs. 750",
+    "Rs. 775"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Which of the following numbers is divisible by 36?",
+   "options": [
+    "47502",
+    "29412",
+    "54732",
+    "87064"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "A bucket contains liquid A and B in the ratio 17:18. 140 litre of the mixture is taken out and filled with 140 litre of B. Now the ratio changes to 7:8. Find the quantity of liquid B initially. (In litres )",
+   "options": [
+    "1836",
+    "1936",
+    "1736",
+    "2036"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Two dice are thrown and the sum of the number is noted. The number of ways in which the sum can be 7 is",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the ratio of two numbers is 7 : 3, and their HCF is 34, then their LCM is:",
+   "options": [
+    "763",
+    "762",
+    "759",
+    "714"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A supplier offers a trade discount of 15% on the list price of ₹10,000. Additionally, a cash discount of 5% is offered if payment is made within 10 days. What is the final price to be paid if the buyer avails both discounts?",
+   "options": [
+    "₹8,500",
+    "₹8,075",
+    "₹8,000",
+    "₹8,705"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q031.png",
+   "chapter": "U2"
+  },
+  {
+   "q": "A train travels a distance of 360 km. For the first 120 km, it travels at a speed of 60 km/hr. For the next 180 km, it travels at a speed of 90 km/hr. For the remaining distance, it travels at a speed of 120 km/hr. What is the average speed of the train for the entire journey (in km/hr)?",
+   "options": [
+    "90",
+    "85",
+    "95",
+    "80"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Rakesh is the owner of a rectangular field. Because of the construction of an expressway near his field, the length and breadth of his field are reduced by 30% and 10%, respectively. What is the percentage decrease in the area of his field?",
+   "options": [
+    "37%",
+    "33%",
+    "35%",
+    "40%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Solve: (√26.01 ÷ √2.89 × √46.24 ÷ √2.89) + (√26.01 ÷ √2.89 × √46.24 ÷ √2.89) = ?",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "36"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  }
+ ]
+}

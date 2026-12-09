@@ -1,0 +1,155 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 4",
+ "duration_minutes": 14,
+ "is_free": false,
+ "sort_order": 1304,
+ "questions": [
+  {
+   "q": "Which sequence of letters when placed in the blanks of the given series will complete the series? UV_XX_VWW_UV_WXU_VW",
+   "options": [
+    "WXUUVU",
+    "WXUVUX",
+    "WVUXUU",
+    "WUXVUX"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Direction: From among the figures marked (a), (b), (c) and (d), select the figure which satisfies the same conditions as the placement of the dots as in problem figure.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q060.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the option that is related to the third term, in the same way, the second term is related to the first term. AGAIN : CJENT :: HEART : ?",
+   "options": [
+    "JIDWZ",
+    "JHEXZ",
+    "JHEWZ",
+    "JGEWY"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the related word from the given alternatives. Birds : Ornithology :: Plants : ?",
+   "options": [
+    "Botany",
+    "Palaeontology",
+    "Histology",
+    "Cytology"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 7, 3.5, 3.5, 5.25, 10.5, ?",
+   "options": [
+    "26.25",
+    "31.5",
+    "15.75",
+    "29.25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 24 32 7 18 24 5 30 40 ?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "13"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q064.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled-up letters in their natural sequence and find the odd one out.",
+   "options": [
+    "WCRO",
+    "EUPNGIN",
+    "AORSWPR",
+    "KWAH"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘POLISH’ is written as ‘89’ and ‘CLIP’ is written as ‘72’. How will “CONTROL ’ be written in that language?",
+   "options": [
+    "89",
+    "92",
+    "106",
+    "99"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "City \"A\" is west of city \"B\". City \"C\" is east of city \"B\". Also, city \"D\" is south of city \"B\". What is the direction of city \"D\" with respect to city \"C\" ?",
+   "options": [
+    "South - East",
+    "South - West",
+    "North - East",
+    "West"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following figure, the rectangle represents Naughty, the circle represents Student, the triangle represents players and square represents Studious. Which letter/ letters represents studious students who are players?",
+   "options": [
+    "C",
+    "DC",
+    "BC",
+    "BCF"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q068.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "At what time between 4 and 5 will the minute hand is 7 minutes ahead of hour hand?",
+   "options": [
+    "29 (5/11) past 4",
+    "24 minutes past 4",
+    "30 (5/11) minutes past 4",
+    "None of these"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

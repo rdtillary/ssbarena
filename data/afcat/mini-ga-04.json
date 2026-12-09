@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 4",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1004,
+ "questions": [
+  {
+   "q": "Which of the following organisation has \"Sarvatra Sarvottam Suraksha\" as its slogan?",
+   "options": [
+    "Border Security Force",
+    "Indian Air force",
+    "National Security Guard",
+    "Sikh Light Infantry"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Where is the Southern Command of Indian Army is headquartered at?",
+   "options": [
+    "Chennai",
+    "Pune",
+    "Bengaluru",
+    "Kochi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which one among the following is the equivalent rank of 'Wing Commander' of Indian Air Force in Indian Army?",
+   "options": [
+    "Lieutenant",
+    "Captain",
+    "Lieutenant Colonel",
+    "Colonel"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which one among the following is the equivalent rank of “Lieutenant Commander” of the Indian Navy in the Indian Air Force?",
+   "options": [
+    "Flight Lieutenant",
+    "Squadron Leader",
+    "Wing Commander",
+    "Group Captain"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which celebrity has been officially named as the ‘Fit India Icon’ during the inaugural ceremony of the Fit India Movement in New Delhi?",
+   "options": [
+    "Ayushmann Khurrana",
+    "Akshay Kumar",
+    "Virat Kohli",
+    "Ranveer Singh"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who won the Miss World 2025 title?",
+   "options": [
+    "Hasset",
+    "Manushi Chhillar",
+    "Krystyna Pyszkova",
+    "Opal Suchata Chuangsri"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following is true about a tropical cyclone.",
+   "options": [
+    "It is much extensive size than extra-tropical cyclone",
+    "There is more than one place where wind and rain is active",
+    "It is associated with single eye",
+    "Formed in middle or high latitudes, due to the development of front"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Operation Dudhi, a counter-insurgency operation, was led by which Indian armed force?",
+   "options": [
+    "Central Reserve Police Force (CRPF)",
+    "Indian Army (Regular)",
+    "Assam Rifles",
+    "Border Security Force (BSF)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "The United Nations observes June 30 as the International Day of Parliamentarism to highlight the importance of parliaments in promoting democracy, accountability, human rights, and gender representation. The theme for the International Day of Parliamentarism in 2025 focuses on increasing women’s participation in legislatures worldwide. What is the theme for 2025?",
+   "options": [
+    "Empowering Women in Politics",
+    "Strengthening Democracy Globally",
+    "Achieving Gender Equality, Action by Action",
+    "Parliaments for a Sustainable Future"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Cyclones are called by different names in different countries/regions. Which pair is not correctly matched?",
+   "options": [
+    "USA and Mexico - Hurricane",
+    "China - Typhoon",
+    "Australia - Whirlpool",
+    "India - Cyclone"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which is the closest island in the Andaman and Nicobar Islands to the Equator?",
+   "options": [
+    "Little Andaman Island",
+    "Car Nicobar Island",
+    "North Andaman Island",
+    "Great Nicobar Island"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following organisations was founded by Vinayak Damodar Savarkar in 1904?",
+   "options": [
+    "Free India Society",
+    "Jugantar",
+    "Indian Independence League",
+    "Abhinav Bharat Society"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which of the following correctly explains the difference between WPI and CPI inflation? 1. CPI accounts for the services too unlike WPI. 2. CPI measures inflation down to the retail consumer level, unlike WPI. 3. Both indicators can be used for the measurement of inflation. Choose the correct answer using the codes below:",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "The Advanced Light Helicopter designed and developed by HAL is also known as",
+   "options": [
+    "Tejas",
+    "Dhruv",
+    "Chetak",
+    "Rudra"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "The Olympic museum was opened at which of the following places?",
+   "options": [
+    "Istanbul",
+    "Rome",
+    "Lausanne",
+    "Athens"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following statements is correct regarding the Comptroller and Auditor General (CAG) of India?",
+   "options": [
+    "The senior-most officer in the Finance Ministry is appointed as the Comptroller and Auditor General of India.",
+    "The Comptroller and Auditor General of India shall only be removed from office in like manner and on the like grounds as a Judge of the Supreme Court.",
+    "The Comptroller and Auditor General of India is appointed by the Prime Minister of India.",
+    "The Comptroller and Auditor General of India is appointed by chief justice of India."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "‘Regatta’ is associated with",
+   "options": [
+    "Swimming",
+    "Table Tennis",
+    "Rowing",
+    "Polo"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The currency of Thailand is",
+   "options": [
+    "Baht",
+    "Rupiah",
+    "Yuan",
+    "Yen"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following earthquake waves are more destructive at the epicentre?",
+   "options": [
+    "S- waves",
+    "P- waves",
+    "R- waves",
+    "L-waves"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q069.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "How many Article Schedules are there in the Indian Constitution?",
+   "options": [
+    "395 Article, 12 Schedules",
+    "300 Article, 10 Schedules",
+    "305 Article, 9 Schedules",
+    "391 Article, 10 Schedules"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "The Global Climate Change Alliance is an initiative of:",
+   "options": [
+    "European Union",
+    "Continental Union",
+    "World Union",
+    "Greek Union"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who among the following is associated with the formation of the ‘Gadar Party’?",
+   "options": [
+    "Aurobindo Ghosh",
+    "Bipin Chandra Pal",
+    "Lala Hardayal",
+    "Lala Lajpat Rai"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "The first Bhakti Movement was organised by",
+   "options": [
+    "Nanak",
+    "Meera",
+    "Ramdas",
+    "Ramanujacharya"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "The first person to be awarded Nobel Prize in the field of Literature in English language is",
+   "options": [
+    "Chetan Bhagat",
+    "Ruskin Bond",
+    "Rudyard Kipling",
+    "Khuswant Singh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which one of the following sets of elements was primarily responsible for the origin of life on the Earth?",
+   "options": [
+    "Hydrogen, Oxygen, Sodium",
+    "Carbon, Hydrogen, Nitrogen",
+    "Oxygen, Calcium, Phosphorus",
+    "Carbon, Hydrogen, Potassium"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  }
+ ]
+}

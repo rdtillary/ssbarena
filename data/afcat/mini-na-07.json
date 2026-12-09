@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 7",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1207,
+ "questions": [
+  {
+   "q": "Acar runs for the first 375 km at an average speed of 50 km/hr, the next 315 km at an average speed of 70 km/hr and the next 575 km at an average speed of 57.5 km/hr. What is the average speed (in km/hr) for the entire journey?",
+   "options": [
+    "55.5",
+    "57.5",
+    "66.5",
+    "62.5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Sohan borrows a sum of ₹8,06,465 at the rate of 20% per annum simple interest. At the end of the first year, he repays ₹25,590 towards return of principal amount borrowed. If Sohan clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay at the end of the second year?",
+   "options": [
+    "₹10,91,479",
+    "₹10,98,343",
+    "₹11,07,314",
+    "₹10,95,423"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q002.png",
+   "chapter": "U2"
+  },
+  {
+   "q": "In what ratio should water be mixed with milk at Rs.29 per litre so as to get the average price of the mixture at Rs.25 per litre?",
+   "options": [
+    "23 : 4",
+    "25 : 4",
+    "4 : 15",
+    "4 : 23"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "By selling an article at 66% of its marked price, a merchant makes a profit of 10%. If he sells the article at 80% of its marked price, then the profit percentage will be:",
+   "options": [
+    "33 2/3%",
+    "20%",
+    "33 1/3%",
+    "25%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The value of (17 + 15) ÷ 2 - 11 + 16 × 4 - 28 + 13 (-16 + 13) is:",
+   "options": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Two numbers are respectively 61% and 35% less than a third number. The first number is what percentage of the second number?",
+   "options": [
+    "24%",
+    "48%",
+    "30%",
+    "60%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "In an election between two candidates, Ananth and Aravind, Ananth got 55% of the total valid votes, and 20% of the votes were invalid. If the total number of votes was 30,000, find the number of valid votes that Aravind got.",
+   "options": [
+    "24000",
+    "13200",
+    "1080",
+    "10800"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A bucket contains a mixture of milk and water in the proportion of 7: 5. If 9 litres of milk is replaced by water, then the ratio becomes 7:9. How much milk was there in the bucket initially?",
+   "options": [
+    "30 litres",
+    "25 litres",
+    "36 litres",
+    "35 litres"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A costs thrice as much as B. A is sold at a loss of 10%, and B is sold at & of its own price. If the selling price of A is Rs. 5,800 more than the selling price of B, then the cost price of A is:",
+   "options": [
+    "Rs. 9,600",
+    "Rs. 15,000",
+    "Rs. 12,000",
+    "Rs. 4,000"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If the average weight of 40 apples is 33 kg and that of 32 apples is 60 kg, then the average weight (in kg) of all the apples is:",
+   "options": [
+    "46.5",
+    "44",
+    "45.2",
+    "45"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

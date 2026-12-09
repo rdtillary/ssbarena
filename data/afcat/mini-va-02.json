@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 2",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1102,
+ "questions": [
+  {
+   "q": "Parts of the following sentence have been given as options. Select the option that contains an error. My partner's parents /, particularly both my father-in-laws /, bring diverse perspectives / and enriching stories to our family gatherings.",
+   "options": [
+    "particularly my father-in-laws",
+    "bring diverse perspectives",
+    "My partner's parents",
+    "and enriching stories to our family gatherings"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Directions: Look at the italicized part of the given sentence. Below the sentence is given three possible substitutions for the italicized part. If one of them [A], [B], or [C] is better than the italicized part, indicate your response against the corresponding italicized part. If none of the substitutions improves the sentence, indicate [D] as your response: Let’s have a party sometime the next week.",
+   "options": [
+    "sometime next week",
+    "sometimes next week",
+    "sometime in the next week",
+    "No improvement"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The following sentence has been divided into parts. One of them may contain a grammatical error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. If the economy fails / this year it reflect badly / on the government.",
+   "options": [
+    "No error",
+    "on the government",
+    "this year it reflect badly",
+    "If the economy fails"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Benevolent",
+   "options": [
+    "Enthusiastic",
+    "Kind",
+    "Mysterious",
+    "Hostile"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Bolster",
+   "options": [
+    "Weaken",
+    "Undermine",
+    "Strength",
+    "Discourage"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Choose from the following given options, the ANTONYM of the given word: Pertinent",
+   "options": [
+    "extraneous",
+    "relevant",
+    "appropriate",
+    "suitable"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Abolish",
+   "options": [
+    "Assist",
+    "Cancel",
+    "Subside",
+    "Worship"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the option that can be used as a one-word substitute for the given group of words/phrase. A person who has features of extrovert and introvert",
+   "options": [
+    "Stoic",
+    "Ambivert",
+    "Ambiguous",
+    "Dual"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given. Intrepid",
+   "options": [
+    "Greed",
+    "Kind",
+    "Meek",
+    "Sigh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate meaning of the bracketed idiom in the given sentence. After repeated failures and disappointments he was tempted (to throw up the sponge), but continued perseverance finally brought success.",
+   "options": [
+    "To catch somebody of guard",
+    "To surrender or give up the contest",
+    "To reveal secret information",
+    "To be afraid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the option from the following, which best expresses the meaning of bold and underlined idiom/phrase in the given sentence: T hate going to the dentist, but I'l just have to bite the bullet.",
+   "options": [
+    "to feel about good things",
+    "to force yourself to do something unpleasant",
+    "to rescue",
+    "to be critical"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Castles in the air",
+   "options": [
+    "Unrealistic and impossible plan",
+    "Unexpected change in the climate",
+    "Realistic and possible plan",
+    "Strong hope to get success"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. Roger applied the in advance as he anticipated an accident.",
+   "options": [
+    "brake",
+    "broke",
+    "break",
+    "brig"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. We all at the sky as it was full of stars that night.",
+   "options": [
+    "Gazed",
+    "Packed",
+    "Hooked",
+    "Saw"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The loud thunder ______ the children, making them cry.",
+   "options": [
+    "fastened",
+    "fainted",
+    "frightened",
+    "fancied"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. Just bite the and tell him the truth.",
+   "options": [
+    "bullet",
+    "gun",
+    "dust",
+    "shot"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. She dismissed my suggestion.",
+   "options": [
+    "badly",
+    "quick",
+    "quickly",
+    "fast"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the option that can be used as a one-word substitute for the underlined group of words. The church decided not to tolerate any_action or offence of speaking sacrilegiously about God or sacred things.",
+   "options": [
+    "Sin",
+    "Blasphemy",
+    "Goodness",
+    "Hatred"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "DIRECTIONS: Find the word which can be replaced for the given sentence. Diverse in character or content.",
+   "options": [
+    "Transparent",
+    "Heterogeneous",
+    "Homogeneous",
+    "Opaque"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the phrase: The study of human societies and cultures and their development.",
+   "options": [
+    "Chronology",
+    "Anthropology",
+    "Archaeology",
+    "Tautology"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Directions: Rearrange the following to form a meaningful sentence and find the most logical order from the given options. P: secured only through policies Q: long - term prosperity for Australians and a R: that foster environmental protection S: future for its charismatic animals can be",
+   "options": [
+    "QSRP",
+    "PQRS",
+    "PQSR",
+    "QSPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the following to form a meaningful sentence and find the most logical order from the given options. P: criterion for buying refurbished Q: price and affordability is the key R: smartphones amid the pandemic S: a survey by Cashify suggests that",
+   "options": [
+    "SQRP",
+    "SQPR",
+    "PQRS",
+    "PSRO"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "that",
+    "a",
+    "their",
+    "some"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "consists",
+    "surrounds",
+    "measures",
+    "considers"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "with",
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "little",
+    "least",
+    "few",
+    "significant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nAccording to the passage, how many pacts are signed between India and Russia?",
+   "options": [
+    "400",
+    "231",
+    "10",
+    "9"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nWhat is the intent of implementing Caatsa?",
+   "options": [
+    "to ignore costs on Russia for its malign behavior.",
+    "to impose costs on Russia for its malign behavior.",
+    "to forgive costs on Russia for its malign behavior.",
+    "to impose costs on US for its malign behavior."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nWhat is the synonym of 'stymieing'?",
+   "options": [
+    "Aiding",
+    "Facilitating",
+    "Encouraging",
+    "Hindering"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nIndia and Russia have set the target for increasing bilateral trade by:",
+   "options": [
+    "$19.3 billion",
+    "$30 billion",
+    "$40.7 billion",
+    "$10.7 billion"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  }
+ ]
+}

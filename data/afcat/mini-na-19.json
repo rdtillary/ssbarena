@@ -1,0 +1,90 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 19",
+ "duration_minutes": 7,
+ "is_free": false,
+ "sort_order": 1219,
+ "questions": [
+  {
+   "q": "If the curved surface area of a cylinder 1760 cm 2 with height 20cm. Find the total surface area of the cylinder.",
+   "options": [
+    "2992 cm²",
+    "2962 cm²",
+    "2772 cm²",
+    "2982 cm²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Ramu sells his old stock at 35 percent loss on cost price, but uses 25 percent less weight. What is his percentage profit or loss (consider up to two decimals)?",
+   "options": [
+    "Profit of 9.14 %",
+    "Loss of 13.3%",
+    "Profit of 7.14 %",
+    "Loss of 9.14 %"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If Manish ‘s income is 37.5 percent more than Puneet income, then what percentage does Puneet earn less than Manish?",
+   "options": [
+    "21 3/7 percent",
+    "25 3/7 percent",
+    "27.27 percent",
+    "28 4/7 percent"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A flat's value is reduced by 11% percent and is now worth Rs.62,742,241. What was its original price?",
+   "options": [
+    "Rs. 7,04,96,900",
+    "Rs. 7,88,96,200",
+    "Rs. 7,44,96,200",
+    "Rs. 7,54,96,200"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The height of a cone 24 cm and area of the base of this cone = 154 cm 2 . Find the curved surface area of the cone?",
+   "options": [
+    "504 cm²",
+    "550 cm²",
+    "514 cm²",
+    "524 cm²"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Present ages of R and P are in the ratio of 9 : 11, respectively. After 7 yr, their ages will be in the ratio of 26 : 31 and sum of their ages will be 114 yr. What is the present age (in yr) of P?",
+   "options": [
+    "36",
+    "35",
+    "55",
+    "45"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

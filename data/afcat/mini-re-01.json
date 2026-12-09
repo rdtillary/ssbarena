@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 1",
+ "duration_minutes": 16,
+ "is_free": true,
+ "sort_order": 1301,
+ "questions": [
+  {
+   "q": "A dice has its faces named by two letters (P, Z), two numbers (2, 7) and two symbols (µ, Ω). Two positions of the same dice are given below. Which face is opposite to face µ?",
+   "options": [
+    "P",
+    "2",
+    "7",
+    "Ω"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q076.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "In a certain code language, ‘camera angle reverse settings’ is coded as ‘p6 a5 q7 y4’ and ‘methods shown before work’ is coded as ‘u3 z5 k6 q4’. What is the probable code for ‘venn diagram’?",
+   "options": [
+    "t3 b6",
+    "u5 c6",
+    "b6 u5",
+    "c6 u3"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Identify the figure given in the options which when put in place of the question mark (?) will logically complete the series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q078.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "A dice has its faces marked by digits 1, 2, 5, 6, 8 and 9. Three positions of the dice are given below. One of the faces in the second image of the dice is masked by '#'. Which of the following statements is/are true? I) The product of the values of ‘#’ and the side opposite to it is 54. II) The sum of the values of ‘#’ and the side opposite to ‘6’ is a prime number. III) The square root of the sum of all the sides adjacent to ‘#’ gives a rational number.",
+   "options": [
+    "Both II and III",
+    "Only II",
+    "Only III",
+    "Both I and II"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q079.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that is the product of P and Q. (Different operations when performed on the two numbers given in each of the sectors in figure X yield the same result P. Similarly, different operations when performed on the two numbers given in each of the sectors in figure Y yield the same result Q.)",
+   "options": [
+    "54",
+    "40",
+    "88",
+    "10"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q080.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the given options correctly defines the relationship between x and y, if ‘× means ÷’, ‘÷ means +’, ‘+ means −’, and ‘− means ×’? x= 40 × 5 ÷ 12 − 2 + 22 y= 60 × 10 ÷ 2 − 3 + 4",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q081.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Four groups of letters are given in jumbled form in the options. In each of them, a meaningful English word can be made by rearranging the letters. Find the odd one out after making the meaningful words.",
+   "options": [
+    "RMOOT",
+    "EGNIEN",
+    "XARBOGE",
+    "IENBRTU"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, F @ G means ‘F is greater than G’, F % G means ‘F is less than G’ and F & G means ‘F is equal to G’. If: P = 14 × 5 − (10 × 4) ÷ 8 Q = 120 ÷ 3 − 40 + 15 × 2 R = 6 × 4 − 20 + 27 ÷ 3 Which of the following statements is/are true? Statement I: P & 2Q % 5R Statement II: P % 3Q % 7R",
+   "options": [
+    "Only II",
+    "Neither I nor II",
+    "Both I and II",
+    "Only I"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the letters that can replace the symbols in the last figure.",
+   "options": [
+    "$ = U, % = Q, @ = O",
+    "$ = V, % = P, @ = O",
+    "$ = V, % = Q, @ = P",
+    "$ = V, % = Q, @ = N"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q084.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "A malfunctioning analogue clock gains 5 minutes per hour of operation. Given that it was initially accurately set to 8:00 AM and subsequently shows 6:00 AM the following day, determine the additional angle traversed by the hour hand of the clock.",
+   "options": [
+    "86°",
+    "62°",
+    "55°",
+    "75°"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "J is the father of L. N is the daughter of K. Z is the son of P. J is married to K. L is the brother of O. P is married to N. Which of the following statements is/are true? (I) J is the father-in-law of P. (II) Z is the niece of O. (II) Z is the niece of O. (III) K is the grandmother of Z.",
+   "options": [
+    "Both I and III",
+    "Both I and II",
+    "All of them (I, II, and III)",
+    "Only II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "This question contains three categories. These categories may or may not be linked to one another. Each category may fit into one of the diagrams given below in the options. Select the diagram which most aptly represents the relationship among the given categories. Prime numbers, Even numbers, Perfect squares",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q087.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In a code language, 'TIMBER' is coded as “2064141121” and “JUNGLE” is coded as “7139152311”. Which of the following are correct matches as per the given code language? WORD CODE (i) STAR (X) 2220715 (ii) NEST (Y) 616413 (iii) LAND (Z) 2022220",
+   "options": [
+    "i-Z, ii-X only",
+    "i-Z, ii-X, iii-Y",
+    "iii-Y, i-Z only",
+    "iii-Y only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

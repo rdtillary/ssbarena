@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 9",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1109,
+ "questions": [
+  {
+   "q": "Select the most appropriate word opposite to the given word: Curious",
+   "options": [
+    "unconcerned",
+    "impassionate",
+    "complex",
+    "suspicion"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expressions given below. That which cannot be corrected",
+   "options": [
+    "Tremor",
+    "Ineligible",
+    "Incorrigible",
+    "Intangible"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the most appropriate option to fill in the blank. Radhika decided to ________ with me.",
+   "options": [
+    "Move in",
+    "Move at",
+    "Move from",
+    "Move to"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expressions given below. Done, occurring, or active at night.",
+   "options": [
+    "Nocturnal",
+    "Cothurn",
+    "Adjournal",
+    "Diuturnal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word that is closest in meaning (SYNONYM) to the word given below. Vandalize",
+   "options": [
+    "Desecrate",
+    "Acertain",
+    "Commemorate",
+    "Venerate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Identify the segment in the sentence which contains a grammatical error. Prior to this assignment, he work as an officer in the accounts department.",
+   "options": [
+    "he work",
+    "as an officer",
+    "Prior to this assignment",
+    "in the accounts department"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expression given below. Self-pityingly or tearfully sentimental.",
+   "options": [
+    "Cisplatin",
+    "Maudlin",
+    "Codlin",
+    "Myelin"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. \"Haste makes waste\"",
+   "options": [
+    "Should, ought to, be advisable to",
+    "Angry and overcome by emotions",
+    "Doing things quickly result in a poor ending",
+    "Intelligent people think like each other"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word that is opposite in meaning (ANTONYM) to the word given below. Avert",
+   "options": [
+    "Thwart",
+    "Assist",
+    "Elude",
+    "Compensate"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate antonym of the given word. Dilatory",
+   "options": [
+    "Unhurried",
+    "Postponing",
+    "Prompt",
+    "Idle"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Four words are given, out of which only one word is spelt correctly. Choose the word with the correct spelling.",
+   "options": [
+    "Fillicious",
+    "Fallacious",
+    "Fallicious",
+    "Fillacious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Given below are four parts of a sentence which are jumbled. Pick the option that gives their correct order to make a grammatically correct, meaningful sentence. A. that they got from the grapevine B. the employees of the MNC were on tenterhooks all day C. and their nervousness could be seen on their faces D. having heard rumours of mass transfers",
+   "options": [
+    "BCDA",
+    "DBAC",
+    "DABC",
+    "BDCA"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Given below are four parts of a sentence which are jumbled. Pick the option that gives their correct order to make a grammatically correct, meaningful sentence. A. students were expected B. studied in earlier classes C. having reached higher classes D. to know the formulas and principles",
+   "options": [
+    "ACDB",
+    "CDAB",
+    "ADBC",
+    "CADB"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Out of all the alternatives given, select the word which closely fits the given idiom/phrase. Barking up the wrong tree",
+   "options": [
+    "To blame someone unfairly for a problem.",
+    "To be mistaken, to be looking for solutions in the wrong place.",
+    "To ignore someone.",
+    "Being treated the same unpleasant way you have treated others."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The problem, at least for those holidaying in Gibraltar, is that neither of these hotels _______ a beach.",
+   "options": [
+    "has",
+    "have",
+    "had",
+    "having"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. Your brother is ____________ intelligent than your father.",
+   "options": [
+    "most",
+    "more",
+    "many",
+    "much"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Which of the following is correctly spelt?",
+   "options": [
+    "Riceprocity",
+    "Reciprosity",
+    "Reciprocity",
+    "Reciprrosity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. The ability to make good judgements and take quick decisions.",
+   "options": [
+    "Acumen",
+    "Ineptness",
+    "Intuition",
+    "Perception"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Identify the segment of the sentence which contains a grammatical error. Shall her flight get cancelled, your mother says she will send you a message.",
+   "options": [
+    "she will send you a message.",
+    "your mother says",
+    "Shall her flight",
+    "get cancelled,"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following question, some parts of the sentence may have errors. Select the option that has the error. If the sentence has no error then select ‘No Error’. In the ancient world, theories of the origin of Earth and the objects see in the sky were certainly much less constrained.",
+   "options": [
+    "of Earth and the objects see in the sky",
+    "were certainly much less constrained.",
+    "No Error",
+    "In the ancient world, theories of the origin"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "off",
+    "over",
+    "at",
+    "in"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "by",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "up",
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (49-50): Read the following information carefully and answer the given questions.\nThe New Yorker article, \"A Star in a Bottle\" explained the ambitious project upon which, world-wide\nphysicists and engineers are embarking on: the creation of an artificial \"star\", which humanity hopes to use\nfor its energy to power our civilization. This \"artificial star\" is essentially a controlled fusion reaction which,\nwhen successful, releases a massive amount of energy (gamma rays, in compliance with E=mc²) that they\ncan then harness as electricity. The current machine (work in progress) is the International Thermonuclear\nExperimental Reactor (ITER). This is an international project, which China, the U.S., Russia, and several\nEuropean countries are participating in. The collaborators at ITER hope to use the machine to solve a major\nproblem humanity faces as a civilization- the pollution in the atmosphere created by the burning of fossil\nfuels. The ITER project began during the Cold War in the mid-21st century. Apart from the obvious\neconomic and environmental assets of such a machine, the curiosity of American physicists in the 21st\ncentury also acted as a major catalyst. In the early 1980’s the Argentinian president, Juan Peron, incorrectly\nannounced that his scientists had successfully constructed a fusion machine of such sorts. Americans,\ndespite the fact that Peron's claim was a fraud, began to ponder and wonder that a thermonuclear fusion\nmachine would look like. At that point, the U.S. government began to pour large amounts of money into the\nproject, and was constantly disrupted by numerous set-backs and obstacles. One of the major problems the\nentire international collaboration faced was the issue of cost and each country's economic devotion to the\nproject. The author claimed that as science and its frontier continued to advance, both the cost and\ncomplexity of further exploration sky rockets as well, which the ITER project clearly portrays.\n\nAccording to the passage, what is major problem which the project ITER hopes to solve?",
+   "options": [
+    "Reduction in pollution caused by the usage of fossil fuels",
+    "Reduction in the stress put on renewable resources",
+    "Solving the electricity crisis",
+    "Cost efficiency and energy saving"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (49-50): Read the following information carefully and answer the given questions.\nThe New Yorker article, \"A Star in a Bottle\" explained the ambitious project upon which, world-wide\nphysicists and engineers are embarking on: the creation of an artificial \"star\", which humanity hopes to use\nfor its energy to power our civilization. This \"artificial star\" is essentially a controlled fusion reaction which,\nwhen successful, releases a massive amount of energy (gamma rays, in compliance with E=mc²) that they\ncan then harness as electricity. The current machine (work in progress) is the International Thermonuclear\nExperimental Reactor (ITER). This is an international project, which China, the U.S., Russia, and several\nEuropean countries are participating in. The collaborators at ITER hope to use the machine to solve a major\nproblem humanity faces as a civilization- the pollution in the atmosphere created by the burning of fossil\nfuels. The ITER project began during the Cold War in the mid-21st century. Apart from the obvious\neconomic and environmental assets of such a machine, the curiosity of American physicists in the 21st\ncentury also acted as a major catalyst. In the early 1980’s the Argentinian president, Juan Peron, incorrectly\nannounced that his scientists had successfully constructed a fusion machine of such sorts. Americans,\ndespite the fact that Peron's claim was a fraud, began to ponder and wonder that a thermonuclear fusion\nmachine would look like. At that point, the U.S. government began to pour large amounts of money into the\nproject, and was constantly disrupted by numerous set-backs and obstacles. One of the major problems the\nentire international collaboration faced was the issue of cost and each country's economic devotion to the\nproject. The author claimed that as science and its frontier continued to advance, both the cost and\ncomplexity of further exploration sky rockets as well, which the ITER project clearly portrays.\n\nAccording to which country’s fraudulent claim did America become curious about a thermonuclear fusion?",
+   "options": [
+    "The U.K.",
+    "China",
+    "Russia",
+    "Argentina"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  }
+ ]
+}

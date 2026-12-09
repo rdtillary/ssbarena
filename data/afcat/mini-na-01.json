@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 1",
+ "duration_minutes": 12,
+ "is_free": true,
+ "sort_order": 1201,
+ "questions": [
+  {
+   "q": "Answer the question shown in the image.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q056.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A car covers a distance of 750 km at a constant speed. Had the car increased the speed by 10 kmph, it would have taken 2.5 hours less to cover the same distance. Find the original speed of the car.",
+   "options": [
+    "40 kmph",
+    "75 kmph",
+    "50 kmph",
+    "60 kmph"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Mehul buys an antique vase for ₹4,800. He sells it to Raghav at a loss of 20%. Raghav repairs it for ₹600 and then sells it to Farhan at a profit of 25% on his total cost. What is the final selling price?",
+   "options": [
+    "₹5,250",
+    "₹5,600",
+    "₹5,550",
+    "₹5,680"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If 12 workers can build a wall in 15 days, working 6 hours per day, then in how many days can 10 workers build two such walls, if they work for 4 hours per day?",
+   "options": [
+    "54 days",
+    "52 days",
+    "27 days",
+    "26 days"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A bakery sources flour from two mills; one supplies flour with 2% impurity, and the other with 8%. After mixing flour from both mills, the combined impurity rate is found to be 6.5%. What percentage of the total mixture of the flour came from the second mill?",
+   "options": [
+    "25%",
+    "78%",
+    "75%",
+    "22%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A mixture of two sugar solutions contains 26% sugar in the first solution and 60% sugar in the second solution. The overall sugar concentration in the mixture is 43%. If 150 liters of the mixture is prepared, what is the quantity (in liters) of the second solution used? If the sugar concentration of the mixture was 55%, what would have been the quantity (in liters) of the second sugar solution in the mixture? (Round off your answer to the nearest integer.)",
+   "options": [
+    "75, 118",
+    "75, 128",
+    "72, 118",
+    "72, 128"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A researcher has a median “p” for the data set 15, 12, 14, 28, 16, 28, 32, 36, 13, 12, 34, 39. If the 16 is replaced by 19, and 13 by 31 in the above data set, then the median of the resulting data set is “q”. The arithmetic mean of “p” and “q” is:",
+   "options": [
+    "28",
+    "25",
+    "56",
+    "50"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The cost price of 6 articles is equal to the selling price of 10 articles. Find the gain or loss per cent.",
+   "options": [
+    "60% gain",
+    "40% gain",
+    "60% loss",
+    "40% loss"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Answer the question shown in the image.",
+   "options": [
+    "4.2",
+    "420",
+    "0.42",
+    "42"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q064.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A solid cuboid of dimensions 20 cm × 15 cm × 10 cm is melted and recast into small cubes of side 2.5 cm each. If 10% of the material is lost during recasting, the number of whole (complete) cubes cast is:",
+   "options": [
+    "175",
+    "172",
+    "170",
+    "173"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  }
+ ]
+}

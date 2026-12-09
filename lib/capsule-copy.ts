@@ -52,9 +52,11 @@ export function questionBlocks(questions: any[]) {
 export function canShuffleOptions(q: any) {
   const options: string[] = (q.options || []).map(String);
   if (options.length !== 4 || q.answer < 0 || q.answer > 3) return false;
+  // The picture shows the options in their printed order.
+  if (q.image) return false;
   // Figure questions padded with A-D, or options that are just letters.
   if (options.some((o) => /^\s*\(?[A-Da-d1-4]?\)?\s*$/.test(o))) return false;
-  if (options.some((o) => /\babove\b|\bbelow\b|\(\s*[a-dA-D]\s*\)|\boption\s*[a-dA-D]\b|\b(both|neither|either)\b[^,]*\b[a-dA-D]\b/i.test(o))) return false;
+  if (options.some((o) => /\babove\b|\bbelow\b|\(\s*[a-dA-D]\s*\)|\boption\s*[a-dA-D1-4]\b|\b(both|neither|either)\b[^,]*\b[a-dA-D]\b/i.test(o))) return false;
   const explain = String(q.explanation || '');
   if (/\(\s*[a-dA-D]\s*\)|\b(option|answer|ans)\s*(is\s*)?[:.\-]?\s*\(?[a-dA-D]\)?(?![a-z])/i.test(explain)) return false;
   return true;

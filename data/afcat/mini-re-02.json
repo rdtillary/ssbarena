@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 2",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1302,
+ "questions": [
+  {
+   "q": "In a row of students facing north, Rahul is 22 nd from the left end and Diya is 16 th from the right end. If there are exactly 8 people sitting between them, what are the maximum (x) and minimum (y) possible numbers of students in the row?",
+   "options": [
+    "x=46, y=28",
+    "x=46, y=24",
+    "x=44, y=24",
+    "x=45, y=28"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "SILENT is related to ROCMGT in a certain way based on the English alphabetical order. In the same way, FRIDGE is related to CHBJPG. To which of the following is SHADOW related, following the same logic?",
+   "options": [
+    "BFTUPB",
+    "UPBBFT",
+    "VBFTVQ",
+    "FTBBUP"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Three of the following four figures are alike in a certain way and thus form a group. Which figure DOES NOT belong to that group?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q091.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From the given options, select the option in which the dots can be placed in the same way as shown in the question figure below.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q092.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In the given diagram, the square represents Technicians, the triangle represents Botanists, the circle represents Managers, and the pentagon represents Physicists. A research institute plans to recruit personnel for various positions based on the following criteria. (i) Managers who are also Botanists but not Technicians (ii) Technicians who are either Botanists or Physicists but not Managers. Find the number of people in the Venn diagram who are eligible according to the criteria.",
+   "options": [
+    "35",
+    "54",
+    "36",
+    "56"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q093.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "P + Q means P is the brother of Q, P % Q means P is the son of Q, P & Q means P is the wife of Q, P = Q means P is the husband of Q and P @ Q means P is the daughter of Q. If ‘S & T + U @ V = W @ X’, then which of the following statements is not correct?",
+   "options": [
+    "T is the son of W",
+    "U is the granddaughter of X",
+    "V is the mother of U",
+    "S is the daughter-in-law of V"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Choose the option which is related to the third word in the same way as the second word is related to the first word and the sixth word is related to the fifth word. Love : Tennis : : Chukker : ? : : Offside : Football",
+   "options": [
+    "Hockey",
+    "Swimming",
+    "Rugby",
+    "Polo"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option figure that will replace the question mark (?) in the figure given below to complete the pattern.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q096.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "A scout starts walking in the forest starting from Point A towards the east for 5 m, then turns 60º left at Point P and walks for 15 m to reach Point C. She then turns 60º left and walks for 15 m to reach Point D. What is the shortest distance the scout can take to reach Point P again from Point D?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q097.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Saravana drives 15 km West from his office to the gym. He then turns left and drives 10 km to a supermarket. Next, he turns left and drives 39 km to a petrol pump. Finally, he takes a right turn and drives 22 km to reach his friend's house. In which direction and at what shortest distance is Saravana's office from his friend’s house? (All turns are 90º unless specified.)",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2026-1/q098.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "If 14 November 1989 was a Tuesday, then what was the day of the week on 26 April 2013?",
+   "options": [
+    "Friday",
+    "Sunday",
+    "Saturday",
+    "Thursday"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following triads, each group of letters is related to the subsequent one following a certain logic. REST - THOO - PKMP FARM - HDNH - DGLI Which of the following are correct matches as per the given code language? (i) TRIM (W) VVFI (A) FOGQ (i) TRIM (W) VVFI (A) FOGQ (ii) HINT (X) JMJP (B) RXCI (Y) JLJO (C) QYCJ (Z) VUEH (D) FOHP",
+   "options": [
+    "(i)-(W)-(A) , (ii)-(Y)-(C)",
+    "(i)-(X)-(A) , (ii)-(Y)-(B)",
+    "(i)-(X)-(D) , (ii)-(Z)-(C)",
+    "(i)-(Z)-(B) , (ii)-(Y)-(D)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

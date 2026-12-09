@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 11",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1311,
+ "questions": [
+  {
+   "q": "Direction (1-3): In the following question, select the related word from the given alternatives. PRAG : QTDK:: STOP: ?",
+   "options": [
+    "LMNP",
+    "BDFE",
+    "TVRT",
+    "QSTG"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the fifth letter cluster in the same way as the second letter cluster is related to the first letter cluster and the fourth letter cluster is related to the third letter cluster. PORTRAY : YARTROP : : CONCEPT : TRECNOC : : REGULAR: ?",
+   "options": [
+    "RRALUGE",
+    "RALUEGR",
+    "RALUGER",
+    "RAULGER"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that can replace the question mark (7?) in it. First row - 12, 7, 32 Second row - 17, 13, 33 Third row - 14, 8, ? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+   "options": [
+    "38",
+    "35",
+    "43",
+    "42"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q078.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Eight girls A, B, C, D, E, F, G and H are sitting around a circular table facing towards the centre (not necessarily in the same order). A is second to the left of D. D is third to the left of E. C is third to the right of G. G is not the immediate neighbour of E. H is third to the right of B. B is second to the right of G. Who is sitting on the immediate right of F? lL oA 2. E 3. D 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q079.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Two statements are given followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: 1) All games are tournaments. 2) Some tournaments are matches. Conclusions: I. All games are matches. II. No game is a tournament.",
+   "options": [
+    "Only Conclusion I follows.",
+    "Neither Conclusion I nor II follows.",
+    "Both Conclusions I and II follow.",
+    "Only Conclusion II follows."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following diagram denotes the group of mother-nurse-teacher? I.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q081.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Find the missing number- Ts, tT; 13 2. 8 8. 11 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q082.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled letters to make a meaningful word and then select the one which is different. NADINI SUSRAIN FRIANCA NYUPODT",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "The following question figures follow a series pattern. Identify the correct figure among the answer figures which completes the series of the question figures.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q084.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the option that is related to the fourth figure in the same way as the first figure is related to the second figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q085.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Electrical Appliance, Refrigerator, Freezer 2.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q086.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In the question given find the odd word from the given alternatives.",
+   "options": [
+    "Nephrology",
+    "Astrology",
+    "Ornithology",
+    "Entomology"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Identify the term that does not fit into the group -",
+   "options": [
+    "Kalahari",
+    "Sahara",
+    "Gobi",
+    "Sunderban"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

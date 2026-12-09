@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 5",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1305,
+ "questions": [
+  {
+   "q": "Seven people - P, Q, R, S, T, U and V are sitting in a same row at equal distances facing towards north. Neither U nor V is sitting at any of the extreme ends. Q is sitting fourth to the left of T. Neither Q nor T is an immediate neighbour of P. V is sitting fourth to the right of S. Only one person is sitting in the immediate left of Q. Who among the following are sitting at the extreme ends?",
+   "options": [
+    "S and Q",
+    "Q and R",
+    "T and R",
+    "S and R"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a family there are eight members. J and L are sisters of K. L has a son M who is married to U. J has a daughter Y who is married to W. J and L have only one child each. M is brother-in-law of T. How is K related to M?",
+   "options": [
+    "uncle",
+    "aunt",
+    "mother",
+    "either (1) or (2)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code, EDUCATION is written as DUETACNIO. How is KNOWLEDGE written in that code language?",
+   "options": [
+    "OKNELWEDG",
+    "OKNLEWEGD",
+    "NOKELWEDG",
+    "NOKWLEGED"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Identify the diagram that best represents the relationship among the classes given below: Liquid, Milk, River's Water",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q049.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "What is the bigger angle between both the hands when it is 30 minutes past 7?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q050.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the related word from the given alternatives. Impartial : Unbiased :: Apathetic : ?",
+   "options": [
+    "Uninterested",
+    "Passionate",
+    "Enthusiastic",
+    "Peculiar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Point B is 3m North of point A. Point C is 3m West of point B. Point D is 5m South of point C. Point E is 7m East of point D. In which of the following directions is point E, with reference to point B?",
+   "options": [
+    "South-East",
+    "East",
+    "West",
+    "South"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If a mirror is placed on the line AB, then which of the answer figures is the right image of the given figure?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q053.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Find the next number in the following series: 38, 40, 83, 253, 1017, ?",
+   "options": [
+    "5085",
+    "4092",
+    "5091",
+    "4073"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q055.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Direction: In the following sequences some letters are missing which are given in that order as one other four alternatives under it. Find the correct alternative in question. P_QPP_QPQ_PPQ_P_",
+   "options": [
+    "PQQPP",
+    "QQPPQ",
+    "PPQQP",
+    "PQPQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Out of the following five figures, four are alike in some manner and one differs from these in that manner. Select the odd figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q057.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the related letters from the given alternatives. ACFJ : DFIM :: GILP : ?",
+   "options": [
+    "IKNR",
+    "JLOS",
+    "JKOR",
+    "ILNS"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

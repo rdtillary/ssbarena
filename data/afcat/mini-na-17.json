@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 17",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1217,
+ "questions": [
+  {
+   "q": "A person gives 1/4 of his property to his daughter, 1/2 to his sons and 1/5 for charity. How much has he given away?",
+   "options": [
+    "1/20",
+    "19/20",
+    "1/10",
+    "9/10"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Salman and his wife Katrina appear in an interview for two vacancies in the same post. The probability of Salman's selection is 1/7 and that of his wife Katrina's selection is 1/5. What is the probability that only one of them will be selected?",
+   "options": [
+    "2/7",
+    "1/5",
+    "5/7",
+    "5/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of Rs. 730 was divided among A, B and C in such a way that if A gets Rs. 3 then B gets Rs. 4 and if B gets Rs. 3.50 then C gets Rs. 3. The share of B exceeds that of C by",
+   "options": [
+    "Rs. 30",
+    "Rs. 40",
+    "Rs. 70",
+    "Rs. 210"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If the selling price of an article is doubled, then its loss percentage gets converted into the equal profit percentage. What is the loss percentage?",
+   "options": [
+    "16.66",
+    "50",
+    "33.33",
+    "37.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Two successive discounts of 12% and 20% are given by Rajat on a shirt. If the marked price of the shirt is Rs. 500, then what is the value (in Rs.) of discount?",
+   "options": [
+    "198",
+    "152",
+    "148",
+    "168"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A tank can be filled by pipe A in 2 hours and pipe B in 6 hours. At 10 a.m. pipe A was opened. At what time will the tank be filled if pipe B is opened at 11 a.m.?",
+   "options": [
+    "12:45 a.m.",
+    "5 p.m.",
+    "11:45 a.m.",
+    "12 p.m."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Robin can do a work alone in 9 days. Amit can do the same work alone in 6 days. Both of them finish the work together and they get a total Rs. 2500. What is the share (in Rs.) of Robin?",
+   "options": [
+    "1700",
+    "1200",
+    "1500",
+    "1000"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A mixture of 240 litres of juice and water contains 15% water. How much more water (in litres) should be added to this, so that the strength of water will become 25% in the new mixture?",
+   "options": [
+    "28",
+    "32",
+    "26",
+    "34"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A boy is driving car at the speed of 42 km/hr. He stops for 8 minutes at end of every 11 km. What will be the time (in minutes) taken by him to cover a distance of 84 km?",
+   "options": [
+    "138",
+    "142",
+    "156",
+    "176"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A taxi going at 90 km/hr takes 35 minutes to travel a certain distance. By how much should it increase its speed (in km/hr) to travel the same distance in 21 minutes?",
+   "options": [
+    "60",
+    "150",
+    "120",
+    "90"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  }
+ ]
+}

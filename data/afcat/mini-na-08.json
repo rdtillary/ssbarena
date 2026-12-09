@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 8",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1208,
+ "questions": [
+  {
+   "q": "A man walking at the speed of 4 km/h covers a certain distance in 6 hours and 15 minutes. If he covers the same distance by cycle in 5 hours and 10 minutes, then the speed of the cycle in km/h is:",
+   "options": [
+    "4 26/31",
+    "3 11/31",
+    "3 21/31",
+    "2 9/31"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The ratio of red to green sweets in a bag is 3 : 4. How many red sweets are there in the bag if the number of green sweets is 120?",
+   "options": [
+    "100",
+    "90",
+    "70",
+    "80"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A laptop charger is sold for Rs. 2,540 in cash or for a down payment of Rs. 1,340 in cash together with Rs. 1,205 to be paid after one month. Find the rate of interest charged in the instalment scheme.",
+   "options": [
+    "10% p.a.",
+    "5% p.a.",
+    "20% p.a.",
+    "15% p.a."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "P got married 15 years ago. Today her age is 1 3/5 times her age at the time of her marriage. At present her son's age is 1/5 of her age. What was her son's age 4 years ago as a fraction of P's age at that time?",
+   "options": [
+    "1/9",
+    "1/8",
+    "1/10",
+    "5/9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A dishonest dealer sells an article at a 10% loss on the cost price but uses a weight of 40 g instead of 50 g. What is his percentage of profit?",
+   "options": [
+    "12.5%",
+    "10.0%",
+    "11.5%",
+    "18.4%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The ratio of the outer and the inner circumference of a circular path is 7 : 6. If the path is 45 m wide, then what is the radius (in m) of the inner circle?",
+   "options": [
+    "270",
+    "240",
+    "150",
+    "120"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A public library has an average attendance of 410 on Sundays and 230 for the remaining days. The average attendance per day of a month of 30 days beginning with Sunday would be:",
+   "options": [
+    "254",
+    "320",
+    "260",
+    "230"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The cost of 21 pencils and 9 pens is Rs. 276, and the cost of 6 pencils and 3 pens is Rs. 84. The cost of 1 pencil and 1 pen is:",
+   "options": [
+    "Rs. 20",
+    "Rs. 10",
+    "Rs. 40",
+    "Rs. 30"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "What is the smallest number that must be added to 19487161 so that it is divisible by 11?",
+   "options": [
+    "5",
+    "11",
+    "16",
+    "10"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If the speed of a boat moving against the current is 18 km/hr, what is the speed of the stream if the boat's speed downstream is 50% greater than its speed upstream ?",
+   "options": [
+    "5.2 kmph",
+    "4.5 kmph",
+    "4.8 kmph",
+    "4.6 kmph"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  }
+ ]
+}

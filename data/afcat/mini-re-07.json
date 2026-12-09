@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 7",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1307,
+ "questions": [
+  {
+   "q": "Which of the following jumble word is the name of an Indian River?",
+   "options": [
+    "ANGAG",
+    "ILNE",
+    "NAZAMO",
+    "ONGOC"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. BOD, FSH, JWL, NAP, RET, ?",
+   "options": [
+    "VBX",
+    "VIX",
+    "VFX",
+    "IVX"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Ajay is the father of Om. Mahi is the granddaughter of Sanjay. Vaishali is the sister-in-law of Sanjay, who is only brother of Ajay. Madhuri is niece of Ajay and mother of Mahi. There are three male and three female members in the family. How is Om related to Mahi ?",
+   "options": [
+    "Cousin",
+    "Uncle",
+    "Brother-in-law",
+    "Son-in-law"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Veena is now three times as old as her daughter Shalu. Ten years back, Veena was five times as old as Shalu. The age of Shalu is?",
+   "options": [
+    "20 yr",
+    "25 yr",
+    "30 yr",
+    "15 yr"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Eight friends— P, Q, R, S, T, U, V and W are sitting around a square table facing the centre in such a way that four of them sit at four corners of the square while four sit in the middle of each of the four sides. T is sitting fourth right to the S. U is sitting immediate left to the Q. U and Q are not a neighbour of S. R is opposite to U. R is sitting between P and W. V is sitting second to the right of W. Who is immediate right to the T?",
+   "options": [
+    "P",
+    "Q",
+    "W",
+    "U"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a family of six persons: G is the sister of D. E is the grandmother of H, who is the nephew of G. D is the father-in-law of L. E has two children i.e. one boy and one girl. H has no siblings. If M is the wife of D, then how is L related to M?",
+   "options": [
+    "Daughter",
+    "Sister",
+    "Sister-in-law",
+    "Daughter-in-law"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From the given options, select the option in which the dot can be placed in exactly the same way as shown in the figure below.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q082.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If'T' stands for '+', 'J' stands for 'x', 'K' stands for '+' and 'L' stands for '-', what will come in place of the question mark (?) in the following equation? (95K 19)J7LISI(0J4)=?",
+   "options": [
+    "50",
+    "40",
+    "70",
+    "60"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q083.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Six people score different marks. Ridhi scored more than Siya but less than Priya. Only two people scored more than Shiv. Ruchi scored more than Priya but she did not score the highest marks. Rahul scored more than Shiv. Who scored the highest marks?",
+   "options": [
+    "Priya",
+    "Rahul",
+    "Ruchi",
+    "Shiv"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "__In the following question find out the alternative which will replace the question mark. Virus : Smallpox :: Bacteria : ?",
+   "options": [
+    "Chickenpox",
+    "Typhoid",
+    "Malaria",
+    "Sleeping sickness"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From the given options, select the option in which the dot can be placed in exactly the same way as shown in the figure below.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x3/q086.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If every alternate letter starting from the left end of the word REGISTRATION is written in small letters, rest all are written in capital letters, the new word thus formed is reversed, which letter will be fourth to the right of the letter third from the left?",
+   "options": [
+    "A",
+    "T",
+    "s",
+    "g"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Find the next number in the given series. 5, 27, 129, 631, ?",
+   "options": [
+    "729",
+    "512",
+    "1311",
+    "3133"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

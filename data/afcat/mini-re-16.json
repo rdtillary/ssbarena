@@ -1,0 +1,155 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 16",
+ "duration_minutes": 14,
+ "is_free": false,
+ "sort_order": 1316,
+ "questions": [
+  {
+   "q": "In a certain code language, ‘+’ represents ‘×’, ‘–’ represents ‘+’, ‘×’ represents ‘÷’ and ‘÷’ represents ‘–’. What is the answer to the following question? 80 + 2 ÷ 25 + 5 – 10 = ?",
+   "options": [
+    "35",
+    "98",
+    "36",
+    "45"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘+’ represents ‘×’, ‘–’ represents ‘+’, ‘×’ represents ‘÷’ and ‘÷’ represents ‘–’. What is the answer to the following question? 72 × 9 –14 + 2 = ?",
+   "options": [
+    "20",
+    "86",
+    "30",
+    "36"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following question below are given some statements followed by some conclusions. Taking the given statements to be true even if they seem to be at variance from commonly known facts, read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements 1. Some boys are hardworking. 2. No intelligent are boys. Conclusions I. Some hardworking are not intelligent. II. All hardworking are intelligent. III. Some intelligent are not hardworking.",
+   "options": [
+    "Only conclusion I follows",
+    "Only conclusions I and III follow",
+    "All conclusions follow",
+    "No conclusion follows"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Pointing to a woman in the photograph Arun said, “She is the wife of the only child of my father”. How is the woman related to Arun?",
+   "options": [
+    "Wife",
+    "Niece",
+    "Mother",
+    "Daughter"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Introducing a girl a boy says, “She is the only daughter of the wife of my brother-in-law”. How is the girl related to the boy?",
+   "options": [
+    "Sister-in-law",
+    "Mother",
+    "Daughter",
+    "Niece"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a row of 74 girls, Shweta is 27 th from left end. Palak is 7th to the right of Shweta. What is Palak’s position from right end of the row?",
+   "options": [
+    "40",
+    "41",
+    "42",
+    "44"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a class, P has more marks than Q and R does not have the least marks. S has more marks than T and T has more marks than P, who among them will have the least marks?",
+   "options": [
+    "P",
+    "Q",
+    "S",
+    "T"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Five students are sitting in a row. T is on the right of Z. M is on the left of Z but is on the right of L. T is on the left of Q. Who is sitting first from the left?",
+   "options": [
+    "Z",
+    "Q",
+    "T",
+    "L"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Eshan’s birthday is on Friday 10 th March. On what day of the week will be Shlok’s birthday in the same year if Shlok was born on 25th September?",
+   "options": [
+    "Monday",
+    "Wednesday",
+    "Friday",
+    "Thursday"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Kamal starts walking from his home facing west direction. After walking 10 km he takes a right turn and walks another 10 km. He takes another right turn and walks 10 km to reach his school. How far (in km) and in which direction is he from his home?",
+   "options": [
+    "10, North",
+    "10, South",
+    "20, North-East",
+    "20, South-West"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "How many triangles are there in the given figure.",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q100.png",
+   "chapter": "V2"
+  }
+ ]
+}

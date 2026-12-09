@@ -1,0 +1,337 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT General Awareness Mini Test 2",
+ "duration_minutes": 25,
+ "is_free": false,
+ "sort_order": 1002,
+ "questions": [
+  {
+   "q": "Consider the following information: Mountain – Continent: 1. Kilimanjaro – A. Africa; 2. Elbrus – B. Europe; 3. Denali – C. North America; 4. Mount Vinson – D. Antarctica. Select the correct option using the code below:",
+   "options": [
+    "1-A, 2-B, 3-C, 4-D",
+    "1-B, 2-A, 3-D, 4-C",
+    "1-C, 2-D, 3-B, 4-A",
+    "1-D, 2-C, 3-A, 4-B"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q001.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the tropical dry deciduous forest in India: (1) It is found in the regions, where rainfall is between 25 and 75 cm.. (2) They occur in an irregular wide strip running from the foot of the Himalayas. Select the correct answer from the code given below:",
+   "options": [
+    "(1) only",
+    "(2) only",
+    "Both (1) and (2)",
+    "Neither (1) nor (2)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Most of the asteroids in the Solar System are located between the orbits of the following planets:",
+   "options": [
+    "Mars and Jupiter",
+    "Jupiter and Saturn",
+    "Earth and Mars",
+    "Venus and Earth"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Consider the following statements regarding Exercise KHAAN QUEST: I. It is a bilateral military exercise between India and Mongolia that commenced in 2006. II. The 2025 edition marks the 22nd iteration of the exercise. III. The exercise is conducted under Chapter VII of the United Nations Charter. Which of the statements given above is/are correct?",
+   "options": [
+    "II and III only",
+    "I and II only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Lieutenant Commander has been appointed as an Aide-de-Camp (ADC) to President Droupadi Murmu, becoming the first woman officer from the Indian Navy to hold the prestigious position.",
+   "options": [
+    "Yashasvi Solanki",
+    "Manisha Padhi",
+    "Anju Srivastava",
+    "Shruti Mandal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following is not a member of South Asian Preferential Trade Agreement (SAPTA)?",
+   "options": [
+    "China",
+    "Maldives",
+    "Bangladesh",
+    "Nepal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Bengal was partitioned by Lord Curzon in 1905. In which year partition was annulled?",
+   "options": [
+    "1905",
+    "1909",
+    "1910",
+    "1911"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "As per Article 78, it is the duty of the Prime Minister to communicate all decisions of the Council of Ministers to whom?",
+   "options": [
+    "Chief Justice of India",
+    "Speaker of Lok Sabha",
+    "President",
+    "Vice President"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "In which military exercise did India participate for the first time in 2025?",
+   "options": [
+    "Malabar",
+    "RIMPAC",
+    "Cobra Gold",
+    "Talisman Sabre"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Nilgiri hills are spread across which Indian states?",
+   "options": [
+    "Uttar Pradesh, Madhya Pradesh, Rajasthan",
+    "Gujarat, Maharashtra, Goa",
+    "Karnataka, Kerala, Tamil Nadu",
+    "Andhra Pradesh, Telangana, Tamil Nadu"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which Indian state is set to get its first nuclear power plant under the National Nuclear Energy Mission?",
+   "options": [
+    "Gujarat",
+    "Tamil Nadu",
+    "Bihar",
+    "Maharashtra"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The \"Tomahawk Missile\", recently seen in the news, is best described as:",
+   "options": [
+    "A hypersonic ballistic missile developed by Russia.",
+    "A supersonic cruise missile developed by France.",
+    "A long-range, subsonic cruise missile developed by the United States.",
+    "An air-to-air missile developed jointly by India and Israel."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q012.png",
+   "chapter": "S5"
+  },
+  {
+   "q": "What is the unit of measuring astronomical distance?",
+   "options": [
+    "Light year",
+    "Angstrom",
+    "Weber",
+    "Lux"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which one of the following statements about Narasimhavarman I is correct?",
+   "options": [
+    "He was a Chalukya ruler who defeated the Pallavas at the Battle of Manimangalam.",
+    "He took the title Vatapikonda after defeating Pulakesin II and conquering Vatapi.",
+    "He was the founder of Nalanda Mahavihara and promoted only Buddhism in Kanchi.",
+    "He visited Sri Lanka as a Buddhist monk and built the Pancha Rathas temple there."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "BRICS is important in Global economy. Which of the following statement about BRICS is not correct?",
+   "options": [
+    "It represents more than 40 percent of the global population.",
+    "It represents around 24 percent of the World GDP.",
+    "It represents around 46 percent of Global trade.",
+    "First BRICS Summit was held in 2009 in Russia."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the following regarding the Organisation of Islamic Cooperation (OIC): I. The Organisation of Islamic Cooperation (OIC) is composed of 57 member states and aims to contribute to international peace and security. II. India is a member of the Organisation of Islamic Cooperation (OIC). Which of the above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following type of medicine is used for treating indigestion ?",
+   "options": [
+    "Antiseptic",
+    "Antibiotic",
+    "Analgesic",
+    "Antacid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Where is the magnetic field strength maximum around a magnet?",
+   "options": [
+    "Equidistant from the poles",
+    "At the poles of the magnet",
+    "At infinity",
+    "At the centre of the magnet"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In which of the following cities the central secretariat of ‘Association of South-East Asian Nations' (ASEAN) is located?",
+   "options": [
+    "Jakarta",
+    "Bali",
+    "Manila",
+    "Hanoi"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who did Iga Swiatek defeat in the 2025 Wimbledon final?",
+   "options": [
+    "Serena Williams",
+    "Aryna Sabalenka",
+    "Coco Gauff",
+    "Amanda Anisimova"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "In January 2025, National Youth Day was celebrated to mark the birth anniversary of which Indian leader?",
+   "options": [
+    "Rabindranath Tagore",
+    "Raja Rammohan Roy",
+    "Subhas Chandra Bose",
+    "Swami Vivekananda"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which one of the following sculptures found at Sanchi Stupa is NOT directly inspired by Buddhist ideas ?",
+   "options": [
+    "Empty seat",
+    "Shalbhanjika",
+    "Tree",
+    "Wheel"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Salkhan Fossils Park makes it to UNESCO’s tentative list of World Heritage Sites. Where is Salkhan Fossils Park located?",
+   "options": [
+    "Varanasi",
+    "Sonbhadra",
+    "Jhansi",
+    "Ayodhya"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q023.png",
+   "chapter": "S1"
+  },
+  {
+   "q": "Placing the earliest first, arrange the following countries in the chronological order in which they granted universal adult franchise : 1. USA 2. Sri Lanka 3. Japan 4 India Select the answer using the code given below :",
+   "options": [
+    "1,2,3,4",
+    "2,3,4,1",
+    "1,3,4,2",
+    "3,4,1,2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "What is the title of Banu Mushtaq’s short story collection that has been shortlisted for the International Booker Prize 2025?",
+   "options": [
+    "Heart Lamp",
+    "The Portraits of Life",
+    "The Silent Voices",
+    "Reflections of a Family"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q100.png",
+   "chapter": "S6"
+  }
+ ]
+}

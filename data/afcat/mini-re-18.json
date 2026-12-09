@@ -1,0 +1,155 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 18",
+ "duration_minutes": 14,
+ "is_free": false,
+ "sort_order": 1318,
+ "questions": [
+  {
+   "q": "Select the option in which the given figure is embedded. (Rotation is NOT allowed)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q089.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q090.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Commander",
+    "Major",
+    "Brigadier",
+    "Captain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Bhagwat Geeta",
+    "Quran",
+    "Ramayana",
+    "Mahabharat"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions (93-94): In each problem, out of the four figures marked (A) (B) (C) and (D) three are\nsimilar in a certain manner. However, one figure is not like the other three. Choose the figure which\nis different from the rest.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q093.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (93-94): In each problem, out of the four figures marked (A) (B) (C) and (D) three are\nsimilar in a certain manner. However, one figure is not like the other three. Choose the figure which\nis different from the rest.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q094.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (95-96): In each of the following questions, there are four figures marked I, II, III and IV\nwhich constitute the problem set and four figures marked A, B, C and D , each further consisting of\nthe two figures marked I and IV which constitute the answer set. Select a figure from the answer set,\nthe contents of which may best substitute the question marks in problem set such that fig. III is\nrelated to fig. IV in the same way as fig. I is related to fig. II\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q095.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (95-96): In each of the following questions, there are four figures marked I, II, III and IV\nwhich constitute the problem set and four figures marked A, B, C and D , each further consisting of\nthe two figures marked I and IV which constitute the answer set. Select a figure from the answer set,\nthe contents of which may best substitute the question marks in problem set such that fig. III is\nrelated to fig. IV in the same way as fig. I is related to fig. II\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q096.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (97-98): Each of the following questions consists of four figures marked 1, 2, 3, and 4\ncalled the problem figures followed by four other figures marked a, b, c and d called the Answer\nfigures. Select a figure from amongst the Answer figures which will continue the same series as\nestablished by the five figures.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q097.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (97-98): Each of the following questions consists of four figures marked 1, 2, 3, and 4\ncalled the problem figures followed by four other figures marked a, b, c and d called the Answer\nfigures. Select a figure from amongst the Answer figures which will continue the same series as\nestablished by the five figures.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q098.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "How many triangle are there in the given figure.",
+   "options": [
+    "14",
+    "15",
+    "17",
+    "18"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q099.png",
+   "chapter": "V2"
+  }
+ ]
+}

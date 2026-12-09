@@ -1,0 +1,168 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 14",
+ "duration_minutes": 15,
+ "is_free": false,
+ "sort_order": 1314,
+ "questions": [
+  {
+   "q": "Identify the diagram that best represents the relationship among classes given below: Rajdhani Express, Indian Railway, Air India.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q089.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q090.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q091.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q092.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Find the missing term in the following series: 1/2, 1/8, 1/40, 1/160, 1/800, ?",
+   "options": [
+    "1/3400",
+    "1/1600",
+    "1/3200",
+    "1/4000"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Ravi is 7 ranks ahead of Sumit in a class of 39. If Sumit's rank is seventeenth from the last, what is Ravi's rank from the start?",
+   "options": [
+    "11",
+    "16",
+    "13",
+    "9"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q094.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it.",
+   "options": [
+    "49",
+    "58",
+    "47",
+    "51"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q095.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the groups given in the alternatives is best represented in the given diagram?",
+   "options": [
+    "Women, Female, Driver",
+    "Bus, Car, Vehicle",
+    "Dress, Door, Mouse",
+    "Tablet, Syrup, Medicine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q096.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Chita goes 4 km straight from his house. He turns south and walks 8 km. He then goes 11 km after turning to his left to reach his office. If his office is located in South - East direction from his house, then the shortest distance from his house to his office is",
+   "options": [
+    "15",
+    "17",
+    "25",
+    "18"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "What number will come in place of the question mark (?) in the following series? 15, 25, 45, 85, 165, ?",
+   "options": [
+    "315",
+    "325",
+    "363",
+    "none of these"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Through how many degrees does hour hand in a clock move as the time changes from 3 hours 12 minutes to 6 hours?",
+   "options": [
+    "105",
+    "99",
+    "90",
+    "84"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, \"ALBUM\" is written as \"29\" and \"GAME\" is written as \"6\". How is \"QUAKER\" written in that code language?",
+   "options": [
+    "37",
+    "49",
+    "53",
+    "70"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 15",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1215,
+ "questions": [
+  {
+   "q": "The probability of Winning first prize in a lottery is 0.08. If 60,000 tickets are sold, how many tickets has he bought?",
+   "options": [
+    "2000",
+    "480",
+    "4800",
+    "2400"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Weight of A and B are in the ratio 11 : 8. A’s weight increases by 40% and the total weight of A and B increases by 30%. What is the percentage increase in the B’s weight?",
+   "options": [
+    "10.25",
+    "16.25",
+    "12.5",
+    "18.75"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The value of a car depreciates at the rate of 15% per annum. If its present value is Rs. 433500, then what was the value (in Rs.) of the car 2 years ago?",
+   "options": [
+    "594200",
+    "620000",
+    "563550",
+    "600000"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If a number is reduced by 35%, then it becomes 416. By how much percent should the number be increased, so that it become 876.8?",
+   "options": [
+    "33",
+    "37",
+    "34.2",
+    "38.4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If 60 boys can finish a work in 15 days by working 8 hours a day, then how many hours a day should 72 boys work to finish that work within 20 days?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "S does half as much work as T in 1/7 of the time taken by T. If together they take 21 days to complete a work, then how many days shall S take to complete that work alone?",
+   "options": [
+    "26",
+    "27",
+    "28",
+    "32"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A girl walking at the speed of 2 km/hr covers a certain distance in 7 hr 30 min. If she covers the same distance by cycle in 5 hours, then what is the speed (in km/hr) of cycle?",
+   "options": [
+    "2.5",
+    "4",
+    "3",
+    "3.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The distance between two cities X and Y is 270 km. First train starts from X at 7:00 am and travels towards Y at 40 km/hr. Second train starts from Y at 8:30 am and travels towards X at 30 km/hr. At what time (in a.m.) will both the trains meet?",
+   "options": [
+    "10:00",
+    "11:00",
+    "11:30",
+    "12:30"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A boat covers a distance of 14 km upstream and 16 km downstream in 9 hours. It covers a distance of 12 km upstream and 40 km downstream in 11 hours. What is the speed (in km/h) of the boat in still water?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A farmer’s land is in the shape of a trapezium which has its parallel sides measuring 2.56 yards and 3.44 yards and the distance between the parallel sides in 1.44 yards. The cost of ploughing the land is Rs. 1800 per square yard. What amount will (in Rs.) have to be spent in order to plough the entire land?",
+   "options": [
+    "3672",
+    "6732",
+    "7776",
+    "8214"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  }
+ ]
+}

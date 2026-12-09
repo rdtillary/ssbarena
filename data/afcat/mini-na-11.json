@@ -1,0 +1,142 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Numerical Ability Mini Test 11",
+ "duration_minutes": 12,
+ "is_free": false,
+ "sort_order": 1211,
+ "questions": [
+  {
+   "q": "Two taps A and B can fill a tank alone in 6 hours and 9 hours respectively while a third tap C alone can empty the same tank in 18 hours. If all the three taps are opened together, then in how many hours the tank will be filled?",
+   "options": [
+    "5 hours",
+    "3.5 hours",
+    "6 hours",
+    "4.5 hours"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Ajay and Vijay can do a work in 25 days and 40 days respectively. They start the work together, but Ajay left after some days and Vijay finished the remaining work in 27 days. After how many days did Ajay leave?",
+   "options": [
+    "7 days",
+    "10 days",
+    "6 days",
+    "5 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A, Band C enter into a partnership with their capital in the ratio 2 : 3 3 é. After 4 months A increased his capital by 50%, B increased his capital by 25% and C decreased his capital by 20%. At the end of a year, there was a profit of Rs. 7800. What is the share of B in the profit?",
+   "options": [
+    "Rs. 2560",
+    "Rs. 4200",
+    "Rs. 3500",
+    "Rs. 3700"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A train takes 11 seconds and 10 seconds to cross 2 men who are walking in the same direction of the train at the speed of 6 km/hr and 5 km/hr respectively. Find the speed of the train.",
+   "options": [
+    "16 km/hr",
+    "200 km/hr",
+    "18 km/hr",
+    "17 km/hr"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The rectangular park with a length and breadth of 180 m & 120 m respectively, is maintained in a circular field. The area of the circular field excluding the park is 40000 metre square. Find the radius of the field.",
+   "options": [
+    "120m",
+    "140m",
+    "130m",
+    "160m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "In a class of 45 students, the ratio of the number of boys and girls is 4 : 5. The average score of boys in mathematics is 78. If the average score of all the students in the class in mathematics is 76, then what is the average score of girls in mathematics? iif 73.6 2. 71.8 3. 72.4 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q036.png",
+   "chapter": "U3"
+  },
+  {
+   "q": "A bag contains 5 red, 8 black balls and 7 blue balls. A ball is drawn at random from the bag. Find the probability that the ball drawn is red or blue .",
+   "options": [
+    "2/5",
+    "3/5",
+    "4/5",
+    "3/4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of money becomes 3 times of itself in 5 year at compound interest, then find in how many years this sum becomes 9 times at the same rate of interest?",
+   "options": [
+    "5 years",
+    "10 years",
+    "6 years",
+    "9 years"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A square park having a side 20 m has two roads each 2 m wide running in the middle of it and parallel to its length and breath. What will be cost of gravelling the path at the rate of Rs. 100/m??",
+   "options": [
+    "Rs. 7,200",
+    "Rs. 7,600",
+    "Rs. 8,800",
+    "Rs. 8,400"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "What is the least number added to 2483 so that it is completely divisible by 3, 4, 5 and 6? L., 37 2. 23 3. 22 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q040.png",
+   "chapter": "U1"
+  }
+ ]
+}

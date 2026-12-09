@@ -1,0 +1,402 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Verbal Ability Mini Test 7",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1107,
+ "questions": [
+  {
+   "q": "Select the most appropriate synonym of the given word. Triumphant",
+   "options": [
+    "Fortunate",
+    "Pompous",
+    "Victorious",
+    "Affluent"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the antonym of the given word. Guileless",
+   "options": [
+    "Impatient",
+    "Productive",
+    "Trusting",
+    "Wily"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Cadence",
+   "options": [
+    "Freshness",
+    "Habit",
+    "Pleasure",
+    "Rhythm"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Sprightly",
+   "options": [
+    "Active",
+    "Lethargic",
+    "Energic",
+    "Lively"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q004.png",
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Bonhomie",
+   "options": [
+    "Bad-natured",
+    "Enemy",
+    "Friendship",
+    "Disagreeable"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Proclaim",
+   "options": [
+    "Announce",
+    "Conceal",
+    "Exhibit",
+    "Evince"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Choose the exact meaning of idiomatic expression: Pillar to post",
+   "options": [
+    "One place to another",
+    "Very tiresome journey",
+    "Main supports of a building",
+    "Clumsy looking objects"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the correct meaning of the given proverb/idiom: Jump on the bandwagon",
+   "options": [
+    "To get out of difficulty",
+    "To judge by appearance",
+    "To join a popular trend",
+    "To get into trouble"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Be hard up",
+   "options": [
+    "Find it very difficult to wake up early",
+    "Have very little money",
+    "Unable to calculate",
+    "Have difficulty in climbing stairs"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction- In the following question, out of the four alternatives, choose the alternative which best expresses the meaning of the idiom/phrase. Damocles sword",
+   "options": [
+    "a blunt sword",
+    "a closely impending disaster",
+    "a sword of Damocles",
+    "a disputed sword"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate one-word substitution for the given words. One who interferes in the affairs of others, often for selfish reasons",
+   "options": [
+    "foreigner",
+    "interpreter",
+    "interloper",
+    "strange"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, out of the four alternatives choose the one that can be substituted for the given phrase. A fault that may be forgiven",
+   "options": [
+    "Veteran",
+    "Versatile",
+    "Venial",
+    "Virgin"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Directions: Each of the following sentences in this section has a blank space and is followed by four choices. Select the most appropriate choice to fill in the blank and mark your response accordingly. villages in the country have concrete roads and so the transportation is quite tedious.",
+   "options": [
+    "A few",
+    "Few",
+    "The few",
+    "Little"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Direction: Select the most appropriate option to fill in the blank. Andaman and Nicobar Islands become the first state or union territory in India to be Corona free.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "are"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. You will find it difficult but later you will get used to wearing a mask.",
+   "options": [
+    "at first",
+    "on first",
+    "firstly",
+    "at the first"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions: Select the pair of words, which has a relationship same to the relationship between the given pair. Rude : Impolite",
+   "options": [
+    "Zealous : Ardent",
+    "Potent : Weak",
+    "Shortage: Surplus",
+    "Callous : Sensitive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Directions: Select the pair of words, which do have a relationship same to the relationship between the given pair. Constant : Static",
+   "options": [
+    "Awful : Lovely",
+    "Docile : Stubborn",
+    "Implicit : Explicit",
+    "Avert : Avoid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, one part of the sentence may have an error. Find out which part of the sentence has an error and click the button corresponding to it. If the sentence is free from error, click the \"No error\" option. He walked (1) as if the earth (2) belonged to him. (3) No error (4)",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Identify the segment in the sentence, which contains the grammatical error. I wish I was the Prime Minister of India.",
+   "options": [
+    "I wish",
+    "I was",
+    "the Prime Minister",
+    "of India"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose 'No Error'. She insisted me (A)/ to watch the movie with (B)/ her after dinner. (C) No error (D)",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Directions: Identify the part of the sentence which has an error. When the rudder broke off from the boat, the sailor jumped into the bay and swam to the shore.",
+   "options": [
+    "When the rudder",
+    "broke off from the boat,",
+    "the sailor jumped into the bay",
+    "and swam to the shore."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Read the following passage and answer the questions that follow. Governments have seized on tourism as a way of creating employment and bringing income preferable foreign exchange into troubled economies. For years, tourism's capacity to filter wealth through communities has been a major argument in its favor. The tourists spend money on accommodation, food, and souvenirs, bringing income to the suppliers of these goods and services whose money in turn circulate through the economy. But if the hotels are foreign-owned, local people have little to gain. Nor are they better off if tourists stay among them but come prepared to be self-sufficient. In both cases, tourists are often strongly resented by locals, who see huge increases in prices as the only tangible result of tourism's economic effects. Job creation is another spin-off from tourism. Government subsidy tourism projects in the expectation of increasing employment opportunities in the new hotels and restaurants. But such work is frequently poorly paid. Local people may be neither willing to do demeaning unskilled jobs nor highly trained enough to be managers and entrepreneurs, they stand only on the sidelines while expatriate staff and migrants fill the vacancies. Social tensions, surface all too easily in such situations. Any kind of change brings tension and economic development tends to exaggerate the generation gap as the young master new skills and the older generation finds its traditions devalued or rejected. Tourists bring with them very different cultures and ideas demonstrated by the way they dress and behave, and these may be very attractive to the younger generation. A country's culture is often a major attraction, particularly when it is combined with sun, sea, and sand. In Thailand, as in many countries with a rich heritage, tourist demands have given a much-needed boost to local arts and crafts. The phenomenal growth in Arts festivals from Edinburgh to Hongkong has brought tourists to festival towns and given some of their inhabitants access to global culture. But, tourists are seen polluting and spoiling the environment, which is a huge demerit of tourism. Suggest a suitable title for the passage",
+   "options": [
+    "Merits of tourism",
+    "Art and culture",
+    "Tourism and economy",
+    "A country's economic boost"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "How is tourism beneficial to the economy",
+   "options": [
+    "Tourism create happiness",
+    "Tourism generates money",
+    "Tourism is devoid of any troubles",
+    "Tourists rate the places they visit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "What is the expectation of government regarding tourism",
+   "options": [
+    "It will leave a good impact on government",
+    "It will make the country well known",
+    "It will generate employment opportunities",
+    "It will attract more tourists"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence or a sentence that is split into four parts. All the four parts are jumbled up and are named P, Q, R and S. These four parts are given in their proper order. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. Today almost all the countries are facing the heat of recession. This could have led to massive losses to them, which could have percolated to other sectors as well. P. Had it been not for them, Indian banks would have had their hands tied down too. Q. One of these is the strict RBI and SEBI rules which regulated banking sector very efficiently. R. However there are a few things which help India in bouncing back from the state of recession. S. Like others India too has not remained immune to the epidemic.",
+   "options": [
+    "SRQP",
+    "ROQSP",
+    "PSQR",
+    "QRPS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence or a sentence that is split into four parts. All the four parts are jumbled up and are named P, Q, R and S. These four parts are given in their proper order. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. J intend to purchase a tractor and certain other agricultural equipment. . On completion, your representative may kindly inform me of the annual insurance premium. P: The insurance policy has to be deposited with NABARD. Q: I shall therefore feel obliged if you send your representative to inspect the equipment. R: I shall be applying for a loan of Rs 6 lacs from NABARD for that purpose. S: The rules state that the equipment have to be insured against accidents and fire.",
+   "options": [
+    "QSPR",
+    "SPRQ",
+    "PRSQ",
+    "QPSR"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q026.png",
+   "chapter": "T6"
+  },
+  {
+   "q": "The following question consists of an incomplete sentence or a sentence that is split into four parts. All the four parts are jumbled up and are named P, Q, R and S. These four parts are given in their proper order. Arrange the jumbled parts of the sentence and find out which of the four combinations from the given options will correctly complete the sentence. The power of mind is enormous. . Therefore, to achieve it, one should try to kindle the mind power. P: The mobility of the purpose helps your thoughts to break all the boundaries. Q: It governs all other powers, physical, mental etc. R: The pre-requisite is that your mind should be inspired by some good purpose! S: When thoughts transcend limitations, the goal is reachable.",
+   "options": [
+    "QRSP",
+    "QPSR",
+    "QRPS",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q027.png",
+   "chapter": "T6"
+  },
+  {
+   "q": "It was a beautiful day. The sun was peeking through the clouds, casting a warm glow upon the beautiful. ———(1)__. Children, munching on their (2) , were playing happily in the open ground. However, a giant dark cloud approached as if to (3)___ the joyful scene. What will be the most appropriate word for the blank no.1",
+   "options": [
+    "Desert",
+    "Meadow",
+    "Frozen land",
+    "Hotel"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q028.png",
+   "chapter": "T3"
+  },
+  {
+   "q": "What will be the most appropriate word for the blank no.2",
+   "options": [
+    "Pharmaceuticals",
+    "Artifacts",
+    "Sandwiches",
+    "Messages"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "What will be the most appropriate word for the blank no.3",
+   "options": [
+    "Amplify",
+    "Retract",
+    "Whisper",
+    "Overshadow"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q030.png",
+   "chapter": "T3"
+  }
+ ]
+}

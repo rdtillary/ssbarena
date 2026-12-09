@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 13",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1313,
+ "questions": [
+  {
+   "q": "Select the option that can replace the question mark (?) in the following series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q076.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Study the diagram given in the image and answer the question. Which of the following represents employed men but not living in rural area?",
+   "options": [
+    "17",
+    "8",
+    "2",
+    "7"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q077.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Out of the given four alternatives, choose that alternative as your answer which is similar to the given words. Water : Evaporation :: Camphor : ?",
+   "options": [
+    "Condensation",
+    "Vanish",
+    "Dry",
+    "Sublimation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Direction: Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion logically follows(s) from the statements. Statements: All Dogs are Horses Some Horses are Man Conclusions: I. Some Dogs are Man II. Some Horses are Dogs",
+   "options": [
+    "Only conclusion II follows",
+    "Both conclusions I and II follow",
+    "Only conclusion I follows",
+    "No conclusion follows"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the Venn diagram that best illustrates the relationship between the following classes: Legumes, Peanuts, Soybean.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q080.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In a certain code language, “KEPT” is written as “OILP” and “KICK” is written as “OMYG”. How will “GAME” be coded in that language?",
+   "options": [
+    "KEIA",
+    "LEJA",
+    "KFIA",
+    "LFIA"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, four words are given, out of which three are alike in a certain manner and the fourth one is different. Choose the odd one.",
+   "options": [
+    "Cattail",
+    "Cactus",
+    "Lotus",
+    "Water Lilly"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the figure that will come next in the following series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q083.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the jumbled word which is different from the other three alternative.",
+   "options": [
+    "FISJELLYH",
+    "TOPUSOC",
+    "DUSIQ",
+    "STERYOS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Read the given statements and conclusions carefully. Assuming the information given in the statements are true, even if it appears to be at variance with commonly known facts, decide which of the given conclusion logically follow(s) from the statements. Statements: All cars are balls No pen is a ball. Conclusions: I. Some balls are cars. II. No car is a pen.",
+   "options": [
+    "Either conclusion I or II follows",
+    "Both I and II follow",
+    "Only conclusion I follows",
+    "Only conclusion II follows"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Six Army officers (A, B, C, D, E, and F) attended a conference about security issues around a circular table facing towards the center. B sits second to the right of A and is not a neighbor of C. F is facing D who is sitting to the immediate left of B. Who is sitting second to the left of E?",
+   "options": [
+    "C",
+    "D",
+    "A",
+    "F"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1-x2/q086.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following option is related to the fifth term in the same way as the second term is related to the first term and the fourth term is related to the third term. GOLD : FLOC :: HOME : GLND :: BANK : ?",
+   "options": [
+    "ANAJ",
+    "KNAB",
+    "AZMJ",
+    "KANB"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the third letter-cluster in the same way as the second letter-cluster is related to the first letter-cluster. DRIVER : KZROWI :: COSTLY : ?",
+   "options": [
+    "JWBMPD",
+    "JWMDPB",
+    "JWBMDP",
+    "JWBDMP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  }
+ ]
+}

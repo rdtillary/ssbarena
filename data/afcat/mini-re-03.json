@@ -1,0 +1,181 @@
+{
+ "series_id": "afcat-1-2027",
+ "paper": "AFCAT",
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "title": "AFCAT Reasoning & Military Aptitude Mini Test 3",
+ "duration_minutes": 16,
+ "is_free": false,
+ "sort_order": 1303,
+ "questions": [
+  {
+   "q": "Saurabh goes 20 km North from his college and takes a right turn and goes 15 km. Now he takes a right turn and goes 7 km. Further he takes right turn and goes 10 km. Now he takes a left turn and goes 7 km. Again he takes a left turn and goes 16 km. He finally takes a left turn and goes 14 km and reaches library. What is the shortest distance between his college and his library?",
+   "options": [
+    "19km",
+    "21km",
+    "25km",
+    "29km"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q047.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Eight friends, P, Q, R, S, T, U, V and W, are sitting in a row facing towards north and at equal distance from each other (not necessarily in the same order). Four persons sit between Q and V and none of them sits at the extreme end position. Two persons sit between R and Q. P sits fourth to the right of W. Two persons sit between U and S who is an immediate neighbour of W. Which of the following pair denotes persons sitting at extreme ends?",
+   "options": [
+    "T, Q",
+    "V, P",
+    "P, T",
+    "V, Q"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives \\ _\\ Ss 4 2 14 1 5 2. 6 3. 7 4.",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q049.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "You are given a pair of statements: A) Q is son of P who is father of R. B) R is daughter of O and O is daughter of N. C) N is wife of M. D)S is sister of N. Which of the following statements is true?",
+   "options": [
+    "M is father of O.",
+    "N is father of O.",
+    "S is mother of P.",
+    "Q is son of R."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, 'VIOLATES' is written as 'TALOVIES'. How will 'VELVETIN' be written in that language?",
+   "options": [
+    "TEVLVEIN",
+    "TEVLTASE",
+    "TEVLAETS",
+    "TEVLSEAT"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the alternative that shows a similar relationship as the given pair. Gullible : Credulous",
+   "options": [
+    "Harbinger : Herald",
+    "Succumb : Conquer",
+    "Ominous : Auspicious",
+    "Erode : Preserve"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 3, 4, 10, 33, 136, ?",
+   "options": [
+    "465",
+    "560",
+    "685",
+    "585"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If a mirror is placed on the line XY, then which of the answer figures is the right image of the given figure?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q054.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "In a family of 7 members Vidisha is daughter of Naman and Savita. Savita is daughter — in — law of Mathuresh. Vidisha is married to Dinesh. Charu is daughter of Vidisha. Jai is father of Dinesh. How is Savita related to Charu?",
+   "options": [
+    "Sister",
+    "Grandmother",
+    "Mother",
+    "Daughter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Aman is facing South. He turns 135° in the anti-clockwise direction and then 180° in the clockwise direction. Which direction is he facing now?",
+   "options": [
+    "North-East",
+    "North-West",
+    "South-East",
+    "South-West"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "What will come in place of \"?\" in the given series? DKY, FJW, HIU, JHS, ?",
+   "options": [
+    "LGQ",
+    "KGR",
+    "KER",
+    "LFQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Out of the following five figures, four are alike in some manner and one differs from these in that manner. Select the odd figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q058.png",
+   "chapter": "V2"
+  }
+ ]
+}
