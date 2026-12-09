@@ -2,10 +2,11 @@ import React from 'react';
 
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <div className="inline-flex items-center gap-2.5 select-none">
+    <div className="inline-flex items-center gap-2 sm:gap-2.5 shrink-0 select-none">
       <svg
         width={compact ? 36 : 44}
         height={compact ? 28 : 34}
+        className={compact ? 'shrink-0' : 'shrink-0 w-9 h-7 sm:w-11 sm:h-[34px]'}
         viewBox="0 0 88 68"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
@@ -34,12 +35,12 @@ export function Logo({ compact = false }: { compact?: boolean }) {
           14
         </text>
       </svg>
-      <div className="leading-none">
+      <div className="leading-none whitespace-nowrap">
         <span className="font-black tracking-wider text-amber-400 text-base sm:text-lg">
           SSB <span className="text-slate-100">ARENA</span>
         </span>
         {!compact && (
-          <p className="text-[10px] uppercase tracking-widest text-slate-400 mt-0.5">
+          <p className="hidden sm:block text-[10px] uppercase tracking-widest text-slate-400 mt-0.5">
             SSB Simulator
           </p>
         )}

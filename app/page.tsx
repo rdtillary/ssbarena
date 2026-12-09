@@ -319,11 +319,11 @@ export default function HomePage() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {isAdmin && (
               <Link
                 href="/admin"
-                className="px-3 py-1.5 rounded-lg bg-red-600/20 border border-red-500/40 text-red-300 text-xs font-bold hover:bg-red-600/30"
+                className="px-2 sm:px-3 py-1.5 whitespace-nowrap rounded-lg bg-red-600/20 border border-red-500/40 text-red-300 text-xs font-bold hover:bg-red-600/30"
               >
                 Admin
               </Link>
@@ -334,14 +334,14 @@ export default function HomePage() {
                 type="button"
                 onClick={() => openCheckout()}
                 title="Manage subscription"
-                className="px-3 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold flex items-center gap-1 hover:bg-emerald-500/25"
+                className="px-2 sm:px-3 py-1.5 whitespace-nowrap rounded-lg bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 text-xs font-bold flex items-center gap-1 hover:bg-emerald-500/25"
               >
-                <CheckCircle2 className="w-3.5 h-3.5" /> PRO ACTIVE
+                <CheckCircle2 className="w-3.5 h-3.5 shrink-0" /> PRO<span className="hidden sm:inline"> ACTIVE</span>
               </button>
             ) : (
               <button
                 onClick={() => openCheckout()}
-                className="px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black transition flex items-center gap-1"
+                className="px-2.5 sm:px-3.5 py-1.5 whitespace-nowrap rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black transition flex items-center gap-1"
               >
                 <Sparkles className="w-3.5 h-3.5" /> Go Pro
               </button>
@@ -359,7 +359,7 @@ export default function HomePage() {
             ) : (
               <button
                 onClick={() => setAuthOpen(true)}
-                className="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs font-semibold text-slate-200 hover:border-amber-500"
+                className="px-3 py-1.5 whitespace-nowrap rounded-lg bg-slate-900 border border-slate-700 text-xs font-semibold text-slate-200 hover:border-amber-500"
               >
                 Sign In
               </button>
