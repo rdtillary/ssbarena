@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-II GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1463,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q061.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "The magnetic field inside a current carrying very long solenoid is",
+   "options": [
+    "Uniform",
+    "Non-uniform",
+    "Zero",
+    "Highest at mid-point"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q063.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "The quantity of heat needed to change unit mass of a substance from liquid to vapour without changing the temperature, is called",
+   "options": [
+    "specific heat",
+    "specific latent heat",
+    "thermal capacity",
+    "heat energy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "The temperature at which “vapour pressure of the liquid in an open vessel becomes equal to the atmospheric pressure” is called",
+   "options": [
+    "Melting point",
+    "Boiling point",
+    "Liquid point",
+    "None of the above"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "Which one of the following statements about surface tension is correct ?",
+   "options": [
+    "It increases when temperature increases",
+    "It decreases when temperature increases",
+    "It will remain same with increase or decrease of temperature",
+    "It will always decrease with increase or decrease of temperature"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "A body sinks in water when",
+   "options": [
+    "density of water is greater than density of body",
+    "density of water is less than density of body",
+    "density of water is equal to density of body",
+    "the body is heavy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "Why a fielder in the ground gradually pulls his hands backward while catching a fast moving cricket ball ?",
+   "options": [
+    "To reduce the acceleration of the ball",
+    "To increase the acceleration of the ball",
+    "To increase the velocity of the ball",
+    "None of above"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "Bottom of a tank containing water appears to be raised. It is due to",
+   "options": [
+    "Reflection of light",
+    "Refraction of light",
+    "Interference of light",
+    "Diffraction of light"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "SONAR stands for",
+   "options": [
+    "Sonographic Natural Ranging",
+    "Simple Operational Navigation Ranging",
+    "Sound Navigation and Ranging",
+    "Simple Operational Natural Ranging"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C5"
+  },
+  {
+   "q": "Which one of the following radiations has longer wavelength ?",
+   "options": [
+    "X-rays",
+    "Ultraviolet",
+    "Micro Wave",
+    "Infra-red"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q072.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "A person can see nearby objects clearly but cannot see distant object distinctly, the person is suffering with",
+   "options": [
+    "Hypermetropia",
+    "Presbyopia",
+    "Myopia",
+    "None of above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "The energy is always conserved for a system which is",
+   "options": [
+    "isolated only",
+    "non-isolated only",
+    "both isolated and non-isolated",
+    "none of above"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "Suppose, a ball of mass M is thrown upwards from a point A and it reaches up to the highest point B and returns back to point A, which one among the following is correct ?",
+   "options": [
+    "Kinetic Energy at A = Potential Energy at B",
+    "Kinetic Energy at A = Potential Energy at A",
+    "Kinetic Energy at B = Potential Energy at B",
+    "Kinetic Energy at B = Kinetic Energy at A"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "Who among the following presided over the first session of All India Kisan Sabha in Lucknow in April 1936 ?",
+   "options": [
+    "Sahajananda Saraswati",
+    "R.G. Ranga",
+    "Ram Manohar Lohia",
+    "Jayaprakash Narayan"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Who among the following founded the “Self-Respect Movement’ ?",
+   "options": [
+    "Jyotiba Phule",
+    "Swami Vivekananda",
+    "E. V. Ramaswami Naicker",
+    "Dr. B.R. Ambedkar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Chola inscriptions mention several categories of lands.\nWhich one of the following was meant for the maintenance of school ?",
+   "options": [
+    "Tirunamattukkani",
+    "Shalabhoga",
+    "Vellanvagai",
+    "Pallichhandam"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q079.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q080.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q081.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "In the Harappan Civilization, traces of canals have been found at",
+   "options": [
+    "Banawali",
+    "Lothal",
+    "Shortughai",
+    "Dholavira"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q083.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "With which of the following was the Bretton Woods System NOT associated",
+   "options": [
+    "International Monetary Fund",
+    "Economic recovery after the Second World War",
+    "International Bank for Reconstruction and Development",
+    "Establishment of a monetary system based on floating exchange rate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "Senguttuvan is the name of",
+   "options": [
+    "a Pandya ruler",
+    "a Chola king",
+    "a minister in Satavahana court",
+    "the capital city of the Cheras"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q086.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "Which of the following Acts established the Board of Control to guide and control the work of the Court of Directors and the Government of India ?",
+   "options": [
+    "Regulating Act of 1773",
+    "Pitt’s India Act of 1784",
+    "Charter Act of 1793",
+    "Charter Act of 1813"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q088.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "Which one among the following plans is also known as Mahalanobis Plan ?",
+   "options": [
+    "First Five Year Plan",
+    "Second Five Year Plan",
+    "Third Five Year Plan",
+    "Sixth Five Year Plan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "Which of the following were the years of Annual Plans ?",
+   "options": [
+    "1956-1957",
+    "1966-1969",
+    "1975-1976",
+    "1992-1993"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  }
+ ]
+}

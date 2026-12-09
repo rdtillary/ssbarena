@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-I GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1413,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q061.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "A very large container consists of an ideal gas. The speed of sound in the gas is x. When the pressure of the gas is doubled while keeping the temperature constant, the speed of sound now becomes y. What is the ratio of x to y?",
+   "options": [
+    "1",
+    "V2",
+    "2",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C5"
+  },
+  {
+   "q": "A person jumps from a height on soft sand.\nWhich one of the following is the correct reason for less likely injury to the person?",
+   "options": [
+    "The sand exerts no reaction force.",
+    "The sand reduces the change in momentum.",
+    "The sand increases the impact time.",
+    "The sand increases the momentum."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "An object is placed far beyond the centre of curvature of a concave mirror. The object then starts accelerating towards the mirror.\nWhich one of the following is correct?",
+   "options": [
+    "The image will accelerate towards the centre of curvature.",
+    "The image will accelerate towards the focus.",
+    "The image will accelerate towards the pole of the mirror.",
+    "The image will move with a constant speed towards the focus."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "A particle is moved from point X to point Y under a force field. The work done depends only on the initial and final speeds.\nWhich one of the following is correct?",
+   "options": [
+    "The force is conservative.",
+    "The net work equals the change in kinetic energy.",
+    "The force is constant.",
+    "The velocity must always increase."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q066.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q067.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q068.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q069.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "What is the upward force acting on a skydiver of mass 60 kg who is falling at a uniform speed of 2 m/s?",
+   "options": [
+    "0",
+    "60 N",
+    "588N",
+    "708N"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q071.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q072.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q073.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q074.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "0",
+    "15 m/s",
+    "30 m/s",
+    "40 m/s"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q075.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q076.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "Which one of the following forms of carbon is thermodynamically most stable?",
+   "options": [
+    "Coal",
+    "Graphite",
+    "Diamond",
+    "Fullerene"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Consider the following statements :\nI. A colloid and a suspension are heterogeneous mixtures.\nII. Colloids can be separated from the mixture by the process of centrifugation.\nIII. Particles of colloids and suspensions can be seen by naked eye.\nIV. The aqueous solution of copper sulphate does not show Tyndall effect; however, the mixture of milk and water shows Tyndall effect.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and III only",
+    "I, II and III",
+    "I, II and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q079.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which of the following are oxidation reactions?\nI. Rusting of iron\nII. Burning of fuel\nIII. Rancidity of oils and fats\nIV. Browning of fruits\nSelect the correct answer using the code given below.",
+   "options": [
+    "I, II and III only",
+    "I, II and IV only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Consider the following statement : “Acids are substances that dissociate in water to give hydrogen ions H’* (aq), and bases are substances that produce hydroxyl ions OH™ (aq).” The above statement is based on which one of the following concepts?",
+   "options": [
+    "Bronsted-Lowry concept",
+    "Lewis acid-base concept",
+    "Arrhenius concept",
+    "Conjugate acid-base concept (9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "Superphosphate of lime—a phosphate fertilizer—is obtained by the reaction of",
+   "options": [
+    "calcium phosphate with sodium hydroxide",
+    "calcium phosphate with sulphuric acid",
+    "calcium phosphate with hydrogen chloride",
+    "calcium phosphate with nitric acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "1:7 gof silver nitrate is dissolved in 100 g of water, and 0:585 g of sodium chloride is dissolved in 100 g of water. Both are mixed and a chemical reaction occurs. 1-435 g of silver chloride and 0°85 g of sodium nitrate are formed. Which law of chemical combination is shown by the above reaction?",
+   "options": [
+    "Law of multiple proportions",
+    "Law of conservation of mass",
+    "Law of reciprocal proportions",
+    "Law of constant proportions"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Which of the following statements is/are correct with regard to Nitrolim?\nI. It is prepared by heating calcium carbide with nitrogen.\nII. It decomposes into ammonia in soil.\nIII. It is an NPK fertilizer.\nIV. It is an organic fertilizer.\nSelect the answer using the code given below.",
+   "options": [
+    "I and II only",
+    "I, II and III",
+    "IV only",
+    "I, II and IV"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q085.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q086.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "Consider the following : I, AICls\nII. NHg\nIII. BF3\nIV. FeCl3\nHow many of the above are Lewis acids?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q088.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Which of the following is/are the physical test(s) employed for the manufacture of paper?\nI. Mechanical and strength properties\nII. Surface properties\nIII. Optical properties\nIV. Permeability to fluids\nSelect the correct answer using the code given below.",
+   "options": [
+    "I only",
+    "I and III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q090.png",
+   "chapter": "D5"
+  }
+ ]
+}

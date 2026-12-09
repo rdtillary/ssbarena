@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-II GAT Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1464,
+ "questions": [
+  {
+   "q": "Consider the following statements about BRICS Summits : 1. The first BRICS Summit was held in Brazil 2. BRICS Summits were held in New Delhi on three occasions\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q092.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "Which of the following rights under the Constitution of India is/are Fundamental Right(s) ? 1. Right to work 2. Right to privacy 3. Right to free and compulsory education in the age bracket of six to eighteen years\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "2 only",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q094.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following committees is NOT associated with decentralization of Panchayati Raj institutions in India ?",
+   "options": [
+    "Balwant Rai Mehta Committee",
+    "Ashok Mehta Committee",
+    "L.M. Singhvi Committee",
+    "Abhijit Sen Committee"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q096.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q097.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following type of medicines is used for treating indigestion ?",
+   "options": [
+    "Analgesic",
+    "Antiseptic",
+    "Antibiotic",
+    "Antacid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q099.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following is NOT a chemical change ?",
+   "options": [
+    "Burning of coal",
+    "Rusting of metal",
+    "Melting of ice",
+    "Reaction of acid with base"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following statements is NOT correct ?",
+   "options": [
+    "The interconversion of states of matter is a physical change",
+    "During burning of a candle, both chemical and physical changes take place",
+    "During a physical change, the chemical composition of miolecules changes",
+    "Rusting of iron is a chemical change"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following is NOT a heterogeneous mixture ?",
+   "options": [
+    "Sulphur in carbon disulphide",
+    "Mixture of sugar and salt crystals",
+    "Sandy water",
+    "Sulphur in water"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q103.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q104.png",
+   "chapter": "D4"
+  },
+  {
+   "q": "Which one: of the following is considered to be the purest source of water ?",
+   "options": [
+    "River water",
+    "Sea water",
+    "Well water",
+    "Rain water"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following salts is responsible for temporary hardness of water ?",
+   "options": [
+    "Sulphates of calcium",
+    "Chlorides of magnesium",
+    "Bicarbonates of magnesium",
+    "Sulphates of magnesium"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q107.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q108.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q109.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following statements is NOT correct ?",
+   "options": [
+    "Diamond is hard due to extended covalent bonding in it",
+    "Fullerene is composed of five and six membered rings",
+    "Diamond is a good conductor of electricity",
+    "Graphite is used <u>as a</u> lubricant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q111.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following statements with reference to Feldspar mineral : 1. Half of the earth’s crust is composed of feldspar 2. It has light cream to salmon pink colour 3. Magnesium is a common element in all types of feldspar\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following pairs with reference to sedimentary rocks and the process of their formation : Sedimentary Process of Rock Formation 1. Chert — Chemically formed 2. Geyserite — _ Organically formed 3. Shale — Mechanically formed\nWhich of the pairs given above is/are correctly matched ?",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which of the following statements is/are correct ? 1. Oceanic trenches are very significant in the study of plate movements 2. Oceanic trenches are associated with active volcanoes and strong earthquakes\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q115.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following volcanic island chains is NOT associated with mid-oceanic ridge ?",
+   "options": [
+    "Azores Islands",
+    "Ascension Islands",
+    "Hawaiian Islands",
+    "Tristan da Cunha"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q117.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which of the following statements with reference to soil forming processes is/are correct ? 1. Translocation, enrichment,  removal and transformation are different classes of soil forming processes ; 2. In translocation, fine particles are transported downward by eluviation and accumulate in lower horizons by illuviation\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q119.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q120.png",
+   "chapter": "F1"
+  }
+ ]
+}

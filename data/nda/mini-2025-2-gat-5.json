@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-II GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1465,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q121.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q122.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q123.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "State of Assam shares borders with how many other countries and Indian states respectively ?",
+   "options": [
+    "2 countries and 6 Indian states respectively",
+    "2 countries and 7 Indian states respectively",
+    "3 countries and 7 Indian states respectively",
+    "3 countries and 6 Indian states respectively"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q125.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q126.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following statements with reference to crops cultivated in India is/are correct ? 1. Bajra grows well in sandy and shallow black soils, whereas red and shallow black soil is suited for Ragi 2. Bajra is predominantly grown in states like Rajasthan, Uttar Pradesh and Maharashtra, while Ragi is mainly cultivated in Karnataka, Tamil Nadu and Himachal Pradesh\nSelect the answer using the code given below :",
+   "options": [
+    "i only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q128.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one among the following is NOT a beneficiary state from the Vindhyachal Power Plant of the NTPC ?",
+   "options": [
+    "Gujarat",
+    "Goa",
+    "Maharashtra",
+    "Uttar Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q130.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "The book “The Origin of Species by Means of Natural Selection’ was authored by",
+   "options": [
+    "Charles Darwin",
+    "Carolus Linnaeus",
+    "Barbara McClintock",
+    "Copernicus"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q132.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "The optimum pH at which the enzymes pepsin and trypsin of the human alimentary canal works are",
+   "options": [
+    "pH 2-0 and 7-9, respectively",
+    "pH 4-5 and 3-5, respectively",
+    "pH 9-5 and 4-5, respectively",
+    "pH 7-0 and 8-0, respectively"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "The amount of air breathed in and out during a normal respiration by human lungs is referred to as",
+   "options": [
+    "Vital capacity",
+    "Tidal volume",
+    "Inspiratory volume",
+    "Total lung capacity"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q135.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Identify the functions that are controlled by the hind brain of human being",
+   "options": [
+    "Involuntary actions such as blood pressure, salivation vomiting etc.",
+    "Controlling the regions receiving sensory impulses from receptors",
+    "Controlling the movement of voluntary muscles",
+    "Sensation of hunger or being full"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q137.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "The menstrual cycle in females is controlled by hormones that are secreted by",
+   "options": [
+    "Ovary and lacrimal gland",
+    "Ovary and sebaceous gland",
+    "Ovary and pituitary gland",
+    "Prostate and pituitary gland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following blood cells type secrete large number of antibodies during an immune response of the body ?",
+   "options": [
+    "Neutrophils",
+    "Eosinophils",
+    "Lymphocytes",
+    "Monocytes"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which of the following organelles have their own DNA and ribosomes ?",
+   "options": [
+    "Endoplasmic reticulum and Golgi bodies",
+    "Mitochondria and Chloroplast",
+    "Endoplasmic reticulum and cytoskeleton",
+    "Cell wall and nucleolus"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "What is the nickname of the National Men’s Hockey Team of Australia ?",
+   "options": [
+    "The Kangaroos",
+    "The Boomers",
+    "The Dolphins",
+    "The Kookaburras"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following organisations has completed 150 years of service to the nation in the year 2025 ?",
+   "options": [
+    "Botanical Survey of India",
+    "Survey of India",
+    "India Meteorological Department",
+    "Press Trust of India"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which of the following statements about ‘Jalvahak’ is/are correct ? 1. It is a newly commissioned naval ship inducted into Indian Navy 2. It is a major policy for cargo promotion unveiled by the Government of India -\nSelect the answer using the code given below :",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "How many tural districts does Mahatma Gandhi National Rural Employment Guarantee Act cover as on 2024-25 ?",
+   "options": [
+    "600",
+    "740",
+    "700",
+    "680"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Under which one of the following initiatives does the NITI Aayog support interested States to establish a State Institution for Transformation (SIT) ?",
+   "options": [
+    "NITI for States Platform",
+    "Bharat Ke Badhte Kadam",
+    "State Support Mission",
+    "Aspirational Block Programme"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q146.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements with regard to National Technology Day : 1. It commemorates the momentous events of 11th May 1998, when India conducted successful nuclear tests under Operation Shakti 2. The official theme for National Technology Day 2025 is ‘School to Startups — Igniting Young Minds : to Innovate’\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q148.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q149.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Ethereum, Tether, Solana and Cardano are all forms of",
+   "options": [
+    "Crypto currency",
+    "Artificial Intelligence(AI) Startups",
+    "Humanoid Robots",
+    "Medical apps"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  }
+ ]
+}

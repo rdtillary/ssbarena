@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-I GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1415,
+ "questions": [
+  {
+   "q": "Consider the following pairs : Books Authors\nI. Dayabhaga Jimutavahana\nII. Prithviraj Raso Chandbardai\nIII. Lilavati Bhaskaracharya\nIV. Mitakshara Vijnaneshvara\nHow many pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q122.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "All the three",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q123.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "III only",
+    "I and II only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q124.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q125.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements regarding the Russian Revolution :\nI. The incident known as SBloody Sunday’ started a series of events known as the 1905 Revolution.\nII. Lawyers, doctors, engineers and other middle-class workers established the Union of Unions and demanded a_ Constituent Assembly.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G4"
+  },
+  {
+   "q": "Who among the following advocated the construction of initial railways in India for facilitating army movement?",
+   "options": [
+    "Lord Dalhousie",
+    "Lord Lytton",
+    "Winston Churchill",
+    "Lord Wellesley"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "The large well supplying water to the Great Bath of Mohenjo-daro was located",
+   "options": [
+    "near the drain of the tank",
+    "at the top of one of the staircases",
+    "in one of the adjoining rooms on the eastern side",
+    "at the bottom of the tank in a corner"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q129.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements with regard to bead production in Harappan towns :\nI. The materials used to make beads included carnelian, quartz and steatite.\nII. The beads were _ cylindrical, barrel-shaped and disc-shaped.\nIII. Specialized stone drills were used for making holes through the beads.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements :\nI. The Second Five-Year Plan sought to promote development which would establish socialistic pattern of society in India.\nII. Between 1966 and 1969, three Annual Plans were formulated.\nIII. The Ninth Five-Year Plan could not take off at its stipulated time in the 60th year of India’s Independence.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "With reference to the Constitution of India, consider the following statements about the Comptroller and Auditor General (CAG) of India :\nI. The CAG shall be appointed by the President of India.\nII. The CAG is not eligible for further office under the Government of India after he has ceased to hold his office.\nIII. The reports of the CAG relating to the accounts of the Union shall be submitted to the Prime Minister who shall cause them to be laid before the House of the People.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q133.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q134.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following pairs related to the United Nations (UN) Sustainable Development Goals :\nI. Goal 1 : End poverty in all forms everywhere\nII. Goal 2 : Ensure healthy lives\nIII. Goal 3 : Ensure quality education\nIV. Goal 4 : Achieve gender equality\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements :\nI. A Money Bill shall not be introduced in the Rajya Sabha.\nII. The Rajya Sabha has no power to reject a Money Bill but can suggest amendment(s).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements :\nI. The Constitution of India mentions that the Speaker has the power to adjourn both the Houses sine die.\nII. On prorogation, it is only the Speaker who can summon the Houses.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q138.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "With reference to the _ territorial jurisdictions of High Courts in India, consider the following pairs : High Courts Territorial Jurisdictions\nI. Calcutta High Court Lakshadweep\nII. Madras High Court Puducherry\nIII. Gauhati High Court Manipur\nIV. Kerala High Court Andaman and Nicobar Islands\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "As per Article 324 of the Constitution of India, the Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as",
+   "options": [
+    "a Judge of the Supreme Court",
+    "a Judge of a High Court",
+    "the Speaker of the Lok Sabha",
+    "the Governor of a State"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "With reference to defence cooperation between India and Russia, which of the following statements is/are correct?\nI. BrahMos Cruise Missile system is jointly developed by India’s DRDO and Russia’s NPO Mashinostroyeniya (NPOM).\nII. The production site of the Indo-Russia Rifles Private Limited (IRRPL) joint venture is in Korwa, Madhya Pradesh under _ the ‘Atmanirbhar Bharat’ initiative.\nSelect the answer using the code given below.",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one among the following Departments is not under the Ministry of Home Affairs?",
+   "options": [
+    "The Department of States",
+    "The Department of Official Language",
+    "The Department of Border Management",
+    "The Department of Drinking Water and Sanitation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one amongst the following cities has been designated as the UNESCO Creative City of Gastronomy in 2025?",
+   "options": [
+    "Agra",
+    "Lucknow",
+    "Indore",
+    "Ludhiana"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "PM MITRA Parks relate to which one of the following industries?",
+   "options": [
+    "Automobile",
+    "Shipbuilding",
+    "Textile",
+    "Pottery"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following countries became the 11th member of ASEAN in 2025?",
+   "options": [
+    "Timor-Leste",
+    "Vietnam",
+    "Brunei",
+    "Cambodia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Who among the following is the winner of the 2024-2025 Ranji Trophy?",
+   "options": [
+    "Vidarbha",
+    "Kerala",
+    "Karnataka",
+    "Saurashtra"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Choose the correct set of the following cities in descending order (according to the Degree of Urbanization definitions in 2025) in terms of population.",
+   "options": [
+    "Tokyo, Dhaka, Manila, New Delhi, Jakarta",
+    "Jakarta, Dhaka, Tokyo, New Delhi, Manila",
+    "Tokyo, Manila, Dhaka, Jakarta, New Delhi",
+    "Jakarta, Tokyo, Dhaka, New Delhi, Manila"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following countries :\nI. Haiti\nII. Philippines\nIII. Nicaragua\nIV. India According to the Climate Risk Index 2026, which of the above countries were affected by recurring extreme events during 1995-2024?",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q150.png",
+   "chapter": "J1"
+  }
+ ]
+}

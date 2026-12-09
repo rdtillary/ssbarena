@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-I GAT Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1414,
+ "questions": [
+  {
+   "q": "Which of the following properties of alveoli is/are helpful in gaseous exchange during respiration in human beings?\nI. The epithelial lining of alveoli is very thin.\nII. Elastic fibres are present in alveolar wall.\nIII. Wall of alveoli is surrounded by many blood capillaries.\nSelect the correct answer using the code given below.",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "In which one of the following groups of animals, oestrus cycle is not observed?",
+   "options": [
+    "Cows",
+    "Monkeys",
+    "Rats",
+    "Tigers"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following tissues in plants is usually without protoplast and regarded as dead cells?",
+   "options": [
+    "Collenchyma",
+    "Parenchyma",
+    "Sclerenchyma",
+    "Xylem parenchyma"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In which cell does the first meiotic cell division take place during the process of spermatogenesis?",
+   "options": [
+    "Spermatogonium",
+    "Primary spermatocyte",
+    "Secondary spermatocyte",
+    "Sertoli cell"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q095.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Which part of the plant or flower contributes in the form of false fruit like apple?",
+   "options": [
+    "Petal",
+    "Sepal",
+    "Stamen",
+    "Thalamus"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In which of the following parts of organisms, the process of gaseous exchange during respiration does not take place?",
+   "options": [
+    "Skin of earthworms",
+    "Bronchi of humans",
+    "Gills of Pila",
+    "Alveoli of humans"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q098.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following respiratory volumes of human lung is the lowest?",
+   "options": [
+    "Residual volume",
+    "Tidal volume",
+    "Inspiratory reserve volume",
+    "Expiratory reserve volume"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Bicuspid valve",
+    "Semilunar valve",
+    "Mitral valve",
+    "Tricuspid valve"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q100.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following is not a strategy in the Rainfed Area Development (RAD) scheme of India?",
+   "options": [
+    "Diversified farming",
+    "Soil health management",
+    "Adaptation of cluster-based approaches",
+    "Optimizing canal irrigation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements about Kamarajar Port :\nI. It is an example of corporatized public company.\nII. It was earlier known as Ennore Port.\nIII. It is a natural port.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements :\nI. Earthquake waves are basically of two types, namely body waves and surface waves.\nII. The body waves interact with the surface rocks and generate surface waves.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding the Earth’s crust :\nI. The continental crust is thinner under fold mountains.\nII. The mean thickness of ocean crust is 30 km.\nIII. The Earth’s crust is brittle in nature.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and II",
+    "III only",
+    "I and III"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following are associated with composite volcanoes?\nI. They result in explosive eruptions.\nII. They eject pyroclastic materials.\nIII. Pyroclastic materials and ashes accumulate near the vent, forming layers.\nSelect the correct answer using the code given below.",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Loose sediments are transformed into sedimentary rocks by the process of",
+   "options": [
+    "lithification",
+    "weathering",
+    "mass wasting",
+    "solifluction"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following statements about temperature inversion :\nI. This happens when normal lapse rate gets inverted.\nII. Winter nights with cloudy skies are conducive for temperature inversion.\nIII. Polar areas experience inversion throughout the year.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding extratropical cyclones :\nI. They usually develop in the mid and high latitudes.\nII. They affect a much larger area as compared to tropical cyclone.\nIII. They move from east to west.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following receives an average annual rainfall of below 50 cm in India, indicating highest inadequacy?",
+   "options": [
+    "Madhya Pradesh",
+    "Haryana",
+    "Ladakh",
+    "Jharkhand"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q110.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q111.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Quartzite is metamorphosed from which one of the following rocks?",
+   "options": [
+    "Pegmatite",
+    "Limestone",
+    "Sandstone",
+    "Shale"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q113.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding hypocentre :\nI. It is the point where the energy is released and is called the focus of an earthquake.\nII. It is the point where the earthquake starts and may be many kilometers deep within the Earth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q115.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following winds is responsible for wildfires in Southern California?",
+   "options": [
+    "Diablo wind",
+    "Chinook wind",
+    "Santa Ana wind",
+    "Jarbo Gap wind"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is not a pass of Arunachal Pradesh?",
+   "options": [
+    "Kumjawng Pass",
+    "Yonggyap Pass",
+    "Muling La",
+    "Bomdi La"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Mount Ibu, which recently erupted in Indonesia, is a",
+   "options": [
+    "shield volcano",
+    "composite volcano",
+    "volcanic dome",
+    "cinder cone"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q119.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "All the three"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q120.png",
+   "chapter": "F1"
+  }
+ ]
+}

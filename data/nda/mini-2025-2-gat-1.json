@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-II GAT Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1461,
+ "questions": [
+  {
+   "q": "Directions : Read the following passage carefully and answer the items that follow the passage. Your answers to these items should be based solely on the passage.",
+   "options": [
+    "They do not meet the human needs",
+    "Due to the increased cost of agricultural production",
+    "Because they are outdated for the current times",
+    "They are useful, but intensive"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q001.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Read the following passage carefully and answer the items that follow the passage. Your answers to these items should be based solely on the passage.",
+   "options": [
+    "Population growth",
+    "Industrialisation",
+    "Water scarcity",
+    "Desertification"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q002.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Read the following passage carefully and answer the items that follow the passage. Your answers to these items should be based solely on the passage.",
+   "options": [
+    "Global population growth",
+    "Excess use of chemicals",
+    "Desertification",
+    "World War II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q003.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Read the following passage carefully and answer the items that follow the passage. Your answers to these items should be based solely on the passage.",
+   "options": [
+    "The author is both hopeful and sceptical of the prospects of agriculture",
+    "The author is very hopeful of the prospects of agriculture",
+    "The author is sceptical of the prospects of agriculture",
+    "The author is neither hopeful nor sceptical of the prospects of agriculture"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q004.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Read the following passage carefully and answer the items that follow the passage. Your answers to these items should be based solely on the passage.",
+   "options": [
+    "invasion",
+    "intensive",
+    "severe",
+    "intervention"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q005.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : The following items have a sentence in direct or indirect speech, followed by four options. One of the options correctly converts the direct speech into indirect speech. Select the most appropriate option and mark your answer on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q006.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : The following items have a sentence in direct or indirect speech, followed by four options. One of the options correctly converts the direct speech into indirect speech. Select the most appropriate option and mark your answer on the Answer Sheet.",
+   "options": [
+    "The Captain regretted that they had lost the match by one point",
+    "The Captain regretted that they lost the match by one point",
+    "The Captain exclaimed that they had lost the match by one point",
+    "The Captain told the team that they had lost the match by one point"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q007.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : The following items have a sentence in direct or indirect speech, followed by four options. One of the options correctly converts the direct speech into indirect speech. Select the most appropriate option and mark your answer on the Answer Sheet.",
+   "options": [
+    "Alok told Sheela where she had been the week before",
+    "Alok asked Sheela where she had been the week before",
+    "Alok asked Sheela where she was the week before",
+    "Alok asked Sheela where she had been the last week"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q008.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Following items have sentences in active voice with four options. One of the options converts the active voice into passive voice correctly. Select the most appropriate option and mark your answer on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q009.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Following items have sentences in active voice with four options. One of the options converts the active voice into passive voice correctly. Select the most appropriate option and mark your answer on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q010.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : In the following items, a pair of words is provided. You are required to select the option that most appropriately describes the meaning of both the words and mark your response on the Answer Sheet accordingly\n\nSeldom and Often",
+   "options": [
+    "Seldom means hardly ever and often means time and again",
+    "Seldom means time and again and often means hardly ever",
+    "Seldom means never and often means not at all",
+    "Seldom means frequently and often means time and again"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items, a pair of words is provided. You are required to select the option that most appropriately describes the meaning of both the words and mark your response on the Answer Sheet accordingly\n\nOverview and Review",
+   "options": [
+    "Overview means assessment and review means general idea",
+    "Overview means general idea and review means assessment",
+    "Overview means general analysis and review means go through",
+    "Overview means summary and review means evaluation"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items, a pair of words is provided. You are required to select the option that most appropriately describes the meaning of both the words and mark your response on the Answer Sheet accordingly\n\nOvercome and Succeed",
+   "options": [
+    "Overcome means triumph over and succeed means to achieve something",
+    "Overcome means achieve something and succeed means to triumph over",
+    "Overcome means to be successful and succeed means to achieve something",
+    "Overcome means winning and succeed means to rise above"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items, a pair of words is provided. You are required to select the option that most appropriately describes the meaning of both the words and mark your response on the Answer Sheet accordingly\n\nEmbed and Imbue",
+   "options": [
+    "Embed means instil and imbue means implant",
+    "Embed means implant and imbue means instil",
+    "Embed means accept and imbue means detest",
+    "Embed means include and imbue means accept"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items, a pair of words is provided. You are required to select the option that most appropriately describes the meaning of both the words and mark your response on the Answer Sheet accordingly\n\nEmancipate and Empower",
+   "options": [
+    "Emancipate means authorize and empower means liberate",
+    "Emancipate means liberate and empower means authorise",
+    "Emancipate means liberal and empower means authorisation",
+    "Emancipate means freedom and empower means encounter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items a sentence or a phrase is given with a word that is underlined, followed by four words or group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe Professor has been able to <u>instil</u> confidence in her students",
+   "options": [
+    "inculcate",
+    "infer",
+    "eradicate",
+    "unlike"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items a sentence or a phrase is given with a word that is underlined, followed by four words or group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe members of the group expressed their <u>allegiance</u> to their leader",
+   "options": [
+    "commitment",
+    "disloyalty",
+    "understanding",
+    "unlikely"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items a sentence or a phrase is given with a word that is underlined, followed by four words or group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe <u>inscrutability</u> surrounding the incident remains unresolved until the end of the movie",
+   "options": [
+    "clearness",
+    "comprehensibility",
+    "seriousness",
+    "mystery"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items a sentence or a phrase is given with a word that is underlined, followed by four words or group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe <u>dodgy</u> behaviour of the leader led to her fall",
+   "options": [
+    "principled",
+    "dubious",
+    "dishonest",
+    "painful"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following items a sentence or a phrase is given with a word that is underlined, followed by four words or group of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nPeople have been advised not to venture into sea as the weather is likely to be <u>inclement</u>",
+   "options": [
+    "squally",
+    "calm",
+    "pleasant",
+    "indigent"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q021.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : In this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q022.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : In this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q023.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : In this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q024.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : In this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled as P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q025.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "meanwhile",
+    "in any case",
+    "in the meantime",
+    "somehow"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q026.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "On the contrary",
+    "Whatever more",
+    "Briefly",
+    "As regards"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q027.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "Sort of",
+    "Frankly",
+    "All the same",
+    "Incidentally"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q028.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q029.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "briefly",
+    "broadly speaking",
+    "what is more",
+    "in conclusion"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q030.png",
+   "chapter": "B6"
+  }
+ ]
+}

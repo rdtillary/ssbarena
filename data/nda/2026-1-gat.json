@@ -1,0 +1,1962 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "title": "NDA 2026-I GAT Paper II",
+ "duration_minutes": 150,
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "is_free": false,
+ "sort_order": 41,
+ "questions": [
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q001.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q002.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe <u>obstreperous</u> behavior of the students inside the classroom drew the attention of the Principal.",
+   "options": [
+    "compliant",
+    "obnoxious",
+    "inconspicuous",
+    "disorderly"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThese were based primarily in Himachal Pradesh, where the treks were as <u>gruelling</u> as the terrain.",
+   "options": [
+    "rigorous",
+    "egregious",
+    "unctuous",
+    "ominous"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q005.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe travel company tried to identify destinations that were <u>off the beaten</u> <u>track.</u>",
+   "options": [
+    "untenanted",
+    "unfrequented",
+    "unattended",
+    "untoward"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q007.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe HR Manager was able to utilize the specific skills of each member of the team assembled for the project.",
+   "options": [
+    "harness",
+    "harbor",
+    "harangue",
+    "herald"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe oppressive pollution was noticed to have <u>abated</u> after the unseasonal rainfall.",
+   "options": [
+    "mitigated",
+    "enhanced",
+    "discontinued",
+    "suppressed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nOften, the context and structure of an <u>ambiguous</u> statement is difficult to discern.",
+   "options": [
+    "absolutistic",
+    "explicit",
+    "cryptic",
+    "solipsistic"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nShe had a <u>ruddy,</u> open face and an oddly guileless manner.",
+   "options": [
+    "cacophonous",
+    "cadaverous",
+    "nauseous",
+    "bumptious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nHe used to be known among his colleagues for his <u>righteousness.</u>",
+   "options": [
+    "iniquity",
+    "ingenuity",
+    "absorptivity",
+    "incredulity"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q013.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe official accused of espionage was found to be <u>disingenuous.</u>",
+   "options": [
+    "scrupulous",
+    "duplicitous",
+    "mendacious",
+    "perfidious"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe young are easily <u>excitable</u> when presented with strong emotional triggers.",
+   "options": [
+    "composed",
+    "agitated",
+    "aggrieved",
+    "alarmed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nOur professor was <u>perplexed</u> by the answers we wrote in the examination.",
+   "options": [
+    "misled",
+    "enlightened",
+    "confused",
+    "befuddled"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nEffective governance seeks to <u>optimize</u> public resource allocation.",
+   "options": [
+    "upgrade",
+    "rationalize",
+    "maximize",
+    "degrade"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe student’s striking <u>audaciousness</u> disturbed long-standing social hierarchies on campus.",
+   "options": [
+    "boldness",
+    "fearlessness",
+    "timidness",
+    "insightfulness"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThere are four <u>concurrent</u> handloom fairs around the city.",
+   "options": [
+    "consecutive",
+    "distributive",
+    "aberrative",
+    "abstersive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\n<u>Lucidity</u> is a desired quality in effective communication.",
+   "options": [
+    "Clarity",
+    "Felicity",
+    "Facility",
+    "Ambiguity"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\nNuts and bolts’",
+   "options": [
+    "To complete the first step in a process",
+    "To get down to practical details",
+    "To receive harm or punishment for one’s actions",
+    "To irritate people and make them go away"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\n‘Hat in hand’",
+   "options": [
+    "With humility",
+    "Easy to use",
+    "Available for anyone",
+    "To marry someone"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\n‘Straight from the horse’s mouth’",
+   "options": [
+    "Ready and eager to engage in an activity",
+    "Significantly disturbing business",
+    "Information from reliable and authoritative source",
+    "Sudden feelings of fear and embarrassment"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q024.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q025.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nHe claimed his <u>half</u> share of the booty.",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Noun",
+    "Determiner"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\n<u>Swimming</u> is a healthy exercise.",
+   "options": [
+    "Verb",
+    "Gerund",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nI have told you <u>now and again</u> that you must not read such trash.",
+   "options": [
+    "Conjunction",
+    "Preposition",
+    "Noun",
+    "Adverb"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nHe succeeded <u>by dint of</u> perseverance and sheer hard work.",
+   "options": [
+    "Conjunctival phrase",
+    "Adjectival phrase",
+    "Prepositional phrase",
+    "Adverbial phrase"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nI need you to return <u>those</u> books I lent you last month.",
+   "options": [
+    "Modal",
+    "Determiner",
+    "Noun",
+    "Adjective"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.\n\nI will not pay for the goods",
+   "options": [
+    "till he sends me the bill again",
+    "until he sends me the bill again",
+    "if he sends me the bill again",
+    "unless he sends me the bill again"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.\n\nI did not buy it",
+   "options": [
+    "because I did not like the look of it",
+    "as far as I did not like the look of it",
+    "anyway I did not like the look of it",
+    "if 1 did not like the look of it"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q033.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q034.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "until you see the light turn green",
+    "till you see the green light",
+    "because you can see the green light",
+    "unless you see the red signal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q035.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Although it was raining, we had the picnic.",
+    "Although it was raining, still we had the picnic.",
+    "Although it was raining, yet we had the picnic.",
+    "Although it was raining, even then we had the picnic."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q037.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q038.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "No sooner than he reached the station the train left.",
+    "No sooner had he reached the station than the train left.",
+    "No sooner he had reached the station than the train left.",
+    "No sooner had he reached the station then the train left."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q040.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 41 to 45) : Each item in this section has a sentence with four underlined parts labeled (a), (b), (c) and (d). Read each sentence to fi ind out whether there is any error in any underlined part. Indicate your response in the Answer She et accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q041.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 41 to 45) : Each item in this section has a sentence with four underlined parts labeled (a), (b), (c) and (d). Read each sentence to fi ind out whether there is any error in any underlined part. Indicate your response in the Answer She et accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q042.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 41 to 45) : Each item in this section has a sentence with four underlined parts labeled (a), (b), (c) and (d). Read each sentence to fi ind out whether there is any error in any underlined part. Indicate your response in the Answer She et accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q043.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 41 to 45) : Each item in this section has a sentence with four underlined parts labeled (a), (b), (c) and (d). Read each sentence to fi ind out whether there is any error in any underlined part. Indicate your response in the Answer She et accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q044.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 41 to 45) : Each item in this section has a sentence with four underlined parts labeled (a), (b), (c) and (d). Read each sentence to fi ind out whether there is any error in any underlined part. Indicate your response in the Answer She et accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q045.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q046.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q047.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "III only",
+    "I and III",
+    "II and III"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q048.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Read the following pairs : Group of One-word words substitution\nI. Decayed with usually a Putrid very bad or disgusting smell\nII. Humorous in a clever Wry and often ironic way\nIII. In a state of tremulous Aflutter excitement\nIdentify the pairs wherein the one-word substitution is correctly stated and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q050.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "A pendulum of length L oscillates with an angular amplitude of 8 = 60° and time period T. Let Ty) =2n E be the time : g period for small angle of oscillations, where g is the acceleration due to gravity. If air resistance is negligibly small and the string remains straight, then which one of the following is correct?",
+   "options": [
+    "T will be slightly greater than 7p.",
+    "T will be slightly smaller than Tp.",
+    "T will be exactly equal to Tp.",
+    "T will depend upon the mass of the bob."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q052.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q053.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q054.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "For an ideal gas, a process is described by P=kT, where k is a constant. If the molar heat capacity for this process is C, then which one of the following is correct (where the symbols have their usual meanings)?",
+   "options": [
+    "C=Cp",
+    "C=Cy",
+    "C=(Cp +Cy)/2",
+    "Cis never constant"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q056.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q057.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "A ball is dropped from rest from height h above the ground in frame S (the Earth’s frame). Another frame S’ is moving upwards with constant speed u relative to the Earth. In frame S’, the ball has initial downward speed v. Pertaining to the change in kinetic energy (AK) of the ball from release to just before hitting the ground as measured in frames Sand S’ separately, which one of the following is correct?",
+   "options": [
+    "AK is the same in both the frames.",
+    "AK is larger in frame S.",
+    "AK is larger in frame S’.",
+    "AK cannot be compared without the information of mass of the ball."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "A floating body is in stable state.\nWhich one of the following is correct?",
+   "options": [
+    "The centre of gravity of the body is above its centre of buoyancy.",
+    "The centre of gravity of the body is below its centre of buoyancy.",
+    "The centre of gravity of the body coincides with its centre of buoyancy.",
+    "The centre of gravity of the body is below the metacentre."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q060.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q061.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "A very large container consists of an ideal gas. The speed of sound in the gas is x. When the pressure of the gas is doubled while keeping the temperature constant, the speed of sound now becomes y. What is the ratio of x to y?",
+   "options": [
+    "1",
+    "V2",
+    "2",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C5"
+  },
+  {
+   "q": "A person jumps from a height on soft sand.\nWhich one of the following is the correct reason for less likely injury to the person?",
+   "options": [
+    "The sand exerts no reaction force.",
+    "The sand reduces the change in momentum.",
+    "The sand increases the impact time.",
+    "The sand increases the momentum."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "An object is placed far beyond the centre of curvature of a concave mirror. The object then starts accelerating towards the mirror.\nWhich one of the following is correct?",
+   "options": [
+    "The image will accelerate towards the centre of curvature.",
+    "The image will accelerate towards the focus.",
+    "The image will accelerate towards the pole of the mirror.",
+    "The image will move with a constant speed towards the focus."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "A particle is moved from point X to point Y under a force field. The work done depends only on the initial and final speeds.\nWhich one of the following is correct?",
+   "options": [
+    "The force is conservative.",
+    "The net work equals the change in kinetic energy.",
+    "The force is constant.",
+    "The velocity must always increase."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q066.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q067.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q068.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q069.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "What is the upward force acting on a skydiver of mass 60 kg who is falling at a uniform speed of 2 m/s?",
+   "options": [
+    "0",
+    "60 N",
+    "588N",
+    "708N"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q071.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q072.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q073.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q074.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "0",
+    "15 m/s",
+    "30 m/s",
+    "40 m/s"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q075.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q076.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "Which one of the following forms of carbon is thermodynamically most stable?",
+   "options": [
+    "Coal",
+    "Graphite",
+    "Diamond",
+    "Fullerene"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Consider the following statements :\nI. A colloid and a suspension are heterogeneous mixtures.\nII. Colloids can be separated from the mixture by the process of centrifugation.\nIII. Particles of colloids and suspensions can be seen by naked eye.\nIV. The aqueous solution of copper sulphate does not show Tyndall effect; however, the mixture of milk and water shows Tyndall effect.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and III only",
+    "I, II and III",
+    "I, II and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q079.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which of the following are oxidation reactions?\nI. Rusting of iron\nII. Burning of fuel\nIII. Rancidity of oils and fats\nIV. Browning of fruits\nSelect the correct answer using the code given below.",
+   "options": [
+    "I, II and III only",
+    "I, II and IV only",
+    "II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Consider the following statement : “Acids are substances that dissociate in water to give hydrogen ions H’* (aq), and bases are substances that produce hydroxyl ions OH™ (aq).” The above statement is based on which one of the following concepts?",
+   "options": [
+    "Bronsted-Lowry concept",
+    "Lewis acid-base concept",
+    "Arrhenius concept",
+    "Conjugate acid-base concept (9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "Superphosphate of lime—a phosphate fertilizer—is obtained by the reaction of",
+   "options": [
+    "calcium phosphate with sodium hydroxide",
+    "calcium phosphate with sulphuric acid",
+    "calcium phosphate with hydrogen chloride",
+    "calcium phosphate with nitric acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "1:7 gof silver nitrate is dissolved in 100 g of water, and 0:585 g of sodium chloride is dissolved in 100 g of water. Both are mixed and a chemical reaction occurs. 1-435 g of silver chloride and 0°85 g of sodium nitrate are formed. Which law of chemical combination is shown by the above reaction?",
+   "options": [
+    "Law of multiple proportions",
+    "Law of conservation of mass",
+    "Law of reciprocal proportions",
+    "Law of constant proportions"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Which of the following statements is/are correct with regard to Nitrolim?\nI. It is prepared by heating calcium carbide with nitrogen.\nII. It decomposes into ammonia in soil.\nIII. It is an NPK fertilizer.\nIV. It is an organic fertilizer.\nSelect the answer using the code given below.",
+   "options": [
+    "I and II only",
+    "I, II and III",
+    "IV only",
+    "I, II and IV"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q085.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q086.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "Consider the following : I, AICls\nII. NHg\nIII. BF3\nIV. FeCl3\nHow many of the above are Lewis acids?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q088.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Which of the following is/are the physical test(s) employed for the manufacture of paper?\nI. Mechanical and strength properties\nII. Surface properties\nIII. Optical properties\nIV. Permeability to fluids\nSelect the correct answer using the code given below.",
+   "options": [
+    "I only",
+    "I and III only",
+    "I, II and III only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q090.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which of the following properties of alveoli is/are helpful in gaseous exchange during respiration in human beings?\nI. The epithelial lining of alveoli is very thin.\nII. Elastic fibres are present in alveolar wall.\nIII. Wall of alveoli is surrounded by many blood capillaries.\nSelect the correct answer using the code given below.",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "In which one of the following groups of animals, oestrus cycle is not observed?",
+   "options": [
+    "Cows",
+    "Monkeys",
+    "Rats",
+    "Tigers"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following tissues in plants is usually without protoplast and regarded as dead cells?",
+   "options": [
+    "Collenchyma",
+    "Parenchyma",
+    "Sclerenchyma",
+    "Xylem parenchyma"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In which cell does the first meiotic cell division take place during the process of spermatogenesis?",
+   "options": [
+    "Spermatogonium",
+    "Primary spermatocyte",
+    "Secondary spermatocyte",
+    "Sertoli cell"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q095.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Which part of the plant or flower contributes in the form of false fruit like apple?",
+   "options": [
+    "Petal",
+    "Sepal",
+    "Stamen",
+    "Thalamus"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In which of the following parts of organisms, the process of gaseous exchange during respiration does not take place?",
+   "options": [
+    "Skin of earthworms",
+    "Bronchi of humans",
+    "Gills of Pila",
+    "Alveoli of humans"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q098.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following respiratory volumes of human lung is the lowest?",
+   "options": [
+    "Residual volume",
+    "Tidal volume",
+    "Inspiratory reserve volume",
+    "Expiratory reserve volume"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Bicuspid valve",
+    "Semilunar valve",
+    "Mitral valve",
+    "Tricuspid valve"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q100.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one of the following is not a strategy in the Rainfed Area Development (RAD) scheme of India?",
+   "options": [
+    "Diversified farming",
+    "Soil health management",
+    "Adaptation of cluster-based approaches",
+    "Optimizing canal irrigation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements about Kamarajar Port :\nI. It is an example of corporatized public company.\nII. It was earlier known as Ennore Port.\nIII. It is a natural port.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements :\nI. Earthquake waves are basically of two types, namely body waves and surface waves.\nII. The body waves interact with the surface rocks and generate surface waves.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding the Earth’s crust :\nI. The continental crust is thinner under fold mountains.\nII. The mean thickness of ocean crust is 30 km.\nIII. The Earth’s crust is brittle in nature.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "I and II",
+    "III only",
+    "I and III"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following are associated with composite volcanoes?\nI. They result in explosive eruptions.\nII. They eject pyroclastic materials.\nIII. Pyroclastic materials and ashes accumulate near the vent, forming layers.\nSelect the correct answer using the code given below.",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Loose sediments are transformed into sedimentary rocks by the process of",
+   "options": [
+    "lithification",
+    "weathering",
+    "mass wasting",
+    "solifluction"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following statements about temperature inversion :\nI. This happens when normal lapse rate gets inverted.\nII. Winter nights with cloudy skies are conducive for temperature inversion.\nIII. Polar areas experience inversion throughout the year.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding extratropical cyclones :\nI. They usually develop in the mid and high latitudes.\nII. They affect a much larger area as compared to tropical cyclone.\nIII. They move from east to west.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following receives an average annual rainfall of below 50 cm in India, indicating highest inadequacy?",
+   "options": [
+    "Madhya Pradesh",
+    "Haryana",
+    "Ladakh",
+    "Jharkhand"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q110.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q111.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Quartzite is metamorphosed from which one of the following rocks?",
+   "options": [
+    "Pegmatite",
+    "Limestone",
+    "Sandstone",
+    "Shale"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q113.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding hypocentre :\nI. It is the point where the energy is released and is called the focus of an earthquake.\nII. It is the point where the earthquake starts and may be many kilometers deep within the Earth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q115.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following winds is responsible for wildfires in Southern California?",
+   "options": [
+    "Diablo wind",
+    "Chinook wind",
+    "Santa Ana wind",
+    "Jarbo Gap wind"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is not a pass of Arunachal Pradesh?",
+   "options": [
+    "Kumjawng Pass",
+    "Yonggyap Pass",
+    "Muling La",
+    "Bomdi La"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Mount Ibu, which recently erupted in Indonesia, is a",
+   "options": [
+    "shield volcano",
+    "composite volcano",
+    "volcanic dome",
+    "cinder cone"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q119.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "All the three"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q120.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following pairs : Books Authors\nI. Dayabhaga Jimutavahana\nII. Prithviraj Raso Chandbardai\nIII. Lilavati Bhaskaracharya\nIV. Mitakshara Vijnaneshvara\nHow many pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q122.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "All the three",
+    "None"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q123.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "III only",
+    "I and II only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q124.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q125.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements regarding the Russian Revolution :\nI. The incident known as SBloody Sunday’ started a series of events known as the 1905 Revolution.\nII. Lawyers, doctors, engineers and other middle-class workers established the Union of Unions and demanded a_ Constituent Assembly.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G4"
+  },
+  {
+   "q": "Who among the following advocated the construction of initial railways in India for facilitating army movement?",
+   "options": [
+    "Lord Dalhousie",
+    "Lord Lytton",
+    "Winston Churchill",
+    "Lord Wellesley"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "The large well supplying water to the Great Bath of Mohenjo-daro was located",
+   "options": [
+    "near the drain of the tank",
+    "at the top of one of the staircases",
+    "in one of the adjoining rooms on the eastern side",
+    "at the bottom of the tank in a corner"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q129.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements with regard to bead production in Harappan towns :\nI. The materials used to make beads included carnelian, quartz and steatite.\nII. The beads were _ cylindrical, barrel-shaped and disc-shaped.\nIII. Specialized stone drills were used for making holes through the beads.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "Consider the following statements :\nI. The Second Five-Year Plan sought to promote development which would establish socialistic pattern of society in India.\nII. Between 1966 and 1969, three Annual Plans were formulated.\nIII. The Ninth Five-Year Plan could not take off at its stipulated time in the 60th year of India’s Independence.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "I and III only",
+    "II and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "With reference to the Constitution of India, consider the following statements about the Comptroller and Auditor General (CAG) of India :\nI. The CAG shall be appointed by the President of India.\nII. The CAG is not eligible for further office under the Government of India after he has ceased to hold his office.\nIII. The reports of the CAG relating to the accounts of the Union shall be submitted to the Prime Minister who shall cause them to be laid before the House of the People.\nWhich of the statements given above are correct?",
+   "options": [
+    "I and II only",
+    "II and III only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q133.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q134.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following pairs related to the United Nations (UN) Sustainable Development Goals :\nI. Goal 1 : End poverty in all forms everywhere\nII. Goal 2 : Ensure healthy lives\nIII. Goal 3 : Ensure quality education\nIV. Goal 4 : Achieve gender equality\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements :\nI. A Money Bill shall not be introduced in the Rajya Sabha.\nII. The Rajya Sabha has no power to reject a Money Bill but can suggest amendment(s).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements :\nI. The Constitution of India mentions that the Speaker has the power to adjourn both the Houses sine die.\nII. On prorogation, it is only the Speaker who can summon the Houses.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q138.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "With reference to the _ territorial jurisdictions of High Courts in India, consider the following pairs : High Courts Territorial Jurisdictions\nI. Calcutta High Court Lakshadweep\nII. Madras High Court Puducherry\nIII. Gauhati High Court Manipur\nIV. Kerala High Court Andaman and Nicobar Islands\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "All the four"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "As per Article 324 of the Constitution of India, the Chief Election Commissioner shall not be removed from his office except in like manner and on the like grounds as",
+   "options": [
+    "a Judge of the Supreme Court",
+    "a Judge of a High Court",
+    "the Speaker of the Lok Sabha",
+    "the Governor of a State"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "With reference to defence cooperation between India and Russia, which of the following statements is/are correct?\nI. BrahMos Cruise Missile system is jointly developed by India’s DRDO and Russia’s NPO Mashinostroyeniya (NPOM).\nII. The production site of the Indo-Russia Rifles Private Limited (IRRPL) joint venture is in Korwa, Madhya Pradesh under _ the ‘Atmanirbhar Bharat’ initiative.\nSelect the answer using the code given below.",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one among the following Departments is not under the Ministry of Home Affairs?",
+   "options": [
+    "The Department of States",
+    "The Department of Official Language",
+    "The Department of Border Management",
+    "The Department of Drinking Water and Sanitation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one amongst the following cities has been designated as the UNESCO Creative City of Gastronomy in 2025?",
+   "options": [
+    "Agra",
+    "Lucknow",
+    "Indore",
+    "Ludhiana"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "PM MITRA Parks relate to which one of the following industries?",
+   "options": [
+    "Automobile",
+    "Shipbuilding",
+    "Textile",
+    "Pottery"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following countries became the 11th member of ASEAN in 2025?",
+   "options": [
+    "Timor-Leste",
+    "Vietnam",
+    "Brunei",
+    "Cambodia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Who among the following is the winner of the 2024-2025 Ranji Trophy?",
+   "options": [
+    "Vidarbha",
+    "Kerala",
+    "Karnataka",
+    "Saurashtra"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Choose the correct set of the following cities in descending order (according to the Degree of Urbanization definitions in 2025) in terms of population.",
+   "options": [
+    "Tokyo, Dhaka, Manila, New Delhi, Jakarta",
+    "Jakarta, Dhaka, Tokyo, New Delhi, Manila",
+    "Tokyo, Manila, Dhaka, Jakarta, New Delhi",
+    "Jakarta, Tokyo, Dhaka, New Delhi, Manila"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following countries :\nI. Haiti\nII. Philippines\nIII. Nicaragua\nIV. India According to the Climate Risk Index 2026, which of the above countries were affected by recurring extreme events during 1995-2024?",
+   "options": [
+    "I and III only",
+    "II and IV only",
+    "I, II and IV only",
+    "I, II, III and IV"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Match List-I with List-II and select the correct answer using the code given below the Lists :",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q150.png",
+   "chapter": "J1"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2026-I GAT Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": true,
+ "sort_order": 1411,
+ "questions": [
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q001.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q002.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe <u>obstreperous</u> behavior of the students inside the classroom drew the attention of the Principal.",
+   "options": [
+    "compliant",
+    "obnoxious",
+    "inconspicuous",
+    "disorderly"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThese were based primarily in Himachal Pradesh, where the treks were as <u>gruelling</u> as the terrain.",
+   "options": [
+    "rigorous",
+    "egregious",
+    "unctuous",
+    "ominous"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q005.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe travel company tried to identify destinations that were <u>off the beaten</u> <u>track.</u>",
+   "options": [
+    "untenanted",
+    "unfrequented",
+    "unattended",
+    "untoward"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q007.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe HR Manager was able to utilize the specific skills of each member of the team assembled for the project.",
+   "options": [
+    "harness",
+    "harbor",
+    "harangue",
+    "herald"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nThe oppressive pollution was noticed to have <u>abated</u> after the unseasonal rainfall.",
+   "options": [
+    "mitigated",
+    "enhanced",
+    "discontinued",
+    "suppressed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 1 to 10) : Each item in this section consists of a sentence with underlined word/words followed by four words. Select the word that is nearest in meaning to the underlined word/words and mark your response on the Answer Sheet accordingly.\n\nOften, the context and structure of an <u>ambiguous</u> statement is difficult to discern.",
+   "options": [
+    "absolutistic",
+    "explicit",
+    "cryptic",
+    "solipsistic"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nShe had a <u>ruddy,</u> open face and an oddly guileless manner.",
+   "options": [
+    "cacophonous",
+    "cadaverous",
+    "nauseous",
+    "bumptious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nHe used to be known among his colleagues for his <u>righteousness.</u>",
+   "options": [
+    "iniquity",
+    "ingenuity",
+    "absorptivity",
+    "incredulity"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q013.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe official accused of espionage was found to be <u>disingenuous.</u>",
+   "options": [
+    "scrupulous",
+    "duplicitous",
+    "mendacious",
+    "perfidious"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe young are easily <u>excitable</u> when presented with strong emotional triggers.",
+   "options": [
+    "composed",
+    "agitated",
+    "aggrieved",
+    "alarmed"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nOur professor was <u>perplexed</u> by the answers we wrote in the examination.",
+   "options": [
+    "misled",
+    "enlightened",
+    "confused",
+    "befuddled"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nEffective governance seeks to <u>optimize</u> public resource allocation.",
+   "options": [
+    "upgrade",
+    "rationalize",
+    "maximize",
+    "degrade"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThe student’s striking <u>audaciousness</u> disturbed long-standing social hierarchies on campus.",
+   "options": [
+    "boldness",
+    "fearlessness",
+    "timidness",
+    "insightfulness"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\nThere are four <u>concurrent</u> handloom fairs around the city.",
+   "options": [
+    "consecutive",
+    "distributive",
+    "aberrative",
+    "abstersive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 11 to 20) : Each item in this section consists of a sentence with an underlined word followed by four words. Select the word that is opposite in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\n<u>Lucidity</u> is a desired quality in effective communication.",
+   "options": [
+    "Clarity",
+    "Felicity",
+    "Facility",
+    "Ambiguity"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\nNuts and bolts’",
+   "options": [
+    "To complete the first step in a process",
+    "To get down to practical details",
+    "To receive harm or punishment for one’s actions",
+    "To irritate people and make them go away"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\n‘Hat in hand’",
+   "options": [
+    "With humility",
+    "Easy to use",
+    "Available for anyone",
+    "To marry someone"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.\n\n‘Straight from the horse’s mouth’",
+   "options": [
+    "Ready and eager to engage in an activity",
+    "Significantly disturbing business",
+    "Information from reliable and authoritative source",
+    "Sudden feelings of fear and embarrassment"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q024.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 21 to 25) : Given below are some idioms/phrases followed by four alternatives to each. Select the most appropriate alternative which gives the correct meaning of the idiom/phrase and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2026-1-gat/q025.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nHe claimed his <u>half</u> share of the booty.",
+   "options": [
+    "Adverb",
+    "Adjective",
+    "Noun",
+    "Determiner"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\n<u>Swimming</u> is a healthy exercise.",
+   "options": [
+    "Verb",
+    "Gerund",
+    "Adjective",
+    "Adverb"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nI have told you <u>now and again</u> that you must not read such trash.",
+   "options": [
+    "Conjunction",
+    "Preposition",
+    "Noun",
+    "Adverb"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nHe succeeded <u>by dint of</u> perseverance and sheer hard work.",
+   "options": [
+    "Conjunctival phrase",
+    "Adjectival phrase",
+    "Prepositional phrase",
+    "Adverbial phrase"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions (Q. Nos. 26 to 30) : Each of the following sentences has word/words underlined. Read the sentence carefully and identify which word class the underlined word/words belongs/belong to. Indicate your response on the Answer Sheet accordingly.\n\nI need you to return <u>those</u> books I lent you last month.",
+   "options": [
+    "Modal",
+    "Determiner",
+    "Noun",
+    "Adjective"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  }
+ ]
+}

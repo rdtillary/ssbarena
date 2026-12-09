@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-II GAT Mini Test 2",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1462,
+ "questions": [
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "Particular",
+    "Knowingly",
+    "Otherwise",
+    "In general"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q031.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "As per reports",
+    "Accordingly",
+    "Likewise",
+    "Briefly"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q032.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "In that case",
+    "In these case",
+    "Likewise",
+    "Henceforth"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q033.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "Particularly",
+    "Notably",
+    "Seriously",
+    "Unknowingly"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q034.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are sentences that use discourse markers/expressions to make them complete. Identify the most appropriate discourse marker and mark your answer on the Answer Sheet.",
+   "options": [
+    "Because of",
+    "As such",
+    "Forever",
+    "Hence"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q035.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are words/expressions/jargons followed by four options. Identify the most appropriate option that defines the word/expression/jargon in each instance, and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Disloyalty towards one’s nation",
+    "An inappropriate remark",
+    "To kill or destroy",
+    "To touch or push gently"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q036.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are words/expressions/jargons followed by four options. Identify the most appropriate option that defines the word/expression/jargon in each instance, and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Something that is too expensive",
+    "Something that looks real but does not really exist",
+    "Something that naturally follows",
+    "Something resembling a coal mine"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q037.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are words/expressions/jargons followed by four options. Identify the most appropriate option that defines the word/expression/jargon in each instance, and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q038.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are words/expressions/jargons followed by four options. Identify the most appropriate option that defines the word/expression/jargon in each instance, and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Prediction based on past experiences",
+    "Judgement made with certainty",
+    "Decision based on facts",
+    "Opinion formed before having all the facts"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q039.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are words/expressions/jargons followed by four options. Identify the most appropriate option that defines the word/expression/jargon in each instance, and mark your response accordingly on the Answer Sheet.",
+   "options": [
+    "Too confident about one’s own achievements",
+    "Too eager to help or obey someone important",
+    "Too emotional or dramatic",
+    "Too eager to bottle up conflicts"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q040.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled as P, Q, R and S. Each sentence is followed by four sequences, namely (a), (b), (c) and (d), indicating the rearrangement of the parts. You are required to select the most appropriate option and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "RPQS",
+    "QSRP",
+    "RPSQ",
+    "QSPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q041.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled as P, Q, R and S. Each sentence is followed by four sequences, namely (a), (b), (c) and (d), indicating the rearrangement of the parts. You are required to select the most appropriate option and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q042.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled as P, Q, R and S. Each sentence is followed by four sequences, namely (a), (b), (c) and (d), indicating the rearrangement of the parts. You are required to select the most appropriate option and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q043.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled as P, Q, R and S. Each sentence is followed by four sequences, namely (a), (b), (c) and (d), indicating the rearrangement of the parts. You are required to select the most appropriate option and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q044.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled as P, Q, R and S. Each sentence is followed by four sequences, namely (a), (b), (c) and (d), indicating the rearrangement of the parts. You are required to select the most appropriate option and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q045.png",
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following sentences in this section has a blank space, followed by four options. Select the most appropriate option to fill in the blank and mark your response on the Answer Sheet.",
+   "options": [
+    "any further",
+    "further",
+    "farther",
+    "any farther"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q046.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following sentences in this section has a blank space, followed by four options. Select the most appropriate option to fill in the blank and mark your response on the Answer Sheet.",
+   "options": [
+    "Among",
+    "Amongst",
+    "Amidst",
+    "Amid"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q047.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following sentences in this section has a blank space, followed by four options. Select the most appropriate option to fill in the blank and mark your response on the Answer Sheet.",
+   "options": [
+    "special",
+    "especial",
+    "specialist",
+    "specialised"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q048.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following sentences in this section has a blank space, followed by four options. Select the most appropriate option to fill in the blank and mark your response on the Answer Sheet.",
+   "options": [
+    "less than",
+    "fewer than",
+    "less then",
+    "fewer then"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q049.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following sentences in this section has a blank space, followed by four options. Select the most appropriate option to fill in the blank and mark your response on the Answer Sheet.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q050.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q051.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "The rule to determine the direction of a force experienced by a straight current carrying conductor placed in a magnetic field which is perpendicular to it is",
+   "options": [
+    "Right-hand thumb rule",
+    "Fleming’s left-hand rule",
+    "Fleming’s right-hand rule",
+    "Hund’s rule"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q053.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Which one of the following statements for second law of motion is NOT correct ? i",
+   "options": [
+    "The net force on a body is proportional to that body’s acceleration",
+    "The net force on a body is in the same direction as the acceleration",
+    "The time rate of change of momentum is equal to force",
+    "The net force on a body is proportional to that body’s momentum"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q055.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q056.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q057.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-2-gat/q058.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "In a Telescope, compared to the eyepiece lens the objective lens has",
+   "options": [
+    "larger focal length and larger aperture",
+    "larger focal length and smaller aperture",
+    "smaller focal length and larger aperture",
+    "smaller focal length and smaller aperture"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "The energy, EZ, of a photon can be expressed as E=hf where f is the frequency and h is Planck’s constant. The dimensions of hf are the same as that of",
+   "options": [
+    "linear momentum",
+    "angular momentum",
+    "displacement",
+    "torque"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C8"
+  }
+ ]
+}
