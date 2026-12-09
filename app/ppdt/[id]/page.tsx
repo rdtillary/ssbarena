@@ -263,6 +263,12 @@ export default function PPDTSimulatorPage() {
 
   // ---------- live transcription (browser speech recognition) ----------
   const startLiveTranscription = () => {
+    // On Android the browser's speech recognition takes the microphone away from the
+    // recorder, so the recording comes out silent and the narration cannot be graded.
+    if (/Android/i.test(navigator.userAgent)) {
+      setLiveNote('Your full transcript will appear after you finish.');
+      return;
+    }
     const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     if (!SR) {
       setLiveNote('Live text is not supported on this browser. Your full transcript will appear after you finish.');
@@ -534,6 +540,22 @@ export default function PPDTSimulatorPage() {
     // Save the recording for the admin right away, in parallel with grading.
     recPromiseRef.current = blob ? uploadRecording(blob) : Promise.resolve(null);
     await runEvaluation();
+  };
+
+  // Back to the narration screen with the picture, characters and story kept,
+  // so a failed recording never sends the candidate back to the start of the PPDT.
+  const narrateAgain = () => {
+    finishingRef.current = false;
+    blobRef.current = null;
+    recPromiseRef.current = null;
+    chunksRef.current = [];
+    setReport(null);
+    setEvalError('');
+    setSavedNotice('');
+    setAudioUrl(null);
+    setMicError('');
+    setEvaluating(false);
+    setPhase('NARRATE_READY');
   };
 
   const formatTime = (sec: number) => {
@@ -888,8 +910,14 @@ export default function PPDTSimulatorPage() {
                   <RotateCcw className="w-3.5 h-3.5" /> Retry
                 </button>
                 <button
-                  onClick={() => window.location.reload()}
+                  onClick={narrateAgain}
                   className="px-4 py-2 rounded-lg bg-slate-800 text-slate-200 text-xs font-bold"
+                >
+                  Narrate again
+                </button>
+                <button
+                  onClick={() => window.location.reload()}
+                  className="px-4 py-2 rounded-lg bg-slate-800 text-slate-400 text-xs font-bold"
                 >
                   Restart this PPDT
                 </button>
@@ -902,12 +930,23 @@ export default function PPDTSimulatorPage() {
                   <h2 className="text-xl font-black text-white">Score: 0 / 60</h2>
                   <p className="text-sm text-red-400 font-bold">{report.message}</p>
                   {audioUrl && <audio controls src={audioUrl} className="w-full h-9" />}
-                  <button
-                    onClick={() => window.location.reload()}
-                    className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black flex items-center gap-1.5"
-                  >
-                    <RotateCcw className="w-3.5 h-3.5" /> Try Again
-                  </button>
+                  <p className="text-xs text-slate-400">
+                    Your picture and story are kept. Speak clearly for about a minute, close to the phone.
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      onClick={narrateAgain}
+                      className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black flex items-center gap-1.5"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" /> Narrate again
+                    </button>
+                    <button
+                      onClick={() => window.location.reload()}
+                      className="px-4 py-2 rounded-lg bg-slate-800 text-slate-300 text-xs font-bold"
+                    >
+                      Start this PPDT over
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <>
