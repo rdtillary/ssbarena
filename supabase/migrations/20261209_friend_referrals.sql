@@ -1,4 +1,4 @@
--- Refer a friend: both get 7 days of Pro once the friend finishes a first drill. Safe to re-run.
+-- Refer a friend: both get 3 days of Pro once the friend finishes a first drill. Safe to re-run.
 -- Paste the whole file into Supabase -> SQL Editor and press Run.
 --
 -- Rules
@@ -7,7 +7,7 @@
 --    (same account, same email, or the same Gmail with dots / +tags).
 --  * At most 2 friends from the same network (IP) per inviter count.
 --  * The reward is given when the friend saves their first drill (any PPDT, OIR, WAT, SRT, TAT,
---    custom test or Lecturette). The friend always gets 7 days; the inviter gets 7 days for at most
+--    custom test or Lecturette). The friend always gets 3 days; the inviter gets 3 days for at most
 --    3 friends a month (India time). Lifetime users keep Lifetime; nothing is shortened.
 
 alter table public.profiles add column if not exists invite_code text;
@@ -85,11 +85,11 @@ begin
     'code', code,
     'joined', (select count(*) from public.friend_referrals where referrer_id = uid),
     'rewarded', (select count(*) from public.friend_referrals where referrer_id = uid and rewarded_at is not null),
-    'days_earned', 7 * (select count(*) from public.friend_referrals where referrer_id = uid and referrer_rewarded),
+    'days_earned', 3 * (select count(*) from public.friend_referrals where referrer_id = uid and referrer_rewarded),
     'this_month', (select count(*) from public.friend_referrals
                    where referrer_id = uid and referrer_rewarded and rewarded_at >= month_start),
     'monthly_cap', 3,
-    'reward_days', 7,
+    'reward_days', 3,
     'invited', case when mine.referred_id is null then null
                     else json_build_object('rewarded', mine.rewarded_at is not null) end,
     'can_enter_code', mine.referred_id is null
@@ -161,9 +161,9 @@ begin
   select count(*) into used from public.friend_referrals
   where referrer_id = r.referrer_id and referrer_rewarded and rewarded_at >= month_start;
 
-  perform public.extend_pro_days(p_user, 7);
+  perform public.extend_pro_days(p_user, 3);
   if used < 3 then
-    perform public.extend_pro_days(r.referrer_id, 7);
+    perform public.extend_pro_days(r.referrer_id, 3);
   end if;
 
   update public.friend_referrals

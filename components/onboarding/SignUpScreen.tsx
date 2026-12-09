@@ -76,7 +76,7 @@ export function SignUpScreen() {
         </p>
         {invited && isSignUp && (
           <p className="mb-4 px-3 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/40 text-emerald-200 text-xs font-bold text-center">
-            A friend invited you. Sign up and finish any drill, and you both get 7 days of Pro free.
+            A friend invited you. Sign up and finish any drill, and you both get 3 days of Pro free.
           </p>
         )}
 

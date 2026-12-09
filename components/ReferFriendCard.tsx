@@ -11,7 +11,7 @@ import {
   type ReferralSummary,
 } from '@/lib/friend-referral';
 
-const REWARD_DAYS = 7;
+const REWARD_DAYS = 3;
 
 /** The signed-in user's invite summary, or null when signed out or before the SQL has been run. */
 function useReferralSummary(signedIn: boolean) {
