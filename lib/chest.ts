@@ -25,7 +25,21 @@ export type WritingDef = {
 const ANY: PenFont[] = ['kalam', 'kalamBold', 'architects', 'shadows', 'caveat'];
 const CAPS: PenFont[] = ['kalamBold', 'architects', 'kalam', 'shadows'];
 
+/** Name to show next to the bib: never a full phone number or email (same masking as the community page). */
+export const displayName = (full: string) => {
+  const t = (full || '').trim();
+  if (!t) return '';
+  if (t.includes('@')) {
+    const [u, d] = t.split('@');
+    return `${u.slice(0, 3)}***@${d || ''}`;
+  }
+  const digits = t.replace(/\D/g, '');
+  if (digits.length >= 6) return `${digits.slice(0, 4)}******`;
+  return t.split(/\s+/)[0];
+};
+
 export const firstName = (full: string) => {
+  if (/@|\d/.test(full || '')) return '';
   const w = (full || '').trim().split(/\s+/)[0] || '';
   const clean = w.replace(/[^A-Za-z]/g, '').toUpperCase();
   return clean.length >= 2 ? clean.slice(0, 10) : '';

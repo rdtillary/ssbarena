@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Download, Instagram, Lock, PenLine, Plus, Share2, Sparkles } from 'lucide-react';
-import { WRITINGS, badgeHint } from '@/lib/chest';
+import { WRITINGS, badgeHint, displayName } from '@/lib/chest';
 import { SITE_URL } from '@/lib/seo-pages';
 import { useChest } from './useChest';
 import { BIB_H, BIB_W, layout, loadChestFonts, paintBack, paintBase, paintFront, paintNormal, type Placed } from './paint';
@@ -27,30 +27,67 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
   const cache = useRef<Record<string, Blob>>({});
   // three.js loads on its own so it never slows the first paint of the page
   const [Scene, setScene] = useState<null | typeof import('./ChestScene').ChestScene>(null);
+  const [flat, setFlat] = useState(false);
+  const [ver, setVer] = useState(0);
   useEffect(() => {
-    import('./ChestScene').then((m) => setScene(() => m.ChestScene));
+    const load = () => import('./ChestScene');
+    load()
+      .catch(() => new Promise((r) => setTimeout(r, 800)).then(load))
+      .then((m) => setScene(() => m.ChestScene))
+      .catch((e) => {
+        console.warn('chest 3d', e);
+        setFlat(true);
+      });
   }, []);
 
-  // 1. fonts + the parts that only change with the number
+  // 1. fonts + the parts that only change with the number. Every step has a fallback so the bib always shows.
+  const [failed, setFailed] = useState('');
   useEffect(() => {
     if (status === 'loading' || !no) return;
     let off = false;
     (async () => {
-      await loadChestFonts();
+      await Promise.race([loadChestFonts(), new Promise((r) => setTimeout(r, 3500))]);
       if (off) return;
-      const width = window.innerWidth < 768 ? 1024 : 1400;
-      const height = Math.round((width * BIB_H) / BIB_W);
-      const mk = () => Object.assign(document.createElement('canvas'), { width, height });
-      const base = paintBase(width, no, pro, Number(no) || 1);
-      const front = mk();
-      paintFront(front, base, []);
-      const back = mk();
-      paintBack(back, 'outer');
-      const inner = mk();
-      paintBack(inner, 'inner');
-      const frontNormal = paintNormal(Math.round(width / 2), no, pro);
-      const backNormal = paintNormal(Math.round(width / 2), '', false);
-      setCv({ front, back, inner, frontNormal, backNormal, base });
+      const build = (width: number, normals: boolean): Canvases => {
+        const height = Math.round((width * BIB_H) / BIB_W);
+        const mk = () => Object.assign(document.createElement('canvas'), { width, height });
+        const base = paintBase(width, no, pro, Number(no) || 1);
+        const front = mk();
+        paintFront(front, base, []);
+        const back = mk();
+        paintBack(back, 'outer');
+        const inner = mk();
+        paintBack(inner, 'inner');
+        const flat = () => {
+          const c = Object.assign(document.createElement('canvas'), { width: 4, height: 4 });
+          const g = c.getContext('2d')!;
+          g.fillStyle = 'rgb(128,128,255)';
+          g.fillRect(0, 0, 4, 4);
+          return c;
+        };
+        let frontNormal = flat();
+        let backNormal = flat();
+        if (normals) {
+          try {
+            frontNormal = paintNormal(Math.round(width / 2), no, pro);
+            backNormal = paintNormal(Math.round(width / 2), '', false);
+          } catch (e) {
+            console.warn('chest normal map', e);
+          }
+        }
+        return { front, back, inner, frontNormal, backNormal, base };
+      };
+      const small = window.innerWidth < 768;
+      try {
+        setCv(build(small ? 1024 : 1400, true));
+      } catch (e) {
+        console.warn('chest paint', e);
+        try {
+          setCv(build(640, false));
+        } catch (e2: any) {
+          setFailed(String(e2?.message || e2));
+        }
+      }
     })();
     return () => {
       off = true;
@@ -74,6 +111,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
     fresh.forEach((id) => (reveal[id] = 0));
     paintFront(cv.front, cv.base, p, reveal);
     scene.current?.refresh('front');
+    setVer((v) => v + 1);
     if (!fresh.length) return;
 
     let raf = 0;
@@ -95,6 +133,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
       }
       if (t > fresh.length * per + 60) {
         cancelAnimationFrame(raf);
+        setVer((v) => v + 1);
         try {
           localStorage.setItem(seenKey, JSON.stringify(Array.from(new Set([...seen, ...fresh]))));
         } catch {}
@@ -108,7 +147,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
 
   const info: PosterInfo = {
     no,
-    name: guest ? 'Your name here' : chest.ctx.name.split(' ')[0] || `Cadet ${no}`,
+    name: guest ? 'Your name here' : displayName(chest.ctx.name) || `Cadet ${no}`,
     pro,
     writings: shown.length,
     badges: chest.badges,
@@ -119,8 +158,8 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
   const image = useCallback(
     async (kind: 'story' | 'post') => {
       if (cache.current[kind]) return cache.current[kind];
-      const bib = scene.current?.capture(900, 1170);
-      if (!bib) throw new Error('no-gl');
+      const bib = scene.current?.capture(900, 1170) || (cv ? cv.front : null);
+      if (!bib) throw new Error('no-image');
       const blob = await toBlob(poster(bib, info, kind));
       cache.current[kind] = blob;
       return blob;
@@ -192,7 +231,10 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
             ref={shadow}
             className="pointer-events-none absolute bottom-[5%] left-1/2 h-6 w-[46%] -translate-x-1/2 rounded-[50%] bg-black/70 blur-xl"
           />
-          {cv && Scene ? (
+                    {cv && flat ? (
+            <FlatBib front={cv.front} back={cv.back} ver={ver} onInteract={() => setHint(false)} />
+          ) : cv && Scene ? (
+            <Guard onError={() => setFlat(true)}>
             <Scene
               ref={scene}
               {...cv}
@@ -201,10 +243,13 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
               onShadow={(s) => {
                 if (shadow.current) shadow.current.style.transform = `translateX(-50%) scaleX(${s})`;
               }}
+              onNoGl={() => setFlat(true)}
             />
+            </Guard>
           ) : (
             <div className="absolute inset-0 flex items-center justify-center">
               <div className="h-[72%] w-[48%] animate-pulse rounded-[28px] bg-slate-800/40" />
+              {failed && <p className="absolute bottom-4 px-6 text-center text-[11px] text-slate-500">Could not draw your chest number on this device ({failed}).</p>}
             </div>
           )}
           {guest && (
@@ -261,7 +306,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
                   )}
                 </div>
                 <p className="mt-1 text-sm text-slate-400">
-                  {chest.ctx.name ? `${chest.ctx.name.split(' ')[0]} · ` : ''}
+                  {displayName(chest.ctx.name) ? `${displayName(chest.ctx.name)} · ` : ''}
                   {chest.rank}
                 </p>
               </div>
@@ -316,7 +361,7 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
                 <p className="flex items-start gap-2 rounded-xl border border-sky-500/20 bg-sky-500/5 px-3 py-2 text-[12px] text-sky-100">
                   <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sky-400" />
                   <span>
-                    <b>Next writing:</b> {next.charAt(0).toLowerCase() + next.slice(1)}. Work hard to fill this chest number.
+                    <b>Next writing:</b> {toDo(next)}. Work hard to fill this chest number.
                   </span>
                 </p>
               )}
@@ -332,3 +377,66 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
     </section>
   );
 }
+
+/** Used when 3D is not available: the painted cloth, flat, still turns round with a drag. */
+function FlatBib({ front, back, ver, onInteract }: { front: HTMLCanvasElement; back: HTMLCanvasElement; ver: number; onInteract: () => void }) {
+  const [angle, setAngle] = useState(0);
+  const drag = useRef<{ x: number; a: number } | null>(null);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const src = useMemo(() => ({ f: front.toDataURL('image/png'), b: back.toDataURL('image/png') }), [front, back, ver]);
+  const showBack = Math.cos((angle * Math.PI) / 180) < 0;
+  return (
+    <div
+      className="absolute inset-0 flex items-center justify-center [perspective:1200px]"
+      style={{ touchAction: 'pan-y' }}
+      onPointerDown={(e) => {
+        drag.current = { x: e.clientX, a: angle };
+        onInteract();
+      }}
+      onPointerMove={(e) => drag.current && setAngle(drag.current.a + (e.clientX - drag.current.x) * 0.6)}
+      onPointerUp={() => {
+        drag.current = null;
+        setAngle((a) => Math.round(a / 180) * 180);
+      }}
+      onPointerLeave={() => (drag.current = null)}
+    >
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={showBack ? src.b : src.f}
+        alt="Your chest number"
+        draggable={false}
+        className="h-[86%] w-auto select-none drop-shadow-2xl transition-transform duration-300"
+        style={{ transform: `rotateY(${angle + (showBack ? 180 : 0)}deg)` }}
+      />
+    </div>
+  );
+}
+
+class Guard extends React.Component<{ onError: () => void; children: React.ReactNode }, { bad: boolean }> {
+  state = { bad: false };
+  static getDerivedStateFromError() {
+    return { bad: true };
+  }
+  componentDidCatch(e: unknown) {
+    console.warn('chest scene', e);
+    this.props.onError();
+  }
+  render() {
+    return this.state.bad ? null : this.props.children;
+  }
+}
+
+/** "Gave your first test" -> "Give your first test" */
+const toDo = (hint: string) =>
+  hint
+    .replace(/^Gave /, 'Give ')
+    .replace(/^Took /, 'Take ')
+    .replace(/^Got /, 'Get ')
+    .replace(/^Completed /, 'Complete ')
+    .replace(/^Narrated /, 'Narrate ')
+    .replace(/^Logged /, 'Log ')
+    .replace(/^Finished /, 'Finish ')
+    .replace(/^Active on /, 'Be active on ')
+    .replace(/^(\d+)-day streak/, 'Keep a $1-day streak')
+    .replace(/^70%\+ OLQ score/, 'Score 70%+ in OLQ')
+    .replace(/^(\d+) /, 'Do $1 ');

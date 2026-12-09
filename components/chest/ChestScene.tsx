@@ -21,6 +21,7 @@ type Props = {
   backNormal: HTMLCanvasElement;
   onInteract?: () => void;
   onShadow?: (scale: number) => void;
+  onNoGl?: () => void;
   className?: string;
 };
 
@@ -30,13 +31,13 @@ const SEG_X = 40;
 const SEG_Y = 52;
 
 export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScene(
-  { front, back, inner, frontNormal, backNormal, onInteract, onShadow, className },
+  { front, back, inner, frontNormal, backNormal, onInteract, onShadow, onNoGl, className },
   ref
 ) {
   const host = useRef<HTMLDivElement>(null);
   const api = useRef<ChestSceneHandle | null>(null);
-  const cb = useRef({ onInteract, onShadow });
-  cb.current = { onInteract, onShadow };
+  const cb = useRef({ onInteract, onShadow, onNoGl });
+  cb.current = { onInteract, onShadow, onNoGl };
 
   useImperativeHandle(ref, () => ({
     capture: (w, h) => api.current?.capture(w, h) ?? null,
@@ -51,7 +52,7 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
     try {
       renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     } catch {
-      el.dataset.nogl = '1';
+      cb.current.onNoGl?.();
       return;
     }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -60,14 +61,20 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
     renderer.toneMappingExposure = 0.95;
     renderer.setClearColor(0x000000, 0);
     el.appendChild(renderer.domElement);
+    renderer.domElement.addEventListener('webglcontextlost', () => cb.current.onNoGl?.());
     renderer.domElement.style.touchAction = 'pan-y';
     renderer.domElement.style.cursor = 'grab';
     renderer.domElement.setAttribute('aria-label', 'Your 3D chest number. Drag to turn it around.');
 
     const scene = new THREE.Scene();
     const pmrem = new THREE.PMREMGenerator(renderer);
-    const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-    scene.environment = envTex;
+    let envTex: THREE.Texture | null = null;
+    try {
+      envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environment = envTex;
+    } catch (e) {
+      console.warn('chest env', e);
+    }
 
     const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
     camera.position.set(0, 0, 3.05);
@@ -293,7 +300,13 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
       bib.rotation.set(rotX, rotY, 0);
       bib.position.y = reduced ? 0 : Math.sin(t * 1.1) * 0.012;
       shape(t);
-      renderer.render(scene, camera);
+      try {
+        renderer.render(scene, camera);
+      } catch (e) {
+        console.warn('chest render', e);
+        cb.current.onNoGl?.();
+        return;
+      }
       cb.current.onShadow?.(0.55 + 0.45 * Math.abs(Math.cos(rotY)));
       if (visible && !document.hidden) raf = requestAnimationFrame(frame);
     };
@@ -367,7 +380,7 @@ export const ChestScene = forwardRef<ChestSceneHandle, Props>(function ChestScen
       frontGeo.dispose();
       backGeo.dispose();
       mats.forEach((m) => m.dispose());
-      [frontMap, backMap, innerMap, frontN, backN, envTex].forEach((t) => t.dispose());
+      [frontMap, backMap, innerMap, frontN, backN, envTex].forEach((t) => t?.dispose());
       pmrem.dispose();
       renderer.dispose();
       renderer.domElement.remove();
