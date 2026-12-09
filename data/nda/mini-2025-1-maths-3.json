@@ -1,0 +1,207 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "Mathematics",
+ "marks_correct": 2.5,
+ "marks_wrong": 0.8333,
+ "title": "NDA 2025-I Maths Mini Test 3",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1503,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q031.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q032.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "1/2",
+    "1",
+    "3/2",
+    "2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q033.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q034.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q035.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q036.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q037.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q038.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q039.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q040.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q041.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q042.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q043.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q044.png",
+   "chapter": "A4"
+  },
+  {
+   "q": "",
+   "options": [
+    "11/10",
+    "11/5",
+    "12/5",
+    "13/5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q045.png",
+   "chapter": "A4"
+  }
+ ]
+}

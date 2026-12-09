@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-I GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1515,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q121.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which of the following statements about “C-Bot’ is/are correct ?\n1. It’s an underwater vehicle to monitor coral reefs\n2. It has been developed by CSIR and NIO\nSelect the answer using the code given below:",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Ganga",
+    "Yamuna",
+    "Krishna",
+    "Kaveri"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q123.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Who among the following Presidents/ Vice Presidents of the United States of America was awarded Nobel Peace Prize for work to find peaceful solutions to international conflicts, to advance democracy and human rights, and to promote economic and social development ?",
+   "options": [
+    "Jimmy Carter",
+    "Woodrow Wilson",
+    "Barack Obama",
+    "Al Gore"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which among the following agencies releases report on ‘S.A.F.E. Accommodation : Worker Housing for Manufacturing Growth’ ?",
+   "options": [
+    "RBI",
+    "NITI Aayog",
+    "National Housing Bank",
+    "Housing and Urban Development Corporation"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "An object is placed between infinity and the pole (P) of a convex mirror. The position of the image is",
+   "options": [
+    "between pole (P) and the focus (F), behind the mirror",
+    "between the focus (F) and infinity, behind the mirror",
+    "between the pole (P) and the infinity, in front of the mirror",
+    "at the focus (F), behind the mirror"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q127.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q128.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "The magnetic field inside a long straight solenoid-carrying current",
+   "options": [
+    "is zero",
+    "decreases as we move towards its end",
+    "increases as we move towards its end",
+    "is uniform inside the solenoid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q130.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q131.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "Two bodies of unequal masses are dropped from a tower. At any instant, they have equal",
+   "options": [
+    "Momentum",
+    "Acceleration",
+    "Potential energy",
+    "Kinetic energy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q133.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q134.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q135.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "What happens when the sunlight travels through the Earth’s atmosphere ?",
+   "options": [
+    "The blue colour is scattered more compared to the red colour",
+    "The red colour is scattered more compared to the blue colour",
+    "Both the blue and the red colours are scattered equally",
+    "The blue colour is not scattered but the red colour is scattered the most"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "When a solid body is partially or completely immersed in a fluid, the fluid exerts an upward force on the body. The magnitude of the force is equal to\n1. the mass of the body\n2. the weight of the displaced fluid by the body\nWhich of the above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "If the length of a copper wire is increased by twice, then its resistivity will be",
+   "options": [
+    "Doubled",
+    "Halved",
+    "Same",
+    "One-fourth"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "Which one of the following is dimensionless quantity ?",
+   "options": [
+    "Stress",
+    "Strain",
+    "Pressure",
+    "Force"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "A system that does NOT allow exchange of heat with its surrounding is called",
+   "options": [
+    "Adiabatic system",
+    "Non-adiabatic system",
+    "Equilibrium system",
+    "Non-equilibrium system"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q141.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "A current through a horizontal power line flows in east to west direction. What will be the direction of magnetic field at a point directly below it when viewed from east end ?",
+   "options": [
+    "Clockwise in a plane perpendicular to the wire",
+    "Anti-clockwise in a plane perpendicular to the wire",
+    "Clockwise in a plane of parallel to the wire",
+    "Anti-clockwise in a plane of parallel to the wire"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "Which one among the following elements is known to be discovered the earliest ?",
+   "options": [
+    "Copper",
+    "Gold",
+    "Oxygen",
+    "Uranium"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "When a light ray passes through from air to water with a non-zero angle the ray will be",
+   "options": [
+    "bending towards the normal",
+    "bending away from the normal",
+    "propagating in straight line",
+    "reflected towards the opposite direction"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q145.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q146.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Which one of the following is a non-conventional source of energy ?",
+   "options": [
+    "Petroleum",
+    "Natural Gas",
+    "Tidal energy",
+    "Coal"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q148.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "We hear an echo due to",
+   "options": [
+    "Refraction of sound waves",
+    "Reflection of sound waves",
+    "Diffraction of sound waves",
+    "Resonance due to sound waves"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "At uniform speed the acceleration is",
+   "options": [
+    "Maximum",
+    "Minimum",
+    "Zero",
+    "Constant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  }
+ ]
+}

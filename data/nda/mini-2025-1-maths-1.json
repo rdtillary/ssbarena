@@ -1,0 +1,207 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "Mathematics",
+ "marks_correct": 2.5,
+ "marks_wrong": 0.8333,
+ "title": "NDA 2025-I Maths Mini Test 1",
+ "duration_minutes": 20,
+ "is_free": false,
+ "sort_order": 1501,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q001.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "One",
+    "Two",
+    "Three",
+    "More than three"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q002.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q003.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q004.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q005.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q006.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q007.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q008.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "All three"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q009.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q010.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q011.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q012.png",
+   "chapter": "A2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q013.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q014.png",
+   "chapter": "A1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-maths/q015.png",
+   "chapter": "A1"
+  }
+ ]
+}

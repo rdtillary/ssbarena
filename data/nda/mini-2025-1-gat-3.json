@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2025-I GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1513,
+ "questions": [
+  {
+   "q": "Maize (makka) was introduced into India in the seventeenth century via",
+   "options": [
+    "Portugal",
+    "Africa and Spain",
+    "China and Mongolia",
+    "Turkey"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q062.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Which of the following statements about Srimanta Shankardeva is/are correct ?\n1. In the late fifteenth century Shankardeva emerged as one of the leading proponents of Vaishnavism in Assam\n2. He was the founder of Gaudiya Vaishnavism\n3. His teachings are known as Bhagavati Dharma\n4. He encouraged the establishment of satra and naam ghar\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "At which one among the following places did the British East India Company found its factory in the year 1611?",
+   "options": [
+    "Madras",
+    "Masulipatam",
+    "Bombay",
+    "Balasore"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q065.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "Which among the following Acts provided for the establishment of a Supreme Court of Justice at Calcutta for Europeans, their employees and the citizens of India ?",
+   "options": [
+    "The Regulating Act of 1773",
+    "The Charter Act of 1793",
+    "The Charter Act of 1813",
+    "Government of India Act of 1858"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q067.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "Which one of the following terms is associated with the practice of Sufism ?",
+   "options": [
+    "Jizya",
+    "Jima",
+    "Mugaddam",
+    "Murid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Consider the following features :\n1. Consent of the governed\n2. Political equality\n3. Accountability of the ruled to the ruler\nWhich of the above feature/features outline democratic rule ?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3",
+    "3 only"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q070.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q071.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q072.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following particles in the nucleus of an atom was discovered by J. Chadwick ?",
+   "options": [
+    "Electron",
+    "Proton",
+    "Positron",
+    "Neutron"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Which one of the following findings is NOT observed in Rutherford’s Nuclear Model of Atom ?",
+   "options": [
+    "There is a neutral centre in an atom called nucleus",
+    "Nearly all the mass of an atom resides in the nucleus",
+    "The electrons revolve around the nucleus in a circular path",
+    "The size of a nucleus is very small as compared to the size of atom"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Element X forms a chloride with the formula XCl₂ which is a solid with high melting point. X would most likely be in the same group of periodic table as",
+   "options": [
+    "Na",
+    "Al",
+    "Mg",
+    "K"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Which one of the following oxides is a neutral oxide ?",
+   "options": [
+    "CO",
+    "CO₂",
+    "Na₂O",
+    "MgO"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following is also known as Dry ice in its solid form ?",
+   "options": [
+    "SiO₂",
+    "CO₂",
+    "CaO",
+    "MgO"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q078.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one of the following statements is NOT correct ?",
+   "options": [
+    "Half mole of nitrogen gas is measured 11·2 litre at STP",
+    "17 gram of ammonia gas contains 6·022 × 10²³ molecules at STP",
+    "22·4 litre of CO₂ gas at STP contains 44 gram of molecules",
+    "4 gram of hydrogen gas contains 6·022 × 10²³ molecules"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q080.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q081.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q082.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q083.png",
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q084.png",
+   "chapter": "D5"
+  },
+  {
+   "q": "For acid rain, the pH of rain water should be less than",
+   "options": [
+    "7.0",
+    "6.6",
+    "5.6",
+    "8.0"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q086.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2025-1-gat/q087.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which of the following is/are the applied forces in mechanical weathering process ?\n1. Gravitational force\n2. Expansion force\n3. Force due to water pressure\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which of the following is/are cold ocean current/currents ?\n1. Alaska Current\n2. North Atlantic Drift\n3. West Wind Drift\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 2",
+    "2 and 3",
+    "3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following latitudes will experience a minimum angle of the Sun’s rays when it is Summer Solstice in the Northern Hemisphere ?",
+   "options": [
+    "Arctic Circle",
+    "Equator",
+    "Tropic of Cancer",
+    "Tropic of Capricorn"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  }
+ ]
+}
