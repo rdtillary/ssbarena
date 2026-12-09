@@ -63,6 +63,15 @@ const getVisitorId = () => {
   }
 };
 
+const BREAKDOWN_LABELS: [keyof EvaluationResult['breakdown'], string][] = [
+  ['heroClarity', 'Hero clarity'],
+  ['pastPresentFuture', 'Past-Present-Future'],
+  ['practicalAction', 'Practical action'],
+  ['structurePacing', 'Structure & pacing'],
+  ['vocalFluency', 'Vocal fluency'],
+  ['timeControl', 'Time control'],
+];
+
 export default function PPDTSimulatorPage() {
   const params = useParams();
   const supabase = createClient();
@@ -969,6 +978,19 @@ export default function PPDTSimulatorPage() {
                       </p>
                     </div>
 
+                    {report.breakdown && (
+                      <div className="grid sm:grid-cols-2 gap-2 text-xs">
+                        {BREAKDOWN_LABELS.map(([key, label]) =>
+                          report.breakdown[key] !== undefined ? (
+                            <div key={key} className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950 border border-slate-800">
+                              <span className="text-slate-300">{label}</span>
+                              <span className="font-black text-amber-400">{report.breakdown[key]}/10</span>
+                            </div>
+                          ) : null
+                        )}
+                      </div>
+                    )}
+
                     <div className="grid sm:grid-cols-2 gap-3 text-xs">
                       <div className="p-3.5 rounded-xl bg-emerald-950/30 border border-emerald-800/50 space-y-1">
                         <p className="font-bold text-emerald-400">Strengths</p>
@@ -986,10 +1008,11 @@ export default function PPDTSimulatorPage() {
                     </div>
                   </div>
 
-                  {(isOwnPicture || inPlan) && report.recommendation && (
+                  {/* The full analysis shows as soon as narration is graded: no separate results step. */}
+                  {report.recommendation && (
                     <RecommendationMeter totalScore={report.totalScore} maxScore={60} recommendation={report.recommendation} />
                   )}
-                  {(isOwnPicture || inPlan) && report.olq && <OlqAnalysis olq={report.olq} />}
+                  {report.olq && <OlqAnalysis olq={report.olq} />}
 
                   {scenario.recommended_story && <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
                     <div className="flex items-center justify-between gap-2">
@@ -1019,12 +1042,6 @@ export default function PPDTSimulatorPage() {
                     >
                       <RotateCcw className="w-3.5 h-3.5" /> Retry this PPDT
                     </button>
-                    {!isOwnPicture && <Link
-                      href={`/ppdt/${scenario.id}/results`}
-                      className="px-4 py-2 rounded-lg bg-slate-800 text-amber-400 text-xs font-bold"
-                    >
-                      View Results
-                    </Link>}
                     <Link
                       href="/"
                       className="px-4 py-2 rounded-lg bg-slate-800 text-slate-200 text-xs font-bold"
