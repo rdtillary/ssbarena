@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT II 2025 · 23 Aug Shift 2 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 46,
+ "questions": [
+  {
+   "q": "A retail fruit vendor buys a score of apples for ₹400 and retails them for ₹264 at a dozen. What was his loss/gain per cent? (a score = 20 no's)",
+   "options": [
+    "10% profit",
+    "20% profit",
+    "10% loss",
+    "5% loss"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Acar can finish a certain journey in 10 hrs at a speed of 48 km/hr. In order to cover the same distance in 8 hrs, the speed of the car must be increased by:",
+   "options": [
+    "6km/h",
+    "7.5 km/h",
+    "12km/h",
+    "15 km/h"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The circumferential length of a circle of radius 7 cm is used to construct a square. The length of the side of the square is : (Take π = 22/7.)",
+   "options": [
+    "7 cm",
+    "11 cm",
+    "15 cm",
+    "22 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A cuboidal water tank contains 256 litres of water. Its depth is half of its length and its breadth is 1/4 of the difference between its length and depth. The length of the tank is ________.",
+   "options": [
+    "16 cm",
+    "18 cm",
+    "14 cm",
+    "12 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the difference between the compound interest and the simple interest on sum of money for 1 year compounded half - yearly at the rate of 8% per annum is Rs. 30, then find the sum.",
+   "options": [
+    "Rs. 17580",
+    "Rs. 17850",
+    "Rs. 18750",
+    "Rs. 78570"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If a + b = 40 and a² + b² = 116, find the value of a³ + b³.",
+   "options": [
+    "-1890",
+    "-25040",
+    "-25480",
+    "248"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Ais 50% more efficient than B. Working together, they can complete a job in 20 days. How long would B alone take to complete the same job?",
+   "options": [
+    "60 days",
+    "40 days",
+    "45 days",
+    "50 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A candidate was asked to multiply a number by 25. He mistakenly multiplied it by 52. His answer was 324 more than the expected answer. So which number was the candidate asked to multiply?",
+   "options": [
+    "12",
+    "15",
+    "25",
+    "32"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If x : y = 12 : 5 and z : y = 21 : 16, then find the value of x : z.",
+   "options": [
+    "20 : 63",
+    "63 : 20",
+    "64 : 35",
+    "48 : 35"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The ratio of the ages of the father and son is 7 : 3. If we multiply his age by the answer, we get 756. What will be the ratio of the ages of the father and the son after 6 years?",
+   "options": [
+    "5 : 2",
+    "11 : 7",
+    "2 : 1",
+    "13 : 9"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Simplify: 48 -3[5+8 {4-4(9-2)+6} -12]+3",
+   "options": [
+    "160",
+    "216",
+    "199",
+    "276"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "When a positive number is decreased by 4, it is equal to 21 times the reciprocal of the number. Find the number.",
+   "options": [
+    "7",
+    "5",
+    "4",
+    "9"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If x is inversely proportional to y, and y = 14 when x = 8, find the value of x, when y = 28.",
+   "options": [
+    "1",
+    "7",
+    "4",
+    "12"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A number is increased by 30% and then decreased by 30%. Finally, the number:",
+   "options": [
+    "is decreased by 10%",
+    "is increased by 9%",
+    "does not change",
+    "is decreased by 9%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The third proportional to 0.13 and 0.52 is:",
+   "options": [
+    "1.45",
+    "3.12",
+    "2.65",
+    "2.08"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The ratio of males and females of a village is 5 : 3. If there are 800 males in the village, the females are:",
+   "options": [
+    "488",
+    "840",
+    "240",
+    "480"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a n alloy proportion of Zinc, Copper and Lead is 2 : 3 : 1. In another alloy the proportion of Zinc, Copper and Lead is 5 : 4: 3. A third alloy is prepared by mixing both alloys in same quantity. The proportion of Lead, Copper and Zinc in the third alloy will be.",
+   "options": [
+    "7:7:4",
+    "9: 10:5",
+    "6:7:4",
+    "5:10:9"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A watch dealer sells watches at Rs.212568 per watch. However, he is forced to give two successive discounts of 15% and 20% respectively. What is the marked price? (In Rs.)",
+   "options": [
+    "313600",
+    "311600",
+    "312600",
+    "314600"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Which of the following fractions is the largest? 11/12, 12/13, 13/14, 14/15",
+   "options": [
+    "14/15",
+    "13/14",
+    "12/13",
+    "11/12"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "The speed of a boat in still water is 25 km/h. The speed of the stream is 3 km/h. Let the boat take a total of x hours to travel 112 km downstream and then 44 km upstream, and the boat takes a total y hours to travel 112 km upstream and then 44 km downstream. Find the value of x + y in hours.",
+   "options": [
+    "915/77",
+    "475/77",
+    "975/77",
+    "775/77"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Who is hosting Exercise Desert Flag-10, which involves the participation of the Indian Air Force and several other countries' air forces?",
+   "options": [
+    "Saudi Arabia",
+    "Qatar",
+    "United Arab Emirates",
+    "United Kingdom"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Consider the following statements : (A) International Day are designated by the UN General Assembly . (B) Proposal for designation of International Day can be made only by the permanent members of the UN Security Council . Choose the correct answer from the codes given below :",
+   "options": [
+    "Only (A) is correct .",
+    "Only (B) is correct .",
+    "Both (A) and (B)' are correct .",
+    "Neither (A) nor (B) is correct ."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "How many teams will compete in the Men’s and Women’s cricket tournaments at LA 2028?",
+   "options": [
+    "Four teams",
+    "Five teams",
+    "Six teams",
+    "Seven teams"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What name has been given to the tiger corridor area connecting the Kawal Tiger Reserve in Telangana with the Tadoba-Andhari Tiger Reserve in Maharashtra?",
+   "options": [
+    "Kawal-Tadoba-Andhari Tiger Conservation Zone",
+    "Kumram Bheem Conservation Reserve",
+    "Asifabad Tiger Corridor",
+    "Tadoba Wildlife Corridor"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Arrange the following events in correct chronological order: 1. Cripps Mission 2. Mountbatten’s Plan 3. Royal Indian Navy Mutiny Select from the correct code below:",
+   "options": [
+    "1-2-3",
+    "1-3-2",
+    "3-1-2",
+    "2-3-1"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which one of the following pairs (Folk dance Place of Origin) is not correctly matched?",
+   "options": [
+    "Yakshagana - Rajasthan",
+    "Kaikottikal-Kerala",
+    "Koli-Maharashtra",
+    "Himachali - Kullu Valley"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Who was recently appointed as a part-time member of the 16th Finance Commission, after Ajay Narayan Jha resignation?",
+   "options": [
+    "NK Singh",
+    "YV Reddy",
+    "Arvind Panagariya",
+    "T Rabi Sankar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following statements regarding the Comptroller Auditor General is INCORRECT?",
+   "options": [
+    "He certifies the net proceeds of any tax or duty, which is final.",
+    "He conducts audits of expenditure on behalf of the parliament.",
+    "His legal and regulatory audits are discretionary, but his propriety audit is obligatory.",
+    "Secret services expenditure is outside the purview of CAG."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Zaid crops are typically sown after the harvest of",
+   "options": [
+    "Rabi crops",
+    "Kharif crops",
+    "Summer crops",
+    "Autumn crops"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding Balukhand-Konark Wildlife Sanctuary: 1. It is located in the state of Andhra Pradesh. 2. Olive Ridley sea turtles have been observed nesting along the coastal areas of this sanctuary. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following represents absolute zero temperature?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q031.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "Under whose presidency was the 11th BRICS Labour & Employment Ministers’ Meeting 2025 held?",
+   "options": [
+    "Bangladesh",
+    "Brazil",
+    "South Africa",
+    "Russia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who was the first person to conduct a systematic study of chromosomes during division and called this process mitosis?",
+   "options": [
+    "Antonie van Leeuwenhoek",
+    "Thomas Hunt Morgan",
+    "Walther Flemming",
+    "Friedrich Miescher"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "which of the following constitutional bodies was established under \"Article 338\" of the Indian Constitution?",
+   "options": [
+    "National Commission for Scheduled Castes",
+    "National Human Rights Commission",
+    "National Commission for Women",
+    "National Commission for Minorities"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following is a global biodiversity \"hot spot\"?",
+   "options": [
+    "Western Ghats",
+    "Indo-Gangetic Plain",
+    "Thar Desert",
+    "Malabar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q035.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the Rafale-M fighter jets: 1. The Rafale-M is a sixth-generation fighter aircraft designed for carrier-based operations. 2. The Rafale-M jets are capable of carrying out anti-ship missions but cannot deliver nuclear payloads. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Write the names of the pores present in the leaves through which exchange of gases takes place during respiration.",
+   "options": [
+    "Lenticels",
+    "Vacuoles",
+    "Xylem",
+    "Stomata"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which two European ships are visiting Mumbai under EUNAVFOR? (June 2025)",
+   "options": [
+    "HMS Queen Elizabeth & FS Charles de Gaulle",
+    "ESPS Reina Sofia & ITS Antonio Marceglia",
+    "BNS Leopold I & FGS Brandenburg",
+    "INS Vikrant & ITS Cavour"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Who is the author of Lords of the Deccan: Southern India from the Chalukyas to the Cholas?",
+   "options": [
+    "Anirudh Kanisetti",
+    "K.K. Aziz",
+    "Romila Thapar",
+    "S. Irfan Habib"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which exercise did the Indian Air Force conducted involving Rafale jets and complex ground attack missions in April 2025?",
+   "options": [
+    "Vayu Shakti",
+    "Gagan Shakti",
+    "Aakraman",
+    "Garuda"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Who has been appointed Chairman of the Economic Advisory Council to the Prime Minister (EAC- PM)? (June 2025)",
+   "options": [
+    "Suman Bery",
+    "Raghuram Rajan",
+    "S. Mahendra Dev",
+    "Arvind Subramanian"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the rows given in the table in the image. In which of the above rows the given information is correctly matched?",
+   "options": [
+    "1 and 2 only",
+    "3 and 4 only",
+    "2 and 3 only",
+    "1 and 4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q042.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "To whom did President Droupadi Murmu confer the 58th Jnanpith Award?",
+   "options": [
+    "Jagadguru Rambhadracharya and Gulzar",
+    "Amitabh Bachchan and Javed Akhtar",
+    "Rabindranath Tagore and Vikram Seth",
+    "Shashi Tharoor and Arundhati Roy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the following statements regarding the Himalayan Yak: 1. The Himalayan Yak is endemic to the Tibetan Plateau and the adjacent high-altitude regions of India. 2. The Wild Yak is listed as Critically Endangered under the IUCN Red List. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q044.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Which Indian state plans to establish its first tiger safari in the Barwadih Western Forest Range, aimed at housing rescued and orphaned tigers to boost tourism and conservation?",
+   "options": [
+    "Madhya Pradesh",
+    "Odisha",
+    "Chhattisgarh",
+    "Jharkhand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Seven people - P, Q, R, S, T, U and V are sitting in a same row at equal distances facing towards north. Neither U nor V is sitting at any of the extreme ends. Q is sitting fourth to the left of T. Neither Q nor T is an immediate neighbour of P. V is sitting fourth to the right of S. Only one person is sitting in the immediate left of Q. Who among the following are sitting at the extreme ends?",
+   "options": [
+    "S and Q",
+    "Q and R",
+    "T and R",
+    "S and R"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a family there are eight members. J and L are sisters of K. L has a son M who is married to U. J has a daughter Y who is married to W. J and L have only one child each. M is brother-in-law of T. How is K related to M?",
+   "options": [
+    "uncle",
+    "aunt",
+    "mother",
+    "either (1) or (2)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code, EDUCATION is written as DUETACNIO. How is KNOWLEDGE written in that code language?",
+   "options": [
+    "OKNELWEDG",
+    "OKNLEWEGD",
+    "NOKELWEDG",
+    "NOKWLEGED"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Identify the diagram that best represents the relationship among the classes given below: Liquid, Milk, River's Water",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q049.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "What is the bigger angle between both the hands when it is 30 minutes past 7?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q050.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the related word from the given alternatives. Impartial : Unbiased :: Apathetic : ?",
+   "options": [
+    "Uninterested",
+    "Passionate",
+    "Enthusiastic",
+    "Peculiar"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Point B is 3m North of point A. Point C is 3m West of point B. Point D is 5m South of point C. Point E is 7m East of point D. In which of the following directions is point E, with reference to point B?",
+   "options": [
+    "South-East",
+    "East",
+    "West",
+    "South"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If a mirror is placed on the line AB, then which of the answer figures is the right image of the given figure?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q053.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Find the next number in the following series: 38, 40, 83, 253, 1017, ?",
+   "options": [
+    "5085",
+    "4092",
+    "5091",
+    "4073"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q055.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Direction: In the following sequences some letters are missing which are given in that order as one other four alternatives under it. Find the correct alternative in question. P_QPP_QPQ_PPQ_P_",
+   "options": [
+    "PQQPP",
+    "QQPPQ",
+    "PPQQP",
+    "PQPQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Out of the following five figures, four are alike in some manner and one differs from these in that manner. Select the odd figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q057.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the related letters from the given alternatives. ACFJ : DFIM :: GILP : ?",
+   "options": [
+    "IKNR",
+    "JLOS",
+    "JKOR",
+    "ILNS"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Aman, Binni, Chitra and Dinesh are four friends. Average age of Aman and Chitra is 35 yr and that of Binni and Dinesh is 40 yr. Average age of Binni, Chitra and Dinesh is 40 yr. The sum of the ages of Aman and Dinesh is equal to that of Binni and Chitra. Find out the ages (in yr) of Aman, Binni, Chitra and Dinesh.",
+   "options": [
+    "20, 30, 40, 50",
+    "20, 25, 30, 35",
+    "30,35, 40, 45",
+    "30, 40, 50, 60"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q060.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If the first half of the English alphabet series is reversed and remaining half alphabets are kept in original order, which letter would be the seventh letter to the left of the tenth letter from the right end? 1 D 2. N 3.",
+   "options": [
+    "D",
+    "N",
+    "B",
+    "A"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q061.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "In a code language, ‘FASHION’ is coded as ‘FAITHIED’, then how will ‘FAMOUS’ be coded in the same code language?",
+   "options": [
+    "FACEBI",
+    "GMRSAC",
+    "LFWORE",
+    "EKCFDB"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q062.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "If ‘p’ means ‘-‘, ‘q’ means ‘+’, ‘r’ means ‘+’ and ‘s’ means ‘x’, then 18 p6q4s6r2=?",
+   "options": [
+    "12",
+    "26",
+    "128",
+    "24"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the jumbled word which is different from the three other alternatives.",
+   "options": [
+    "BURAD",
+    "LESTEN",
+    "SGKOLLEG",
+    "NAMZAO"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x2/q065.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that will fill in the blank and complete the given series. 420, 462, 506, 552, 600, 650,",
+   "options": [
+    "700",
+    "704",
+    "698",
+    "702"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. AD, EK, JQ, PV, WZ,?",
+   "options": [
+    "EC",
+    "IG",
+    "FH",
+    "CG"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "‘kilogram’ is related to ‘Unit of mass’ in the same way as ‘kilobyte’ is related to",
+   "options": [
+    "Unit of Speed",
+    "Unit of Data",
+    "Unit of time",
+    "Unit of weight"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a family of eight members, Monika is the daughter of Geetika and wife of Sunmain. Sunmain has no child. Monika is the sister of Dhruv who is the son of Hitesh. Geetika is the daughter of Kashvi who is the wife of Ayush and Lovi is the daughter of Dhruv. Which of the following statements is true?",
+   "options": [
+    "Dhruv is the brother of Sunmain.",
+    "Hitesh is the grandfather of Sunmain.",
+    "Hitesh is the father-in-law of Monika.",
+    "Geetika is married to Hitesh."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Arun is facing North-West. He first turns 90° in the clockwise direction and then another 180° in the anticlockwise direction. Later he turns 90° again in the anticlockwise direction. Which direction is he facing now?",
+   "options": [
+    "South",
+    "West",
+    "South-East",
+    "South-West"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the most appropriate synonym for the given word NULLIFY",
+   "options": [
+    "Perturb",
+    "Obstruct",
+    "Cancel",
+    "Oblige"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. RECKLESS",
+   "options": [
+    "brash",
+    "heedless",
+    "daring",
+    "cautious"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Congenial",
+   "options": [
+    "Trivial",
+    "Pleasant",
+    "Ignorant",
+    "Ethical"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Pacify",
+   "options": [
+    "Restore",
+    "Negate",
+    "Enrage",
+    "Amuse"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "__ In the following question, out of the four alternatives, select the alternative which is the best substitute of the phrase. A critical judge of any art and craft",
+   "options": [
+    "Kennel",
+    "Linguist",
+    "Connoisseur",
+    "Fervent"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the option that can be used as a one-word substitute for the given group of words. The study of skin",
+   "options": [
+    "Dermatology",
+    "Cytology",
+    "Congenital",
+    "Dementia"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the option that can be used as a one-word substitute for the given group of words. Exceptionally clever or talented",
+   "options": [
+    "Indigenous",
+    "Studious",
+    "Assiduous",
+    "Ingenious"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 5.",
+   "options": [
+    "However",
+    "Nevertheless",
+    "Moreover",
+    "Therefore"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "Besides",
+    "Secondly",
+    "Therefore",
+    "Despite"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "Nevertheless",
+    "However"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "legalise",
+    "foresee",
+    "rescind",
+    "affect"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. There is a saying that coming events cast their shadows before. (1) , it is not universally true. Something can happen within a second, and one may not (2) it. (3) , some instances show that predictions based on certain signs have gone wrong. People generally say that natural calamities can be predicted by observing the animals. But what if animals are suffering from some disease and don’t show any signs before the event appears? They may fail to make peculiar sounds or actions about the events which are going to take place. (4) , some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (5) , we should not completely cancel out the possibilities that animals can sense certain unnatural happenings.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "Moreover",
+    "Therefore",
+    "Furthermore",
+    "However"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe most appropriate title for the above passage would be :",
+   "options": [
+    "The will to fight",
+    "The miracle of confronting danger",
+    "The change of nature",
+    "Courage and panic"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe author names three different ways in which a man may react to sudden danger. What are they?",
+   "options": [
+    "He may flee in panic, or fight back or stand still.",
+    "He may be paralysed with fear; seized with panic or act like an inferior animal.",
+    "He may be paralysed with fear, or seized with panic, or as if by miracle, become possessed of the necessary courage, and face the danger.",
+    "He may be paralysed with fear, run away or fight."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nThe distinction between 'inferior animals' and 'rational beings' is that :",
+   "options": [
+    "The former are incapable of fighting.",
+    "The latter are clever.",
+    "The latter are stronger.",
+    "The latter are capable of reasoning things out whereas the former cannot do so."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Direction : Read the passage given below and answer the questions that follow by selecting the most appropriate option. When we are suddenly confronted with any terrible danger, the change of nature we undergo is equally great. In some cases fear paralyses us. Like animals, we stand still, powerless to move a step in fright or to lift a hand in defence of our lives, and sometimes we are seized with panic, and again, act more like the inferior animals than rational beings. On the other hand, frequently in cases of sudden extreme peril, which cannot be escaped by flight, and must be instantly faced, even the most timid men at once as if by miracle, become possessed of the necessary courage, sharp quick apprehension and swift decision. This is a miracle very common in nature. Man and the inferior animals alike, when confronted with almost certain death 'gather resolution from despair' but there can really be no trace of so debilitating a feeling in the person fighting, or prepared to fight for dear life. At such times the mind is clearer than it has ever been; the nerves are steel, there is nothing felt but a wonderful strength and daring. Looking back at certain perilous moments in my own life, I remember them with a kind of joy, not that there was any joyful excitement then; but because they brought me a new experience - a new nature, as it were - and lifted me for a time above myself.\n\nExplain the phrase 'gather resolution from despair' :",
+   "options": [
+    "Find hope and courage",
+    "A state of utter hopelessness steels one to fight out the danger",
+    "Not to lose hope, but fight",
+    "Find courage to face the danger"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: In the following items, a sentence is given with a blank space that is required to be filled with a phrasal verb. Select the most appropriate response from the options provided and mark your response on the Answer Sheet accordingly. The new policy will be next month.",
+   "options": [
+    "carried on",
+    "carried out",
+    "carried over",
+    "carried in"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The teacher asked the students to stay during the exam.",
+   "options": [
+    "quite",
+    "quiet",
+    "quote",
+    "quit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The ancient Greeks and Romans used to worship natural as Gods and Goddesses.",
+   "options": [
+    "impulses",
+    "mixtures",
+    "instincts",
+    "elements"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank and complete the expression. I begin to pronounce the sequence of words and numbers that will prevent her from giving him a piece of her",
+   "options": [
+    "mind",
+    "cake",
+    "art",
+    "music"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Carry the day",
+   "options": [
+    "Win a victory",
+    "Bear the burden",
+    "Lead an army",
+    "Lift a heavy load"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Kick the bucket",
+   "options": [
+    "To pass away",
+    "To retire from work",
+    "To complete a task",
+    "To start a new journey"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given phrase. Chip off the old block",
+   "options": [
+    "Someone who is very independent and doesn't rely on their family for support",
+    "Someone who is very similar to one or both of their parents, usually in terms of personality or behaviour",
+    "Someone who is very talented or successful and is considered a rising star.",
+    "Someone who is very different from their parents and tries to distance themselves from them."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. My brother-in-laws / have been staying / with us this past week / and they are driving me crazy.",
+   "options": [
+    "My brother-in-laws",
+    "have been staying",
+    "with us this past week",
+    "and they are driving me crazy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Identify the segment that contains a grammatical error. If / it will rain, / we will have / a tough time.",
+   "options": [
+    "If",
+    "a tough time",
+    "we will have",
+    "it will rain"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error. By the time / I reached / the theatre, / the movie begun.",
+   "options": [
+    "I reached",
+    "the movie begun",
+    "the theatre",
+    "By the time"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Given below are four jumbled sentences. Pick the option that gives their correct order. P. Amongst all the cities of Japan, Hiroshima is the one that experiences earliest mornings. Q. It experiences the earliest sun rise amongst all the countries. R. According to the words of the Japanese envoy himself, that name was chosen because the country was so close to where the sun rises. S. Japan is also known as the land of the rising sun.",
+   "options": [
+    "SROP",
+    "PSQR",
+    "QPRS",
+    "SQRP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. P. despite pandemic-related travel complications, the Q. governments of India and France facilitated interactions R. NPCIL a binding techno-commercial offer on 22 April 2021 S. between EDF and NPCIL which allowed EDF to submit to",
+   "options": [
+    "RQSP",
+    "QRSP",
+    "RPSQ",
+    "PQSR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. P. actually move so slowly that algae grows on their fur and Q. the forest from predators like nocturnal cats and harpy eagles R. this can give sloths a green colour that helps them hide in S. sloths live in tropical forests in South and Central America, and they",
+   "options": [
+    "PSQR",
+    "RQPS",
+    "SPRQ",
+    "SRQP"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. It is not uncommon P. for parents and others in a particular animal Q. group to teach their young through example how to R. of drought or other environmental change S. find food or water when it becomes scarce because",
+   "options": [
+    "PQSR",
+    "SPRQ",
+    "QSPR",
+    "PQRS"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  }
+ ]
+}

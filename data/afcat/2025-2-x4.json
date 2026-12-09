@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT II 2025 · 24 Aug Shift 2 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 48,
+ "questions": [
+  {
+   "q": "Find the missing term in the given series.",
+   "options": [
+    "ZHL",
+    "YLV",
+    "ZIL",
+    "YIL"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q001.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions: Read the information given below carefully and answer the questions accordingly: A student walks 6 km in the West direction then he turns to his right and moves 8 km then he turns to his left and moves 9 km then turns to right and moves 12 km. Now in which direction is he from his starting point and how far?",
+   "options": [
+    "25 km in North west",
+    "15 km in North East",
+    "35 km in North East",
+    "45 km in South East"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "All 38 students of a class are standing in a straight row facing the north. Ashok is 16th from the right end, while Aruna is 19th from the left end. How many students stand between Ashok and Aruna?",
+   "options": [
+    "Four",
+    "One",
+    "Three",
+    "Two"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the alphabet, ABCDEFGHIJKLMNOPQRSTUVWXYZ, name the letter which is fifth to the right of the letter which is 9th from the right.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q004.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "If every alternate letter starting from the left end of the word VERNACULAR is written in capital letters, rest all are written in small letters, the new word thus formed is reversed, which letter will be fifth to the left of the letter third from the right?",
+   "options": [
+    "c",
+    "A",
+    "L",
+    "U"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following jumbled words is not an animal?",
+   "options": [
+    "LATHPEEN",
+    "TICRECK",
+    "FEFEOC",
+    "TAR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If '÷' means '-', '-' means '×', '×' means '+' and '+' means '÷', then, 20 × 60 ÷ 40 – 20 + 10 = ?",
+   "options": [
+    "80",
+    "0",
+    "40",
+    "60"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled-up letters in the correct sequence and find the odd one out.",
+   "options": [
+    "LTHOS",
+    "HHATEEC",
+    "PHDLINO",
+    "ULSIT"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the following information carefully and answer the question based on it. In the following figure, circle represents Holi, triangle represents Durga Puja, square represents Diwali and rectangle represents Google. Which set of letters represents only all festivals?",
+   "options": [
+    "F, I and D",
+    "I",
+    "F and I",
+    "E"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q009.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the figure that will come next in the following figure series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q010.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In a family of seven members, there are four generations and two married couples. Dk is the daughter of Cm who is married to Lm. Lm is the son of Mn. Po is the sister-in-law of Qs. Qs and Mn are sons of Zc. There are more females than male members in the family. How is Lm related to Qs?",
+   "options": [
+    "Niece",
+    "Nephew",
+    "Son",
+    "Daughter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Golu walks 15 m towards the east. He turns right and walks 28 m. He again turns right and walks 15 m. Finally, he moves 36 m after turning to the right. How far and in which direction is he from his starting position?",
+   "options": [
+    "64m, North",
+    "64m, South",
+    "8m, South",
+    "8m, North"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If each letter of the English alphabet is assigned an odd numerical value in increasing order, such as A= 1, B=3 and so on, then what will be the code of AIRINDIA?",
+   "options": [
+    "2771711173517",
+    "1173517177271",
+    "1173517277171",
+    "1172771735171"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q014.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Pointing towards Rita, Nikhil said, \"I am the only son of her mother's son.\" How is Rita related to Nikhil if Rita is a woman?",
+   "options": [
+    "Aunt",
+    "Niece",
+    "Mother",
+    "Cousin"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 11, 12, 14, 18, 26, 42, 74, 138, ?",
+   "options": [
+    "256",
+    "348",
+    "366",
+    "266"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If in a certain code language MICROWAVE is written as LIBSNXZWD, then how will POPULAR be written in that code language?",
+   "options": [
+    "QBIKVPAV",
+    "OPKVPAV",
+    "OPOVKBQ",
+    "KBQVOPA"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q017.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series.",
+   "options": [
+    "RRU",
+    "RRX",
+    "RQV",
+    "RSW"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q018.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions: Find the missing number from the given responses.",
+   "options": [
+    "35",
+    "37",
+    "45",
+    "47"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q019.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "The time between 3 O' clock and 4 O' clock, when the minute hand is 4 minute spaces ahead of the hour hand, is",
+   "options": [
+    "22 min. past 3",
+    "21 7/11 min. past 3",
+    "20 8/11 min. past 3",
+    "20 2/11 min. past 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 6, 20, 76, 300, 1196, ?",
+   "options": [
+    "3000",
+    "3444",
+    "4700",
+    "4780"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From the given alternatives, select the best answer which has a same relationship as in the 1st pair. Camels : Caravan :: Frogs: ?",
+   "options": [
+    "Army",
+    "Troop",
+    "Herd",
+    "School"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Seven books — J, K, L, M, N, O and P are placed in a row facing north. N is placed at the extreme right position and adjacent to K. L is placed to the immediate left of the middle position of the row. M is to the left of L but not at any extreme end position. J is placed third to the right of M. O is placed between L and J. Which of the following statements is true?",
+   "options": [
+    "K is placed at the extreme left end.",
+    "L is placed adjacent to O.",
+    "O is not in the middle of the row.",
+    "K is placed between O and M."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 12, 8, 6, 5, 4.5, ?",
+   "options": [
+    "4.0",
+    "5.25",
+    "4.25",
+    "4.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q025.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "The volume of rectangular block is 12288 m°. Its dimension are in the ratio of 4 : 3: 2. If the entire surface is polished at the rate 2 paise per m’,then find the total cost of polishing",
+   "options": [
+    "Rs. 33.28",
+    "Rs. 11.14",
+    "Rs. 66.56",
+    "Rs. 44.42"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Tom travelled 285 km in 6 hours. In his total travelling, he travelled the first part by bus at 40 km/hr and the remaining part by train at 55 km/hr. How much distance has he travelled by train?",
+   "options": [
+    "165 km",
+    "155km",
+    "135km",
+    "120km"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Find the value of the expression shown in the image.",
+   "options": [
+    "4 3/17",
+    "3 2/17",
+    "5 3/13",
+    "3 2/13"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q028.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Out of a class of 200 people, 50 people’s average marks is 40, and the remaining 150 people’s average is 60. Find the people’s weighted average.",
+   "options": [
+    "150",
+    "200",
+    "50",
+    "55"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Ashopkeeper sold an article at a 26% profit. On selling it for 2,250 more, he would get a profit of 41%. If this article is sold at 12% profit, then the selling price would be:",
+   "options": [
+    "₹16,800",
+    "₹15,000",
+    "₹16,120",
+    "₹15,800"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Mira can complete a piece of work in 20 days, Nina in 30 days and Sima in 40 days. Mira and Sima worked together for 4 days and then Mira was replaced by Nina. In how many days, altogether, was the work completed?",
+   "options": [
+    "16",
+    "14",
+    "18",
+    "20"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A and B are two stations 420 km apart. A train starts from A at 11 am and travels towards B at the speed of 70 kmph. Another train starts from B at 12 noon and travels towards A at the speed of 30 kmph. At what time do they meet?",
+   "options": [
+    "2pm",
+    "1.30pm",
+    "3.30pm",
+    "3pm"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The ratio of marks of A and B is 3 : 4 and the ratio of marks of B and C is 4: 5. If the difference in the marks of C and A is 30, then how much marks does B get?",
+   "options": [
+    "52",
+    "60",
+    "56",
+    "64"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Radhika requested the cashier of a bank to get her coins in lieu of her cheque worth ₹1,845. Cashier gave her a packet containing ₹5, ₹10 and ₹20 coins in the ratio of 3 : 5 : 7. What is the total worth of the smallest coin received by her?",
+   "options": [
+    "₹125",
+    "₹135",
+    "₹105",
+    "₹145"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a class with a certain number of students, if one student weighing 30 kg is added, then the average weight of the class increases by 1 kg. If one more student weighing 30 kg is added, then the average weight of the class increases by 1.5 kg over the original average. What is the original average weight (in kg) of the class?",
+   "options": [
+    "26.5",
+    "27",
+    "25.5",
+    "24"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Ashopkeeper sells an item at 20% discount on the marked price and earns a profit of 90%. If he sells the same item at 40% discount, then his new profit percentage will be:",
+   "options": [
+    "42.5%",
+    "45.8%",
+    "41.8%",
+    "48.2%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The price of an electronic watch is first reduced by 25% and then increased by 50%. If the resulting price of the electronic watch is Rs. 7,650, then what was its original price (in Rs.)?",
+   "options": [
+    "6,900",
+    "6,800",
+    "6,600",
+    "6,500"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Ramendra purchased some watermelons for Rs. 1,500. He sold one-fourth of them at a loss of 12%. At what gain percentage should the remaining watermelons be sold so as to gain 25% on the whole transaction (correct to two decimal places)?",
+   "options": [
+    "37.65%",
+    "33.73%",
+    "37.33%",
+    "33.43%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The diameter of the base of a cylindrical tank is 28 cm and its height is 42 cm. Find its curved surface area.",
+   "options": [
+    "3686 cm²",
+    "3690 cm²",
+    "3680 cm²",
+    "3696 cm²"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A dice is thrown. What is the probability of getting a number greater than 2?",
+   "options": [
+    "3/1",
+    "1/3",
+    "2/3",
+    "3/2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A box contains 6 white, 2 black and 3 red balls. If a ball is drawn randomly, what is the probability that it will not be white?",
+   "options": [
+    "5/6",
+    "5/11",
+    "6/11",
+    "6/5"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Out of two numbers, 65% of the smaller number is equal to 45% of the larger number. If the sum of two numbers is 2574, then what is the value of the larger number?",
+   "options": [
+    "1521",
+    "1471",
+    "1641",
+    "1419"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "The selling price of an article is Rs 2,28,528. A shopkeeper marks its price 15 % above its cost price and gives a discount of 10 %. The cost price is?",
+   "options": [
+    "2,18,650",
+    "2,87,390",
+    "2,58,740",
+    "2,20,800"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "In acamp, there is a meal for 120 men or 200 children. If 150 children have taken the meal, how many men will be catered-to with remaining meal?",
+   "options": [
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Two trains, one 152.5 m long and the other 157.5 m long, coming from opposite directions crossed each other in 9.3 seconds. The combined speed of the two trains every hour would then be:",
+   "options": [
+    "130 km/hr",
+    "125 km/hr",
+    "115 km/hr",
+    "120 km/hr"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "In March 2025, India launched 'Operation Brahma’ in response to which event?",
+   "options": [
+    "A devastating earthquake in Myanmar",
+    "A major flood in northeastern India",
+    "A cyclone affecting the eastern coast of India",
+    "A volcanic eruption in the Andaman Islands"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "NATO will establish a new land command in near the Russian border in 2025 to oversee northern European land operations during potential conflicts.",
+   "options": [
+    "Turkmenistan",
+    "Finland",
+    "Ukraine",
+    "Kyrgyzstan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which is the Indian light tank whose initial automotive trials were conducted by Defense Research and Development Organization (DRDO) on 13 September 2024?",
+   "options": [
+    "Bhishma",
+    "Atharva",
+    "Ajeya",
+    "Zorawar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which country, along with India, has commenced the 1st edition of a joint military exercise, Desert Cyclone 2024 in Mahajan, Rajasthan on 2nd January 2024?",
+   "options": [
+    "United Arab Emirates",
+    "Mongolia",
+    "Egypt",
+    "Kyrgyzstan"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which country is not a member of the United Nations?",
+   "options": [
+    "Afghanistan",
+    "Taiwan",
+    "East Timor",
+    "Macedonia"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Ustad BismIllah Khan was famous for playing which musical Instrument?",
+   "options": [
+    "santoor",
+    "sitar",
+    "Shehnai",
+    "tabla"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "At which of the following place, the weight of an object is maximum?",
+   "options": [
+    "At poles",
+    "At equator",
+    "At tropic of Capricorn",
+    "At tropic of cancer"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Exercise ““Poorvi Leher” (XPOL) was conducted by which Indian service?",
+   "options": [
+    "Indian Army",
+    "Indian Navy",
+    "Indian Air Force",
+    "Indian Coast Guard"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Where does the Bay of Bengal Monsoon Branch and Arabian Sea Branch merge?",
+   "options": [
+    "Southern Part of Peninsular",
+    "Coromandel Coast",
+    "North Western Part of Ganga Plains",
+    "North of Deccan Plateau"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What is the mascot of the 38th National Games hosted by Uttarakhand (February 2025)?",
+   "options": [
+    "Shikhar",
+    "Rudra",
+    "Mouli",
+    "Pahad Singh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The first Olympic Games of the modern era opened in on 6 April 1896.",
+   "options": [
+    "Amsterdam",
+    "London",
+    "Los Angeles",
+    "Athens"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Olympic flag contains 5 rings representing five continents. Which two continents do not touch Indian ocean?",
+   "options": [
+    "Asia, Europe",
+    "Europe, Africa",
+    "Europe, Australia",
+    "Europe, North America."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which kind of missile is BRAHMOS?",
+   "options": [
+    "Medium range ballistic missile",
+    "Supersonic cruise missile",
+    "Short range tactical missile",
+    "Ultrasonic cruise missile"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Isotones have always",
+   "options": [
+    "Same number of protons",
+    "Same atomic number",
+    "Same number of neutron",
+    "Same number of proton and same number of neutron"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The motto of the Defence Research and Development Organisation is -",
+   "options": [
+    "Jagratam Aharnisham",
+    "Tejasvinavdhitamastu",
+    "Balasya Mulam Vigyanam",
+    "Vayam Rakshamah"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Director of \"All We Imagine as Light\" won the Grand Prix at Cannes Film Festival 2024. Who is the Director of the film?",
+   "options": [
+    "Sanjay Leela Bhansali",
+    "Payal Kapadia",
+    "Mani Ratnam",
+    "Anurag Basu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Match List I (Name of Operation) with List II (Related to): I. Operation Nistar, II. Operation Pawan, III. Operation Karuna, IV. Operation Devi Shakti; A. Rescue operation in Yemen, B. Control of Jaffna peninsula, C. To provide help to cyclone-hit Myanmar, D. India evacuates citizens from war-torn Afghanistan",
+   "options": [
+    "I-B, II-A, III-C, IV-D",
+    "I-B, II-A, III-D, IV-C",
+    "I-D, II-C, III-B, IV-A",
+    "I-A, II-B, III-C, IV-D"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "The strongest cyclone in the cyclone history of India known as 'Super cyclone' occurred in which state?",
+   "options": [
+    "Karnataka",
+    "Gujarat",
+    "Andhra Pradesh",
+    "Odisha"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "The main cause of Earthquake is",
+   "options": [
+    "Erosion",
+    "Denudation",
+    "Tectonic forces",
+    "Weathering"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Who founded the Servants of India Society?",
+   "options": [
+    "Chittaranjan Das",
+    "Gopal Krishna Gokhale",
+    "Lala Har Dayal",
+    "Bal Gangadhar Tilak"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Chhau dance is popular in the state.",
+   "options": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Kerala",
+    "West Bengal"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "P-75 I (or P-75. India) project refers to manufacture of",
+   "options": [
+    "Diesel-electric submarines.",
+    "Nuclear-powered submarines.",
+    "Aircraft carrier warships.",
+    "Field guns."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Who was conferred the title of 'Father of Lok Sabha' by Jawaharlal Nehru?",
+   "options": [
+    "Bal Gangadhar Tilak",
+    "Mahatma Gandhi",
+    "Hukum Singh",
+    "Ganesh Vasudev Mavalankar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Group Captains and Prasanth Balakrishnan Nair have been selected as prime and backup mission pilots for the Axiom-4 mission to the International Space Station (ISS).",
+   "options": [
+    "Shubhanshu Shukla",
+    "Abhishek Nayar",
+    "Arjun Rastogi",
+    "Jagat Singh"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Gen. Bipin Rawat was commissioned to the 5th battalion andthe _ of the Indian army in December 1978.",
+   "options": [
+    "Rajputana Rifles",
+    "Dogra Regiment",
+    "11 Gorkha Rifles",
+    "Madras Regiment"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Go through the sentence and find out which one's grammatically correct.",
+   "options": [
+    "No sooner had I left home than it began to rain.",
+    "No sooner I left home than it began to rain.",
+    "No sooner had I left home it began to rain.",
+    "No sooner I had left home than it began to rain."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Go through the sentence and find out which one's grammatically correct.",
+   "options": [
+    "One should keep his promises.",
+    "One should keep our promises.",
+    "One should keep their promises.",
+    "One should keep one's promises."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Go through the sentence and find out which one's grammatically correct.",
+   "options": [
+    "My father helped me to clean the room.",
+    "My father helped me cleaning the room.",
+    "My father helped me clean the room.",
+    "My father helped me cleaned the room."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Which one is the correct form of the given sentences?",
+   "options": [
+    "My mother does a vile in front of my grandfather.",
+    "My mother does a wile in front of my grandfather.",
+    "My mother does a wail in front of my grandfather.",
+    "My mother does a veil in front of my grandfather."
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Which is the correct form of the given sentence?",
+   "options": [
+    "Politicians always go off their promises.",
+    "Politicians always go back on their promises.",
+    "Politicians always go on their promises.",
+    "Politicians always go through their promises."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The following sentence has been split into four segments. Identify the segment that contains a grammatical error: He sings good / among all the / contestants in / the singing competition.",
+   "options": [
+    "contestants in",
+    "He sings good",
+    "the singing competition",
+    "among all the"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The underlined phrase in the given sentence has been used incorrectly. Select the option that can correctly replace the underlined segment. I am down with her complaints.",
+   "options": [
+    "passed out with",
+    "fed up with",
+    "held down with",
+    "looked down with"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence to improve it. If no improvement is required, select ‘No improvement required’. By next summer, I will have completed my internship and will have returned to school",
+   "options": [
+    "No improvement required",
+    "returned to school.",
+    "will return to school.",
+    "have returned to school."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option to improve the underlined segment in the given sentence. If there is no improvement required, select ‘No improvement’. Scarcely he see his opponent than he went numb with fear.",
+   "options": [
+    "No improvement",
+    "As soon as",
+    "Hardly did",
+    "No sooner did"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option that can substitute the underlined segment in the given sentence to improve it. If no improvement is required, select ‘No improvement required’. We have received no information so far to the main island.",
+   "options": [
+    "— so farther from",
+    "No improvement required",
+    "such far from",
+    "so far from"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option to improve the underlined segment in the given sentence. If there is no improvement required, select ‘No improvement’. She is married with a rich businessman and has enough money to splurge on luxuries.",
+   "options": [
+    "No improvement",
+    "is married to",
+    "has marriage with",
+    "has married with"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Read the given passage and answer the questions that follow. The sage of science, Einstein, was sitting in a pensive mood one evening. His eyes were brimming with tears. The pain was evident on his face. He peeped out of the window of his room. The sun had set a few minutes back. The sky was filled with a reddish glow. At this sunset, he felt that it was humanity that had sunk into devilish darkness and the reddish glow in the sky was the blood of humanity spilling all over the sky from earth. With tired steps, he walked back to his chair and settled down. It was the 9th of August 1945. Three days back, he had been torn apart when he had heard on the radio that America had dropped an atom bomb on the Japanese city, Hiroshima. Today, within three days, another bomb was dropped on another city, Nagasaki; and, lakhs of people had been killed. He had heard that the blast released so much energy that it had paled all past destructions in comparison and death had played out a pitiable dance of destruction. The flames that broke out of the bomb were burning, melting and exploding buildings. Scared of the heat of the bomb, people had jumped into lakes and rivers, but the water was boiling, and the people too were burnt and killed. The animals in the water were already boiled to death. Animals, trees, herbs, fragrant flowering plants were all turned into ashes. The atomic energy destruction had just not stopped there. It had entered the atmosphere there and had spread radiation that would affect people for generations to come and would also ring about destructive irreversible biological changes in animals and plants. As the news of the atomic attack reached Einstein, and he became aware of the glaring horror of the abuse of atomic energy, his distress and restlessness knew no bounds. He could not control himself and picked up his violin to turn his mind on to other things. While playing the violin, his heart was filled with an ocean of agony and tears just continued streaming uncontrollably out of his eyes.\n\nSelect the most appropriate meaning of ‘pensive’ as used in the passage.",
+   "options": [
+    "Shocked",
+    "Aggressive",
+    "Thoughtful",
+    "Restless"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage and answer the questions that follow. The sage of science, Einstein, was sitting in a pensive mood one evening. His eyes were brimming with tears. The pain was evident on his face. He peeped out of the window of his room. The sun had set a few minutes back. The sky was filled with a reddish glow. At this sunset, he felt that it was humanity that had sunk into devilish darkness and the reddish glow in the sky was the blood of humanity spilling all over the sky from earth. With tired steps, he walked back to his chair and settled down. It was the 9th of August 1945. Three days back, he had been torn apart when he had heard on the radio that America had dropped an atom bomb on the Japanese city, Hiroshima. Today, within three days, another bomb was dropped on another city, Nagasaki; and, lakhs of people had been killed. He had heard that the blast released so much energy that it had paled all past destructions in comparison and death had played out a pitiable dance of destruction. The flames that broke out of the bomb were burning, melting and exploding buildings. Scared of the heat of the bomb, people had jumped into lakes and rivers, but the water was boiling, and the people too were burnt and killed. The animals in the water were already boiled to death. Animals, trees, herbs, fragrant flowering plants were all turned into ashes. The atomic energy destruction had just not stopped there. It had entered the atmosphere there and had spread radiation that would affect people for generations to come and would also ring about destructive irreversible biological changes in animals and plants. As the news of the atomic attack reached Einstein, and he became aware of the glaring horror of the abuse of atomic energy, his distress and restlessness knew no bounds. He could not control himself and picked up his violin to turn his mind on to other things. While playing the violin, his heart was filled with an ocean of agony and tears just continued streaming uncontrollably out of his eyes.\n\nWhich of the following statements does NOT depict the destruction caused by the atom bomb?",
+   "options": [
+    "Burning and exploding buildings",
+    "Animals and plants reduced to ashes",
+    "Darkness descending from the sky",
+    "Boiling of the lakes and rivers"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage and answer the questions that follow. The sage of science, Einstein, was sitting in a pensive mood one evening. His eyes were brimming with tears. The pain was evident on his face. He peeped out of the window of his room. The sun had set a few minutes back. The sky was filled with a reddish glow. At this sunset, he felt that it was humanity that had sunk into devilish darkness and the reddish glow in the sky was the blood of humanity spilling all over the sky from earth. With tired steps, he walked back to his chair and settled down. It was the 9th of August 1945. Three days back, he had been torn apart when he had heard on the radio that America had dropped an atom bomb on the Japanese city, Hiroshima. Today, within three days, another bomb was dropped on another city, Nagasaki; and, lakhs of people had been killed. He had heard that the blast released so much energy that it had paled all past destructions in comparison and death had played out a pitiable dance of destruction. The flames that broke out of the bomb were burning, melting and exploding buildings. Scared of the heat of the bomb, people had jumped into lakes and rivers, but the water was boiling, and the people too were burnt and killed. The animals in the water were already boiled to death. Animals, trees, herbs, fragrant flowering plants were all turned into ashes. The atomic energy destruction had just not stopped there. It had entered the atmosphere there and had spread radiation that would affect people for generations to come and would also ring about destructive irreversible biological changes in animals and plants. As the news of the atomic attack reached Einstein, and he became aware of the glaring horror of the abuse of atomic energy, his distress and restlessness knew no bounds. He could not control himself and picked up his violin to turn his mind on to other things. While playing the violin, his heart was filled with an ocean of agony and tears just continued streaming uncontrollably out of his eyes.\n\nEinstein was horrified at the:",
+   "options": [
+    "abuse of atomic energy",
+    "sudden rise in temperatures",
+    "environmental pollution",
+    "biological changes in animals"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage and answer the questions that follow. The sage of science, Einstein, was sitting in a pensive mood one evening. His eyes were brimming with tears. The pain was evident on his face. He peeped out of the window of his room. The sun had set a few minutes back. The sky was filled with a reddish glow. At this sunset, he felt that it was humanity that had sunk into devilish darkness and the reddish glow in the sky was the blood of humanity spilling all over the sky from earth. With tired steps, he walked back to his chair and settled down. It was the 9th of August 1945. Three days back, he had been torn apart when he had heard on the radio that America had dropped an atom bomb on the Japanese city, Hiroshima. Today, within three days, another bomb was dropped on another city, Nagasaki; and, lakhs of people had been killed. He had heard that the blast released so much energy that it had paled all past destructions in comparison and death had played out a pitiable dance of destruction. The flames that broke out of the bomb were burning, melting and exploding buildings. Scared of the heat of the bomb, people had jumped into lakes and rivers, but the water was boiling, and the people too were burnt and killed. The animals in the water were already boiled to death. Animals, trees, herbs, fragrant flowering plants were all turned into ashes. The atomic energy destruction had just not stopped there. It had entered the atmosphere there and had spread radiation that would affect people for generations to come and would also ring about destructive irreversible biological changes in animals and plants. As the news of the atomic attack reached Einstein, and he became aware of the glaring horror of the abuse of atomic energy, his distress and restlessness knew no bounds. He could not control himself and picked up his violin to turn his mind on to other things. While playing the violin, his heart was filled with an ocean of agony and tears just continued streaming uncontrollably out of his eyes.\n\nWhat had shattered Einstein on the 6th of August 1945?",
+   "options": [
+    "The bombing of Nagasaki",
+    "The bombing of America",
+    "The bombing of all Japanese cities",
+    "The bombing of Hiroshima"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the given passage and answer the questions that follow. The sage of science, Einstein, was sitting in a pensive mood one evening. His eyes were brimming with tears. The pain was evident on his face. He peeped out of the window of his room. The sun had set a few minutes back. The sky was filled with a reddish glow. At this sunset, he felt that it was humanity that had sunk into devilish darkness and the reddish glow in the sky was the blood of humanity spilling all over the sky from earth. With tired steps, he walked back to his chair and settled down. It was the 9th of August 1945. Three days back, he had been torn apart when he had heard on the radio that America had dropped an atom bomb on the Japanese city, Hiroshima. Today, within three days, another bomb was dropped on another city, Nagasaki; and, lakhs of people had been killed. He had heard that the blast released so much energy that it had paled all past destructions in comparison and death had played out a pitiable dance of destruction. The flames that broke out of the bomb were burning, melting and exploding buildings. Scared of the heat of the bomb, people had jumped into lakes and rivers, but the water was boiling, and the people too were burnt and killed. The animals in the water were already boiled to death. Animals, trees, herbs, fragrant flowering plants were all turned into ashes. The atomic energy destruction had just not stopped there. It had entered the atmosphere there and had spread radiation that would affect people for generations to come and would also ring about destructive irreversible biological changes in animals and plants. As the news of the atomic attack reached Einstein, and he became aware of the glaring horror of the abuse of atomic energy, his distress and restlessness knew no bounds. He could not control himself and picked up his violin to turn his mind on to other things. While playing the violin, his heart was filled with an ocean of agony and tears just continued streaming uncontrollably out of his eyes.\n\nWhat did Einstein associate the red glow in the sky with?",
+   "options": [
+    "The blast of bombs",
+    "The agony of war",
+    "The setting sun",
+    "The blood of humanity"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "In the following items, each passage consists of six sentences. The first sentence (S1) and the final sentence (S6) are given. The middle four sentences in each have been removed and jumbled up. These are labelled P, Q, R and S. You are required to find out the proper sequence of the four sentences and mark accordingly on the Answer Sheet. S1: A devastating earthquake had hit Mexico city. P: Fifty more were later judged dangerously close to falling. Q: The quake's force was measured at 7.8 on the Richter scale. R: In four chaotic minutes, an estimated 250 buildings collapsed in downtown Mexico city. S: It was the world's most severe quake since the quake in Chile last March. S6: The condition of 1000 others was reported unsafe.",
+   "options": [
+    "SRPQ",
+    "QSRP",
+    "PQSR",
+    "RPQS"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following items, each passage consists of six sentences. The first sentence (S1) and the final sentence (S6) are given. The middle four sentences in each have been removed and jumbled up. These are labelled P, Q, R and S. You are required to find out the proper sequence of the four sentences and mark accordingly on the Answer Sheet. S1: Pasteur began his fruitful scientific investigations when he was Professor of Chemistry at Strasburg. P: He also found how germs causing changes in materials could be controlled by heat. Q: He made a thorough study of the wine industry in France. R: He thus saved the wine industry from ruin by his work. S: After careful and extensive investigation he produced the germ theory of fermentation. S6: The pasteurization process which he prescribed for wine and beer is used now to safeguard milk too",
+   "options": [
+    "PQRS",
+    "QPSR",
+    "SQPR",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following items, each passage consists of six sentences. The first sentence (S1) and the final sentence (S6) are given. The middle four sentences in each have been removed and jumbled up. These are labelled P, Q, R and S. You are required to find out the proper sequence of the four sentences and mark accordingly on the Answer Sheet. S1: It was in 264 B.C. that the great struggle between Rome and Carthage, the Punic Wars began. P: It gradually developed into a struggle for the possession of Sicily. Q: The advantage of the sea was at first with the Carthagians. R: The First Punic War began in that year about the pirates of Messina. S: They had great fighting ships of what was hitherto an unheard-of size. S6: But the Romans, with extraordinary energy, set themselves to outbuild the Carthagians.",
+   "options": [
+    "RQSP",
+    "RPQS",
+    "PRSQ",
+    "QSPR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following items, each passage consists of six sentences. The first sentence (S1) and the final sentence (S6) are given. The middle four sentences in each have been removed and jumbled up. These are labelled P, Q, R and S. You are required to find out the proper sequence of the four sentences and mark accordingly on the Answer Sheet. S1: Happiness, after all, is an inner state of mind. P: Some of the most miserable persons I have come across in my life are rich. Q: It is little dependent on outside environment. R: Happiness has very little to do, for instance, with whether you are rich or not rich. S: It is true that poverty makes one miserable in a very acute way. S6: My point is that it is not wealth but coordination of one's thought and action which removes inner conflicts.",
+   "options": [
+    "SPQR",
+    "QPSR",
+    "RSPQ",
+    "QRSP"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate choice When you try to be you altogether cease to be useful.",
+   "options": [
+    "facetious",
+    "fastidious",
+    "fortuitous",
+    "frugal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Fill in the blank with the most appropriate choice He was referring to my counter-argument about the of low-carbohydrate diets.",
+   "options": [
+    "efficacy",
+    "elegy",
+    "entitlement",
+    "eulogy"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "But does not the past those of us who are Preachers and Teachers?",
+   "options": [
+    "abate",
+    "adulterate",
+    "admonish",
+    "aggrandize"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "‘Fill in the blank with the most appropriate choice The incredibly response would need a billboard, not a placard, for presentation.",
+   "options": [
+    "copious",
+    "convoluted",
+    "craven",
+    "credulous"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2-x4/q094.png",
+   "chapter": "T3"
+  },
+  {
+   "q": "Choose the appropriate word to fill in the blank: The man seems because he frequently laughs loudly for no reason.",
+   "options": [
+    "happy",
+    "cheerful",
+    "abnormal",
+    "admirable"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Language is not a cultural artifact that we learn the way we learn to tell time or how the federal government works. Instead, it is a distinct piece of the biological makeup of our brains. Language is a complex, specialized skill, which develops in the child spontaneously, without conscious effort or formal instruction, is deployed without awareness of its underlying logic, is qualitatively the same in every individual, and is distinct from more general abilities to process information or behave intelligently. For these reasons some cognitive scientists have described language as a psychological faculty, a mental organ, a neural system, and a computational module. But I prefer the admittedly quaint term “instinct”. It conveys the idea that people know how to talk in more or less the sense that spiders know how to spin webs. Web-spinning was not invented by some unsung spider genius and does not depend on having had the right education or on having an aptitude for architecture or the construction trades. Rather, spiders spin spider webs because they have spider brains, which give them the urge to spin and the competence to succeed. Although there are differences between webs and words, I will encourage you to see language in this way, for it helps to make sense of the phenomena we will explore. Thinking of language as an instinct inverts the popular wisdom, especially as it has been passed down in the canon of the humanities and social sciences. Language is no more a cultural invention than is upright posture. It is not a manifestation of a general capacity to use symbols: a three-year-old, we shall see, is a grammatical genius, but is quite incompetent at the visual arts, religious iconography, traffic signs, and the other staples of the semiotics curriculum. Though language is a magnificent ability unique to Homo sapiens among living species, it does not call for sequestering the study of humans from the domain of biology, for a magnificent ability unique to a particular living species is far from unique in the animal kingdom. Some kinds of bats home in on flying insects using Doppler sonar. Some kinds of migratory birds navigate thousands of miles by calibrating the positions of the constellations against the time of day and year. In nature’s talent show, we are simply a species of primate with our own act, a knack for communicating information about who did what to whom by modulating the sounds we make when we exhale. Once you begin to look at language not as the ineffable essence of human uniqueness but as a biological adaptation to communicate information, it is no longer as tempting to see language as an insidious shaper of thought, and, we shall see, it is not. Moreover, seeing language as one of nature’s engineering marvels — an organ with “that perfection of structure and co-adaptation which justly excites our admiration,” in Darwin’s words — given us a new respect for your ordinary Joe and the much-maligned English language (or any language). The complexity of language, from the scientist’s point of view, is part of our biological birthright; it is not something that parents teach their children or something that must be elaborated in school — as Oscar Wilde said, “Education is an admirable thing, but it is well to remember from time to time that nothing that is worth knowing can be taught.” A preschooler’s tacit knowledge of grammar is more sophisticated than the thickest style manual or the most state-of-the-art computer language system, and the same applies to all healthy human beings, even the notorious syntax-fracturing professional athlete and the, you know, like, inarticulate teenage skateboarder. Finally, since language is the product of a well-engineered biological instinct, we shall see that it is not the nutty barrel of monkeys that entertainer-columnists make it out to be.\n\nWhat can be inferred from the author's discussion of spiders spinning webs in comparison to humans learning language?",
+   "options": [
+    "Language, like web-spinning, is a skill acquired through education.",
+    "Both web-spinning in spiders and language acquisition in humans are instinctual processes.",
+    "Language requires formal instruction while web-spinning is purely instinctive.",
+    "Web-spinning is more complex than human language."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Language is not a cultural artifact that we learn the way we learn to tell time or how the federal government works. Instead, it is a distinct piece of the biological makeup of our brains. Language is a complex, specialized skill, which develops in the child spontaneously, without conscious effort or formal instruction, is deployed without awareness of its underlying logic, is qualitatively the same in every individual, and is distinct from more general abilities to process information or behave intelligently. For these reasons some cognitive scientists have described language as a psychological faculty, a mental organ, a neural system, and a computational module. But I prefer the admittedly quaint term “instinct”. It conveys the idea that people know how to talk in more or less the sense that spiders know how to spin webs. Web-spinning was not invented by some unsung spider genius and does not depend on having had the right education or on having an aptitude for architecture or the construction trades. Rather, spiders spin spider webs because they have spider brains, which give them the urge to spin and the competence to succeed. Although there are differences between webs and words, I will encourage you to see language in this way, for it helps to make sense of the phenomena we will explore. Thinking of language as an instinct inverts the popular wisdom, especially as it has been passed down in the canon of the humanities and social sciences. Language is no more a cultural invention than is upright posture. It is not a manifestation of a general capacity to use symbols: a three-year-old, we shall see, is a grammatical genius, but is quite incompetent at the visual arts, religious iconography, traffic signs, and the other staples of the semiotics curriculum. Though language is a magnificent ability unique to Homo sapiens among living species, it does not call for sequestering the study of humans from the domain of biology, for a magnificent ability unique to a particular living species is far from unique in the animal kingdom. Some kinds of bats home in on flying insects using Doppler sonar. Some kinds of migratory birds navigate thousands of miles by calibrating the positions of the constellations against the time of day and year. In nature’s talent show, we are simply a species of primate with our own act, a knack for communicating information about who did what to whom by modulating the sounds we make when we exhale. Once you begin to look at language not as the ineffable essence of human uniqueness but as a biological adaptation to communicate information, it is no longer as tempting to see language as an insidious shaper of thought, and, we shall see, it is not. Moreover, seeing language as one of nature’s engineering marvels — an organ with “that perfection of structure and co-adaptation which justly excites our admiration,” in Darwin’s words — given us a new respect for your ordinary Joe and the much-maligned English language (or any language). The complexity of language, from the scientist’s point of view, is part of our biological birthright; it is not something that parents teach their children or something that must be elaborated in school — as Oscar Wilde said, “Education is an admirable thing, but it is well to remember from time to time that nothing that is worth knowing can be taught.” A preschooler’s tacit knowledge of grammar is more sophisticated than the thickest style manual or the most state-of-the-art computer language system, and the same applies to all healthy human beings, even the notorious syntax-fracturing professional athlete and the, you know, like, inarticulate teenage skateboarder. Finally, since language is the product of a well-engineered biological instinct, we shall see that it is not the nutty barrel of monkeys that entertainer-columnists make it out to be.\n\nWhich of the following, if true, would most strengthen the author’s argument that language is an instinct rather than a cultural construct?",
+   "options": [
+    "Studies show that children learn languages faster when taught by parents in a structured setting.",
+    "New research reveals that young children across various cultures develop complex grammatical skills without formal instruction.",
+    "Evidence shows that different cultures have completely different systems of communication, implying that language is culture-dependent.",
+    "Research suggests that artistic abilities and language development are correlated in early childhood."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Language is not a cultural artifact that we learn the way we learn to tell time or how the federal government works. Instead, it is a distinct piece of the biological makeup of our brains. Language is a complex, specialized skill, which develops in the child spontaneously, without conscious effort or formal instruction, is deployed without awareness of its underlying logic, is qualitatively the same in every individual, and is distinct from more general abilities to process information or behave intelligently. For these reasons some cognitive scientists have described language as a psychological faculty, a mental organ, a neural system, and a computational module. But I prefer the admittedly quaint term “instinct”. It conveys the idea that people know how to talk in more or less the sense that spiders know how to spin webs. Web-spinning was not invented by some unsung spider genius and does not depend on having had the right education or on having an aptitude for architecture or the construction trades. Rather, spiders spin spider webs because they have spider brains, which give them the urge to spin and the competence to succeed. Although there are differences between webs and words, I will encourage you to see language in this way, for it helps to make sense of the phenomena we will explore. Thinking of language as an instinct inverts the popular wisdom, especially as it has been passed down in the canon of the humanities and social sciences. Language is no more a cultural invention than is upright posture. It is not a manifestation of a general capacity to use symbols: a three-year-old, we shall see, is a grammatical genius, but is quite incompetent at the visual arts, religious iconography, traffic signs, and the other staples of the semiotics curriculum. Though language is a magnificent ability unique to Homo sapiens among living species, it does not call for sequestering the study of humans from the domain of biology, for a magnificent ability unique to a particular living species is far from unique in the animal kingdom. Some kinds of bats home in on flying insects using Doppler sonar. Some kinds of migratory birds navigate thousands of miles by calibrating the positions of the constellations against the time of day and year. In nature’s talent show, we are simply a species of primate with our own act, a knack for communicating information about who did what to whom by modulating the sounds we make when we exhale. Once you begin to look at language not as the ineffable essence of human uniqueness but as a biological adaptation to communicate information, it is no longer as tempting to see language as an insidious shaper of thought, and, we shall see, it is not. Moreover, seeing language as one of nature’s engineering marvels — an organ with “that perfection of structure and co-adaptation which justly excites our admiration,” in Darwin’s words — given us a new respect for your ordinary Joe and the much-maligned English language (or any language). The complexity of language, from the scientist’s point of view, is part of our biological birthright; it is not something that parents teach their children or something that must be elaborated in school — as Oscar Wilde said, “Education is an admirable thing, but it is well to remember from time to time that nothing that is worth knowing can be taught.” A preschooler’s tacit knowledge of grammar is more sophisticated than the thickest style manual or the most state-of-the-art computer language system, and the same applies to all healthy human beings, even the notorious syntax-fracturing professional athlete and the, you know, like, inarticulate teenage skateboarder. Finally, since language is the product of a well-engineered biological instinct, we shall see that it is not the nutty barrel of monkeys that entertainer-columnists make it out to be.\n\nWhich of the following, if true, would most weaken the author’s claim that language is a biological instinct?",
+   "options": [
+    "Researchers discover that children in isolated cultures with minimal exposure to language struggle to develop complex linguistic skills.",
+    "New evidence shows that formal language instruction accelerates the development of grammatical accuracy in children.",
+    "Studies find that language ability is correlated with general intelligence and cognitive skills.",
+    "Anthropologists find that certain tribal societies have no written language but are still able to communicate effectively through speech."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Language is not a cultural artifact that we learn the way we learn to tell time or how the federal government works. Instead, it is a distinct piece of the biological makeup of our brains. Language is a complex, specialized skill, which develops in the child spontaneously, without conscious effort or formal instruction, is deployed without awareness of its underlying logic, is qualitatively the same in every individual, and is distinct from more general abilities to process information or behave intelligently. For these reasons some cognitive scientists have described language as a psychological faculty, a mental organ, a neural system, and a computational module. But I prefer the admittedly quaint term “instinct”. It conveys the idea that people know how to talk in more or less the sense that spiders know how to spin webs. Web-spinning was not invented by some unsung spider genius and does not depend on having had the right education or on having an aptitude for architecture or the construction trades. Rather, spiders spin spider webs because they have spider brains, which give them the urge to spin and the competence to succeed. Although there are differences between webs and words, I will encourage you to see language in this way, for it helps to make sense of the phenomena we will explore. Thinking of language as an instinct inverts the popular wisdom, especially as it has been passed down in the canon of the humanities and social sciences. Language is no more a cultural invention than is upright posture. It is not a manifestation of a general capacity to use symbols: a three-year-old, we shall see, is a grammatical genius, but is quite incompetent at the visual arts, religious iconography, traffic signs, and the other staples of the semiotics curriculum. Though language is a magnificent ability unique to Homo sapiens among living species, it does not call for sequestering the study of humans from the domain of biology, for a magnificent ability unique to a particular living species is far from unique in the animal kingdom. Some kinds of bats home in on flying insects using Doppler sonar. Some kinds of migratory birds navigate thousands of miles by calibrating the positions of the constellations against the time of day and year. In nature’s talent show, we are simply a species of primate with our own act, a knack for communicating information about who did what to whom by modulating the sounds we make when we exhale. Once you begin to look at language not as the ineffable essence of human uniqueness but as a biological adaptation to communicate information, it is no longer as tempting to see language as an insidious shaper of thought, and, we shall see, it is not. Moreover, seeing language as one of nature’s engineering marvels — an organ with “that perfection of structure and co-adaptation which justly excites our admiration,” in Darwin’s words — given us a new respect for your ordinary Joe and the much-maligned English language (or any language). The complexity of language, from the scientist’s point of view, is part of our biological birthright; it is not something that parents teach their children or something that must be elaborated in school — as Oscar Wilde said, “Education is an admirable thing, but it is well to remember from time to time that nothing that is worth knowing can be taught.” A preschooler’s tacit knowledge of grammar is more sophisticated than the thickest style manual or the most state-of-the-art computer language system, and the same applies to all healthy human beings, even the notorious syntax-fracturing professional athlete and the, you know, like, inarticulate teenage skateboarder. Finally, since language is the product of a well-engineered biological instinct, we shall see that it is not the nutty barrel of monkeys that entertainer-columnists make it out to be.\n\nWhat is the tone of the author in the passage?",
+   "options": [
+    "Critical and dismissive",
+    "Analytical and respectful",
+    "Passionate and emotional",
+    "Sarcastic and humorous"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Language is not a cultural artifact that we learn the way we learn to tell time or how the federal government works. Instead, it is a distinct piece of the biological makeup of our brains. Language is a complex, specialized skill, which develops in the child spontaneously, without conscious effort or formal instruction, is deployed without awareness of its underlying logic, is qualitatively the same in every individual, and is distinct from more general abilities to process information or behave intelligently. For these reasons some cognitive scientists have described language as a psychological faculty, a mental organ, a neural system, and a computational module. But I prefer the admittedly quaint term “instinct”. It conveys the idea that people know how to talk in more or less the sense that spiders know how to spin webs. Web-spinning was not invented by some unsung spider genius and does not depend on having had the right education or on having an aptitude for architecture or the construction trades. Rather, spiders spin spider webs because they have spider brains, which give them the urge to spin and the competence to succeed. Although there are differences between webs and words, I will encourage you to see language in this way, for it helps to make sense of the phenomena we will explore. Thinking of language as an instinct inverts the popular wisdom, especially as it has been passed down in the canon of the humanities and social sciences. Language is no more a cultural invention than is upright posture. It is not a manifestation of a general capacity to use symbols: a three-year-old, we shall see, is a grammatical genius, but is quite incompetent at the visual arts, religious iconography, traffic signs, and the other staples of the semiotics curriculum. Though language is a magnificent ability unique to Homo sapiens among living species, it does not call for sequestering the study of humans from the domain of biology, for a magnificent ability unique to a particular living species is far from unique in the animal kingdom. Some kinds of bats home in on flying insects using Doppler sonar. Some kinds of migratory birds navigate thousands of miles by calibrating the positions of the constellations against the time of day and year. In nature’s talent show, we are simply a species of primate with our own act, a knack for communicating information about who did what to whom by modulating the sounds we make when we exhale. Once you begin to look at language not as the ineffable essence of human uniqueness but as a biological adaptation to communicate information, it is no longer as tempting to see language as an insidious shaper of thought, and, we shall see, it is not. Moreover, seeing language as one of nature’s engineering marvels — an organ with “that perfection of structure and co-adaptation which justly excites our admiration,” in Darwin’s words — given us a new respect for your ordinary Joe and the much-maligned English language (or any language). The complexity of language, from the scientist’s point of view, is part of our biological birthright; it is not something that parents teach their children or something that must be elaborated in school — as Oscar Wilde said, “Education is an admirable thing, but it is well to remember from time to time that nothing that is worth knowing can be taught.” A preschooler’s tacit knowledge of grammar is more sophisticated than the thickest style manual or the most state-of-the-art computer language system, and the same applies to all healthy human beings, even the notorious syntax-fracturing professional athlete and the, you know, like, inarticulate teenage skateboarder. Finally, since language is the product of a well-engineered biological instinct, we shall see that it is not the nutty barrel of monkeys that entertainer-columnists make it out to be.\n\nWhat is the central idea of the passage?",
+   "options": [
+    "Language is a cultural invention that humans develop through formal education and instruction.",
+    "Language is an innate biological instinct that develops naturally in humans, similar to other instinctual behaviors in animals.",
+    "Language is a product of general intelligence and cognitive development.",
+    "Language is a manifestation of a broader symbolic system that humans develop as part of cultural growth."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  }
+ ]
+}

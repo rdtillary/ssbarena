@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT I 2025 · 22 Jan Shift 1 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 50,
+ "questions": [
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Keep one's word.",
+   "options": [
+    "To hide something",
+    "Do not say any word",
+    "To keep one's promise",
+    "Keep talking"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Parts of the following sentence have been given as options. Select the option that contains an error. One of the student forgot to submit one of the assignments, causing concern among the faculty members.",
+   "options": [
+    "to submit one of the assignments",
+    "One of the student forgot",
+    "causing concern among the faculty members",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The word opposite in meaning to 'Eminent' is ____________.",
+   "options": [
+    "Unimportant",
+    "Important",
+    "Very important",
+    "Useless"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Choose the word nearest in meaning to the underlined word in the following sentence: He spoke impromptu on the occasion.",
+   "options": [
+    "eloquently",
+    "without preparation",
+    "without enthusiasm",
+    "with great force"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. Neither teachers or the principal revolted against the new education policy.",
+   "options": [
+    "the new education policy.",
+    "the principal revolted against",
+    "No error",
+    "Neither teachers or"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Direction: Choose the word opposite in meaning to the given word. ABUNDANT",
+   "options": [
+    "Short",
+    "Limited",
+    "Petty",
+    "Meagre"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction: Select the appropriate synonym for the underlined word. There are actually many different versions of \"Cinderella.\"",
+   "options": [
+    "Problems",
+    "Features",
+    "Variations",
+    "Signals"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction: Select the most appropriate option to fill in the blank. What customs officials are asking for are not things that their own personal titles.",
+   "options": [
+    "advocate",
+    "accede",
+    "acerbic",
+    "aggrandize"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In each of the following questions, a sentence has been broken into parts and the parts have been scrambled and numbered. Choose the correct order of these parts from the given alternatives. I. in a masterly way II. Munshi Premchand’s works, especially fiction, III. have been analysed and critiqued IV. in the next chapter",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q009.png",
+   "chapter": "T6"
+  },
+  {
+   "q": "Direction: Select the one which is synonymous with the bold/underlined word: He is facing charges of grand theft by embezzlement and forgery.",
+   "options": [
+    "Dominating",
+    "Authentic",
+    "Counterfeit",
+    "Extensive"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Direction : In the following sentence choose the antonym to the underlined word: We should strive for the country's development.",
+   "options": [
+    "Retrogression",
+    "Transgression",
+    "Impurity",
+    "Progress"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Out of the four alternatives, choose the one which can be substituted for the given phrase. The part of a theatre stage in front of the curtain.",
+   "options": [
+    "Proscenium",
+    "Honorarium",
+    "Pandemonium",
+    "Opprobrium"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the pair that best expresses the relationship similar to that expressed in the pair given below: Doctor : Hospital",
+   "options": [
+    "Advocate : Paint",
+    "Scientist : Laboratory",
+    "Mechanic : Court",
+    "Artist : Case"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Select the most appropriate option to fill in the blank. Slightly bitter oranges to remove the red color which covers their skins.",
+   "options": [
+    "grace",
+    "grate",
+    "great",
+    "grade"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the given question, there is a sentence of which some parts have been jumbled up. Rearrange these parts which are labelled P, Q, R and S to produce the correct sentence. Choose the proper sequence. School closures P: education at home Q: parents in charge of R: have left many S: overseeing their children’s",
+   "options": [
+    "RPQS",
+    "QSRP",
+    "RQSP",
+    "PSRQ"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. To call in question",
+   "options": [
+    "Show indifference",
+    "Take a resolute stand",
+    "Challenge",
+    "Dislike the arrangement"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the pair that best expresses the relationship similar to that expressed in the pair given below: Human : Mammals",
+   "options": [
+    "Whale : Reptiles",
+    "Snake : Amphibians",
+    "Frog : Aquatic",
+    "Crocodile : Reptiles"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Direction: Identify the segment that contains a grammatical error. If there is no error, select 'No error.' The NCGG has been / set up to assist in / bring about governance reforms through studies.",
+   "options": [
+    "set up to assist in",
+    "bring about governance reforms through studies.",
+    "The NCGG has been",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Choose the incorrectly spelt word.",
+   "options": [
+    "Brinjal",
+    "Mouse",
+    "Sliede",
+    "Blink"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q019.png",
+   "chapter": "T2"
+  },
+  {
+   "q": "Rearrange the parts of the sentence in correct order. The absence of P. data on the migrant workers was Q. formulating effective policy decisions and R. preventing the governments from S. strategies for the welfare of migrant workers",
+   "options": [
+    "QPRS",
+    "RPQS",
+    "PSRQ",
+    "PRQS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Get the picture",
+   "options": [
+    "To control something",
+    "To understand what’s happening",
+    "To buy something",
+    "To watch with own eyes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the correctly spelt word.",
+   "options": [
+    "HEIRARCHY",
+    "APPAULLING",
+    "PESTILLENTIAL",
+    "MALODOROUS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. The government has failed (1) / to clear the misconceptions (2) / between the people (3) /. No error (4) 1; 2 2. A 3. 4 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q023.png",
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. People were quite prepared that day the demolition of the Supertech Twin Towers in NOIDA.",
+   "options": [
+    "at",
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Read the following passage carefully and answer the question given below: Firefighters are often asked to speak to school and community groups about the importance of fire safety, particularly fire prevention and detection. Because smoke detectors reduce the risk of dying in a fire by half, firefighters often provide audiences with information on how to install these protective devices in their homes. Specially, they tell them these things: A smoke detector should be placed on each floor of a home. While sleeping people are in particular danger of an emergent fire, and there must be a detector outside each sleeping area. A good site for a detector would be a hallway that runs between living spaces and bedrooms. Because of the dead-air space that might be missed by turbulent hot air bouncing around above a fire, smoke detectors should be installed either on the ceiling at least four inches from the nearest wall, or high on a wall at least four, but no further than twelve inches from the ceiling. Detectors should not be mounted near windows, exterior doors, or other places where drafts might direct the smoke away from the unit. Nor should they be placed in kitchens and garages, where cooking and gas fumes are likely to cause false alarms. What is the main focus of this passage?",
+   "options": [
+    "How firefighters carry out their responsibilities.",
+    "The proper installation of home smoke detectors",
+    "The detection of dead-air space on walls and ceiling",
+    "How smoke detectors prevent fires in homes."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Where a smoke detector must always be placed?",
+   "options": [
+    "outside at least one of the bedrooms on any levels of the home.",
+    "outside all bedrooms in a home.",
+    "in all hallways of a home.",
+    "in kitchens where fires are most likely to start."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Why a smoke detector should not be installed near a window?",
+   "options": [
+    "Outside fumes may trigger a false alarm.",
+    "A draft may create dead-air space.",
+    "A draft may pull smoke away from from the detector.",
+    "Outsider noise may muffle the should of the detector."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q027.png",
+   "chapter": "T4"
+  },
+  {
+   "q": "Read the passage and answer the questions that follow. In 1864 the Northern Territory was added to the dominion of South Australia, (X)__ from Adelaide, an expedition was despatched by sea to the shores of Van Diemen’s Gulf, to form a new settlement. After many difficulties, caused chiefly (Y)__ the disputes between the first Government Resident, or Superintendent, and the officers under him, a branch colony was successfully founded (Z)__ Port Darwin, opposite Melville Island. Select the most appropriate word from the options against___(X)___",
+   "options": [
+    "and",
+    "from",
+    "through",
+    "for"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q028.png",
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate word from the options against__(Y)___",
+   "options": [
+    "for",
+    "by",
+    "at",
+    "from"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate word from the options against___(Z)___",
+   "options": [
+    "at",
+    "in",
+    "from",
+    "for"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Two taps A and B can fill a tank alone in 6 hours and 9 hours respectively while a third tap C alone can empty the same tank in 18 hours. If all the three taps are opened together, then in how many hours the tank will be filled?",
+   "options": [
+    "5 hours",
+    "3.5 hours",
+    "6 hours",
+    "4.5 hours"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Ajay and Vijay can do a work in 25 days and 40 days respectively. They start the work together, but Ajay left after some days and Vijay finished the remaining work in 27 days. After how many days did Ajay leave?",
+   "options": [
+    "7 days",
+    "10 days",
+    "6 days",
+    "5 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A, Band C enter into a partnership with their capital in the ratio 2 : 3 3 é. After 4 months A increased his capital by 50%, B increased his capital by 25% and C decreased his capital by 20%. At the end of a year, there was a profit of Rs. 7800. What is the share of B in the profit?",
+   "options": [
+    "Rs. 2560",
+    "Rs. 4200",
+    "Rs. 3500",
+    "Rs. 3700"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A train takes 11 seconds and 10 seconds to cross 2 men who are walking in the same direction of the train at the speed of 6 km/hr and 5 km/hr respectively. Find the speed of the train.",
+   "options": [
+    "16 km/hr",
+    "200 km/hr",
+    "18 km/hr",
+    "17 km/hr"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The rectangular park with a length and breadth of 180 m & 120 m respectively, is maintained in a circular field. The area of the circular field excluding the park is 40000 metre square. Find the radius of the field.",
+   "options": [
+    "120m",
+    "140m",
+    "130m",
+    "160m"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "In a class of 45 students, the ratio of the number of boys and girls is 4 : 5. The average score of boys in mathematics is 78. If the average score of all the students in the class in mathematics is 76, then what is the average score of girls in mathematics? iif 73.6 2. 71.8 3. 72.4 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q036.png",
+   "chapter": "U3"
+  },
+  {
+   "q": "A bag contains 5 red, 8 black balls and 7 blue balls. A ball is drawn at random from the bag. Find the probability that the ball drawn is red or blue .",
+   "options": [
+    "2/5",
+    "3/5",
+    "4/5",
+    "3/4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of money becomes 3 times of itself in 5 year at compound interest, then find in how many years this sum becomes 9 times at the same rate of interest?",
+   "options": [
+    "5 years",
+    "10 years",
+    "6 years",
+    "9 years"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A square park having a side 20 m has two roads each 2 m wide running in the middle of it and parallel to its length and breath. What will be cost of gravelling the path at the rate of Rs. 100/m??",
+   "options": [
+    "Rs. 7,200",
+    "Rs. 7,600",
+    "Rs. 8,800",
+    "Rs. 8,400"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "What is the least number added to 2483 so that it is completely divisible by 3, 4, 5 and 6? L., 37 2. 23 3. 22 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q040.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A milk vendor purchases pure milk at Rs. 10 per litre. The dishonest vendor mixes the 250ml of water for every one litre of pure milk. Find the percentage gain if he sells the mixture at Rs. 12 per litre.",
+   "options": [
+    "44%",
+    "50%",
+    "55%",
+    "52%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a Lewis showroom, an offer is running “Buy 9 shirts get 3 shirts free”. How much percent discount is there?",
+   "options": [
+    "12.5%",
+    "13.5%",
+    "25%",
+    "27%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Anu spends 90% of her income. If her expenditure increase by 25% and saving increase by 30%, then by what percent does her salary increase?",
+   "options": [
+    "20%",
+    "22.5%",
+    "24%",
+    "25.5%"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A person invested a total of Rs. 57,500 at 4%, 5% and 8% per annum simple interest. At the end of the year, he received equal interest in all the three cases. The amount invested at 5% was:",
+   "options": [
+    "Rs. 20,000",
+    "Rs. 25,000",
+    "Rs. 37,500",
+    "Rs. 20,750"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A shopkeeper buys an article for Rs. 360. He wants to make a gain of 25% on it after a discount of 10%. The marked price is",
+   "options": [
+    "Rs. 450",
+    "Rs. 500",
+    "Rs. 460",
+    "Rs. 486"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "In a 56 litres mixture, milk and water are in ratio 5 : 2. Some amount of milk is added to that mixture so that the ratio of milk and water becomes 7 : 2. Find the amount of milk in the final mixture.",
+   "options": [
+    "56 litre",
+    "48 liter",
+    "64 litre",
+    "72 litre"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A tap can fill a tank in 10 hours. After filling half the tank, four more similar taps are opened. What is the total time taken to fill the tank completely?",
+   "options": [
+    "5 hours 45 minutes",
+    "6 hours",
+    "5 hours 48 minutes",
+    "6 hours 45 minutes"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Two numbers A and B are such that the sum of 5% of A and 4% of B is 2/3\" of the sum of 6% of A and 8% of B. The ratio A:B is 1 4:3 2. 3:4 3. 1:1 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q048.png",
+   "chapter": "U2"
+  },
+  {
+   "q": "Two persons A and B are travelling with the speeds of ratio 3 : 4. A takes 30 minutes more time than B to reach the distance. Then find the time taken by A to reach the distance.",
+   "options": [
+    "2 Hours",
+    "1 Hour",
+    "4 Hours",
+    "3 Hours"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "What is the correct descending order of the following ratios? 35, 7=1 =p» 2",
+   "options": [
+    "11/20 > 17/30 > 27/50 > 7/15",
+    "17/30 > 11/20 > 27/50 > 7/15",
+    "17/30 > 27/50 > 11/20 > 7/15",
+    "7/15 > 11/20 > 27/50 >17/30"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Who is the 28th Chief of the Air Staff of India?",
+   "options": [
+    "Air Chief Marshal Rakesh Kumar Singh Bhadauria",
+    "Air Chief Marshal Vivek Ram Chaudhari",
+    "Air Chief Marshal Amar Preet Singh",
+    "Air Chief Marshal Anil Khosla"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following countries is a member of OPEC (Organization of the Petroleum Exporting Countries)?",
+   "options": [
+    "Brazil",
+    "India",
+    "The Democratic Republic of the Congo",
+    "Japan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following plantations are found in the tropical regions of the world ? (A) Rubber in Malaysia (B) Coffee in Brazil (C) Tea in India (D) Maize in Canada",
+   "options": [
+    "Only (A) and (C)",
+    "only (A), (B) and (C)",
+    "Only (A), (C) and (D)",
+    "Only (B), (C) and (D)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Article 368 of the Indian Constitution provides for how many types of amendments to the Constitution?",
+   "options": [
+    "One",
+    "Five",
+    "Seven",
+    "Two"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Which of the following is not a member of the United Nations (UNO) ?",
+   "options": [
+    "Taiwan",
+    "Montenegro",
+    "Macedonia",
+    "East Timor"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Match the following (List-1 with List-2) with the help of the code given in the image.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q056.png",
+   "chapter": "S6"
+  },
+  {
+   "q": "Which disease is also known as Hansen’s disease?",
+   "options": [
+    "Leprosy",
+    "Diarrhoea",
+    "Plague",
+    "Cholera"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Shankh Air, by Shankh Aviation, received a No Objection Certificate from Civil Aviation Ministry to start operations. The airline will operate Boeing 737-800NG aircraft, focusing on inter- and intra-state routes from hubs in and",
+   "options": [
+    "Delhi and Mumbai",
+    "Bengaluru and Hyderabad",
+    "Jaipur and Ahmedabad",
+    "Lucknow and Noida"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which types of pollution is responsible for Acid rains?",
+   "options": [
+    "Soil pollution",
+    "Air pollution",
+    "Water pollution",
+    "Noise pollution"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Konkan naval exercise is conducted between which two countries?",
+   "options": [
+    "India-Bangladesh",
+    "India-Sri Lanka",
+    "India-United Kingdom",
+    "India-China"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Air Force Commanders' Conference was held at which place?",
+   "options": [
+    "Lucknow",
+    "New Delhi",
+    "Mumbai",
+    "Pune"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "In which Indian state did the game of polo originated?",
+   "options": [
+    "Meghalaya",
+    "Rajasthan",
+    "Manipur",
+    "Punjab"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following is a Legal Tender in India?",
+   "options": [
+    "Government security",
+    "Commercial bills",
+    "Coins issued by the Government of India",
+    "Cheques issued by a recognised company"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Where is the Headquarter of United Nations?",
+   "options": [
+    "London",
+    "New York",
+    "Geneva",
+    "New Delhi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "When was the Eden Gardens Stadium, Kolkata established?",
+   "options": [
+    "1875",
+    "1864",
+    "1854",
+    "1885"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who built Jantar Mantar', the famous observatory, in Delhi?",
+   "options": [
+    "Emperor Akbar",
+    "Aurangzeb",
+    "Maharaja Jai Singh",
+    "Maharajah Churaman"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Pangsau Pass in the Himalayas joins",
+   "options": [
+    "Sikkim to China",
+    "Himachal Pradesh to Tibet",
+    "Uttarakhand to Tibet",
+    "Arunachal Pradesh to Myanmar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the Pinaka multi-barrel rocket Launcher (MBRL): 1. It is an indigenously developed rocket system of India. 2. The maximum range of the Pinaka rockets exceeds 150 km. Which of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "The guided missile destroyer, ‘INS Surat' has recently been on the news. Under which project it was manufactured?",
+   "options": [
+    "PROJECT 17B",
+    "PROJECT 15A",
+    "PROJECT 75",
+    "PROJECT 15B"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Fruits stored in a cold chamber exhibit longer storage life because",
+   "options": [
+    "exposure to sunlight is prevented",
+    "concentration of carbon dioxide in the environment is increased",
+    "rate of respiration is decreased",
+    "there is an increase in humidity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "National Air Quality Index is a measure of which among the following pollutants?",
+   "options": [
+    "SO₂ and NO₂",
+    "CO and NH₃",
+    "Pb and PM (2.5, 10)",
+    "All of the above"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q071.png",
+   "chapter": "S4"
+  },
+  {
+   "q": "The interaction between the living organism with its environment is known as",
+   "options": [
+    "ecosystem",
+    "human environment",
+    "energy flow",
+    "food chain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The Women’s Asian Champions Trophy, 2024 took place in Rajgir, Bihar from 11th to 20th November 2024. What does the mascot 'Gudiya' for the Women’s Asian Champions Trophy, 2024 symbolize?",
+   "options": [
+    "Technological advancement and innovation",
+    "Resilience, strength, and natural heritage",
+    "Traditional crafts and cultural diversity",
+    "Economic development and sports tourism"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The indigenously developed Beyond Visual Range Air-to-Air Missile (BVRAAM) was successfully test-fired by the Indian Air Force in September 2018, the missile is named?",
+   "options": [
+    "Astra",
+    "Prahar",
+    "Brahmos",
+    "Dhanush"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What are the roles of the Chief of Defence Staff (CDS) as head of the Department of Military Affairs? 1. Chairs the Chiefs of Staff Committee on a permanent basis. 2. Hold operational command over all three Service Chiefs. 3. Serve as the main Military Advisor to the Defence Minister for tri-service issues. Select the correct answer using the code given below:",
+   "options": [
+    "1,2,and 3",
+    "land 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Direction (1-3): In the following question, select the related word from the given alternatives. PRAG : QTDK:: STOP: ?",
+   "options": [
+    "LMNP",
+    "BDFE",
+    "TVRT",
+    "QSTG"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the fifth letter cluster in the same way as the second letter cluster is related to the first letter cluster and the fourth letter cluster is related to the third letter cluster. PORTRAY : YARTROP : : CONCEPT : TRECNOC : : REGULAR: ?",
+   "options": [
+    "RRALUGE",
+    "RALUEGR",
+    "RALUGER",
+    "RAULGER"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that can replace the question mark (7?) in it. First row - 12, 7, 32 Second row - 17, 13, 33 Third row - 14, 8, ? (NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 - Operations on 13 such as adding/subtracting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is NOT allowed)",
+   "options": [
+    "38",
+    "35",
+    "43",
+    "42"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q078.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Eight girls A, B, C, D, E, F, G and H are sitting around a circular table facing towards the centre (not necessarily in the same order). A is second to the left of D. D is third to the left of E. C is third to the right of G. G is not the immediate neighbour of E. H is third to the right of B. B is second to the right of G. Who is sitting on the immediate right of F? lL oA 2. E 3. D 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q079.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Two statements are given followed by two conclusions numbered I and II. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: 1) All games are tournaments. 2) Some tournaments are matches. Conclusions: I. All games are matches. II. No game is a tournament.",
+   "options": [
+    "Only Conclusion I follows.",
+    "Neither Conclusion I nor II follows.",
+    "Both Conclusions I and II follow.",
+    "Only Conclusion II follows."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following diagram denotes the group of mother-nurse-teacher? I.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q081.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Find the missing number- Ts, tT; 13 2. 8 8. 11 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q082.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled letters to make a meaningful word and then select the one which is different. NADINI SUSRAIN FRIANCA NYUPODT",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "The following question figures follow a series pattern. Identify the correct figure among the answer figures which completes the series of the question figures.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q084.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the option that is related to the fourth figure in the same way as the first figure is related to the second figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q085.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the Venn diagram that best illustrates the relationship between the following classes. Electrical Appliance, Refrigerator, Freezer 2.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q086.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In the question given find the odd word from the given alternatives.",
+   "options": [
+    "Nephrology",
+    "Astrology",
+    "Ornithology",
+    "Entomology"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Identify the term that does not fit into the group -",
+   "options": [
+    "Kalahari",
+    "Sahara",
+    "Gobi",
+    "Sunderban"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "X introduces Y saying, \"He is the husband of the grand daughter of the father of my father.\" How is Y related to X?",
+   "options": [
+    "Brother",
+    "Son",
+    "Brother - in - law",
+    "Nephew"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A is the mother of B. B is the sister of C. C is the father of D. D is the brother of E. E is the husband of F. F is the sister of G. How is C related to F?",
+   "options": [
+    "Mother",
+    "Sister",
+    "Father",
+    "Husband's father"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Find the next number in the following series: 3, 15, 45, 101, 191, ?",
+   "options": [
+    "320",
+    "321",
+    "322",
+    "323"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 543, 518, 495, 474, 455, ?",
+   "options": [
+    "444",
+    "442",
+    "440",
+    "438"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q093.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of dots as in figure (X).",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q094.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the figure from among the given options that can logically replace the question mark (?) in the following series.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q095.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In any line Indra is 7th from left and Jaya is 5th from right. When they swap positions, Jaya is 19th from the right. Then what is the position of Indra from left?",
+   "options": [
+    "21st",
+    "19th",
+    "23rd",
+    "20th"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, if NATURE is coded as 'ERUTAN' and CIRCLE is coded as 'ELCRIC'\" then what will DANGER be coded as?",
+   "options": [
+    "RENAGD",
+    "REGNDA",
+    "RENGAD",
+    "REGNAD"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q097.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. Tiger : Cub :: Elephant : ?",
+   "options": [
+    "Foal",
+    "Calf",
+    "Puppy",
+    "Lamb"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In this question, two statements are given followed by two conclusions. Choose the conclusion(s) which best fit(s) logically. Statements: 1) All sides are lengths. 2) No length is breadth. Conclusions: I. All lengths are sides. II. No breadth is side.",
+   "options": [
+    "Only conclusion I follows",
+    "Both conclusions I and II follow",
+    "Only conclusion II follows",
+    "Neither conclusion I nor II follows"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the Venn diagram that best represents the relationship among the following classes: Cuisine, Italian, Language 2: Qo 35 4.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-1/q100.png",
+   "chapter": "V2"
+  }
+ ]
+}

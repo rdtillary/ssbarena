@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT II 2025 · 23 Aug Shift 1 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 45,
+ "questions": [
+  {
+   "q": "Consider the following information: Mountain – Continent: 1. Kilimanjaro – A. Africa; 2. Elbrus – B. Europe; 3. Denali – C. North America; 4. Mount Vinson – D. Antarctica. Select the correct option using the code below:",
+   "options": [
+    "1-A, 2-B, 3-C, 4-D",
+    "1-B, 2-A, 3-D, 4-C",
+    "1-C, 2-D, 3-B, 4-A",
+    "1-D, 2-C, 3-A, 4-B"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q001.png",
+   "chapter": "S2"
+  },
+  {
+   "q": "Consider the following statements regarding the tropical dry deciduous forest in India: (1) It is found in the regions, where rainfall is between 25 and 75 cm.. (2) They occur in an irregular wide strip running from the foot of the Himalayas. Select the correct answer from the code given below:",
+   "options": [
+    "(1) only",
+    "(2) only",
+    "Both (1) and (2)",
+    "Neither (1) nor (2)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Most of the asteroids in the Solar System are located between the orbits of the following planets:",
+   "options": [
+    "Mars and Jupiter",
+    "Jupiter and Saturn",
+    "Earth and Mars",
+    "Venus and Earth"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Consider the following statements regarding Exercise KHAAN QUEST: I. It is a bilateral military exercise between India and Mongolia that commenced in 2006. II. The 2025 edition marks the 22nd iteration of the exercise. III. The exercise is conducted under Chapter VII of the United Nations Charter. Which of the statements given above is/are correct?",
+   "options": [
+    "II and III only",
+    "I and II only",
+    "I and III only",
+    "I, II and III"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Lieutenant Commander has been appointed as an Aide-de-Camp (ADC) to President Droupadi Murmu, becoming the first woman officer from the Indian Navy to hold the prestigious position.",
+   "options": [
+    "Yashasvi Solanki",
+    "Manisha Padhi",
+    "Anju Srivastava",
+    "Shruti Mandal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following is not a member of South Asian Preferential Trade Agreement (SAPTA)?",
+   "options": [
+    "China",
+    "Maldives",
+    "Bangladesh",
+    "Nepal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Bengal was partitioned by Lord Curzon in 1905. In which year partition was annulled?",
+   "options": [
+    "1905",
+    "1909",
+    "1910",
+    "1911"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "As per Article 78, it is the duty of the Prime Minister to communicate all decisions of the Council of Ministers to whom?",
+   "options": [
+    "Chief Justice of India",
+    "Speaker of Lok Sabha",
+    "President",
+    "Vice President"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "In which military exercise did India participate for the first time in 2025?",
+   "options": [
+    "Malabar",
+    "RIMPAC",
+    "Cobra Gold",
+    "Talisman Sabre"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Nilgiri hills are spread across which Indian states?",
+   "options": [
+    "Uttar Pradesh, Madhya Pradesh, Rajasthan",
+    "Gujarat, Maharashtra, Goa",
+    "Karnataka, Kerala, Tamil Nadu",
+    "Andhra Pradesh, Telangana, Tamil Nadu"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which Indian state is set to get its first nuclear power plant under the National Nuclear Energy Mission?",
+   "options": [
+    "Gujarat",
+    "Tamil Nadu",
+    "Bihar",
+    "Maharashtra"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The \"Tomahawk Missile\", recently seen in the news, is best described as:",
+   "options": [
+    "A hypersonic ballistic missile developed by Russia.",
+    "A supersonic cruise missile developed by France.",
+    "A long-range, subsonic cruise missile developed by the United States.",
+    "An air-to-air missile developed jointly by India and Israel."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q012.png",
+   "chapter": "S5"
+  },
+  {
+   "q": "What is the unit of measuring astronomical distance?",
+   "options": [
+    "Light year",
+    "Angstrom",
+    "Weber",
+    "Lux"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which one of the following statements about Narasimhavarman I is correct?",
+   "options": [
+    "He was a Chalukya ruler who defeated the Pallavas at the Battle of Manimangalam.",
+    "He took the title Vatapikonda after defeating Pulakesin II and conquering Vatapi.",
+    "He was the founder of Nalanda Mahavihara and promoted only Buddhism in Kanchi.",
+    "He visited Sri Lanka as a Buddhist monk and built the Pancha Rathas temple there."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "BRICS is important in Global economy. Which of the following statement about BRICS is not correct?",
+   "options": [
+    "It represents more than 40 percent of the global population.",
+    "It represents around 24 percent of the World GDP.",
+    "It represents around 46 percent of Global trade.",
+    "First BRICS Summit was held in 2009 in Russia."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Consider the following regarding the Organisation of Islamic Cooperation (OIC): I. The Organisation of Islamic Cooperation (OIC) is composed of 57 member states and aims to contribute to international peace and security. II. India is a member of the Organisation of Islamic Cooperation (OIC). Which of the above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following type of medicine is used for treating indigestion ?",
+   "options": [
+    "Antiseptic",
+    "Antibiotic",
+    "Analgesic",
+    "Antacid"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Where is the magnetic field strength maximum around a magnet?",
+   "options": [
+    "Equidistant from the poles",
+    "At the poles of the magnet",
+    "At infinity",
+    "At the centre of the magnet"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In which of the following cities the central secretariat of ‘Association of South-East Asian Nations' (ASEAN) is located?",
+   "options": [
+    "Jakarta",
+    "Bali",
+    "Manila",
+    "Hanoi"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who did Iga Swiatek defeat in the 2025 Wimbledon final?",
+   "options": [
+    "Serena Williams",
+    "Aryna Sabalenka",
+    "Coco Gauff",
+    "Amanda Anisimova"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "In January 2025, National Youth Day was celebrated to mark the birth anniversary of which Indian leader?",
+   "options": [
+    "Rabindranath Tagore",
+    "Raja Rammohan Roy",
+    "Subhas Chandra Bose",
+    "Swami Vivekananda"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which one of the following sculptures found at Sanchi Stupa is NOT directly inspired by Buddhist ideas ?",
+   "options": [
+    "Empty seat",
+    "Shalbhanjika",
+    "Tree",
+    "Wheel"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Salkhan Fossils Park makes it to UNESCO’s tentative list of World Heritage Sites. Where is Salkhan Fossils Park located?",
+   "options": [
+    "Varanasi",
+    "Sonbhadra",
+    "Jhansi",
+    "Ayodhya"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q023.png",
+   "chapter": "S1"
+  },
+  {
+   "q": "Placing the earliest first, arrange the following countries in the chronological order in which they granted universal adult franchise : 1. USA 2. Sri Lanka 3. Japan 4 India Select the answer using the code given below :",
+   "options": [
+    "1,2,3,4",
+    "2,3,4,1",
+    "1,3,4,2",
+    "3,4,1,2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Junior bought a new plot which need to be fenced immediately, due to this the length and the breadth of the rectangular working place is reduced by 3% respectively. Find the % decrease in the area.",
+   "options": [
+    "4.96%",
+    "5.96%",
+    "5.91%",
+    "4.84%"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "What annual installment will discharge a debt of Rs. 3,658 due in four years at 12% simple interest per annum?",
+   "options": [
+    "Rs. 825",
+    "Rs. 725",
+    "Rs. 750",
+    "Rs. 775"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Which of the following numbers is divisible by 36?",
+   "options": [
+    "47502",
+    "29412",
+    "54732",
+    "87064"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "A bucket contains liquid A and B in the ratio 17:18. 140 litre of the mixture is taken out and filled with 140 litre of B. Now the ratio changes to 7:8. Find the quantity of liquid B initially. (In litres )",
+   "options": [
+    "1836",
+    "1936",
+    "1736",
+    "2036"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Two dice are thrown and the sum of the number is noted. The number of ways in which the sum can be 7 is",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the ratio of two numbers is 7 : 3, and their HCF is 34, then their LCM is:",
+   "options": [
+    "763",
+    "762",
+    "759",
+    "714"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A supplier offers a trade discount of 15% on the list price of ₹10,000. Additionally, a cash discount of 5% is offered if payment is made within 10 days. What is the final price to be paid if the buyer avails both discounts?",
+   "options": [
+    "₹8,500",
+    "₹8,075",
+    "₹8,000",
+    "₹8,705"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q031.png",
+   "chapter": "U2"
+  },
+  {
+   "q": "A train travels a distance of 360 km. For the first 120 km, it travels at a speed of 60 km/hr. For the next 180 km, it travels at a speed of 90 km/hr. For the remaining distance, it travels at a speed of 120 km/hr. What is the average speed of the train for the entire journey (in km/hr)?",
+   "options": [
+    "90",
+    "85",
+    "95",
+    "80"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Rakesh is the owner of a rectangular field. Because of the construction of an expressway near his field, the length and breadth of his field are reduced by 30% and 10%, respectively. What is the percentage decrease in the area of his field?",
+   "options": [
+    "37%",
+    "33%",
+    "35%",
+    "40%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Solve: (√26.01 ÷ √2.89 × √46.24 ÷ √2.89) + (√26.01 ÷ √2.89 × √46.24 ÷ √2.89) = ?",
+   "options": [
+    "24",
+    "48",
+    "12",
+    "36"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "A and B together can complete a task in 12 days. If A alone can finish it in 20 days, how long will B alone take to finish the task?",
+   "options": [
+    "15 days",
+    "18 days",
+    "24 days",
+    "30 days"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "The ratio of the number of students in three classes A, B and C are 3 : 7: 8. If ten students are transferred from C to B, B will have 80 students. Find the total number of students in the three classes.",
+   "options": [
+    "150",
+    "160",
+    "180",
+    "210"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A shopkeeper has 3 different qualities of Milk. 493 litters of 1st quality, 551 litters of 2nd quality and 609 litters of 3rd quality. Find the least possible number of bottles of equal size in which different Milk of different qualities can be filled without mixing?",
+   "options": [
+    "68",
+    "49",
+    "57",
+    "39"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q037.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Mohan sold 153 chairs and had a gain equal to the selling price of 68 chairs. What is his profit percentage?",
+   "options": [
+    "80%",
+    "90%",
+    "85%",
+    "75%"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The average weight of Chetan, Vipul and Mohan is 46 kg. If the average weight of Chetan and Vipul be 40 kg and that of Vipul and Mohan be 44 kg, then the weight of Vipul (in kg) is:",
+   "options": [
+    "40",
+    "30",
+    "50",
+    "45"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If the simple interest on a sum at 5% per annum for 3 years is Rs. 1,200. Find the compound interest on the same sum for the same time and at the same rate of interest.",
+   "options": [
+    "Rs. 1,361",
+    "Rs. 1,240",
+    "Rs. 1,261",
+    "Rs. 1,440"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A, B, and C, when each works alone, can do a piece of work in 9 days, 12 days and 18 days, respectively. They all started the work together, but A and C both left after 3 days. In how many days was the total work completed?",
+   "options": [
+    "6",
+    "3",
+    "5/2",
+    "9/5"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A bag contains 5 black. 3 white and 2 red balls. Three balls are drawn in succession. What is the probability that the first ball is red, the second ball is black and the third ball is white?",
+   "options": [
+    "1/24",
+    "3/10",
+    "1/10",
+    "1/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "The ratio between the original price of a movie ticket and increased price of the movie ticket is 10 : 13. What is the increase in the revenue of the cinema hall, if the original price of the movie ticket was ₹250 and total 3600 tickets were sold as per the maximum capacity of the cinema hall that is 3600 persons?",
+   "options": [
+    "₹2,70,000",
+    "₹1,28,000",
+    "₹82,000",
+    "₹1,98,000"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Due to water crisis, 15% of the initial population left a town, and 60% of the remaining left the town for pursuing jobs. If 3400 people currently inhabit the town, what is the ratio of initial population to present population?",
+   "options": [
+    "56:22",
+    "50:17",
+    "55:24",
+    "52:18"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Present age of Saksham is one third of his father's present age. 5 years ago Saksham's father's age was half the age of Saksham's grandfather. If Saksham's grandfather will celebrate his 88th birthday after 3 years, then what is the present age (in years) of Saksham?",
+   "options": [
+    "18",
+    "15",
+    "16",
+    "20"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Saurabh goes 20 km North from his college and takes a right turn and goes 15 km. Now he takes a right turn and goes 7 km. Further he takes right turn and goes 10 km. Now he takes a left turn and goes 7 km. Again he takes a left turn and goes 16 km. He finally takes a left turn and goes 14 km and reaches library. What is the shortest distance between his college and his library?",
+   "options": [
+    "19km",
+    "21km",
+    "25km",
+    "29km"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "From amongst the figures marked (A), (B), (C) and (D), select the figure which satisfies the same conditions of placement of the dots as in figure (X).",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q047.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Eight friends, P, Q, R, S, T, U, V and W, are sitting in a row facing towards north and at equal distance from each other (not necessarily in the same order). Four persons sit between Q and V and none of them sits at the extreme end position. Two persons sit between R and Q. P sits fourth to the right of W. Two persons sit between U and S who is an immediate neighbour of W. Which of the following pair denotes persons sitting at extreme ends?",
+   "options": [
+    "T, Q",
+    "V, P",
+    "P, T",
+    "V, Q"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following question, select the number which can be placed at the sign of question mark (?) from the given alternatives \\ _\\ Ss 4 2 14 1 5 2. 6 3. 7 4.",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q049.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "You are given a pair of statements: A) Q is son of P who is father of R. B) R is daughter of O and O is daughter of N. C) N is wife of M. D)S is sister of N. Which of the following statements is true?",
+   "options": [
+    "M is father of O.",
+    "N is father of O.",
+    "S is mother of P.",
+    "Q is son of R."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, 'VIOLATES' is written as 'TALOVIES'. How will 'VELVETIN' be written in that language?",
+   "options": [
+    "TEVLVEIN",
+    "TEVLTASE",
+    "TEVLAETS",
+    "TEVLSEAT"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the alternative that shows a similar relationship as the given pair. Gullible : Credulous",
+   "options": [
+    "Harbinger : Herald",
+    "Succumb : Conquer",
+    "Ominous : Auspicious",
+    "Erode : Preserve"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the number from among the given options that can replace the question mark (?) in the following series. 3, 4, 10, 33, 136, ?",
+   "options": [
+    "465",
+    "560",
+    "685",
+    "585"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "If a mirror is placed on the line XY, then which of the answer figures is the right image of the given figure?",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q054.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "In a family of 7 members Vidisha is daughter of Naman and Savita. Savita is daughter — in — law of Mathuresh. Vidisha is married to Dinesh. Charu is daughter of Vidisha. Jai is father of Dinesh. How is Savita related to Charu?",
+   "options": [
+    "Sister",
+    "Grandmother",
+    "Mother",
+    "Daughter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Aman is facing South. He turns 135° in the anti-clockwise direction and then 180° in the clockwise direction. Which direction is he facing now?",
+   "options": [
+    "North-East",
+    "North-West",
+    "South-East",
+    "South-West"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "What will come in place of \"?\" in the given series? DKY, FJW, HIU, JHS, ?",
+   "options": [
+    "LGQ",
+    "KGR",
+    "KER",
+    "LFQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Out of the following five figures, four are alike in some manner and one differs from these in that manner. Select the odd figure.",
+   "options": [
+    "Option 1",
+    "Option 2",
+    "Option 3",
+    "Option 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q058.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Which sequence of letters when placed in the blanks of the given series will complete the series? UV_XX_VWW_UV_WXU_VW",
+   "options": [
+    "WXUUVU",
+    "WXUVUX",
+    "WVUXUU",
+    "WUXVUX"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Direction: From among the figures marked (a), (b), (c) and (d), select the figure which satisfies the same conditions as the placement of the dots as in problem figure.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q060.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Select the option that is related to the third term, in the same way, the second term is related to the first term. AGAIN : CJENT :: HEART : ?",
+   "options": [
+    "JIDWZ",
+    "JHEXZ",
+    "JHEWZ",
+    "JGEWY"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the related word from the given alternatives. Birds : Ornithology :: Plants : ?",
+   "options": [
+    "Botany",
+    "Palaeontology",
+    "Histology",
+    "Cytology"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "A series is given with one term missing. Select the correct alternative from the given ones that will complete the series. 7, 3.5, 3.5, 5.25, 10.5, ?",
+   "options": [
+    "26.25",
+    "31.5",
+    "15.75",
+    "29.25"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Study the given pattern carefully and select the number that can replace the question mark (?) in it. 24 32 7 18 24 5 30 40 ?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "13"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q064.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Rearrange the jumbled-up letters in their natural sequence and find the odd one out.",
+   "options": [
+    "WCRO",
+    "EUPNGIN",
+    "AORSWPR",
+    "KWAH"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘POLISH’ is written as ‘89’ and ‘CLIP’ is written as ‘72’. How will “CONTROL ’ be written in that language?",
+   "options": [
+    "89",
+    "92",
+    "106",
+    "99"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "City \"A\" is west of city \"B\". City \"C\" is east of city \"B\". Also, city \"D\" is south of city \"B\". What is the direction of city \"D\" with respect to city \"C\" ?",
+   "options": [
+    "South - East",
+    "South - West",
+    "North - East",
+    "West"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In the following figure, the rectangle represents Naughty, the circle represents Student, the triangle represents players and square represents Studious. Which letter/ letters represents studious students who are players?",
+   "options": [
+    "C",
+    "DC",
+    "BC",
+    "BCF"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q068.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Parts of the following sentence have been given as options. Select the option that contains an error. My partner's parents /, particularly both my father-in-laws /, bring diverse perspectives / and enriching stories to our family gatherings.",
+   "options": [
+    "particularly my father-in-laws",
+    "bring diverse perspectives",
+    "My partner's parents",
+    "and enriching stories to our family gatherings"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Directions: Look at the italicized part of the given sentence. Below the sentence is given three possible substitutions for the italicized part. If one of them [A], [B], or [C] is better than the italicized part, indicate your response against the corresponding italicized part. If none of the substitutions improves the sentence, indicate [D] as your response: Let’s have a party sometime the next week.",
+   "options": [
+    "sometime next week",
+    "sometimes next week",
+    "sometime in the next week",
+    "No improvement"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "The following sentence has been divided into parts. One of them may contain a grammatical error. Select the part that contains the error from the given options. If you don’t find any error, mark ‘No error’ as your answer. If the economy fails / this year it reflect badly / on the government.",
+   "options": [
+    "No error",
+    "on the government",
+    "this year it reflect badly",
+    "If the economy fails"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Benevolent",
+   "options": [
+    "Enthusiastic",
+    "Kind",
+    "Mysterious",
+    "Hostile"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Bolster",
+   "options": [
+    "Weaken",
+    "Undermine",
+    "Strength",
+    "Discourage"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Choose from the following given options, the ANTONYM of the given word: Pertinent",
+   "options": [
+    "extraneous",
+    "relevant",
+    "appropriate",
+    "suitable"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Abolish",
+   "options": [
+    "Assist",
+    "Cancel",
+    "Subside",
+    "Worship"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the option that can be used as a one-word substitute for the given group of words/phrase. A person who has features of extrovert and introvert",
+   "options": [
+    "Stoic",
+    "Ambivert",
+    "Ambiguous",
+    "Dual"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, out of the four alternatives, select the word opposite in meaning to the word given. Intrepid",
+   "options": [
+    "Greed",
+    "Kind",
+    "Meek",
+    "Sigh"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate meaning of the bracketed idiom in the given sentence. After repeated failures and disappointments he was tempted (to throw up the sponge), but continued perseverance finally brought success.",
+   "options": [
+    "To catch somebody of guard",
+    "To surrender or give up the contest",
+    "To reveal secret information",
+    "To be afraid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the option from the following, which best expresses the meaning of bold and underlined idiom/phrase in the given sentence: T hate going to the dentist, but I'l just have to bite the bullet.",
+   "options": [
+    "to feel about good things",
+    "to force yourself to do something unpleasant",
+    "to rescue",
+    "to be critical"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. Castles in the air",
+   "options": [
+    "Unrealistic and impossible plan",
+    "Unexpected change in the climate",
+    "Realistic and possible plan",
+    "Strong hope to get success"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. Roger applied the in advance as he anticipated an accident.",
+   "options": [
+    "brake",
+    "broke",
+    "break",
+    "brig"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. We all at the sky as it was full of stars that night.",
+   "options": [
+    "Gazed",
+    "Packed",
+    "Hooked",
+    "Saw"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The loud thunder ______ the children, making them cry.",
+   "options": [
+    "fastened",
+    "fainted",
+    "frightened",
+    "fancied"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. Just bite the and tell him the truth.",
+   "options": [
+    "bullet",
+    "gun",
+    "dust",
+    "shot"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. She dismissed my suggestion.",
+   "options": [
+    "badly",
+    "quick",
+    "quickly",
+    "fast"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the option that can be used as a one-word substitute for the underlined group of words. The church decided not to tolerate any_action or offence of speaking sacrilegiously about God or sacred things.",
+   "options": [
+    "Sin",
+    "Blasphemy",
+    "Goodness",
+    "Hatred"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "DIRECTIONS: Find the word which can be replaced for the given sentence. Diverse in character or content.",
+   "options": [
+    "Transparent",
+    "Heterogeneous",
+    "Homogeneous",
+    "Opaque"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "In the following question, out of the four alternatives, select the alternative which is the best substitute of the phrase: The study of human societies and cultures and their development.",
+   "options": [
+    "Chronology",
+    "Anthropology",
+    "Archaeology",
+    "Tautology"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Directions: Rearrange the following to form a meaningful sentence and find the most logical order from the given options. P: secured only through policies Q: long - term prosperity for Australians and a R: that foster environmental protection S: future for its charismatic animals can be",
+   "options": [
+    "QSRP",
+    "PQRS",
+    "PQSR",
+    "QSPR"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Rearrange the following to form a meaningful sentence and find the most logical order from the given options. P: criterion for buying refurbished Q: price and affordability is the key R: smartphones amid the pandemic S: a survey by Cashify suggests that",
+   "options": [
+    "SQRP",
+    "SQPR",
+    "PQRS",
+    "PSRO"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "that",
+    "a",
+    "their",
+    "some"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "consists",
+    "surrounds",
+    "measures",
+    "considers"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "with",
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "In the following passage, some words have been deleted. Read the passage carefully and select the most appropriate option to fill in each blank. The Maasais live in (1) very beautiful part of Africa. They live on the wide plains in southern and northern Kenya and northern Tanzania. The area (2) of miles of rolling grass land, on which you can find thorny bushes and rocky hills. The people move from one place to another according to the seasons, looking for grasses and other plants (3) which their cattle can graze. They have no permanent home. When they want to settle in a place for some time, they build a kind of camp called a ‘Manyatta’, where a few families live for a (4) weeks or months. Then they move on again, taking their few belongings with them, and burning the old ‘Manyatta’ to the ground.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "little",
+    "least",
+    "few",
+    "significant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nAccording to the passage, how many pacts are signed between India and Russia?",
+   "options": [
+    "400",
+    "231",
+    "10",
+    "9"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nWhat is the intent of implementing Caatsa?",
+   "options": [
+    "to ignore costs on Russia for its malign behavior.",
+    "to impose costs on Russia for its malign behavior.",
+    "to forgive costs on Russia for its malign behavior.",
+    "to impose costs on US for its malign behavior."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nWhat is the synonym of 'stymieing'?",
+   "options": [
+    "Aiding",
+    "Facilitating",
+    "Encouraging",
+    "Hindering"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions: Read the following passage and answer the questions accordingly. India and Russia deepened their strategic partnership on Friday by signing nine pacts, including a multi-billion dollar deal for New Delhi to buy the S-400 Triumf air defense missile system despite warnings from the United States that the move could attract sanctions on India under American domestic law. A joint statement issued after talks between visiting Russian President Vladimir Putin and Prime Minister Narendra Modi confirmed the $ 5.4 billion deal, though neither leader referred to it in their remarks to reporters. Another expected defense pact on India acquiring four frigates from Russia was not signed as the two sides were yet to agree on some issues. Putin arrived in New Delhi on Thursday to a red carpet welcome, on a day when the US, Britain, and the Netherlands accused Russia of involvement in a series of cyber plots across the globe, adding to tensions between Moscow and Western nations on a host of issues. India’s move to acquire the S-400, which has the ability to track multiple incoming targets, including aircraft, missiles, and unmanned aerial vehicles, up to 400km in distance and 30km in altitude, can attract sanctions under the Countering America’s Adversaries Through Sanctions Act (Caatsa) passed by the US Congress on arms purchases from Russia. The US embassy in New Delhi said on Friday that Caatsa was not aimed at stymieing the military capabilities of its “allies or partners\", a statement is seen in New Delhi as indicative of a possible waiver coming through from Washington. Waivers of the Countering America’s Adversaries Through Sanctions Act (Caatsa) section 231 will be considered on a transaction-by-transaction basis. We cannot prejudge any sanctions decisions, the US embassy spokesperson in New Delhi said. “The intent of our implementation of Caatsa is to impose costs on Russia for its malign behavior, including by stopping the flow of money to Russia’s defense sector,\" the embassy said. On the waiver itself, it said: “The waiver authority is not for a blanket waiver. It is transaction-specific. There are strict criteria for considering a waiver.\" To put economic ties on a stronger footing, Russia has evinced interest in collaboration in the railways and civilian aircraft manufacturing sectors, a person familiar with the development said. India on its part is keen for its pharmaceutical companies to find a foothold in Russian markets, the person said. Both sides have set the target for increasing bilateral trade to $30 billion by 2025 from $10.7 billion in 2017-18. India “invited Russian companies to participate in the development of industrial corridors in India, including in areas of road and rail infrastructure, smart cities, construction of wagons and creation of a joint transportation logistics company,\" according to the statement.\n\nIndia and Russia have set the target for increasing bilateral trade by:",
+   "options": [
+    "$19.3 billion",
+    "$30 billion",
+    "$40.7 billion",
+    "$10.7 billion"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "At what time between 4 and 5 will the minute hand is 7 minutes ahead of hour hand?",
+   "options": [
+    "29 (5/11) past 4",
+    "24 minutes past 4",
+    "30 (5/11) minutes past 4",
+    "None of these"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "What is the title of Banu Mushtaq’s short story collection that has been shortlisted for the International Booker Prize 2025?",
+   "options": [
+    "Heart Lamp",
+    "The Portraits of Life",
+    "The Silent Voices",
+    "Reflections of a Family"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2025-2/q100.png",
+   "chapter": "S6"
+  }
+ ]
+}
