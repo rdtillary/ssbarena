@@ -40,6 +40,7 @@ import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
 import { StudentCounter } from '@/components/home/StudentCounter';
 import { LiveFeed } from '@/components/home/LiveFeed';
 import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
+import { ChestHero } from '@/components/chest/ChestHero';
 
 type Tab = 'home' | 'exam' | 'ssb';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -370,6 +371,7 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
+            <ChestHero onRequireAuth={() => setAuthOpen(true)} onGoPro={() => openCheckout('monthly')} />
             <div className="flex flex-col items-center justify-center gap-3 md:flex-row">
               <StudentCounter />
               <LiveFeed />

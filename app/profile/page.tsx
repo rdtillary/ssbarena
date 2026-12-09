@@ -11,6 +11,7 @@ import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { Logo } from '@/components/Logo';
 import { ReferFriendCard } from '@/components/ReferFriendCard';
+import { ChestSettings } from '@/components/chest/ChestSettings';
 import { BadgesCard, CommunityCard, DailyTasksCard, PointsStrip, ProfileAvatar, randomAvatar, useMyStats } from '@/components/Gamify';
 
 type Test = {
@@ -184,6 +185,8 @@ export default function ProfilePage() {
             </div>
 
             {stats && <PointsStrip stats={stats} />}
+
+            <ChestSettings />
 
             <ReferFriendCard signedIn />
 
