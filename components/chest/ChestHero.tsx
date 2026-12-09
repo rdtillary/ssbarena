@@ -147,7 +147,6 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
 
   const info: PosterInfo = {
     no,
-    name: guest ? 'Your name here' : displayName(chest.ctx.name) || `Cadet ${no}`,
     pro,
     writings: shown.length,
     badges: chest.badges,
@@ -158,14 +157,30 @@ export function ChestHero({ onRequireAuth, onGoPro }: { onRequireAuth: () => voi
   const image = useCallback(
     async (kind: 'story' | 'post') => {
       if (cache.current[kind]) return cache.current[kind];
-      const bib = scene.current?.capture(900, 1170) || (cv ? cv.front : null);
+      // Leave the name off the shared bib: paint without it, capture, then put it back.
+      let bib: HTMLCanvasElement | null = null;
+      if (cv) {
+        paintFront(cv.front, cv.base, placed.filter((p) => p.w.id !== 'name'));
+        try {
+          bib = scene.current?.capture(900, 1170) || null;
+          if (!bib) {
+            bib = document.createElement('canvas');
+            bib.width = cv.front.width;
+            bib.height = cv.front.height;
+            bib.getContext('2d')!.drawImage(cv.front, 0, 0);
+          }
+        } finally {
+          paintFront(cv.front, cv.base, placed);
+          scene.current?.refresh('front');
+        }
+      }
       if (!bib) throw new Error('no-image');
       const blob = await toBlob(poster(bib, info, kind));
       cache.current[kind] = blob;
       return blob;
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [no, pro, shown.length, chest.badges]
+    [no, pro, shown.length, chest.badges, placed, cv]
   );
 
   const file = `ssb-arena-chest-number-${no}.png`;

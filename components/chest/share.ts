@@ -1,6 +1,6 @@
 // Poster images for sharing the chest number (Instagram story 9:16 and feed 4:5), with a small @ssb.arena credit.
 
-export type PosterInfo = { no: string; name: string; pro: boolean; writings: number; badges: number; streak: number; rank: string };
+export type PosterInfo = { no: string; pro: boolean; writings: number; badges: number; streak: number; rank: string };
 
 const W = 1080;
 
@@ -45,7 +45,8 @@ export function poster(bib: HTMLCanvasElement, info: PosterInfo, kind: 'story' |
   spaced(g, 'CHEST NUMBER', W / 2, top, 10);
   g.fillStyle = '#ffffff';
   g.font = '400 92px ChestNumber, sans-serif';
-  g.fillText(info.name ? info.name.toUpperCase().slice(0, 16) : `No. ${info.no}`, W / 2, top + 100);
+  // Shared images never carry the member's name, email or phone: only the number.
+  g.fillText(`No. ${info.no}${info.pro ? ' +' : ''}`, W / 2, top + 100);
 
   // the bib + floor shadow
   const bibH = kind === 'story' ? 1180 : 900;
