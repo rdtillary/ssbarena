@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2024-II GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1563,
+ "questions": [
+  {
+   "q": "The chemical reaction : 2AgCl(s) → 2Ag(s) + Cl₂(g) takes place",
+   "options": [
+    "in dark",
+    "in sunlight",
+    "on heating",
+    "under high pressure"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following is commonly used as an ‘anti-skinning agent’ in paints ?",
+   "options": [
+    "Gelatin",
+    "N-methyl pyrrolidone",
+    "Pyridine",
+    "Polyhydroxy phenol"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q063.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q064.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "An astronaut whose weight on the Earth is 600 N experiences weightlessness on International Space Station orbiting around the Earth. It means that",
+   "options": [
+    "acceleration of the astronaut is zero",
+    "normal reaction of the spacestation floor on the astronaut is zero",
+    "gravitational pull of earth on the astronaut is zero",
+    "space station applies a centrifugal force on the astronaut"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q066.png",
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q067.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q068.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q069.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q070.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q071.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q072.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Kuru",
+    "Kasi",
+    "Gandhar",
+    "Avanti"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q073.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Who among the following was the last Governor-General of India before the office was permanently abolished ?",
+   "options": [
+    "Lord Mountbatten",
+    "Chakravarti Rajagopalachari",
+    "Lord Wavell",
+    "Lord Linlithgow"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q075.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Which among the following statements with regard to Five Year Plans in India is/are correct ?\n1. The First and Ninth five year plans accorded high priority to agriculture\n2. The Third Plan was based on the Harrod-Domar Model\n3. Seventh Plan focused on food, work and productivity\n4. The Ninth five year plan emphasized on massive investments in public sector\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "3 and 4",
+    "1, 2 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "Before the inception of the First Five year Plan, which among the following Plans were initiated in India ?\n1. Bombay Plan\n2. Peoples Plan\n3. Sarvodaya Plan\n4. Gandhian Plan\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q078.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q079.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q080.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following is a landlocked water body ?",
+   "options": [
+    "Mediterranean Sea",
+    "Black Sea",
+    "Red Sea",
+    "Caspian Sea"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following statements with reference to Benguela current is NOT correct ?",
+   "options": [
+    "It influences the climate of the West coast of North Africa",
+    "It is a cold current",
+    "Its direction is from South to North",
+    "It flows in the Atlantic Ocean"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "The lowest part of most bolsons is occupied by a landform called playa. Which category of landform formation does it represent ?",
+   "options": [
+    "Fluvial landforms",
+    "Arid landforms",
+    "Glacial landforms",
+    "Periglacial landforms"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following diseases is caused due to deficiency of Vitamin D in humans ?",
+   "options": [
+    "Beriberi",
+    "Scurvy",
+    "Rickets",
+    "Pneumonia"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one among the following combinations most appropriately represent the components of balanced diet ?",
+   "options": [
+    "Carbohydrate, vitamins, proteins, fat, minerals, fibres and water",
+    "Carbohydrate, vitamins, proteins, fat and minerals",
+    "Carbohydrate, vitamins, proteins, minerals and water",
+    "Vitamins, proteins, fat, minerals, fibres and water"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "In which part or organ of human body cartilage is NOT found ?",
+   "options": [
+    "Nose",
+    "Trachea",
+    "Bronchiole",
+    "Knee joint"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which part of nephron of the human kidney is responsible for filtration of blood for excretion ?",
+   "options": [
+    "Collecting duct",
+    "Renal vein",
+    "Ureter",
+    "Bowman’s capsule"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Organisms of which of the following phylum are called sponges ?",
+   "options": [
+    "Coelenterata",
+    "Platyhelminthes",
+    "Porifera",
+    "Echinodermata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "A point object is placed at the centre of curvature of a spherical concave mirror.\nWhich one among the following would be the correct location of image formed ?",
+   "options": [
+    "At infinity",
+    "At the centre of curvature",
+    "At the focal point",
+    "Between the focal point and the centre of curvature"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "Which one among the following is correct for a person suffering from myopia ?",
+   "options": [
+    "The person can see near objects clearly",
+    "The person can see distant objects clearly",
+    "The person cannot distinguish colours",
+    "The person can neither see near objects nor distant objects clearly"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  }
+ ]
+}

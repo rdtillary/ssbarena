@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2024-II GAT Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1564,
+ "questions": [
+  {
+   "q": "A vehicle starts moving along a straight line path from rest. In first t seconds it moves with an acceleration of 2 m/s² and then in next 10 seconds it moves with an acceleration of 5 m/s². The total distance travelled by the vehicle is 550 m. The value of time t is",
+   "options": [
+    "10 s",
+    "13 s",
+    "20 s",
+    "25 s"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q092.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q093.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "Which one of the following statements best defines the concept of heat ?",
+   "options": [
+    "The transformation of energy from one form to another",
+    "The conversion of energy into mass and vice-versa due to temperature difference",
+    "The transfer of energy due to temperature difference",
+    "The change in volume of a substance with temperature"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q095.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "A car weighs 1000 kg. It is moving with a uniform velocity of 72 km/h towards a straight road. The driver suddenly presses the brakes. The car stops in 0·2 s. The retarding force applied on the car to stop it is",
+   "options": [
+    "100 N",
+    "1000 N",
+    "10 kN",
+    "100 kN"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q097.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Starting from rest a vehicle accelerates at the rate of 2 m/s² towards east for 10 s. It then stops suddenly. It then accelerates again at a rate of 4√2 m/s² for next 10 s towards south and then again comes to rest. The net displacement of the vehicle from the starting point is",
+   "options": [
+    "100 m",
+    "200 m",
+    "300 m",
+    "400 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q099.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "The first cotton mill in British India which began production in 1856 was set up by",
+   "options": [
+    "Ghanshyam Das Birla",
+    "Jamnalal Bajaj",
+    "Ambalal Sarabhai",
+    "C. N. Davar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Consider the following statements about the Linguistic Reorganization of the States :\n1. Gandhiji, in 1948, had argued for the reorganization of provinces on a linguistic basis\n2. The Constituent Assembly recommended it to be incorporated in the Constitution of India\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Inspired by the Dandi March by Mahatma Gandhi, in Tamilnadu, C. Rajagopalachari led a salt march from",
+   "options": [
+    "Tirunelveli to Nagercoil",
+    "Kanchipuram to Mahabalipuram",
+    "Trichinopoly to Vedaranniyam on Tanjore coast",
+    "Chennai to Vellore"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Acharya Vinoba Bhave received the first donation of land under the Bhoodan Movement at",
+   "options": [
+    "Ramgarh",
+    "Garhwa",
+    "Hyderabad",
+    "Pochampally"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Maize (makka) was introduced into India via",
+   "options": [
+    "America and England",
+    "Africa and Spain",
+    "France and Russia",
+    "Portugal and Italy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "2 only",
+    "4",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q105.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q106.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q107.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q108.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following facts of the rivers of the Indus system :\n1. The Satluj originates in Tibet where it is known as Langchen Khambab\n2. The Satluj is a classic example of an antecedent river\n3. The Jhelum is the largest tributary of the Indus System\nSelect the answer using the code given below :",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2",
+    "2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is an example of both an igneous as well as a metamorphic rock ?",
+   "options": [
+    "Gabbro",
+    "Geyserite",
+    "Gneissoid",
+    "Granite"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q111.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following processes is NOT part of chemical weathering ?",
+   "options": [
+    "Solution",
+    "Hydration",
+    "Reduction",
+    "Thawing"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q113.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "At which temperature does liquid water show maximum density ?",
+   "options": [
+    "299 K",
+    "277 K",
+    "285 K",
+    "373 K"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following has valency of 3?",
+   "options": [
+    "Carbon",
+    "Oxygen",
+    "Nitrogen",
+    "Sodium"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one among the following is an example of oxidation reaction ?",
+   "options": [
+    "Freezing of water",
+    "Dissolving sugar in water",
+    "Rusting of iron",
+    "Boiling of petrol"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one among the following fertilizers is a source of nitrogen ?",
+   "options": [
+    "Superphosphate",
+    "Potassium sulfate",
+    "Bone meal",
+    "Urea"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "For Aluminium (Al) (atomic number : 13, mass number: 27), which one among the following statements is NOT correct ?",
+   "options": [
+    "Number of electrons present in Al is 13",
+    "Number of protons present in Al is 13",
+    "Number of neutrons present in Al is 14",
+    "The valency of Al is 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "The elemental composition of diamond is",
+   "options": [
+    "Carbon and Hydrogen",
+    "Carbon and Oxygen",
+    "Pure Carbon",
+    "Pure Silicon"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one among the following is an example of chemical change ?",
+   "options": [
+    "Sublimation of camphor",
+    "Melting of ice",
+    "Heating of an iron rod",
+    "Mixing of NaOH and HCl"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  }
+ ]
+}

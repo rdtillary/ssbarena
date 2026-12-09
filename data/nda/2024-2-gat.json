@@ -1,0 +1,1962 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "title": "NDA 2024-II GAT Paper II",
+ "duration_minutes": 150,
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "is_free": false,
+ "sort_order": 56,
+ "questions": [
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "frail",
+    "erring",
+    "mortal",
+    "perfect"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q001.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "identical",
+    "obscure",
+    "precise",
+    "imperceptible"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q002.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "assiduously",
+    "carelessly",
+    "painstakingly",
+    "scrupulously"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q003.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "essential",
+    "adventitious",
+    "serendipitous",
+    "subsidiary"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q004.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q005.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is <b>___(6)___</b> of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (6)?",
+   "options": [
+    "independent",
+    "dependent",
+    "relevant",
+    "consequent"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, <b>___(7)___</b> plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (7)?",
+   "options": [
+    "the",
+    "both",
+    "some",
+    "among"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals <b>___(8)___</b> to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (8)?",
+   "options": [
+    "had been continuously subjected",
+    "will be continuously subject",
+    "continuously subjected",
+    "are continuously subjected"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. <b>___(9)___</b> wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (9)?",
+   "options": [
+    "Consequently",
+    "Inadvertently",
+    "Although",
+    "Since"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, <b>___(10)___</b> to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (10)?",
+   "options": [
+    "withdrawal",
+    "tolerance",
+    "adaptable",
+    "compliance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, <b>___(11)___</b> other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (11)?",
+   "options": [
+    "and",
+    "with",
+    "by",
+    "upon"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many <b>___(12)___</b> under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (12)?",
+   "options": [
+    "eras",
+    "epochs",
+    "periods",
+    "generations"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they <b>___(13)___</b> for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (13)?",
+   "options": [
+    "had selected",
+    "have selected",
+    "are selected",
+    "might select"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant <b>___(14)___</b> lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (14)?",
+   "options": [
+    "whichever",
+    "whom",
+    "that",
+    "whenever"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is <b>___(15)___</b> and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (15)?",
+   "options": [
+    "heated",
+    "irrigated",
+    "showered",
+    "deserted"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "that I ask to your advice",
+    "that I had asked your advice",
+    "that I can have asked your advice",
+    "that I ask your advice"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q016.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q017.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "you must be tired",
+    "you ought to have been tired",
+    "you could had been tired",
+    "you might not be tired"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q018.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "it should be worse",
+    "it ought to be worse",
+    "it could be worse",
+    "it had been going to be worse"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q019.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "we waited for half an hour",
+    "we have been waiting for half an hour",
+    "we waiting for half an hour",
+    "we could have been waiting for half an hour"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q020.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q021.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q022.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "I shouldn’t buy that dress",
+    "I wouldn’t buy that dress",
+    "I weren’t buying that dress",
+    "I mustn’t buying that dress"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q023.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "I could help you",
+    "I ought to help you",
+    "I did help you",
+    "I must help you"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q024.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "upto the incredibility",
+    "up-take",
+    "up-tight",
+    "upto the mark"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q025.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.\n\n26. A white lie",
+   "options": [
+    "An offensive way of describing something",
+    "To do something completely impossible",
+    "A lie that is absolutely and universally true",
+    "A lie that you tell to avoid hurting someone"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q027.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "to start to understand how badly something has affected you",
+    "an event which gradually becomes worse",
+    "to be grateful for good things in your life",
+    "something that you say in order to warn someone"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q028.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "to be the worst example of something",
+    "to succeed when others thought that you would not",
+    "to solve all the problems of life",
+    "to laugh at someone secretly"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q029.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q030.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled P, Q, R and S. Given below each sentence have four sequences, namely (a), (b), (c) and (d). You are required to rearrange the jumbled parts of the sentences and mark your response accordingly.\n\nP. good quality elementary education conforming\nQ. as a fundamental right of all children\nR. the Right to Education Act (RTE) mandates\nS. to the standards and norms specified in the Act",
+   "options": [
+    "Q S P R",
+    "R P S Q",
+    "R Q S P",
+    "S Q P R"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled P, Q, R and S. Given below each sentence have four sequences, namely (a), (b), (c) and (d). You are required to rearrange the jumbled parts of the sentences and mark your response accordingly.\n\nP. the conflicts and disputes in their mind\nQ. music not only relieves the burden\nR. on children and the young\nS. but also alleviates",
+   "options": [
+    "Q R S P",
+    "P S R Q",
+    "Q P R S",
+    "P Q R S"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled P, Q, R and S. Given below each sentence have four sequences, namely (a), (b), (c) and (d). You are required to rearrange the jumbled parts of the sentences and mark your response accordingly.\n\nP. but it is virtually covered by a dome-shaped\nQ. Antarctica is a continent\nR. nearly twice as large as Australia\nS. ice sheet nearly 2 miles thick",
+   "options": [
+    "Q R P S",
+    "S P R Q",
+    "Q S P R",
+    "S Q R P"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled P, Q, R and S. Given below each sentence have four sequences, namely (a), (b), (c) and (d). You are required to rearrange the jumbled parts of the sentences and mark your response accordingly.\n\nP. the global economic weight from the advanced economies\nQ. that there was a major shift in\nR. and Central Bank Governors, in recognition of the fact\nS. the G20 was formed in 1999, as a forum of Finance Ministers",
+   "options": [
+    "S P Q R",
+    "P Q R S",
+    "Q R S P",
+    "S R Q P"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following items in this section consists of a sentence, the parts of which have been jumbled. These parts have been labelled P, Q, R and S. Given below each sentence have four sequences, namely (a), (b), (c) and (d). You are required to rearrange the jumbled parts of the sentences and mark your response accordingly.\n\nP. aquaculture nation in the world and\nQ. India's products are exported to many nations\nR. fish producing and the second largest\nS. India is the third largest",
+   "options": [
+    "S R P Q",
+    "Q P R S",
+    "R P Q S",
+    "P Q R S"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B4"
+  },
+  {
+   "q": "Directions : Each of the following sentences has word(s) underlined. Read the sentence carefully and find which word class the underlined word(s) belong(s) to. Indicate your response on the Answer Sheet accordingly.\n\n36. <u>Adders</u> are the only poisonous snakes found across Britain",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Adverb",
+    "Determiner"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each of the following sentences has word(s) underlined. Read the sentence carefully and find which word class the underlined word(s) belong(s) to. Indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Conjunction",
+    "Preposition"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q037.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each of the following sentences has word(s) underlined. Read the sentence carefully and find which word class the underlined word(s) belong(s) to. Indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Preposition",
+    "Conjunction"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q038.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each of the following sentences has word(s) underlined. Read the sentence carefully and find which word class the underlined word(s) belong(s) to. Indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Adverb",
+    "Conjunction",
+    "Determiner",
+    "Article"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q039.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each of the following sentences has word(s) underlined. Read the sentence carefully and find which word class the underlined word(s) belong(s) to. Indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q040.png",
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : In this section, you have a short passage. After the passage, you will find some items based on the passage. Read the passage carefully and answer the items based on it. You are required to select your answers based on the contents of the passage and the opinion of author only.\nWe live in a time when globalisation is rapidly encompassing travel, information, trade and investment. The internet ties people together in ways unimagined a few years ago. The globalisation of health, however, remains an elusive goal, similar to the globalisation of economic well-being. Laurie Garrett, in <i>The Coming Plague</i>, describes an unwelcome form of globalisation: the globalisation of disease. Garrett examines the recent history of emerging diseases such as AIDS, Ebola, Hantavirus, Rift Valley Fever, Legionnaires' disease, and others. She also explains the resurgence of familiar diseases like tuberculosis, cholera, and pneumonia as a consequence of the widespread and unwise use of antibiotics. Many of the new diseases are clearly linked to changes in land use, which brings humans into close contacts with rodents or other animals that harbour viruses previously unknown to medicine and often deadly to humans. Resurgent diseases, by contrast, are a creation of our medical practice. By treating people with antibiotics without restraint, we unknowingly select strains that are immune to the antibiotics and that pass on their resistant genes to unrelated bacteria by way of plasmid transfer. The heroes of her book are the women and men on the frontlines of epidemiology. Garrett makes a plea for a greater commitment from our universities, medical schools, and government agencies to train workers who will be capable of recognizing new diseases and who will be able to move about equally well in the laboratory, the hospital and the field in pursuit of knowledge and public-health intervention around the world.",
+   "options": [
+    "I only",
+    "2, 3 and 4",
+    "3 only",
+    "1 and 4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q041.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : In this section, you have a short passage. After the passage, you will find some items based on the passage. Read the passage carefully and answer the items based on it. You are required to select your answers based on the contents of the passage and the opinion of author only.\nWe live in a time when globalisation is rapidly encompassing travel, information, trade and investment. The internet ties people together in ways unimagined a few years ago. The globalisation of health, however, remains an elusive goal, similar to the globalisation of economic well-being. Laurie Garrett, in <i>The Coming Plague</i>, describes an unwelcome form of globalisation: the globalisation of disease. Garrett examines the recent history of emerging diseases such as AIDS, Ebola, Hantavirus, Rift Valley Fever, Legionnaires' disease, and others. She also explains the resurgence of familiar diseases like tuberculosis, cholera, and pneumonia as a consequence of the widespread and unwise use of antibiotics. Many of the new diseases are clearly linked to changes in land use, which brings humans into close contacts with rodents or other animals that harbour viruses previously unknown to medicine and often deadly to humans. Resurgent diseases, by contrast, are a creation of our medical practice. By treating people with antibiotics without restraint, we unknowingly select strains that are immune to the antibiotics and that pass on their resistant genes to unrelated bacteria by way of plasmid transfer. The heroes of her book are the women and men on the frontlines of epidemiology. Garrett makes a plea for a greater commitment from our universities, medical schools, and government agencies to train workers who will be capable of recognizing new diseases and who will be able to move about equally well in the laboratory, the hospital and the field in pursuit of knowledge and public-health intervention around the world.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q042.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : In this section, you have a short passage. After the passage, you will find some items based on the passage. Read the passage carefully and answer the items based on it. You are required to select your answers based on the contents of the passage and the opinion of author only.\nWe live in a time when globalisation is rapidly encompassing travel, information, trade and investment. The internet ties people together in ways unimagined a few years ago. The globalisation of health, however, remains an elusive goal, similar to the globalisation of economic well-being. Laurie Garrett, in <i>The Coming Plague</i>, describes an unwelcome form of globalisation: the globalisation of disease. Garrett examines the recent history of emerging diseases such as AIDS, Ebola, Hantavirus, Rift Valley Fever, Legionnaires' disease, and others. She also explains the resurgence of familiar diseases like tuberculosis, cholera, and pneumonia as a consequence of the widespread and unwise use of antibiotics. Many of the new diseases are clearly linked to changes in land use, which brings humans into close contacts with rodents or other animals that harbour viruses previously unknown to medicine and often deadly to humans. Resurgent diseases, by contrast, are a creation of our medical practice. By treating people with antibiotics without restraint, we unknowingly select strains that are immune to the antibiotics and that pass on their resistant genes to unrelated bacteria by way of plasmid transfer. The heroes of her book are the women and men on the frontlines of epidemiology. Garrett makes a plea for a greater commitment from our universities, medical schools, and government agencies to train workers who will be capable of recognizing new diseases and who will be able to move about equally well in the laboratory, the hospital and the field in pursuit of knowledge and public-health intervention around the world.",
+   "options": [
+    "I only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q043.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : In this section, you have a short passage. After the passage, you will find some items based on the passage. Read the passage carefully and answer the items based on it. You are required to select your answers based on the contents of the passage and the opinion of author only.\nWe live in a time when globalisation is rapidly encompassing travel, information, trade and investment. The internet ties people together in ways unimagined a few years ago. The globalisation of health, however, remains an elusive goal, similar to the globalisation of economic well-being. Laurie Garrett, in <i>The Coming Plague</i>, describes an unwelcome form of globalisation: the globalisation of disease. Garrett examines the recent history of emerging diseases such as AIDS, Ebola, Hantavirus, Rift Valley Fever, Legionnaires' disease, and others. She also explains the resurgence of familiar diseases like tuberculosis, cholera, and pneumonia as a consequence of the widespread and unwise use of antibiotics. Many of the new diseases are clearly linked to changes in land use, which brings humans into close contacts with rodents or other animals that harbour viruses previously unknown to medicine and often deadly to humans. Resurgent diseases, by contrast, are a creation of our medical practice. By treating people with antibiotics without restraint, we unknowingly select strains that are immune to the antibiotics and that pass on their resistant genes to unrelated bacteria by way of plasmid transfer. The heroes of her book are the women and men on the frontlines of epidemiology. Garrett makes a plea for a greater commitment from our universities, medical schools, and government agencies to train workers who will be capable of recognizing new diseases and who will be able to move about equally well in the laboratory, the hospital and the field in pursuit of knowledge and public-health intervention around the world.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q044.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : In this section, you have a short passage. After the passage, you will find some items based on the passage. Read the passage carefully and answer the items based on it. You are required to select your answers based on the contents of the passage and the opinion of author only.\nWe live in a time when globalisation is rapidly encompassing travel, information, trade and investment. The internet ties people together in ways unimagined a few years ago. The globalisation of health, however, remains an elusive goal, similar to the globalisation of economic well-being. Laurie Garrett, in <i>The Coming Plague</i>, describes an unwelcome form of globalisation: the globalisation of disease. Garrett examines the recent history of emerging diseases such as AIDS, Ebola, Hantavirus, Rift Valley Fever, Legionnaires' disease, and others. She also explains the resurgence of familiar diseases like tuberculosis, cholera, and pneumonia as a consequence of the widespread and unwise use of antibiotics. Many of the new diseases are clearly linked to changes in land use, which brings humans into close contacts with rodents or other animals that harbour viruses previously unknown to medicine and often deadly to humans. Resurgent diseases, by contrast, are a creation of our medical practice. By treating people with antibiotics without restraint, we unknowingly select strains that are immune to the antibiotics and that pass on their resistant genes to unrelated bacteria by way of plasmid transfer. The heroes of her book are the women and men on the frontlines of epidemiology. Garrett makes a plea for a greater commitment from our universities, medical schools, and government agencies to train workers who will be capable of recognizing new diseases and who will be able to move about equally well in the laboratory, the hospital and the field in pursuit of knowledge and public-health intervention around the world.",
+   "options": [
+    "The historical study of the spread of diseases",
+    "The scientific study of the spread and control of diseases :",
+    "The scientific study of the invention and uses of drugs",
+    "The scientific study of the uses of drugs"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q045.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "reasoned",
+    "admitted",
+    "warned",
+    "refused"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q046.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "dull",
+    "happy",
+    "disturbed",
+    "enthusiastic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q047.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q048.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "huge",
+    "quick",
+    "easy",
+    "intelligent"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q049.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "enhanced",
+    "tainted",
+    "restored",
+    "assigned PART"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q050.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q051.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "Which of the following two cell organelles have their own genetic material ?",
+   "options": [
+    "Endoplasmic reticulum and plastids",
+    "Endoplasmic reticulum and mitochondria",
+    "Mitochondria and plastids",
+    "Lysosomes and Golgi apparatus"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one among the following tissues help to connect two bones ?",
+   "options": [
+    "Tendons",
+    "Ligaments",
+    "Areolar tissue",
+    "Cartilage"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one among the following is the source of energy in cells ?",
+   "options": [
+    "ADP",
+    "ATP",
+    "AMP",
+    "NAD"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "In which one among the following the vegetative propagation takes place through Eye Buds ?",
+   "options": [
+    "Potato",
+    "Ginger",
+    "Onion",
+    "Sugarcane"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "The intermixing of particles of two different types of matter on their own is called",
+   "options": [
+    "Osmosis",
+    "Brownian motion",
+    "Diffusion",
+    "Conductance"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following separation techniques is used for blood tests in diagnostic laboratories ?",
+   "options": [
+    "Filtration",
+    "Chromatography",
+    "Centrifugation",
+    "Crystallization"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following elements is polyatomic ?",
+   "options": [
+    "Phosphorus",
+    "Sulphur",
+    "Chlorine",
+    "Aluminium"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "Which of the following anions has a valency of −3 ?",
+   "options": [
+    "Nitride",
+    "Nitrate",
+    "Sulphide",
+    "Sulphate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q060.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "The chemical reaction : 2AgCl(s) → 2Ag(s) + Cl₂(g) takes place",
+   "options": [
+    "in dark",
+    "in sunlight",
+    "on heating",
+    "under high pressure"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following is commonly used as an ‘anti-skinning agent’ in paints ?",
+   "options": [
+    "Gelatin",
+    "N-methyl pyrrolidone",
+    "Pyridine",
+    "Polyhydroxy phenol"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q063.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q064.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "An astronaut whose weight on the Earth is 600 N experiences weightlessness on International Space Station orbiting around the Earth. It means that",
+   "options": [
+    "acceleration of the astronaut is zero",
+    "normal reaction of the spacestation floor on the astronaut is zero",
+    "gravitational pull of earth on the astronaut is zero",
+    "space station applies a centrifugal force on the astronaut"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q066.png",
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q067.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q068.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q069.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q070.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q071.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q072.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Kuru",
+    "Kasi",
+    "Gandhar",
+    "Avanti"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q073.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Who among the following was the last Governor-General of India before the office was permanently abolished ?",
+   "options": [
+    "Lord Mountbatten",
+    "Chakravarti Rajagopalachari",
+    "Lord Wavell",
+    "Lord Linlithgow"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q075.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Which among the following statements with regard to Five Year Plans in India is/are correct ?\n1. The First and Ninth five year plans accorded high priority to agriculture\n2. The Third Plan was based on the Harrod-Domar Model\n3. Seventh Plan focused on food, work and productivity\n4. The Ninth five year plan emphasized on massive investments in public sector\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "3 and 4",
+    "1, 2 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "Before the inception of the First Five year Plan, which among the following Plans were initiated in India ?\n1. Bombay Plan\n2. Peoples Plan\n3. Sarvodaya Plan\n4. Gandhian Plan\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "3 and 4 only",
+    "1, 2, 3 and 4"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "I1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q078.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q079.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q080.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following is a landlocked water body ?",
+   "options": [
+    "Mediterranean Sea",
+    "Black Sea",
+    "Red Sea",
+    "Caspian Sea"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following statements with reference to Benguela current is NOT correct ?",
+   "options": [
+    "It influences the climate of the West coast of North Africa",
+    "It is a cold current",
+    "Its direction is from South to North",
+    "It flows in the Atlantic Ocean"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "The lowest part of most bolsons is occupied by a landform called playa. Which category of landform formation does it represent ?",
+   "options": [
+    "Fluvial landforms",
+    "Arid landforms",
+    "Glacial landforms",
+    "Periglacial landforms"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following diseases is caused due to deficiency of Vitamin D in humans ?",
+   "options": [
+    "Beriberi",
+    "Scurvy",
+    "Rickets",
+    "Pneumonia"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which one among the following combinations most appropriately represent the components of balanced diet ?",
+   "options": [
+    "Carbohydrate, vitamins, proteins, fat, minerals, fibres and water",
+    "Carbohydrate, vitamins, proteins, fat and minerals",
+    "Carbohydrate, vitamins, proteins, minerals and water",
+    "Vitamins, proteins, fat, minerals, fibres and water"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "In which part or organ of human body cartilage is NOT found ?",
+   "options": [
+    "Nose",
+    "Trachea",
+    "Bronchiole",
+    "Knee joint"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Which part of nephron of the human kidney is responsible for filtration of blood for excretion ?",
+   "options": [
+    "Collecting duct",
+    "Renal vein",
+    "Ureter",
+    "Bowman’s capsule"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "Organisms of which of the following phylum are called sponges ?",
+   "options": [
+    "Coelenterata",
+    "Platyhelminthes",
+    "Porifera",
+    "Echinodermata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "E1"
+  },
+  {
+   "q": "A point object is placed at the centre of curvature of a spherical concave mirror.\nWhich one among the following would be the correct location of image formed ?",
+   "options": [
+    "At infinity",
+    "At the centre of curvature",
+    "At the focal point",
+    "Between the focal point and the centre of curvature"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "Which one among the following is correct for a person suffering from myopia ?",
+   "options": [
+    "The person can see near objects clearly",
+    "The person can see distant objects clearly",
+    "The person cannot distinguish colours",
+    "The person can neither see near objects nor distant objects clearly"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "A vehicle starts moving along a straight line path from rest. In first t seconds it moves with an acceleration of 2 m/s² and then in next 10 seconds it moves with an acceleration of 5 m/s². The total distance travelled by the vehicle is 550 m. The value of time t is",
+   "options": [
+    "10 s",
+    "13 s",
+    "20 s",
+    "25 s"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q092.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q093.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "Which one of the following statements best defines the concept of heat ?",
+   "options": [
+    "The transformation of energy from one form to another",
+    "The conversion of energy into mass and vice-versa due to temperature difference",
+    "The transfer of energy due to temperature difference",
+    "The change in volume of a substance with temperature"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q095.png",
+   "chapter": "C2"
+  },
+  {
+   "q": "A car weighs 1000 kg. It is moving with a uniform velocity of 72 km/h towards a straight road. The driver suddenly presses the brakes. The car stops in 0·2 s. The retarding force applied on the car to stop it is",
+   "options": [
+    "100 N",
+    "1000 N",
+    "10 kN",
+    "100 kN"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q097.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Starting from rest a vehicle accelerates at the rate of 2 m/s² towards east for 10 s. It then stops suddenly. It then accelerates again at a rate of 4√2 m/s² for next 10 s towards south and then again comes to rest. The net displacement of the vehicle from the starting point is",
+   "options": [
+    "100 m",
+    "200 m",
+    "300 m",
+    "400 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q099.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "The first cotton mill in British India which began production in 1856 was set up by",
+   "options": [
+    "Ghanshyam Das Birla",
+    "Jamnalal Bajaj",
+    "Ambalal Sarabhai",
+    "C. N. Davar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Consider the following statements about the Linguistic Reorganization of the States :\n1. Gandhiji, in 1948, had argued for the reorganization of provinces on a linguistic basis\n2. The Constituent Assembly recommended it to be incorporated in the Constitution of India\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Inspired by the Dandi March by Mahatma Gandhi, in Tamilnadu, C. Rajagopalachari led a salt march from",
+   "options": [
+    "Tirunelveli to Nagercoil",
+    "Kanchipuram to Mahabalipuram",
+    "Trichinopoly to Vedaranniyam on Tanjore coast",
+    "Chennai to Vellore"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Acharya Vinoba Bhave received the first donation of land under the Bhoodan Movement at",
+   "options": [
+    "Ramgarh",
+    "Garhwa",
+    "Hyderabad",
+    "Pochampally"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Maize (makka) was introduced into India via",
+   "options": [
+    "America and England",
+    "Africa and Spain",
+    "France and Russia",
+    "Portugal and Italy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "2 only",
+    "4",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q105.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q106.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q107.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q108.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Consider the following facts of the rivers of the Indus system :\n1. The Satluj originates in Tibet where it is known as Langchen Khambab\n2. The Satluj is a classic example of an antecedent river\n3. The Jhelum is the largest tributary of the Indus System\nSelect the answer using the code given below :",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2",
+    "2 and 3"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is an example of both an igneous as well as a metamorphic rock ?",
+   "options": [
+    "Gabbro",
+    "Geyserite",
+    "Gneissoid",
+    "Granite"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q111.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one among the following processes is NOT part of chemical weathering ?",
+   "options": [
+    "Solution",
+    "Hydration",
+    "Reduction",
+    "Thawing"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q113.png",
+   "chapter": "D1"
+  },
+  {
+   "q": "At which temperature does liquid water show maximum density ?",
+   "options": [
+    "299 K",
+    "277 K",
+    "285 K",
+    "373 K"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "Which one among the following has valency of 3?",
+   "options": [
+    "Carbon",
+    "Oxygen",
+    "Nitrogen",
+    "Sodium"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one among the following is an example of oxidation reaction ?",
+   "options": [
+    "Freezing of water",
+    "Dissolving sugar in water",
+    "Rusting of iron",
+    "Boiling of petrol"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one among the following fertilizers is a source of nitrogen ?",
+   "options": [
+    "Superphosphate",
+    "Potassium sulfate",
+    "Bone meal",
+    "Urea"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "For Aluminium (Al) (atomic number : 13, mass number: 27), which one among the following statements is NOT correct ?",
+   "options": [
+    "Number of electrons present in Al is 13",
+    "Number of protons present in Al is 13",
+    "Number of neutrons present in Al is 14",
+    "The valency of Al is 2"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D1"
+  },
+  {
+   "q": "The elemental composition of diamond is",
+   "options": [
+    "Carbon and Hydrogen",
+    "Carbon and Oxygen",
+    "Pure Carbon",
+    "Pure Silicon"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one among the following is an example of chemical change ?",
+   "options": [
+    "Sublimation of camphor",
+    "Melting of ice",
+    "Heating of an iron rod",
+    "Mixing of NaOH and HCl"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D5"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q121.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q122.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q123.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Given below are the four cases in which certain heat transfer is taking place:\n1. Ice is melting in a glass full of water\n2. Water is boiling in an open container\n3. A metal rod is heated in a furnace\n4. A cup of coffee is allowed to cool on a table\nIn which of the above cases, the Newton’s Law of Cooling is applicable ?",
+   "options": [
+    "1 only",
+    "4 only",
+    "1 and 4 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q125.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Vijayanagara rulers claimed’ that they were ruling on behalf of",
+   "options": [
+    "Lord Murugan",
+    "Lord Venkateshwara",
+    "Shri Virupaksha",
+    "Shri Vallabha"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Krishnadeva Raya",
+    "Ram Raya",
+    "Devaraya II",
+    "Devaraya I"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q127.png",
+   "chapter": "G2"
+  },
+  {
+   "q": "In which Schedule of the Constitution of India, provisions as to disqualification on grounds of defection are given ?",
+   "options": [
+    "Ninth Schedule",
+    "Tenth Schedule",
+    "Eleventh Schedule",
+    "Sixth Schedule"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q129.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Which of the following Committees does NOT consist of Members from the Upper House of the Parliament ?\n1. Public Accounts Committee\n2. Estimates Committee\n3. Committee on Public Undertakings\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 only",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "In the passing of a Money Bill, the Rajya Sabha has limited powers in that it shall return the Bill, with or without any recommendation, within the stipulated time of",
+   "options": [
+    "12 days",
+    "21 days",
+    "14 days",
+    "30 days"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Which of the following statements with regard to Article 19(1) of the Constitution of India is/are correct ?\n1. Freedoms under this Article are not absolute\n2. Reasonable restrictions can be imposed: on the exercise of freedoms under this Article\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Mutual non-aggression",
+    "Mutual non-interference",
+    "Peaceful coexistence",
+    "Cultural cooperation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q133.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Freedom Fighter Kanaklata Barua sacrificed her life while participating in",
+   "options": [
+    "Rowlatt Satyagraha",
+    "Non-Cooperation Movement",
+    "Civil Disobedience Movement",
+    "Quit India Movement"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Where is the Coriolis Effect the largest ?",
+   "options": [
+    "At the Equator",
+    "At the Tropic of Capricorn and Tropic of Cancer",
+    "At the North Pole",
+    "At 45 degree latitude in each hemisphere"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q136.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following is/are east flowing rivers in India ?\n1. Palar\n2. Periyar\n3. Pennar\n4. Kalinadi\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "2 and 4",
+    "4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following tributaries is/are correctly matched with the Deccan Rivers ?\n(Tributary — River)\n1. Bhavani — Krishna\n2. Kabini — Kaveri\n3. Manjra — Godavari\n4. Bhima — Mahanadi\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "1 and 3",
+    "3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is found in appreciable amount in Laterite soil in India ?",
+   "options": [
+    "Calcium",
+    "Phosphate",
+    "Potash",
+    "Nitrogen"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding River Brahmaputra :\n1. It rises in Tibet, near Lake Mansarovar\n2. It takes a “U” turn near Namcha Barwa and enters India through a gorge\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q141.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "“Fitness ka dose, aadha ghanta roz” campaign, is associated with",
+   "options": [
+    "Khelo India",
+    "Fit India Programme",
+    "Mera Yuva Bharat",
+    "Healthy Heart Programme"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "India",
+    "Indonesia",
+    "Malaysia",
+    "Thailand"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q144.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q145.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which of the following statements about ‘ULLAS’ scheme is/are NOT correct ?\n1. It’s a Centrally Sponsored scheme which aims at securing childhood for street children\n2. It’s a scheme aligned with National Education Policy-2020 which aims at empowering adults aged 15 or above who could not get due schooling\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following statements is NOT correct about NATO ?",
+   "options": [
+    "It was formed out of the signing of the Washington Treaty",
+    "Russia is not a member of this organization",
+    "It derives its authority from the UN Charter",
+    "Finland is its latest member"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "In January 2024, India has entered into a bilateral agreement through which it will provide grant assistance to a country to construct a 20 feet Bailey bridge.\nIdentify the country.",
+   "options": [
+    "Nepal",
+    "Bangladesh",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one among the following Joint Military Exercises was NOT conducted between India and USA ?",
+   "options": [
+    "Yudhabhyas",
+    "Vajra Prahar",
+    "Malabar",
+    "Varuna"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements :\n1. India has secured 10th rank in International Shipment category in World Bank’s Logistics Performance Index Report-2023\n2. Global Maritime India Summit-2023 was held in Vishakhapatnam\n3. ‘Maritime Amrit Kaal Vision 2047’ was launched during Global Maritime India Summit-2023\nHow many of the above statements is/are correct ?",
+   "options": [
+    "None",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  }
+ ]
+}

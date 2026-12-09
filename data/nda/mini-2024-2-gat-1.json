@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2024-II GAT Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1561,
+ "questions": [
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "frail",
+    "erring",
+    "mortal",
+    "perfect"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q001.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "identical",
+    "obscure",
+    "precise",
+    "imperceptible"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q002.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "assiduously",
+    "carelessly",
+    "painstakingly",
+    "scrupulously"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q003.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "essential",
+    "adventitious",
+    "serendipitous",
+    "subsidiary"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q004.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words or group of words. Select the option that is opposite in meaning to the underlined word and mark your response on the answer sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q005.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is <b>___(6)___</b> of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (6)?",
+   "options": [
+    "independent",
+    "dependent",
+    "relevant",
+    "consequent"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, <b>___(7)___</b> plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (7)?",
+   "options": [
+    "the",
+    "both",
+    "some",
+    "among"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals <b>___(8)___</b> to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (8)?",
+   "options": [
+    "had been continuously subjected",
+    "will be continuously subject",
+    "continuously subjected",
+    "are continuously subjected"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. <b>___(9)___</b> wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (9)?",
+   "options": [
+    "Consequently",
+    "Inadvertently",
+    "Although",
+    "Since"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, <b>___(10)___</b> to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (10)?",
+   "options": [
+    "withdrawal",
+    "tolerance",
+    "adaptable",
+    "compliance"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, <b>___(11)___</b> other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (11)?",
+   "options": [
+    "and",
+    "with",
+    "by",
+    "upon"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many <b>___(12)___</b> under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (12)?",
+   "options": [
+    "eras",
+    "epochs",
+    "periods",
+    "generations"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they <b>___(13)___</b> for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (13)?",
+   "options": [
+    "had selected",
+    "have selected",
+    "are selected",
+    "might select"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant <b>___(14)___</b> lacks resistance to drought is ___(15) and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (14)?",
+   "options": [
+    "whichever",
+    "whom",
+    "that",
+    "whenever"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, there is a passage that has some blank spaces, each with four words or group of words. Select whichever word or group of words you consider the most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\nMost of our food comes from agriculture, so we tend to believe that it is ___(6) of natural biota. This is not true. In nature, ___(7) plants and animals ___(8) to the rigours of natural selection. Only the fittest survive. ___(9) wild populations have numerous traits for competitiveness, resistance to parasites, ___(10) to adverse conditions, ___(11) other aspects of vigour. In contrast, populations grown for many ___(12) under the pampered conditions of agriculture tend to lose these traits, because they ___(13) for production, not resilience. For example, a high-producing plant ___(14) lacks resistance to drought is <b>___(15)___</b> and the resistance to drought is ignored. Also, in the process of breeding plants for maximum production, all genetic variation is eliminated.\n\nWhich option best fills blank (15)?",
+   "options": [
+    "heated",
+    "irrigated",
+    "showered",
+    "deserted"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "that I ask to your advice",
+    "that I had asked your advice",
+    "that I can have asked your advice",
+    "that I ask your advice"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q016.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q017.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "you must be tired",
+    "you ought to have been tired",
+    "you could had been tired",
+    "you might not be tired"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q018.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "it should be worse",
+    "it ought to be worse",
+    "it could be worse",
+    "it had been going to be worse"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q019.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "we waited for half an hour",
+    "we have been waiting for half an hour",
+    "we waiting for half an hour",
+    "we could have been waiting for half an hour"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q020.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q021.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q022.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "I shouldn’t buy that dress",
+    "I wouldn’t buy that dress",
+    "I weren’t buying that dress",
+    "I mustn’t buying that dress"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q023.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "I could help you",
+    "I ought to help you",
+    "I did help you",
+    "I must help you"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q024.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each of the following items features one part of a sentence followed by four alternatives. Complete the sentence by choosing the correct alternative.",
+   "options": [
+    "upto the incredibility",
+    "up-take",
+    "up-tight",
+    "upto the mark"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q025.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.\n\n26. A white lie",
+   "options": [
+    "An offensive way of describing something",
+    "To do something completely impossible",
+    "A lie that is absolutely and universally true",
+    "A lie that you tell to avoid hurting someone"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q027.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "to start to understand how badly something has affected you",
+    "an event which gradually becomes worse",
+    "to be grateful for good things in your life",
+    "something that you say in order to warn someone"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q028.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "to be the worst example of something",
+    "to succeed when others thought that you would not",
+    "to solve all the problems of life",
+    "to laugh at someone secretly"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q029.png",
+   "chapter": "B5"
+  },
+  {
+   "q": "Directions : Given below are some idioms/phrases followed by four alternative meanings to each. Select the response (a), (b), (c) or (d), which is the most appropriate meaning and mark your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q030.png",
+   "chapter": "B5"
+  }
+ ]
+}

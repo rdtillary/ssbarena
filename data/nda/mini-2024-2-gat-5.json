@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2024-II GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1565,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q121.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q122.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "*",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q123.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Given below are the four cases in which certain heat transfer is taking place:\n1. Ice is melting in a glass full of water\n2. Water is boiling in an open container\n3. A metal rod is heated in a furnace\n4. A cup of coffee is allowed to cool on a table\nIn which of the above cases, the Newton’s Law of Cooling is applicable ?",
+   "options": [
+    "1 only",
+    "4 only",
+    "1 and 4 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q125.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Vijayanagara rulers claimed’ that they were ruling on behalf of",
+   "options": [
+    "Lord Murugan",
+    "Lord Venkateshwara",
+    "Shri Virupaksha",
+    "Shri Vallabha"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Krishnadeva Raya",
+    "Ram Raya",
+    "Devaraya II",
+    "Devaraya I"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q127.png",
+   "chapter": "G2"
+  },
+  {
+   "q": "In which Schedule of the Constitution of India, provisions as to disqualification on grounds of defection are given ?",
+   "options": [
+    "Ninth Schedule",
+    "Tenth Schedule",
+    "Eleventh Schedule",
+    "Sixth Schedule"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q129.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Which of the following Committees does NOT consist of Members from the Upper House of the Parliament ?\n1. Public Accounts Committee\n2. Estimates Committee\n3. Committee on Public Undertakings\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "1 and 3",
+    "2 only",
+    "3 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "In the passing of a Money Bill, the Rajya Sabha has limited powers in that it shall return the Bill, with or without any recommendation, within the stipulated time of",
+   "options": [
+    "12 days",
+    "21 days",
+    "14 days",
+    "30 days"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Which of the following statements with regard to Article 19(1) of the Constitution of India is/are correct ?\n1. Freedoms under this Article are not absolute\n2. Reasonable restrictions can be imposed: on the exercise of freedoms under this Article\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Mutual non-aggression",
+    "Mutual non-interference",
+    "Peaceful coexistence",
+    "Cultural cooperation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q133.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Freedom Fighter Kanaklata Barua sacrificed her life while participating in",
+   "options": [
+    "Rowlatt Satyagraha",
+    "Non-Cooperation Movement",
+    "Civil Disobedience Movement",
+    "Quit India Movement"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "Where is the Coriolis Effect the largest ?",
+   "options": [
+    "At the Equator",
+    "At the Tropic of Capricorn and Tropic of Cancer",
+    "At the North Pole",
+    "At 45 degree latitude in each hemisphere"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q136.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following is/are east flowing rivers in India ?\n1. Palar\n2. Periyar\n3. Pennar\n4. Kalinadi\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "1 and 3",
+    "2 and 4",
+    "4 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which of the following tributaries is/are correctly matched with the Deccan Rivers ?\n(Tributary — River)\n1. Bhavani — Krishna\n2. Kabini — Kaveri\n3. Manjra — Godavari\n4. Bhima — Mahanadi\nSelect the answer using the code given below :",
+   "options": [
+    "1 and 2",
+    "2 and 3",
+    "1 and 3",
+    "3 and 4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is found in appreciable amount in Laterite soil in India ?",
+   "options": [
+    "Calcium",
+    "Phosphate",
+    "Potash",
+    "Nitrogen"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements regarding River Brahmaputra :\n1. It rises in Tibet, near Lake Mansarovar\n2. It takes a “U” turn near Namcha Barwa and enters India through a gorge\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q141.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "“Fitness ka dose, aadha ghanta roz” campaign, is associated with",
+   "options": [
+    "Khelo India",
+    "Fit India Programme",
+    "Mera Yuva Bharat",
+    "Healthy Heart Programme"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "India",
+    "Indonesia",
+    "Malaysia",
+    "Thailand"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q144.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2024-2-gat/q145.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Which of the following statements about ‘ULLAS’ scheme is/are NOT correct ?\n1. It’s a Centrally Sponsored scheme which aims at securing childhood for street children\n2. It’s a scheme aligned with National Education Policy-2020 which aims at empowering adults aged 15 or above who could not get due schooling\nSelect the answer using the code given below :",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following statements is NOT correct about NATO ?",
+   "options": [
+    "It was formed out of the signing of the Washington Treaty",
+    "Russia is not a member of this organization",
+    "It derives its authority from the UN Charter",
+    "Finland is its latest member"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "In January 2024, India has entered into a bilateral agreement through which it will provide grant assistance to a country to construct a 20 feet Bailey bridge.\nIdentify the country.",
+   "options": [
+    "Nepal",
+    "Bangladesh",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one among the following Joint Military Exercises was NOT conducted between India and USA ?",
+   "options": [
+    "Yudhabhyas",
+    "Vajra Prahar",
+    "Malabar",
+    "Varuna"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements :\n1. India has secured 10th rank in International Shipment category in World Bank’s Logistics Performance Index Report-2023\n2. Global Maritime India Summit-2023 was held in Vishakhapatnam\n3. ‘Maritime Amrit Kaal Vision 2047’ was launched during Global Maritime India Summit-2023\nHow many of the above statements is/are correct ?",
+   "options": [
+    "None",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  }
+ ]
+}
