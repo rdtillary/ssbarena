@@ -38,6 +38,7 @@ import { FreePlanBar } from '@/components/home/FreePlanBar';
 import { LockedPreview } from '@/components/home/LockedPreview';
 import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
 import { StudentCounter } from '@/components/home/StudentCounter';
+import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
 
 type Tab = 'home' | 'exam' | 'ssb';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -369,6 +370,7 @@ export default function HomePage() {
         {activeTab === 'home' && (
           <>
             <StudentCounter />
+            {loaded && <InviteWelcome signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && (
               <FreePlanBar
                 used={freeUsed}
@@ -382,6 +384,7 @@ export default function HomePage() {
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}
             </section>
+            {loaded && <ReferFriendCard signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && <LockedPreview locked={lockedPpdt} onUnlock={() => openCheckout('monthly')} />}
             <Carousel slides={slides} />
             {showUpsell && (
