@@ -38,6 +38,7 @@ import { FreePlanBar } from '@/components/home/FreePlanBar';
 import { LockedPreview } from '@/components/home/LockedPreview';
 import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
 import { StudentCounter } from '@/components/home/StudentCounter';
+import { LiveFeed } from '@/components/home/LiveFeed';
 import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
 
 type Tab = 'home' | 'exam' | 'ssb';
@@ -369,7 +370,10 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
-            <StudentCounter />
+            <div className="flex flex-col items-center justify-center gap-3 md:flex-row">
+              <StudentCounter />
+              <LiveFeed />
+            </div>
             {loaded && <InviteWelcome signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && (
               <FreePlanBar

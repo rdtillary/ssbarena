@@ -11,6 +11,7 @@ import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { Logo } from '@/components/Logo';
 import { ReferFriendCard } from '@/components/ReferFriendCard';
+import { BadgesCard, CommunityCard, DailyTasksCard, PointsStrip, ProfileAvatar, randomAvatar, useMyStats } from '@/components/Gamify';
 
 type Test = {
   id: string;
@@ -46,7 +47,7 @@ export default function ProfilePage() {
   const [tests, setTests] = useState<Test[]>([]);
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
-  const [tab, setTab] = useState<'streak' | 'tests'>('streak');
+  const [tab, setTab] = useState<'streak' | 'badges' | 'tests'>('streak');
   const [filter, setFilter] = useState('All');
   const [monthOffset, setMonthOffset] = useState(0);
   const [proOpen, setProOpen] = useState(false);
@@ -101,6 +102,14 @@ export default function ProfilePage() {
     load();
   }, [load]);
 
+  const { stats, setStats, reload: reloadStats } = useMyStats(supabase, Boolean(user));
+  const shuffleAvatar = async () => {
+    if (!stats) return;
+    const avatar = randomAvatar(stats.avatar);
+    setStats({ ...stats, avatar });
+    await supabase.rpc('set_community_prefs', { p_avatar: avatar, p_hidden: null });
+  };
+
   const signOut = async () => {
     await supabase.auth.signOut();
     router.push('/');
@@ -154,9 +163,7 @@ export default function ProfilePage() {
         ) : (
           <>
             <div className={`${card} flex items-center gap-3`}>
-              <div className="w-12 h-12 shrink-0 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xl font-black uppercase">
-                {name.charAt(0)}
-              </div>
+              <ProfileAvatar stats={stats} fallback={name} onShuffle={shuffleAvatar} />
               <div className="min-w-0 flex-1">
                 <h1 className="text-lg font-black text-white truncate">{name}</h1>
                 <p className="text-xs text-slate-400 truncate">{contact}</p>
@@ -176,24 +183,36 @@ export default function ProfilePage() {
               </button>
             </div>
 
+            {stats && <PointsStrip stats={stats} />}
+
             <ReferFriendCard signedIn />
 
-            <div className="grid grid-cols-2 gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
-              {(['streak', 'tests'] as const).map((t) => (
+            <div className="grid grid-cols-3 gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
+              {(['streak', 'badges', 'tests'] as const).map((t) => (
                 <button
                   key={t}
                   onClick={() => setTab(t)}
                   className={`py-2 rounded-lg text-xs font-black uppercase tracking-wider ${tab === t ? 'bg-amber-500 text-slate-950' : 'text-slate-400'}`}
                 >
-                  {t === 'streak' ? 'My Streak' : `My Tests (${tests.length})`}
+                  {t === 'streak' ? 'Today' : t === 'badges' ? 'Badges' : `Tests (${tests.length})`}
                 </button>
               ))}
             </div>
 
             {failed && <p className="text-xs text-red-400">Some results could not be loaded. Refresh to try again.</p>}
 
-            {tab === 'streak' ? (
+            {tab === 'badges' ? (
+              stats ? (
+                <>
+                  <BadgesCard stats={stats} />
+                  <CommunityCard stats={stats} supabase={supabase} onChange={setStats} />
+                </>
+              ) : (
+                <div className={`${card} text-center text-sm text-slate-400`}>Badges are getting ready. Check back soon.</div>
+              )
+            ) : tab === 'streak' ? (
               <>
+                <DailyTasksCard supabase={supabase} userId={user.id} onChange={reloadStats} />
                 <div className={`${card} text-center`}>
                   <Flame className={`w-10 h-10 mx-auto ${current ? 'text-amber-400' : 'text-slate-600'}`} />
                   <p className="text-4xl font-black text-white mt-1">{current}</p>

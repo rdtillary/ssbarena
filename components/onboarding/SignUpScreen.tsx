@@ -5,6 +5,7 @@ import { createClient } from '@/lib/supabase/client';
 import { toLoginEmail } from '@/lib/login-id';
 import { Logo } from '@/components/Logo';
 import { StudentCounter } from '@/components/home/StudentCounter';
+import { LiveFeed } from '@/components/home/LiveFeed';
 import { isMetaInAppBrowser } from '@/lib/utm';
 import { INVITE_STORAGE_KEY, isInviteCode, normalizeInviteCode } from '@/lib/friend-referral';
 
@@ -67,7 +68,10 @@ export function SignUpScreen() {
 
   return (
     <main className="ob">
-      <div className="mb-4"><StudentCounter /></div>
+      <div className="mb-4 flex w-full flex-col items-center gap-2">
+        <StudentCounter />
+        <LiveFeed />
+      </div>
       <div className="ob-card ob-in">
         <div className="ob-brand"><Logo /></div>
         <h1 className="ob-title">{isSignUp ? 'Create your account' : 'Welcome back'}</h1>

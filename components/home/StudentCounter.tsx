@@ -44,7 +44,7 @@ export function StudentCounter() {
   let reel = 0;
 
   return (
-    <div className="student-counter mx-auto flex w-fit items-center gap-3 rounded-2xl border border-amber-500/40 bg-slate-900/80 px-4 py-2.5">
+    <div className="student-counter mx-auto flex w-fit shrink-0 items-center gap-3 rounded-2xl border border-amber-500/40 bg-slate-900/80 px-4 py-2.5">
       <Users className="w-5 h-5 shrink-0 text-amber-400" />
       <p className="flex items-center gap-2 text-sm font-bold text-slate-200">
         <span className="sr-only">{text}</span>
