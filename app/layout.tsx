@@ -8,13 +8,16 @@ import { ActivityTracker } from '@/components/ActivityTracker';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
 import { DownloadAppButton } from '@/components/DownloadAppButton';
 import { ServiceWorker } from '@/components/ServiceWorker';
+import { SITE_URL } from '@/lib/seo-pages';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: 'SSB Arena — SSB Simulator for PPDT, OIR & Lecturette',
   description:
     'The SSB simulator: real 30-second PPDT perception, paper story writing, 1-minute voice narration with live transcription, timed OIR speed drills, Lecturette assessment and OLQ analysis.',
   applicationName: 'SSB Arena',
   appleWebApp: { capable: true, title: 'SSB Arena', statusBarStyle: 'black-translucent' },
+  openGraph: { siteName: 'SSB Arena', locale: 'en_IN', type: 'website' },
   icons: { icon: [{ url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }] },
 };
 

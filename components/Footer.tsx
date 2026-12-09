@@ -6,6 +6,10 @@ export function Footer() {
       <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <p>© {new Date().getFullYear()} SSB Arena. Independent SSB Practice Simulator.</p>
         <div className="flex flex-wrap items-center justify-center gap-4">
+          <Link href="/free-ssb-practice" className="hover:text-amber-400">Free practice</Link>
+          <Link href="/nda-exam-2027" className="hover:text-amber-400">NDA 2027</Link>
+          <Link href="/cds-exam-2027" className="hover:text-amber-400">CDS 2027</Link>
+          <Link href="/ssb-centres" className="hover:text-amber-400">SSB centres</Link>
           <Link href="/pricing" className="hover:text-amber-400">Pricing</Link>
           <Link href="/terms" className="hover:text-amber-400">Terms</Link>
           <Link href="/privacy" className="hover:text-amber-400">Privacy</Link>

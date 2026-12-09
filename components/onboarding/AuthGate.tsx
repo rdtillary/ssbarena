@@ -5,11 +5,13 @@ import { usePathname } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import { SignUpScreen } from './SignUpScreen';
 import { OnboardingQuiz } from './OnboardingQuiz';
+import { SEO_PATHS } from '@/lib/seo-pages';
 import './onboarding.css';
 
 // Legal and contact pages stay public (payment providers need to be able to read them).
 // /start is the Instagram link-in-bio page: people see what they get before signing up.
-const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start'];
+// The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
+const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', ...SEO_PATHS];
 
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {
