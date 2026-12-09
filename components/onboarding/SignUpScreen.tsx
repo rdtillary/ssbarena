@@ -6,6 +6,7 @@ import { toLoginEmail } from '@/lib/login-id';
 import { Logo } from '@/components/Logo';
 import { StudentCounter } from '@/components/home/StudentCounter';
 import { isMetaInAppBrowser } from '@/lib/utm';
+import { INVITE_STORAGE_KEY, isInviteCode, normalizeInviteCode } from '@/lib/friend-referral';
 
 export function SignUpScreen() {
   const [isSignUp, setIsSignUp] = useState(true);
@@ -16,6 +17,15 @@ export function SignUpScreen() {
   // Google blocks its sign-in inside Instagram's and Facebook's in-app browsers.
   const [inApp, setInApp] = useState(false);
   useEffect(() => setInApp(isMetaInAppBrowser()), []);
+  // Came through a friend's /join/<CODE> link: remember the code on this device and say what they get.
+  const [invited, setInvited] = useState(false);
+  useEffect(() => {
+    try {
+      const code = normalizeInviteCode(new URLSearchParams(window.location.search).get('invite'));
+      if (isInviteCode(code)) localStorage.setItem(INVITE_STORAGE_KEY, code);
+      setInvited(isInviteCode(localStorage.getItem(INVITE_STORAGE_KEY)));
+    } catch {}
+  }, []);
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -64,6 +74,11 @@ export function SignUpScreen() {
         <p className="ob-sub">
           {isSignUp ? 'Sign up to start your SSB practice.' : 'Sign in to continue your practice.'}
         </p>
+        {invited && isSignUp && (
+          <p className="mb-4 px-3 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/40 text-emerald-200 text-xs font-bold text-center">
+            A friend invited you. Sign up and finish any drill, and you both get 7 days of Pro free.
+          </p>
+        )}
 
         <form onSubmit={submit}>
           <label className="ob-field">
