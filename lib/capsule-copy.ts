@@ -31,8 +31,8 @@ function shuffle<T>(list: T[], rand: () => number) {
   return out;
 }
 
-// Comprehension chapters (NDA, CDS): their questions share a passage, so they move together.
-const PASSAGE_CHAPTERS = new Set(['B7', 'K8']);
+// Comprehension chapters (NDA, CDS, AFCAT): their questions share a passage, so they move together.
+const PASSAGE_CHAPTERS = new Set(['B7', 'K8', 'T4']);
 const mentionsPassage = (q: any) => /\bpassage\b|\bthe (poem|author|extract)\b|\bparagraph\b/i.test(String(q?.q || ''));
 
 /** Consecutive questions on one passage (or one figure set) form a block that is never split. */

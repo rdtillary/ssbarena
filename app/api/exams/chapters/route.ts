@@ -22,7 +22,7 @@ export async function GET(req: Request) {
 
     const bank: Record<string, number> = {};
     const pyqSum: Record<string, number> = {};
-    const papers: Record<PaperKind, number> = { maths: 0, gat: 0, eng: 0, gk: 0, emaths: 0 };
+    const papers: Record<PaperKind, number> = { maths: 0, gat: 0, eng: 0, gk: 0, emaths: 0, afcat: 0 };
     const exam = examOf(series);
     for (const t of data || []) {
       const codes = (t.questions as any[]).map((q) => q.chapter).filter((c) => c && getChapter(c) && PAPERS[getChapter(c)!.paper].exam === exam) as string[];

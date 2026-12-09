@@ -35,23 +35,24 @@ export default function AdminExamsPage() {
     setTests(d.tests);
     setSales(d.sales);
   };
-  const [bundled, setBundled] = useState<{ title: string; questions: number; loaded: boolean }[]>([]);
+  type Bundled = { exam: string; label: string; first: string; second: string; tests: { title: string; questions: number; loaded: boolean }[] };
+  const [groups, setGroups] = useState<Bundled[]>([]);
   const loadBundled = async () => {
     const res = await fetch('/api/admin/exams/bundled', { cache: 'no-store' });
     const d = await res.json().catch(() => ({}));
-    if (res.ok) setBundled(d.tests || []);
+    if (res.ok) setGroups(d.groups || []);
   };
   useEffect(() => {
     load();
     loadBundled();
   }, []);
 
-  const loadCdsPapers = async () => {
+  const loadPapers = async (g: Bundled) => {
     setBusy(true);
-    setMessage('Loading the CDS papers… this can take a minute.');
-    const res = await fetch('/api/admin/exams/bundled', { method: 'POST' });
+    setMessage(`Loading the ${g.label} papers… this can take a minute.`);
+    const res = await fetch('/api/admin/exams/bundled', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ exam: g.exam }) });
     const d = await res.json().catch(() => ({}));
-    setMessage(res.ok ? `Added ${d.added} papers to CDS 1 2027 (${d.sets} chapter sets) and ${d.copied} remixed papers to CDS 2 2027 (${d.sets2} chapter sets).` : `Error: ${d.error || 'Import failed'}`);
+    setMessage(res.ok ? `Added ${d.added} tests to ${g.first} (${d.sets} chapter sets) and ${d.copied} remixed tests to ${g.second} (${d.sets2} chapter sets).` : `Error: ${d.error || 'Import failed'}`);
     setBusy(false);
     await Promise.all([load(), loadBundled()]);
   };
@@ -103,20 +104,23 @@ export default function AdminExamsPage() {
       <AdminHeader title="Exam Capsules" description={`Import timed tests. Imported tests are published automatically. Capsules sold: ${sales}`} />
       <Status message={message} />
 
-      {bundled.length > 0 && (
-        <div className="p-4 rounded-xl bg-slate-900 border border-amber-500/40 space-y-3">
-          <p className="text-sm font-bold text-white">CDS previous year papers ({bundled.filter((t) => t.loaded).length} of {bundled.length} on the site)</p>
+      {groups.map((g) => (
+        <div key={g.exam} className="p-4 rounded-xl bg-slate-900 border border-amber-500/40 space-y-3">
+          <p className="text-sm font-bold text-white">{g.label} previous year papers and mini tests ({g.tests.filter((t) => t.loaded).length} of {g.tests.length} on the site)</p>
           <p className="text-xs text-slate-400">
-            Ready-made CDS papers with answers and chapter tags. One tap adds the new ones to CDS 1 2027, copies them remixed into CDS 2 2027 and builds the chapter-wise sets of both.
+            Ready-made {g.label} tests with answers, figures and chapter tags. One tap adds the new ones to {g.first}, copies them remixed into {g.second} and builds the chapter-wise sets of both.
           </p>
-          <ul className="text-xs text-slate-300 grid sm:grid-cols-2 gap-1">
-            {bundled.map((t) => <li key={t.title}>{t.loaded ? '✓' : '•'} {t.title} · {t.questions} Q</li>)}
-          </ul>
-          <button type="button" disabled={busy || bundled.every((t) => t.loaded)} onClick={loadCdsPapers} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black disabled:opacity-50">
-            {bundled.every((t) => t.loaded) ? 'All loaded' : `Load ${bundled.filter((t) => !t.loaded).length} new papers`}
+          <details>
+            <summary className="text-xs text-slate-400 cursor-pointer">Show the list</summary>
+            <ul className="mt-2 text-xs text-slate-300 grid sm:grid-cols-2 gap-1">
+              {g.tests.map((t) => <li key={t.title}>{t.loaded ? '✓' : '•'} {t.title} · {t.questions} Q</li>)}
+            </ul>
+          </details>
+          <button type="button" disabled={busy || g.tests.every((t) => t.loaded)} onClick={() => loadPapers(g)} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-black disabled:opacity-50">
+            {g.tests.every((t) => t.loaded) ? 'All loaded' : `Load ${g.tests.filter((t) => !t.loaded).length} new ${g.label} tests`}
           </button>
         </div>
-      )}
+      ))}
 
       <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
         <p className="text-sm font-bold text-white">Make a capsule from another</p>

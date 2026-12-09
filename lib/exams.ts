@@ -1,6 +1,6 @@
 // Exam capsules (sold as one-time packs). Add a new object here to launch another capsule.
-// The id must start with "nda" or "cds": that picks the chapter list (see lib/chapters.ts).
-// Dates are from the UPSC calendar 2027.
+// The id must start with "nda", "cds" or "afcat": that picks the chapter list (see lib/chapters.ts).
+// NDA and CDS dates are from the UPSC calendar 2027; AFCAT dates are from the IAF notice.
 export const EXAM_SERIES = [
   {
     id: 'nda-1-2027',
@@ -51,6 +51,32 @@ export const EXAM_SERIES = [
     ssbMonths: 9,
     language: 'English',
     image: '/exams/cds-2-academy.png',
+  },
+  {
+    id: 'afcat-1-2027',
+    title: 'IAF AFCAT 1 2027 Capsule',
+    short: 'AFCAT 1 2027',
+    // AFCAT 01/2027 online exam: 31 Jan 2027 (IAF notice, Nov 2026).
+    examDate: '2027-01-31',
+    endsAt: '2027-01-31T23:59:59+05:30',
+    priceInr: 199,
+    ssbValueInr: 199,
+    ssbMonths: 2,
+    language: 'English',
+    image: '/exams/afcat-1-academy.png',
+  },
+  {
+    id: 'afcat-2-2027',
+    title: 'IAF AFCAT 2 2027 Capsule',
+    short: 'AFCAT 2 2027',
+    // Not notified yet (AFCAT 2 is held in August). Update when the IAF announces it.
+    examDate: '2027-08-29',
+    endsAt: '2027-08-29T23:59:59+05:30',
+    priceInr: 399,
+    ssbValueInr: 799,
+    ssbMonths: 8,
+    language: 'English',
+    image: '/exams/afcat-2-academy.png',
   },
 ];
 

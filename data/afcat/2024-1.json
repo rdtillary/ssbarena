@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT I 2024 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 60,
+ "questions": [
+  {
+   "q": "Consider the following statements regarding the Operation Zindagi: 1. The goal of the rescue effort was to free laborers who were stranded in a tunnel that was still under construction at Silkyara. 2. The location of the Silkyara tunnel is in Uttarakhand. Which of the given statements is/are correct?",
+   "options": [
+    "1 Only",
+    "2 Only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which section of the Indian Constitution contains the anti-defection law?",
+   "options": [
+    "Seventh Schedule",
+    "Eighth Schedule",
+    "Ninth Schedule",
+    "Tenth Schedule"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "What are the lines that are created on a map to join locations where an earthquake is causing equal shaking strength called?",
+   "options": [
+    "Seismic Markings",
+    "Richter Lines",
+    "Isoseismic Lines",
+    "Tremor Connections"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What unit of measurement is used to calculate the separation between heavenly bodies?",
+   "options": [
+    "Metres",
+    "Miles",
+    "Kilometres",
+    "Light years"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What is the name of the lunar landing site of the Chandrayaan lander?",
+   "options": [
+    "Shiv Shakti Point",
+    "Ganga Point",
+    "Sadbhavana Point",
+    "Vikram Site"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which nation is the home of the C295 Airbus Company?",
+   "options": [
+    "France",
+    "Germany",
+    "Spain",
+    "United Kingdom"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "While incarcerated in ______, Pandit Nehru penned the book Discovery of India.",
+   "options": [
+    "Ahmednagar",
+    "Ahmedabad",
+    "Allahabad",
+    "Yerwada"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Where in India does the Bhagirathi River meet the Alaknanda River?",
+   "options": [
+    "Devprayag",
+    "Dehradun",
+    "Prayagraj",
+    "Champawat"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "Which of the following countries participates in the joint military exercise known as \"Vajra Prahar\" with India?",
+   "options": [
+    "Australia",
+    "Saudi Arabia",
+    "USA",
+    "France"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "In August 2023, who was named Chairman and CEO of the Railway Board?",
+   "options": [
+    "Anil Kumar Lahoti",
+    "Jaya Varma Sinha",
+    "Vinod Kumar Yadav",
+    "VK Tripath"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Of the following, who does not belong to SAARC?",
+   "options": [
+    "Bhutan",
+    "Maldives",
+    "Indonesia",
+    "Afghanistan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which sport is connected to the Japan Challenge Tour?",
+   "options": [
+    "Tennis",
+    "Golf",
+    "Soccer",
+    "Swimming"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Ropar was situated on the banks of which river?",
+   "options": [
+    "Chenab",
+    "Sutlej",
+    "Indus",
+    "Ravi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "A ball bounces when it falls to the ground. This is in line with",
+   "options": [
+    "Newton’s first law of motion",
+    "Newton’s second law of motion",
+    "Newton’s third law of motion",
+    "The ball is elastic"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In which of the cities of Gujarat the New Greenfield Airport will be developed?",
+   "options": [
+    "Surat",
+    "Dholera",
+    "Ahmedabad",
+    "Jamnagar"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Who was the founder of Tasvir Khana?",
+   "options": [
+    "Akbar",
+    "Humayun",
+    "Jahangir",
+    "Shahjahan"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which of the following Indian Navy Kalvari class submarines was put into service on January 23, 2023?",
+   "options": [
+    "INS Vagir",
+    "INS Vela",
+    "INS Vagsheer",
+    "INS Khanderi"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following was the Indian Air Force's first aircraft to be inducted in 1932?",
+   "options": [
+    "Havilland Tiger Moth",
+    "Westland Wapiti",
+    "Supermarine spitfire",
+    "Fairchild Packet"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following describes guided anti-tank missiles that are produced domestically?",
+   "options": [
+    "Amogha",
+    "Viraat",
+    "Jasmine",
+    "Dhruvastra"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Of the following, who made the discovery of X-ray?",
+   "options": [
+    "Wilhelm Roentgen",
+    "Michael Faraday",
+    "John Napier",
+    "James Chadwick"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "In 2023, India hosted the G20 summit. What was the G20 2023 theme?",
+   "options": [
+    "It’s Time for Wetlands Restoration",
+    "One Earth One Family One Future",
+    "Today's Era Is Not an Era of War",
+    "Uniting the World against Terrorism"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Where in India is the headquarters of the Indian Space Research Organization located?",
+   "options": [
+    "New Delhi",
+    "Mumbai",
+    "Bengaluru",
+    "Kolkata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "The founder of the Brahmo Samaj was:",
+   "options": [
+    "Keshab Chandra Sen",
+    "Raja Rammohan Roy",
+    "Devendranath Tagore",
+    "Dayananda Saraswathi"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which sport is the term \"fine leg,\" \"gully,\" and \"midwicket\" linked with?",
+   "options": [
+    "Cricket",
+    "Football",
+    "Hockey",
+    "Volleyball"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following countries has the longest railway station platform in the world?",
+   "options": [
+    "India",
+    "USA",
+    "Japan",
+    "China"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Select the most appropriate word opposite to the given word: Curious",
+   "options": [
+    "unconcerned",
+    "impassionate",
+    "complex",
+    "suspicion"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expressions given below. That which cannot be corrected",
+   "options": [
+    "Tremor",
+    "Ineligible",
+    "Incorrigible",
+    "Intangible"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the most appropriate option to fill in the blank. Radhika decided to ________ with me.",
+   "options": [
+    "Move in",
+    "Move at",
+    "Move from",
+    "Move to"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expressions given below. Done, occurring, or active at night.",
+   "options": [
+    "Nocturnal",
+    "Cothurn",
+    "Adjournal",
+    "Diuturnal"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word that is closest in meaning (SYNONYM) to the word given below. Vandalize",
+   "options": [
+    "Desecrate",
+    "Acertain",
+    "Commemorate",
+    "Venerate"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Identify the segment in the sentence which contains a grammatical error. Prior to this assignment, he work as an officer in the accounts department.",
+   "options": [
+    "he work",
+    "as an officer",
+    "Prior to this assignment",
+    "in the accounts department"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Select the most appropriate 'one word ' for the expression given below. Self-pityingly or tearfully sentimental.",
+   "options": [
+    "Cisplatin",
+    "Maudlin",
+    "Codlin",
+    "Myelin"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate meaning of the given idiom. \"Haste makes waste\"",
+   "options": [
+    "Should, ought to, be advisable to",
+    "Angry and overcome by emotions",
+    "Doing things quickly result in a poor ending",
+    "Intelligent people think like each other"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word that is opposite in meaning (ANTONYM) to the word given below. Avert",
+   "options": [
+    "Thwart",
+    "Assist",
+    "Elude",
+    "Compensate"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate antonym of the given word. Dilatory",
+   "options": [
+    "Unhurried",
+    "Postponing",
+    "Prompt",
+    "Idle"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Four words are given, out of which only one word is spelt correctly. Choose the word with the correct spelling.",
+   "options": [
+    "Fillicious",
+    "Fallacious",
+    "Fallicious",
+    "Fillacious"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Given below are four parts of a sentence which are jumbled. Pick the option that gives their correct order to make a grammatically correct, meaningful sentence. A. that they got from the grapevine B. the employees of the MNC were on tenterhooks all day C. and their nervousness could be seen on their faces D. having heard rumours of mass transfers",
+   "options": [
+    "BCDA",
+    "DBAC",
+    "DABC",
+    "BDCA"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Given below are four parts of a sentence which are jumbled. Pick the option that gives their correct order to make a grammatically correct, meaningful sentence. A. students were expected B. studied in earlier classes C. having reached higher classes D. to know the formulas and principles",
+   "options": [
+    "ACDB",
+    "CDAB",
+    "ADBC",
+    "CADB"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Out of all the alternatives given, select the word which closely fits the given idiom/phrase. Barking up the wrong tree",
+   "options": [
+    "To blame someone unfairly for a problem.",
+    "To be mistaken, to be looking for solutions in the wrong place.",
+    "To ignore someone.",
+    "Being treated the same unpleasant way you have treated others."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the most appropriate option to fill in the blank. The problem, at least for those holidaying in Gibraltar, is that neither of these hotels _______ a beach.",
+   "options": [
+    "has",
+    "have",
+    "had",
+    "having"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. Your brother is ____________ intelligent than your father.",
+   "options": [
+    "most",
+    "more",
+    "many",
+    "much"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Which of the following is correctly spelt?",
+   "options": [
+    "Riceprocity",
+    "Reciprosity",
+    "Reciprocity",
+    "Reciprrosity"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. The ability to make good judgements and take quick decisions.",
+   "options": [
+    "Acumen",
+    "Ineptness",
+    "Intuition",
+    "Perception"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Identify the segment of the sentence which contains a grammatical error. Shall her flight get cancelled, your mother says she will send you a message.",
+   "options": [
+    "she will send you a message.",
+    "your mother says",
+    "Shall her flight",
+    "get cancelled,"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following question, some parts of the sentence may have errors. Select the option that has the error. If the sentence has no error then select ‘No Error’. In the ancient world, theories of the origin of Earth and the objects see in the sky were certainly much less constrained.",
+   "options": [
+    "of Earth and the objects see in the sky",
+    "were certainly much less constrained.",
+    "No Error",
+    "In the ancient world, theories of the origin"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "off",
+    "over",
+    "at",
+    "in"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "by",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (46-48): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nRelate comic things (1) __________ pompous fashion. Irregularity, in other words the unexpected, the\nsurprising, the astonishing, are essential to and characteristic (2) __________ beauty. Two fundamental\nliterary qualities: supernaturalism and irony. The blend (3) __________ the grotesque and the tragic are\nattractive to the mind, as is discord to blase ears.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "up",
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (49-50): Read the following information carefully and answer the given questions.\nThe New Yorker article, \"A Star in a Bottle\" explained the ambitious project upon which, world-wide\nphysicists and engineers are embarking on: the creation of an artificial \"star\", which humanity hopes to use\nfor its energy to power our civilization. This \"artificial star\" is essentially a controlled fusion reaction which,\nwhen successful, releases a massive amount of energy (gamma rays, in compliance with E=mc²) that they\ncan then harness as electricity. The current machine (work in progress) is the International Thermonuclear\nExperimental Reactor (ITER). This is an international project, which China, the U.S., Russia, and several\nEuropean countries are participating in. The collaborators at ITER hope to use the machine to solve a major\nproblem humanity faces as a civilization- the pollution in the atmosphere created by the burning of fossil\nfuels. The ITER project began during the Cold War in the mid-21st century. Apart from the obvious\neconomic and environmental assets of such a machine, the curiosity of American physicists in the 21st\ncentury also acted as a major catalyst. In the early 1980’s the Argentinian president, Juan Peron, incorrectly\nannounced that his scientists had successfully constructed a fusion machine of such sorts. Americans,\ndespite the fact that Peron's claim was a fraud, began to ponder and wonder that a thermonuclear fusion\nmachine would look like. At that point, the U.S. government began to pour large amounts of money into the\nproject, and was constantly disrupted by numerous set-backs and obstacles. One of the major problems the\nentire international collaboration faced was the issue of cost and each country's economic devotion to the\nproject. The author claimed that as science and its frontier continued to advance, both the cost and\ncomplexity of further exploration sky rockets as well, which the ITER project clearly portrays.\n\nAccording to the passage, what is major problem which the project ITER hopes to solve?",
+   "options": [
+    "Reduction in pollution caused by the usage of fossil fuels",
+    "Reduction in the stress put on renewable resources",
+    "Solving the electricity crisis",
+    "Cost efficiency and energy saving"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (49-50): Read the following information carefully and answer the given questions.\nThe New Yorker article, \"A Star in a Bottle\" explained the ambitious project upon which, world-wide\nphysicists and engineers are embarking on: the creation of an artificial \"star\", which humanity hopes to use\nfor its energy to power our civilization. This \"artificial star\" is essentially a controlled fusion reaction which,\nwhen successful, releases a massive amount of energy (gamma rays, in compliance with E=mc²) that they\ncan then harness as electricity. The current machine (work in progress) is the International Thermonuclear\nExperimental Reactor (ITER). This is an international project, which China, the U.S., Russia, and several\nEuropean countries are participating in. The collaborators at ITER hope to use the machine to solve a major\nproblem humanity faces as a civilization- the pollution in the atmosphere created by the burning of fossil\nfuels. The ITER project began during the Cold War in the mid-21st century. Apart from the obvious\neconomic and environmental assets of such a machine, the curiosity of American physicists in the 21st\ncentury also acted as a major catalyst. In the early 1980’s the Argentinian president, Juan Peron, incorrectly\nannounced that his scientists had successfully constructed a fusion machine of such sorts. Americans,\ndespite the fact that Peron's claim was a fraud, began to ponder and wonder that a thermonuclear fusion\nmachine would look like. At that point, the U.S. government began to pour large amounts of money into the\nproject, and was constantly disrupted by numerous set-backs and obstacles. One of the major problems the\nentire international collaboration faced was the issue of cost and each country's economic devotion to the\nproject. The author claimed that as science and its frontier continued to advance, both the cost and\ncomplexity of further exploration sky rockets as well, which the ITER project clearly portrays.\n\nAccording to which country’s fraudulent claim did America become curious about a thermonuclear fusion?",
+   "options": [
+    "The U.K.",
+    "China",
+    "Russia",
+    "Argentina"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "A person gives 1/4 of his property to his daughter, 1/2 to his sons and 1/5 for charity. How much has he given away?",
+   "options": [
+    "1/20",
+    "19/20",
+    "1/10",
+    "9/10"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "Salman and his wife Katrina appear in an interview for two vacancies in the same post. The probability of Salman's selection is 1/7 and that of his wife Katrina's selection is 1/5. What is the probability that only one of them will be selected?",
+   "options": [
+    "2/7",
+    "1/5",
+    "5/7",
+    "5/2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of Rs. 730 was divided among A, B and C in such a way that if A gets Rs. 3 then B gets Rs. 4 and if B gets Rs. 3.50 then C gets Rs. 3. The share of B exceeds that of C by",
+   "options": [
+    "Rs. 30",
+    "Rs. 40",
+    "Rs. 70",
+    "Rs. 210"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If the selling price of an article is doubled, then its loss percentage gets converted into the equal profit percentage. What is the loss percentage?",
+   "options": [
+    "16.66",
+    "50",
+    "33.33",
+    "37.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "Two successive discounts of 12% and 20% are given by Rajat on a shirt. If the marked price of the shirt is Rs. 500, then what is the value (in Rs.) of discount?",
+   "options": [
+    "198",
+    "152",
+    "148",
+    "168"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A tank can be filled by pipe A in 2 hours and pipe B in 6 hours. At 10 a.m. pipe A was opened. At what time will the tank be filled if pipe B is opened at 11 a.m.?",
+   "options": [
+    "12:45 a.m.",
+    "5 p.m.",
+    "11:45 a.m.",
+    "12 p.m."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "Robin can do a work alone in 9 days. Amit can do the same work alone in 6 days. Both of them finish the work together and they get a total Rs. 2500. What is the share (in Rs.) of Robin?",
+   "options": [
+    "1700",
+    "1200",
+    "1500",
+    "1000"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A mixture of 240 litres of juice and water contains 15% water. How much more water (in litres) should be added to this, so that the strength of water will become 25% in the new mixture?",
+   "options": [
+    "28",
+    "32",
+    "26",
+    "34"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A boy is driving car at the speed of 42 km/hr. He stops for 8 minutes at end of every 11 km. What will be the time (in minutes) taken by him to cover a distance of 84 km?",
+   "options": [
+    "138",
+    "142",
+    "156",
+    "176"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A taxi going at 90 km/hr takes 35 minutes to travel a certain distance. By how much should it increase its speed (in km/hr) to travel the same distance in 21 minutes?",
+   "options": [
+    "60",
+    "150",
+    "120",
+    "90"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "If the diameter of a hemisphere is 21 cm, then what is the volume (in cm³) of hemisphere?",
+   "options": [
+    "2810",
+    "1250.5",
+    "1725.25",
+    "2425.5"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "The average age of 120 members of a society is 60.7 yr. By addition of 30 new members, the average age becomes 56.3 yr. What is the average age (in yr) of newly joined members?",
+   "options": [
+    "36.5",
+    "37.2",
+    "38.3",
+    "38.7"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "What number should be added to each of 4, 16, 18 and 58 so that the resulting numbers will be in proportion in the given order?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "If then find the value of x which satisfies the equation.",
+   "options": [
+    "–1",
+    "–7",
+    "1",
+    "7"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q064.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "Calculate the total numbers of prime factors in the expression",
+   "options": [
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q065.png",
+   "chapter": "U1"
+  },
+  {
+   "q": "A group of boys has an average weight of 36 kg. One boy weighing 42 kg leaves the group and another boy weighing 30 kg joins the group. If the average now becomes 35.7 kg, then how many boys are there in the group?",
+   "options": [
+    "30",
+    "32",
+    "40",
+    "56"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "A tall rectangular vessel is half filled with water. The base dimension of the vessel is 62 cm × 45 cm. A heavy metal cube of edge 15 cm is dropped into the vessel. The rise in level of the vessel is:",
+   "options": [
+    "1.21 cm",
+    "1.15 cm",
+    "1.07 cm",
+    "1 cm"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "A sum of Rs. 13,440 was distributed in two parts. The first part given on loan at 4% per annum for three years while the second part at 6% for 5 years. If interests accrued on both the parts were equal, then what was the difference between the parts?",
+   "options": [
+    "Rs. 3840",
+    "Rs. 3640",
+    "Rs. 9600",
+    "Rs. 5760"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "O is the center of a circle with diameter 20 cm. T is a point outside the circle and TA is a tangent to a circle. If OT is 14.5 cm. What is the length (in cm) of the tangent TA?",
+   "options": [
+    "10 cm",
+    "10.5 cm",
+    "11.25 cm",
+    "12 cm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "If the increase in the percentage of the consumption of a sugar is 35% so that overall budget does not change, then the price of the sugar falls by :",
+   "options": [
+    "26.92%",
+    "25.92%",
+    "25%",
+    "30%"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If the curved surface area of a cylinder 1760 cm² with height 20cm. Find the total surface area of the cylinder.",
+   "options": [
+    "2992 cm²",
+    "2962 cm²",
+    "2772 cm²",
+    "2982 cm²"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Ramu sells his old stock at 35 percent loss on cost price, but uses 25 percent less weight. What is his percentage profit or loss (consider up to two decimals)?",
+   "options": [
+    "Profit of 9.14 %",
+    "Loss of 13.3%",
+    "Profit of 7.14 %",
+    "Loss of 9.14 %"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If Manish ‘s income is 37.5 percent more than Puneet income, then what percentage does Puneet earn less than Manish?",
+   "options": [
+    "21 3/7 percent",
+    "25 3/7 percent",
+    "27.27 percent",
+    "28 4/7 percent"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "A flat's value is reduced by 11% percent and is now worth Rs.62,742,241. What was its original price?",
+   "options": [
+    "Rs. 7,04,96,900",
+    "Rs. 7,88,96,200",
+    "Rs. 7,44,96,200",
+    "Rs. 7,54,96,200"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The height of a cone 24 cm and area of the base of this cone = 154 cm² . Find the curved surface area of the cone?",
+   "options": [
+    "504 cm²",
+    "550 cm²",
+    "514 cm²",
+    "524 cm²"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Select the option that is related to the third word in the same way as the second word is related to the first word. (The words must be considered as meaningful English words and must not be related to each other based on the number of letters/number of consonants/vowels in the word) Uttar Pradesh: Sarus Crane :: Delhi : ?",
+   "options": [
+    "House Sparrow",
+    "Rake",
+    "Tractor",
+    "Wrench"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the fifth term in the same way as the second term is related to the first term and fourth term is related to the third term. RAJAN : 69 :: ARUN : 70 : : ABHISHEK : ?",
+   "options": [
+    "110",
+    "130",
+    "127",
+    "128"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the correct combination of mathematical signs to sequentially replace the A sign and to balance the given equation. 60 A 15 A 3 A 16 A 7 A 21",
+   "options": [
+    "÷ ,× , – , + , =",
+    "× , + , – ,÷ =",
+    "× , ÷ , - , + , =",
+    "÷ , × , + , - ,="
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a code language, 'These birds eat insects .' is coded as '5537', 'I can not disclose the range ' coded as '133835', 'nights are dark' is coded as '634', . What is the code of ‘ Wishing everyone happy Deepawali’.?",
+   "options": [
+    "7859",
+    "5464",
+    "9775",
+    "7869"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which two signs should be interchanged to make the below equation mathematically correct? 64 – 8 × 2 +63 ÷ 49 =30",
+   "options": [
+    "+ and ÷",
+    "÷ and –",
+    "+ and ×",
+    "– and +"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Seven people, Ritika, Chaya , Komal, Tanu, Monika, Neha and Sobha are sitting in a straight row, facing north. Ritika sits second from the left. Only two people sit between Ritika and Komal. Only 3 people sit between Tanu and Neha and Tanu is an immediate neighbour of Ritika. Chaya is an immediate neighbour of Tanu and Monika is not an immediate neighbour of Komal. Who sits to the immediate right of Komal",
+   "options": [
+    "Chaya",
+    "Sobha",
+    "Ritika",
+    "Tanu"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following numbers will replace the question mark (?) in the given series? 1 , 2 , 10 , 37 , 101 , ?",
+   "options": [
+    "236",
+    "348",
+    "248",
+    "544"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘P + Q’ means ‘P is the sister of Q’, ‘P – Q’ means ‘A is the father of B’, ‘P x Q’ means ‘A is the brother of B’ and ‘P & Q’ means ‘A is the son of B’. How is A related to E if A + B – C x D & E?",
+   "options": [
+    "Daughter",
+    "Sister",
+    "Mother’s sister",
+    "Husband’s sister"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Select the option that is related to the third number in the same way as the second number is related to the first number and the sixth number is related to the fifth number. 8 : 729 :: 12 : ? :: 15 : 4,096",
+   "options": [
+    "2367",
+    "2197",
+    "3437",
+    "3135"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Which of the following numbers will replace the question mark (?) in the given series? 5 : 61 :: 6 : ?",
+   "options": [
+    "96",
+    "91",
+    "97",
+    "85"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Three statements are given followed by three conclusions numbered I, II and III. Assuming the statements to be true, even if they seem to be at variance with commonly known facts, decide which of the conclusions logically follow(s) from the statements. Statements: All birds are aeroplanes. All kites are aeroplanes. All aeroplanes are butterflies. Conclusions: I. All kites are butterflies. II. Some butterflies are birds. III. Some butterflies are kites.",
+   "options": [
+    "Only conclusions I and II follow",
+    "Only conclusions I and III follow",
+    "All conclusions follow",
+    "Only conclusions II and III follow."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "The sequence of folding a piece of paper and the manner in which the folded paper has been cut is shown in the following figures. How would this paper look when unfolded?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q087.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Select the mirror image of the given figure when the mirror is placed to the right of the figure.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q088.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Select the option in which the given figure is embedded. (Rotation is NOT allowed)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q089.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "Select the figure from among the given options that can replace the question mark (?) in the following series.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q090.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Commander",
+    "Major",
+    "Brigadier",
+    "Captain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Bhagwat Geeta",
+    "Quran",
+    "Ramayana",
+    "Mahabharat"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Directions (93-94): In each problem, out of the four figures marked (A) (B) (C) and (D) three are\nsimilar in a certain manner. However, one figure is not like the other three. Choose the figure which\nis different from the rest.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q093.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (93-94): In each problem, out of the four figures marked (A) (B) (C) and (D) three are\nsimilar in a certain manner. However, one figure is not like the other three. Choose the figure which\nis different from the rest.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q094.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (95-96): In each of the following questions, there are four figures marked I, II, III and IV\nwhich constitute the problem set and four figures marked A, B, C and D , each further consisting of\nthe two figures marked I and IV which constitute the answer set. Select a figure from the answer set,\nthe contents of which may best substitute the question marks in problem set such that fig. III is\nrelated to fig. IV in the same way as fig. I is related to fig. II\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q095.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (95-96): In each of the following questions, there are four figures marked I, II, III and IV\nwhich constitute the problem set and four figures marked A, B, C and D , each further consisting of\nthe two figures marked I and IV which constitute the answer set. Select a figure from the answer set,\nthe contents of which may best substitute the question marks in problem set such that fig. III is\nrelated to fig. IV in the same way as fig. I is related to fig. II\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q096.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (97-98): Each of the following questions consists of four figures marked 1, 2, 3, and 4\ncalled the problem figures followed by four other figures marked a, b, c and d called the Answer\nfigures. Select a figure from amongst the Answer figures which will continue the same series as\nestablished by the five figures.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q097.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Directions (97-98): Each of the following questions consists of four figures marked 1, 2, 3, and 4\ncalled the problem figures followed by four other figures marked a, b, c and d called the Answer\nfigures. Select a figure from amongst the Answer figures which will continue the same series as\nestablished by the five figures.\n\n",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q098.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "How many triangle are there in the given figure.",
+   "options": [
+    "14",
+    "15",
+    "17",
+    "18"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-1/q099.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Present ages of R and P are in the ratio of 9 : 11, respectively. After 7 yr, their ages will be in the ratio of 26 : 31 and sum of their ages will be 114 yr. What is the present age (in yr) of P?",
+   "options": [
+    "36",
+    "35",
+    "55",
+    "45"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  }
+ ]
+}

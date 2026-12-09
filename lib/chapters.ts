@@ -1,8 +1,8 @@
-// Chapter list and approximate per-paper weightage (number of questions), for NDA and CDS.
-// NDA: Maths 120 questions, GAT 150. CDS: English 120, General Knowledge 120, Elementary Maths 100.
+// Chapter list and approximate per-paper weightage (number of questions), for NDA, CDS and AFCAT.
+// NDA: Maths 120 questions, GAT 150. CDS: English 120, General Knowledge 120, Elementary Maths 100. AFCAT: one paper of 100.
 
-export type ExamKind = 'nda' | 'cds';
-export type PaperKind = 'maths' | 'gat' | 'eng' | 'gk' | 'emaths';
+export type ExamKind = 'nda' | 'cds' | 'afcat';
+export type PaperKind = 'maths' | 'gat' | 'eng' | 'gk' | 'emaths' | 'afcat';
 export interface Chapter { code: string; name: string; subject: string; paper: PaperKind; min: number; max: number }
 export interface Subject { name: string; paper: PaperKind; min: number; max: number; chapters: Chapter[] }
 
@@ -15,14 +15,16 @@ export const PAPERS: Record<PaperKind, {
   eng: { exam: 'cds', label: 'English', questions: 120, minutesPerQ: 1, marksCorrect: 0.8333, marksWrong: 0.2778, bySubject: false },
   gk: { exam: 'cds', label: 'General Knowledge', questions: 120, minutesPerQ: 1, marksCorrect: 0.8333, marksWrong: 0.2778, bySubject: true },
   emaths: { exam: 'cds', label: 'Elementary Maths', questions: 100, minutesPerQ: 1.2, marksCorrect: 1, marksWrong: 0.3333, bySubject: false },
+  afcat: { exam: 'afcat', label: 'AFCAT', questions: 100, minutesPerQ: 1.2, marksCorrect: 3, marksWrong: 1, bySubject: true },
 };
 export const papersOf = (exam: ExamKind) => (Object.keys(PAPERS) as PaperKind[]).filter((k) => PAPERS[k].exam === exam);
-/** nda-1-2027 -> nda, cds-2-2027 -> cds. */
-export const examOf = (seriesId: string): ExamKind => (/^cds/i.test(seriesId) ? 'cds' : 'nda');
+/** nda-1-2027 -> nda, cds-2-2027 -> cds, afcat-1-2027 -> afcat. */
+export const examOf = (seriesId: string): ExamKind => (/^cds/i.test(seriesId) ? 'cds' : /^afcat/i.test(seriesId) ? 'afcat' : 'nda');
 
 /** Which paper a test belongs to, from its paper name and title. */
 export function paperOfTest(exam: ExamKind, t: { title: string; paper: string }): PaperKind | null {
   const name = `${t.paper} ${t.title}`;
+  if (exam === 'afcat') return 'afcat';
   if (exam === 'nda') return /math/i.test(name) ? 'maths' : /\bgat\b|general ability|english/i.test(name) ? 'gat' : null;
   return /math/i.test(name) ? 'emaths' : /\bgk\b|general knowledge|general studies/i.test(name) ? 'gk' : /english/i.test(name) ? 'eng' : null;
 }
@@ -56,7 +58,7 @@ export const SUBJECTS: Subject[] = [
   subject('gat', 'Polity', 5, 10, [['H1', 'Polity', 5, 10]]),
   subject('gat', 'Economics', 0, 5, [['I1', 'Economics', 0, 5]]),
   subject('gat', 'Current Affairs', 5, 10, [['J1', 'Current Affairs', 5, 10]]),
-  // CDS (codes K to T, so they never clash with NDA codes).
+  // CDS (codes K to R, so they never clash with NDA codes).
   subject('eng', 'English', 120, 120, [
     ['K1', 'Spotting Errors', 15, 20], ['K2', 'Sentence Improvement', 10, 15], ['K3', 'Synonyms', 8, 10], ['K4', 'Antonyms', 8, 10],
     ['K5', 'Ordering of Sentences', 10, 15], ['K6', 'Ordering of Words', 5, 10], ['K7', 'Fill in the Blanks', 15, 20],
@@ -74,6 +76,22 @@ export const SUBJECTS: Subject[] = [
     ['R1', 'Number System', 8, 12], ['R2', 'HCF, LCM & Simplification', 4, 8], ['R3', 'Percentage, Profit & Interest', 8, 12],
     ['R4', 'Ratio, Time & Work, Speed', 8, 12], ['R5', 'Algebra', 10, 15], ['R6', 'Trigonometry', 8, 12],
     ['R7', 'Geometry', 12, 18], ['R8', 'Mensuration', 10, 14], ['R9', 'Statistics', 5, 8],
+  ]),
+  // AFCAT (codes S to V): General Awareness, Verbal Ability, Numerical Ability, Reasoning & Military Aptitude.
+  subject('afcat', 'General Awareness', 20, 25, [
+    ['S1', 'History & Culture', 3, 6], ['S2', 'Geography', 2, 5], ['S3', 'Polity & Economy', 2, 5], ['S4', 'Science', 3, 6],
+    ['S5', 'Defence', 3, 6], ['S6', 'Current Affairs, Sports & Awards', 3, 8],
+  ]),
+  subject('afcat', 'Verbal Ability', 25, 30, [
+    ['T1', 'Error Spotting & Sentence Improvement', 3, 6], ['T2', 'Synonyms & Antonyms', 4, 8], ['T3', 'Fill in the Blanks & Cloze Test', 4, 10],
+    ['T4', 'Reading Comprehension', 4, 8], ['T5', 'Idioms, One-word & Analogies', 4, 8], ['T6', 'Sentence Ordering', 0, 4],
+  ]),
+  subject('afcat', 'Numerical Ability', 15, 20, [
+    ['U1', 'Number System & Simplification', 2, 5], ['U2', 'Percentage, Profit & Interest', 3, 6], ['U3', 'Ratio, Average & Mixture', 2, 5],
+    ['U4', 'Time, Work, Speed & Distance', 2, 5], ['U5', 'Mensuration & Others', 0, 4],
+  ]),
+  subject('afcat', 'Reasoning & Military Aptitude', 30, 35, [
+    ['V1', 'Verbal Reasoning', 10, 18], ['V2', 'Figure Reasoning (Non-verbal)', 10, 18], ['V3', 'Spatial Ability', 3, 8],
   ]),
 ];
 
@@ -117,14 +135,18 @@ export function geminiPrompt(body: string, exam: ExamKind = 'nda') {
   const list = SUBJECTS.filter((s) => PAPERS[s.paper].exam === exam)
     .map((s) => `${s.name} (${PAPERS[s.paper].label} paper): ${s.chapters.map((c) => `${c.code}=${c.name}`).join('; ')}`)
     .join('\n');
-  const rules = exam === 'nda'
+  const rules = exam === 'afcat'
+    ? `2. Use only S to V codes.
+3. Judge by the question's content, not by its position in the paper.
+4. General awareness: choose the closest (armed forces, exercises, aircraft, weapons = S5; awards / sports / persons in news = S6). Reasoning with figures = V2.`
+    : exam === 'nda'
     ? `2. Maths papers use only A codes. GAT papers use only B to J codes.
 3. Judge by the question's content, not by its position in the paper.
 4. Maths: if nothing fits, use A11. GAT: choose the closest chapter (general knowledge / defence / sports / awards = J1).`
     : `2. English papers use only K codes. General Knowledge papers use only L to Q codes. Elementary Maths papers use only R codes.
 3. Judge by the question's content, not by its position in the paper.
 4. GK: choose the closest chapter (awards / sports / persons in news = Q1; armed forces, exercises, weapons = Q2). Maths: if nothing fits, use R1.`;
-  return `You are classifying UPSC ${exam.toUpperCase()} questions into chapters.
+  return `You are classifying ${exam === 'afcat' ? 'IAF' : 'UPSC'} ${exam.toUpperCase()} questions into chapters.
 
 CHAPTER CODES (use only these):
 ${list}

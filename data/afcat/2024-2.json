@@ -1,0 +1,1312 @@
+{
+ "series_id": "afcat-1-2027",
+ "title": "AFCAT II 2024 (PYQ)",
+ "paper": "AFCAT",
+ "duration_minutes": 120,
+ "marks_correct": 3,
+ "marks_wrong": 1,
+ "is_free": false,
+ "sort_order": 55,
+ "questions": [
+  {
+   "q": "Select the most appropriate synonym of the given word. Acrimonious",
+   "options": [
+    "Bitter",
+    "Sweet",
+    "Harmonious",
+    "Pleasant"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate synonym of the given word. Taciturn",
+   "options": [
+    "Garrulous",
+    "Loquacious",
+    "Silent",
+    "Talkative"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Acerbic",
+   "options": [
+    "Sweet",
+    "Sharp",
+    "Harsh",
+    "Caustic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Dissemble",
+   "options": [
+    "Reveal",
+    "Conceal",
+    "Feign",
+    "Pretend"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the most appropriate ANTONYM of the given word. Perspicacious",
+   "options": [
+    "Ignorant",
+    "Insightful",
+    "Astute",
+    "Perceptive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T2"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. A person who takes care of a museum.",
+   "options": [
+    "Curator",
+    "Custodian",
+    "Caretaker",
+    "Conservator"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Select the word which means the same as the group of words given. A person who has long experience in a particular field.",
+   "options": [
+    "Novice",
+    "Veteran",
+    "Amateur",
+    "Apprentice"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the meaning of the highlighted phrase/Idiom- I am going to stay at home because I am feeling under the weather today.",
+   "options": [
+    "unhappy",
+    "depressed",
+    "irritated",
+    "sick"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "T5"
+  },
+  {
+   "q": "Choose the correct answer from the given options- The teacher said to the students, “Take back your books”. (Change into indirect speech)",
+   "options": [
+    "The teacher asked the students to take back your books.",
+    "The teacher asked the students to take back their books.",
+    "The teacher told the students to take back books.",
+    "The teacher ordered the students to take back your books."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Fill in the blank spaces in the given sentence choosing correct answer from the given options- “ ………………………. tiger is ……………. fierce wild animal”.",
+   "options": [
+    "a , the",
+    "the, a",
+    "a, a",
+    "the, the"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Choose the correct option: They made me laugh. (Change into passive voice)",
+   "options": [
+    "They were made to laugh by me.",
+    "They made too laugh by me.",
+    "I was made to laugh.",
+    "I were made to laugh by them."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "Find the part of the given sentence that has an error in it. If there is no error, choose ‘No error’. Any portion of the underground rhizome when broken of (1)/ is capable of producing a new plant; hence the (2)/ difficulty of eradicating them when once established. (3)/ No Error (4)",
+   "options": [
+    "No Error",
+    "Any portion of the underground rhizome when broken of",
+    "difficulty of eradicating them when once established.",
+    "is capable of producing a new plant; hence the"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "In the following question, some parts of the sentence may have errors. Find out which part of the sentence has an error and select the appropriate option. If a sentence is free from error, select 'No Error'. Neither the severe earthquake or the subsequent famine could demoralise the people of the country.",
+   "options": [
+    "could demoralise the people of the country.",
+    "Neither the severe earthquake",
+    "or the subsequent famine",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T1"
+  },
+  {
+   "q": "A sentence has been given with a blank to be filled with an appropriate word. Choose the correct alternative. The Egyptian mongoose is mainly ______, although it sometimes hunts during the day.",
+   "options": [
+    "avarice",
+    "substantial",
+    "nocturnal",
+    "pliant"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "The question below consists of a set of labelled sentences. Out of four options given, select the most logical order of the sentences which form a paragraph. The pivotal engineering and scientific success of the Twentieth century was the Manhattan Project. P. The only cloud hanging over the impressive achievement of the atomic researchers and engineers is what their success truly meant; hundreds of thousands of innocent lives obliterated. Q. The Manhattan Project assimilated concepts and leaders from all scientific fields and engineering disciplines to construct the first two atomic bombs. R. The presence of communication amid scientific minds was equally important to the success of the Manhattan Project as scientific intellect was. S. From the study of nuclear physics and chemistry to the practical engineering and processing of uranium 235 and plutonium 239 and the final construction of the weapons, scientific knowledge grew at an exponential rate to critical levels. Yet this grave definition of success cannot diminish the impressive collaboration and efficiency of the Manhattan Project.",
+   "options": [
+    "QSPR",
+    "QSRP",
+    "QPRS",
+    "QPSR"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Some parts of a sentence have been jumbled up, and labelled P, Q, R and 5. Select the option that gives the correct sequence in which these parts can be rearranged to form a meaningful and grammatically correct sentence. The cacophony of deafening noises P. memories I have from Q. is one of the more vivid R. my time I S. served in the pre-Iraq war.",
+   "options": [
+    "QPSR",
+    "QPSP",
+    "QPRS",
+    "QSPR"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "The question below consist of a set of labelled sentences. Out of four options given, select the most logical order of the sentences which form a paragraph. Google's history began in 1995 when Larry Page met Sergey Brin. P. At the time Larry Page was a Ph.D. student at Stanford University, and Sergey was considering studying there. Q. In 1996 Larry and Sergey began working on a search engine called BackRub. R. This engine worked on the Stanford servers for more than a year which eventually clogged up the bandwidth and hence Google.com was registered on September 15th, 1997. S. The name came from the algorithms ranking for how many \"back-links\" a page has. Google, is a play on words of \"googol\" which is a mathematical term for the number 1 followed by 100 zeros. It is rumoured that this reflects the founders' mission to organize the infinite amount of information on the internet.",
+   "options": [
+    "PQSR",
+    "PQRS",
+    "PSQR",
+    "PRSQ"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T6"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "innovative",
+    "comprehensive",
+    "vitally",
+    "academic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "designed",
+    "proposed",
+    "required",
+    "suggested"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "growth",
+    "decline",
+    "stagnation",
+    "decrease"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (18-21): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe first ceremony for the ‘One DAE One Subscription’ (ODOS) program took place at Tata Memorial\nHospital in Mumbai. This initiative aims to improve access to ________ (1) scientific research for the\nDepartment of Atomic Energy (DAE) and its around 60 units.\nODOS is ________ (2) to make it easier for DAE members to access both national and international research\npapers and journals online. This will help promote ________ (3) in scientific knowledge and encourage\n________ (4) among the DAE community.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "competition",
+    "collaboration",
+    "isolation",
+    "secrecy"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 1.",
+   "options": [
+    "immersive",
+    "limited",
+    "temporary",
+    "expansive"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 2.",
+   "options": [
+    "avoid",
+    "experience",
+    "ignore",
+    "analyze"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 3.",
+   "options": [
+    "design",
+    "access",
+    "avoid",
+    "exit"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (22-25): In the following passage, some words have been deleted. Read the passage\ncarefully and select the most appropriate option to fill in each blank.\nThe Apple Vision Pro, launched in Australia, allows people to enter ________ (1) online environments known\nas the metaverse. In these virtual spaces, users can ________ (2) various activities, but there are also risks,\nleading to the rise of ‘metacrimes’.\nUnderstanding the Metaverse The metaverse is made up of three-dimensional virtual worlds that you\n________ (3) with VR headsets. In these worlds, users can interact in realistic settings. Movies like Ready\nPlayer One show what these ________ (4) universes can be like, bringing new types of online behaviors and\ncrimes.\n\nSelect the most appropriate option to fill in blank number 4.",
+   "options": [
+    "interactive",
+    "static",
+    "isolated",
+    "crowded"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "T3"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat is the primary goal of arms control?",
+   "options": [
+    "To enhance military capabilities of global powers.",
+    "To reduce and regulate weapons through international agreements.",
+    "To increase economic benefits from military expenditures.",
+    "To solely focus on the disarmament of nuclear weapons."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhich treaty is NOT mentioned in the passage as being related to nuclear non-proliferation or arms reduction?",
+   "options": [
+    "Treaty on the Non-Proliferation of Nuclear Weapons (NPT)",
+    "Strategic Arms Limitation Talks (SALT)",
+    "Strategic Arms Reduction Treaty (START)",
+    "Comprehensive Nuclear-Test-Ban Treaty (CTBT)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat role do transparency and confidence-building measures play in arms control?",
+   "options": [
+    "They primarily enforce economic sanctions on non-compliant countries.",
+    "They encourage states to reduce their overall military spending.",
+    "They foster trust through the sharing of military capabilities and intentions.",
+    "They allow countries to expand their military presence globally."
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nAccording to the passage, which mechanism is crucial for ensuring compliance with arms control agreements?",
+   "options": [
+    "Unilateral military interventions",
+    "Diplomatic negotiations without verification",
+    "Verification mechanisms, including satellite surveillance and on- site inspections",
+    "Increased arms production to maintain balance of power"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "Directions (26-30): Read the following passage and answer the questions given after it.\nArms control represents a critical facet of international security policy, designed to regulate the acquisition,\nproduction, and deployment of weapons through international agreements. These measures aim to prevent\nthe escalation of armed conflicts, reduce military spending, and ensure global peace and stability. A\nsignificant component of arms control is the non-proliferation of nuclear weapons, as highlighted by\ntreaties such as the Treaty on the Non-Proliferation of Nuclear Weapons (NPT). The NPT, along with other\nagreements like the Strategic Arms Reduction Treaty (START) and the Comprehensive Nuclear-Test-Ban\nTreaty (CTBT), seeks to limit the spread of nuclear capabilities and the number of existing nuclear\nwarheads.\nEffective arms control strategies not only involve disarmament efforts but also transparency and\nconfidence-building measures among nations. These initiatives encourage countries to share information\nregarding their military capabilities and intentions, fostering a climate of trust. Verification mechanisms,\nincluding satellite surveillance and on-site inspections, play an essential role in ensuring compliance with\narms control agreements.\nThe challenges to successful arms control are manifold, involving geopolitical rivalries, the interests of the\nmilitary-industrial complexes, and national security concerns. Despite these hurdles, the pursuit of arms\ncontrol is vital for maintaining a balance of power and avoiding the destructive potential of modern\nwarfare. As global dynamics evolve, so too must strategies for arms control adapt, ensuring they are\nresilient against the complexities of modern international relations and technological advancements.\n\nWhat is a significant challenge to successful arms control as mentioned in the passage?",
+   "options": [
+    "The lack of interest in military affairs by global leaders.",
+    "The geopolitical rivalries and interests of military-industrial complexes.",
+    "The reduction of military budgets in developed nations.",
+    "The unilateral disarmament efforts by nuclear powers."
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "T4"
+  },
+  {
+   "q": "When was Kareena Kapoor Khan appointed as the National Ambassador of UNICEF India?",
+   "options": [
+    "March 2023",
+    "May 2024",
+    "January 2022",
+    "July 2021"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The Rampage missile, a recent addition to the Indian Air Force (IAF) and Indian Navy, is characterized as which of the following?",
+   "options": [
+    "A long-range, subsonic, air-to-air missile",
+    "A medium-range, supersonic, anti-ship missile",
+    "A long-range, supersonic, air-to-ground missile",
+    "A short-range, supersonic, surface-to-air missile"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What is one of the primary uses of the military version of the Il-76 aircraft?",
+   "options": [
+    "Aerial reconnaissance",
+    "Airborne early warning and control",
+    "Aerial refueling tanker or command center",
+    "Light tactical transport"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "Which of the following is a subject under the State List in the Indian Constitution?",
+   "options": [
+    "Defence",
+    "Banking",
+    "Police",
+    "Foreign Affairs"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "The phrase \"Tamaso Ma Jyotirgamaya\" is part of which ancient Indian scripture?",
+   "options": [
+    "Rigveda",
+    "Yajurveda",
+    "Upanishads",
+    "Mahabharata"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Kho-Kho is a traditional sport in India. How many players are there in a standard Kho-Kho team?",
+   "options": [
+    "7",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Where is the Indian Air Force (I.A.F.) Heritage Centre located?",
+   "options": [
+    "New Delhi",
+    "Chandigarh",
+    "Pune",
+    "Bengaluru"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S5"
+  },
+  {
+   "q": "What is the full form of the acronym \"SMART\"?",
+   "options": [
+    "Specific, Measurable, Achievable, Relevant, Time-bound",
+    "Simple, Manageable, Accurate, Realistic, Timely",
+    "Strategic, Motivational, Actionable, Realistic, Timely",
+    "Structured, Measurable, Achievable, Reliable, Timely"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What does the acronym \"GST\" stand for in the context of Indian taxation?",
+   "options": [
+    "Goods and Supply Tax",
+    "Goods and Services Tax",
+    "General Sales Tax",
+    "Government Sales Tax"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S3"
+  },
+  {
+   "q": "Who was Vishakhadatta, and which famous Sanskrit play did he author?",
+   "options": [
+    "Shakuntala",
+    "Mudrarakshasa",
+    "Malavikagnimitram",
+    "Abhijnanashakuntalam"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "What is the gravitational force of Earth, and how does it affect objects?",
+   "options": [
+    "It attracts objects towards the center of the Earth.",
+    "It repels objects away from the Earth.",
+    "It has no effect on objects on Earth.",
+    "It only affects objects in space."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Who was the first Indian to win an Oscar, and for what achievement?",
+   "options": [
+    "Bhanu Athaiya for Costume Design",
+    "Satyajit Ray for Lifetime Achievement",
+    "A.R. Rahman for Best Original Score",
+    "Resul Pookutty for Sound Mixing"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is a food chain, and what does it represent in an ecosystem?",
+   "options": [
+    "A linear sequence of organisms where each is eaten by the next.",
+    "A random collection of animals and plants.",
+    "A cycle where all organisms are predators.",
+    "A group of species that do not interact with each other."
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "Which of the following is a form of carbon material known for its exceptional strength and electrical conductivity?",
+   "options": [
+    "Diamond",
+    "Graphene",
+    "Carbon dioxide",
+    "Methane"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What is the name of the Chinese navigation satellite system that provides global positioning services?",
+   "options": [
+    "GPS",
+    "GLONASS",
+    "Galileo",
+    "BeiDou"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What was the \"Bagh Nakh\" used by Chhatrapati Shivaji Maharaj, and for what purpose was it famously used?",
+   "options": [
+    "A ceremonial sword used in royal rituals",
+    "A tiger claw weapon used in personal combat",
+    "A shield used in defensive battles",
+    "A spear used in warfare"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "Which Indian state will be the first to adopt a 10-year road safety action plan aimed at reducing road accidents by 50% by 2030, and what technological measure will be implemented as part of this plan?",
+   "options": [
+    "Maharashtra",
+    "Tamil Nadu",
+    "Rajasthan",
+    "Kerala"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is Amnesty International, and what is its primary focus?",
+   "options": [
+    "A global human rights organization",
+    "An environmental conservation group",
+    "A financial institution",
+    "A technology company"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What is \"Project Ishan,\" and what is its primary objective?",
+   "options": [
+    "A government initiative to promote agriculture in South India",
+    "A development initiative focused on the Northeastern region of India",
+    "A cultural exchange program between India and Southeast Asia",
+    "A technology project aimed at enhancing digital literacy in rural areas"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "What harmful substances are found in cigarette smoke?",
+   "options": [
+    "Nicotine, Tar, Carbon Monoxide",
+    "Oxygen, Water Vapor, Vitamin C",
+    "Calcium, Iron, Potassium",
+    "Sodium Chloride, Sucrose, Citric Acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S4"
+  },
+  {
+   "q": "What are the eight limbs of Yoga as described in the ancient text \"Yoga Sutras\" by Patanjali?",
+   "options": [
+    "Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi",
+    "Yama, Niyama, Pranayama, Asana, Pratyahara, Kundalini, Mudra, Samadhi",
+    "Pranayama, Asana, Niyama, Karma, Mantra, Dharana, Dhyana, Samadhi",
+    "Yama, Mudra, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Shakti"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S1"
+  },
+  {
+   "q": "What is the purpose of the BHISHM Cube under Project Aarogya Maitri, and what technological advancements does it integrate for effective disaster response?",
+   "options": [
+    "To provide routine healthcare services using basic medical tools",
+    "To serve as a mobile educational unit with digital classrooms",
+    "To offer comprehensive medical support during disasters using AI and data analytics",
+    "To distribute food supplies in rural areas using automated drones"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "In which year and city was the first football tournament held during the Asian Games?",
+   "options": [
+    "1951, New Delhi",
+    "1954, Manila",
+    "1962, Jakarta",
+    "1966, Bangkok"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "Which of the following rivers is correctly matched with its tributary?",
+   "options": [
+    "Ganga - Narmada",
+    "Yamuna - Chambal",
+    "Brahmaputra - Godavari",
+    "Indus - Krishna"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "S2"
+  },
+  {
+   "q": "What is the primary role of an Air Traffic Controller (ATC)?",
+   "options": [
+    "To guide airplanes during takeoff and landing",
+    "To refuel airplanes on the ground",
+    "To repair and maintain aircraft",
+    "To provide in-flight meal services to passengers"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "S6"
+  },
+  {
+   "q": "The probability of Winning first prize in a lottery is 0.08. If 60,000 tickets are sold, how many tickets has he bought?",
+   "options": [
+    "2000",
+    "480",
+    "4800",
+    "2400"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "Weight of A and B are in the ratio 11 : 8. A’s weight increases by 40% and the total weight of A and B increases by 30%. What is the percentage increase in the B’s weight?",
+   "options": [
+    "10.25",
+    "16.25",
+    "12.5",
+    "18.75"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The value of a car depreciates at the rate of 15% per annum. If its present value is Rs. 433500, then what was the value (in Rs.) of the car 2 years ago?",
+   "options": [
+    "594200",
+    "620000",
+    "563550",
+    "600000"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If a number is reduced by 35%, then it becomes 416. By how much percent should the number be increased, so that it become 876.8?",
+   "options": [
+    "33",
+    "37",
+    "34.2",
+    "38.4"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If 60 boys can finish a work in 15 days by working 8 hours a day, then how many hours a day should 72 boys work to finish that work within 20 days?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "7"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "S does half as much work as T in 1/7 of the time taken by T. If together they take 21 days to complete a work, then how many days shall S take to complete that work alone?",
+   "options": [
+    "26",
+    "27",
+    "28",
+    "32"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A girl walking at the speed of 2 km/hr covers a certain distance in 7 hr 30 min. If she covers the same distance by cycle in 5 hours, then what is the speed (in km/hr) of cycle?",
+   "options": [
+    "2.5",
+    "4",
+    "3",
+    "3.5"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "The distance between two cities X and Y is 270 km. First train starts from X at 7:00 am and travels towards Y at 40 km/hr. Second train starts from Y at 8:30 am and travels towards X at 30 km/hr. At what time (in a.m.) will both the trains meet?",
+   "options": [
+    "10:00",
+    "11:00",
+    "11:30",
+    "12:30"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A boat covers a distance of 14 km upstream and 16 km downstream in 9 hours. It covers a distance of 12 km upstream and 40 km downstream in 11 hours. What is the speed (in km/h) of the boat in still water?",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U4"
+  },
+  {
+   "q": "A farmer’s land is in the shape of a trapezium which has its parallel sides measuring 2.56 yards and 3.44 yards and the distance between the parallel sides in 1.44 yards. The cost of ploughing the land is Rs. 1800 per square yard. What amount will (in Rs.) have to be spent in order to plough the entire land?",
+   "options": [
+    "3672",
+    "6732",
+    "7776",
+    "8214"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "One of the diagonal of a rhombus is 70% of the other diagonal. What is the ratio of area of rhombus to the square of the length of the larger diagonal?",
+   "options": [
+    "3 : 10",
+    "3 : 20",
+    "7 : 20",
+    "7 : 10"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U5"
+  },
+  {
+   "q": "In a bucket, paint and oil are in the ratio 7:5:24 litres of mixture is drawn off and 24 litres of oil is added. If the ratio of paint and oil be comes 1 : 1, then how many litres of paint was contained in the bucket initially?",
+   "options": [
+    "49",
+    "63",
+    "84",
+    "98"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Mukesh sells two shirts. The cost price of the first shirt is equal to the selling price of the second shirt. The first shirt is sold at a profit of 30% and the second shirt is sold at a loss of 30%. What is the ratio of the selling price of the first shirt to the cost price of the second shirt?",
+   "options": [
+    "91 : 100",
+    "100 : 91",
+    "31 : 50",
+    "50 : 31"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "If 60% of total articles are sold at a loss of 50% and remaining articles are sold at a profit of 50%, then what will be the overall loss percentage?",
+   "options": [
+    "20",
+    "15",
+    "25",
+    "10"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "There were 24 students in a class. One of them, who was 18 years old, left the class and his place was filled up by a new comer. If the average of the class thereby, was lowered by one month, the age of the newcomer is",
+   "options": [
+    "14 years",
+    "15 years",
+    "16 years",
+    "17 years"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "The average age of 9 students and their teacher is 16 years. The average age of the first four students is 19 years and that of the last five is 10 years. The teacher’s age is",
+   "options": [
+    "36 years",
+    "34 years",
+    "30 years",
+    "28 years"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "X and Y started a business by investing Rs. 171000 and Rs. 243000, respectively. If X’s share in the profit earned at the end of year is Rs. 3800, then what will be the total profit (in Rs.) earned by them together?",
+   "options": [
+    "9200",
+    "9600",
+    "8400",
+    "8800"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "Rs 2,40,000 is taken as loan for three years compounded annually at 12.5% p.a. At the end of first year, the interest is revised to 12% p.a. The total amount to be repaid at the end of third year is:",
+   "options": [
+    "Rs 3,26,400",
+    "Rs 3,34,800",
+    "Rs 3,38,688",
+    "Rs 3,42,648"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U2"
+  },
+  {
+   "q": "The students of a class donated Rs.3,481 towards relief. Each student donated an amount equal to the number of students in the class. The number of students in the class is:",
+   "options": [
+    "49",
+    "59",
+    "61",
+    "51"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "If it takes 42 days for a pond to get filled with rain water. If the level of water doubles each day. Then how long would it take to fill 1/16 of pond.",
+   "options": [
+    "38 days",
+    "39 days",
+    "32 days",
+    "8 days"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "U1"
+  },
+  {
+   "q": "In each of the following questions, find out the alternative which will replace the question mark. Horse : Stable :: ? : ?",
+   "options": [
+    "Dog : Byre",
+    "Eagle : Igloo",
+    "Pig : Sty",
+    "Cow : Kennel"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Commander",
+    "Major",
+    "Brigadier",
+    "Captain"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, four words have been given out of which three are alike in same manner, while the fourth one is different. Choose the word which is different from the rest.",
+   "options": [
+    "Trident",
+    "Triumph",
+    "Tripod",
+    "Triangle"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following questions, select a figure from amongst the four alternatives, which when placed in the blank space of figure (x) would complete the pattern.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q079.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each of the following questions, select a figure from amongst the four alternatives, which when placed in the blank space of figure (x) would complete the pattern.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q080.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of the following questions consists of five figures marked 1, 2, 3, 4 and 5 called the problem figures followed by four other figures marked a, b, c and d called the Answer figures. Select a figure from amongst the Answer figures which will continue the same series as established by the five figures.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q081.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of the following questions consists of two sets of figures. Figures 1, 2, 3 and 4 constitute the problem set while figure a, b, c and d constitute the Answer set. There is a definite relationship between figures (1) and (2). Establish a similar relationship between figures (3) and (4) by selecting a suitable figure from the Answer set that would replace the question mark (?) in fig. (4)",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q082.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each problem, out of the four figures marked (a, (b, (c and (d three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q083.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "In each problem, out of the four figures marked (a, (b, (c and (d three are similar in a certain manner. However, one figure is not like the other three. Choose the figure which is different from the rest.",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q084.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Each of these questions given below contains three elements. These elements may or may not have some inter-linkage. Each group of elements may fit into one of these diagrams at (A), (B), (C) or (D). you have to indicate the group of elements which correctly fits into the diagrams. Which of the following diagrams indicates the best relation between Cat, Mammal and Parrot?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q085.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "Which of the following diagrams indicates the best relation between World, Asia and Nepal?",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q086.png",
+   "chapter": "V2"
+  },
+  {
+   "q": "From the given answer figures, select the one in which the question figure is hidden/embedded. Question Figure Answer Figures",
+   "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q087.png",
+   "chapter": "V3"
+  },
+  {
+   "q": "In the following questions, select the number which can be placed at the sign of question mark (?) from the given alternatives.",
+   "options": [
+    "108",
+    "112",
+    "118",
+    "120"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q088.png",
+   "chapter": "V1"
+  },
+  {
+   "q": "Ratio of present ages of P and Q is 9 : 4. The difference between their ages is 20 yr. What will be the sum (in yr) of their ages after 10 yr?",
+   "options": [
+    "62",
+    "66",
+    "72",
+    "76"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "U3"
+  },
+  {
+   "q": "In a certain code language, ‘+’ represents ‘×’, ‘–’ represents ‘+’, ‘×’ represents ‘÷’ and ‘÷’ represents ‘–’. What is the answer to the following question? 80 + 2 ÷ 25 + 5 – 10 = ?",
+   "options": [
+    "35",
+    "98",
+    "36",
+    "45"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a certain code language, ‘+’ represents ‘×’, ‘–’ represents ‘+’, ‘×’ represents ‘÷’ and ‘÷’ represents ‘–’. What is the answer to the following question? 72 × 9 –14 + 2 = ?",
+   "options": [
+    "20",
+    "86",
+    "30",
+    "36"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In each of the following question below are given some statements followed by some conclusions. Taking the given statements to be true even if they seem to be at variance from commonly known facts, read all the conclusions and then decide which of the given conclusion logically follows the given statements. Statements 1. Some boys are hardworking. 2. No intelligent are boys. Conclusions I. Some hardworking are not intelligent. II. All hardworking are intelligent. III. Some intelligent are not hardworking.",
+   "options": [
+    "Only conclusion I follows",
+    "Only conclusions I and III follow",
+    "All conclusions follow",
+    "No conclusion follows"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Pointing to a woman in the photograph Arun said, “She is the wife of the only child of my father”. How is the woman related to Arun?",
+   "options": [
+    "Wife",
+    "Niece",
+    "Mother",
+    "Daughter"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Introducing a girl a boy says, “She is the only daughter of the wife of my brother-in-law”. How is the girl related to the boy?",
+   "options": [
+    "Sister-in-law",
+    "Mother",
+    "Daughter",
+    "Niece"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a row of 74 girls, Shweta is 27 th from left end. Palak is 7th to the right of Shweta. What is Palak’s position from right end of the row?",
+   "options": [
+    "40",
+    "41",
+    "42",
+    "44"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "In a class, P has more marks than Q and R does not have the least marks. S has more marks than T and T has more marks than P, who among them will have the least marks?",
+   "options": [
+    "P",
+    "Q",
+    "S",
+    "T"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Five students are sitting in a row. T is on the right of Z. M is on the left of Z but is on the right of L. T is on the left of Q. Who is sitting first from the left?",
+   "options": [
+    "Z",
+    "Q",
+    "T",
+    "L"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Eshan’s birthday is on Friday 10 th March. On what day of the week will be Shlok’s birthday in the same year if Shlok was born on 25th September?",
+   "options": [
+    "Monday",
+    "Wednesday",
+    "Friday",
+    "Thursday"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "Kamal starts walking from his home facing west direction. After walking 10 km he takes a right turn and walks another 10 km. He takes another right turn and walks 10 km to reach his school. How far (in km) and in which direction is he from his home?",
+   "options": [
+    "10, North",
+    "10, South",
+    "20, North-East",
+    "20, South-West"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "V1"
+  },
+  {
+   "q": "How many triangles are there in the given figure.",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/afcat/2024-2/q100.png",
+   "chapter": "V2"
+  }
+ ]
+}

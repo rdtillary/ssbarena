@@ -24,7 +24,7 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
 
   return (
     <div className="space-y-3">
-      <div role="tablist" className={`grid gap-2 ${kinds.length === 3 ? 'grid-cols-3' : 'grid-cols-2'}`}>
+      <div role="tablist" className={`grid gap-2 ${kinds.length === 3 ? 'grid-cols-3' : kinds.length === 1 ? 'grid-cols-1' : 'grid-cols-2'}`}>
         {kinds.map((key) => [key, `${PAPERS[key].label} Chapter-wise`] as const).map(([key, label]) => (
           <button
             key={key}
