@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2023-II GAT Mini Test 1",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1661,
+ "questions": [
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "lashed",
+    "flourished",
+    "occupied",
+    "dried"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q001.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "supports",
+    "conflict",
+    "confronts",
+    "convince"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q002.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "way",
+    "distance",
+    "far",
+    "route"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q003.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "extent",
+    "context",
+    "distance",
+    "syntax"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q004.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "confuses",
+    "enhances",
+    "controls",
+    "explores"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q005.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q006.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "threshold",
+    "position",
+    "condition",
+    "period"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q007.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q008.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "distinction",
+    "extinction",
+    "complication",
+    "completion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q009.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "reduced",
+    "induced",
+    "performed",
+    "transformed SPOTTING ERRORS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q010.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Bread, butter and</u> (a) <u>jam common breakfast items</u> (b) <u>that are consumed by many households.</u> (c) No error (d)",
+   "options": [
+    "Bread, butter and",
+    "jam common breakfast items",
+    "that are consumed by many households.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Ten thousand dollars is</u> (a) <u>the prize money being offered</u> (b) <u>by the game show hosts.</u> (c) No error (d)",
+   "options": [
+    "Ten thousand dollars is",
+    "the prize money being offered",
+    "by the game show hosts.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Three hundred and sixty five</u> (a) <u>create up the number of days</u> (b) <u>in a calendar year.</u> (c) No error (d)",
+   "options": [
+    "Three hundred and sixty five",
+    "create up the number of days",
+    "in a calendar year.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The process of removing</u> (a) <u>wool from the body of</u> (b) <u>an animal is called sharing.</u> (c) No error (d)",
+   "options": [
+    "The process of removing",
+    "wool from the body of",
+    "an animal is called sharing.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Many people came</u> (a) <u>from faraway places to prayed</u> (b) <u>at the temple on the auspicious day.</u> (c) No error (d)",
+   "options": [
+    "Many people came",
+    "from faraway places to prayed",
+    "at the temple on the auspicious day.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>After reading foreword of</u> (a) <u>the book on environmental issues in India,</u> (b) <u>I decided to meet its author.</u> (c) No error (d)",
+   "options": [
+    "After reading foreword of",
+    "the book on environmental issues in India,",
+    "I decided to meet its author.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The guidance from the mentors</u> (a) <u>and teachers facilitated the</u> (b) <u>smooth conduct of elections to the Students' council.</u> (c) No error (d)",
+   "options": [
+    "The guidance from the mentors",
+    "and teachers facilitated the",
+    "smooth conduct of elections to the Students' council.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The Principal of our school</u> (a) <u>felicitated the students in</u> (b) <u>the prize distribution ceremony.</u> (c) No error (d)",
+   "options": [
+    "The Principal of our school",
+    "felicitated the students in",
+    "the prize distribution ceremony.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>If you were to</u> (a) <u>come to Chennai to settle down</u> (b) <u>it will be the best possible decision.</u> (c) No error (d)",
+   "options": [
+    "If you were to",
+    "come to Chennai to settle down",
+    "it will be the best possible decision.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>They had promised to delivered</u> (a) <u>the bags before mid-March</u> (b) <u>to enable us to inaugurate the shop.</u> (c) No error (d)",
+   "options": [
+    "They had promised to delivered",
+    "the bags before mid-March",
+    "to enable us to inaugurate the shop.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "worried",
+    "passionate",
+    "faultfinding",
+    "jovial"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q021.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q022.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "office",
+    "field",
+    "playground",
+    "canteen"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q023.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "stitched",
+    "dissected",
+    "plastered",
+    "splintered"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q024.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "secretary",
+    "accountant",
+    "coach",
+    "trainer"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q025.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "pious",
+    "inadvertent",
+    "deceitful",
+    "naive"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q026.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "inconsistent",
+    "peripheral",
+    "inherent",
+    "existential"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q027.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "smooth",
+    "complex",
+    "risky",
+    "wearying"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q028.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Monarch",
+    "lenient",
+    "liberal",
+    "democrat"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q029.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.\n\nI abandoned the task due to <u>indolence</u>.",
+   "options": [
+    "difficulty",
+    "laziness",
+    "ugliness",
+    "helplessness"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  }
+ ]
+}

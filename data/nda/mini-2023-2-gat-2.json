@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2023-II GAT Mini Test 2",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1662,
+ "questions": [
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q031.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q032.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q033.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q034.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q035.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q036.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q037.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q038.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q039.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q040.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "hard",
+    "strong",
+    "tender",
+    "weak"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q041.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q042.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "tawdry",
+    "modest",
+    "gaudy",
+    "apparent"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q043.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "gnawing",
+    "gruelling",
+    "harrowing",
+    "mild"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q044.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.\n\nA trip to the hills was <u>refreshing</u>.",
+   "options": [
+    "conniving",
+    "wearying",
+    "revivifying",
+    "rejuvenating"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "I only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q046.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "When the substitution of resource is felicitated by NGOs",
+    "When the resource is about to expand",
+    "When the resources use has little impact",
+    "When they desire desperately for sustainable development"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q047.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "positively",
+    "erratically",
+    "affirmatively",
+    "indifferently"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q048.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "cause harm to available resources",
+    "generate resources",
+    "believe in conservation and reproduction of resources",
+    "consume resources freely"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q049.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "exhaust",
+    "complete",
+    "replete",
+    "desperate PART"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q050.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q051.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "The flash of lightning is seen before the thunderstorm is heard. It verifies that",
+   "options": [
+    "sound travels much faster than light",
+    "light travels much faster than sound",
+    "light and sound both travel with same speed",
+    "intensity of flash of lightning is very high during thunderstorm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q053.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Constantan",
+    "Tungsten",
+    "Nichrome",
+    "Copper"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q054.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "Sita, 1·5 m high, stands before a plane mirror fixed on a wall to view her full image. What should be the minimum height of the plane mirror so that Sita can view her image fully ?",
+   "options": [
+    "0·50 m",
+    "0·35 m",
+    "0·75 m",
+    "0·25 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "Galvanization is a method of protecting iron from rusting by coating with a <u>thin</u> layer of",
+   "options": [
+    "Gallium",
+    "Aluminum",
+    "Zinc",
+    "Silver"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following alloys contains a non-metal as one of its constituent ?",
+   "options": [
+    "Brass",
+    "Bronze",
+    "Amalgam",
+    "Steel"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Buckminster fullerene, which looks like a football, is an allotropic form of",
+   "options": [
+    "Phosphorus",
+    "Sulfur",
+    "Carbon",
+    "Tin"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q059.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q060.png",
+   "chapter": "E1"
+  }
+ ]
+}

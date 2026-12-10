@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2023-II GAT Mini Test 5",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1665,
+ "questions": [
+  {
+   "q": "Which one of the following Ashokan Minor Rock Edicts, contains the personal name of the king - Ashoka ?",
+   "options": [
+    "Maski",
+    "Bahapur",
+    "Bairat",
+    "Sahasram"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q122.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Which one of the following is NOT an example of Fold Mountain ?",
+   "options": [
+    "Mt. Fuji",
+    "Alps :",
+    "Andes",
+    "Rockies"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is an organic soil ?",
+   "options": [
+    "Aridisols",
+    "Histosols",
+    "Oxisols",
+    "Vertisols"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q125.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following climatic regions of the world have a typical characteristic of seasonal reversal of wind ?",
+   "options": [
+    "British type Climate",
+    "Mediterranean Climate",
+    "China type Climate",
+    "Monsoon Climate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q127.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "How many of the following pairs of specialized agriculture and its products are correctly matched ?\n1. Apiculture : Honey\n2. Sericulture : Silk\n3. Silviculture : Forestry\n4. Viticulture : Grapes\nSelect the correct answer using the code given below :",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following crops is generally benefitted by the rain caused by western disturbances in India ?",
+   "options": [
+    "Rice",
+    "Wheat",
+    "Bajra",
+    "Cotton"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following pairs of city and industry is NOT correctly matched ?",
+   "options": [
+    "Saharanpur : Paper industry",
+    "Chanderi : Cotton textile industry",
+    "Bhadohi : Carpet industry",
+    "Raniganj : Iron and steel industry"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q131.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q132.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "A 100 g sphere is moving at a speed of 20 m/s and collides with another sphere of mass 50g. If the second sphere was at rest prior to the collision and the first sphere comes at rest immediately after the collision, considering the collision to be elastic, the speed of the second sphere would be",
+   "options": [
+    "10 m/s",
+    "20 m/s",
+    "30 m/s",
+    "40 m/s"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "Which one of the following optical phenomena supports that the light is a transverse wave ?",
+   "options": [
+    "Refraction",
+    "Diffraction",
+    "Interference",
+    "Polarization"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q135.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q136.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q137.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one of the following provisions of the Constitution of India deals with District Planning Committee ?",
+   "options": [
+    "243ZD",
+    "243ZB",
+    "243ZE",
+    "243ZC"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements about Attorney-General in India :\n1. She/he is the first law officer of the Government of India\n2. She/he has a right to speak in any House of Parliament without any right to vote\n3. She/he is appointed by the President of India\n4. She/he is a whole-time counsel for the Government in the court of law\nHow many of the statements given above is/are correct ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one among the following states was NOT impacted by the Land Boundary Agreement Treaty between India and Bangladesh (2015) ?",
+   "options": [
+    "West Bengal",
+    "Assam",
+    "Tripura",
+    "Arunachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "The 480 MW Phukot Karnali Hydro Electric Project is situated in",
+   "options": [
+    "Thailand",
+    "Indonesia",
+    "Nepal",
+    "Bhutan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about a river: This river originates in the Hindu Kush mountain range and flows into Hamoun wetlands after covering a long stretch of about 1,100 km. There has been serious conflicts between two neighbouring nations regarding the sharing of water from this river.\nIdentify the river from the following :",
+   "options": [
+    "Mekong",
+    "Tarim",
+    "Indus",
+    "Helmand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about gallantry awards in India:\n1. Post-independence, first three gallantry awards were instituted on 26th January, 1950\n2. The first three gallantry awards were Ashoka Chakra Class-I, Ashoka Chakra Class-II and Ashoka Chakra Class-III\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about Centralized Laboratory Network (CLN) :\n1. CLN works to test vaccines which can be used during pandemic\n2. India is a member of CLN\n3. CLN is a part of the Coalition for Epidemic Preparedness Innovations (CEPI)\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about Kavach, the automatic train protection system :\n1. It is designed and developed by Research Design and Standard Organisation (RDSO) in collaboration with Railway Technical Research Institute (RTRI), Japan\n2. The trials of Kavach were facilitated by the Southern Railway\n3. Kavach is a state-of-the-art electronic system with Safety Integrity Level-4 (SIL-4)\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "The Nova Kakhovka dam, which was in news recently, is situated in",
+   "options": [
+    "Belarus",
+    "Turkey",
+    "Ukraine",
+    "Poland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Aaron Finch, who recently retired from international cricket, was captain of men’s cricket team of which one of the following countries ?",
+   "options": [
+    "South Africa",
+    "Australia",
+    "England",
+    "New Zealand"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following is the name of the dashboard launched recently by the Reserve Bank of India to assess and monitor the progress of financial inclusion by capturing relevant parameters ?",
+   "options": [
+    "Pragya",
+    "Antardrishti",
+    "Divyachakshu",
+    "Antahgyan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Gupta Empire",
+    "Shunga Empire",
+    "Pandyan Empire",
+    "Chola Empire"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q150.png",
+   "chapter": "J1"
+  }
+ ]
+}

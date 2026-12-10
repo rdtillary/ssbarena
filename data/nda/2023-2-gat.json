@@ -1,0 +1,1962 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "title": "NDA 2023-II GAT Paper II",
+ "duration_minutes": 150,
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "is_free": false,
+ "sort_order": 66,
+ "questions": [
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "lashed",
+    "flourished",
+    "occupied",
+    "dried"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q001.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "supports",
+    "conflict",
+    "confronts",
+    "convince"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q002.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "way",
+    "distance",
+    "far",
+    "route"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q003.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "extent",
+    "context",
+    "distance",
+    "syntax"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q004.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "confuses",
+    "enhances",
+    "controls",
+    "explores"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q005.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q006.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "threshold",
+    "position",
+    "condition",
+    "period"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q007.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q008.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "distinction",
+    "extinction",
+    "complication",
+    "completion"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q009.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : In this section, each of the following sentences has a blank space and is followed by four words. Select the word you consider most appropriate to fill in the blank space and indicate your response on the Answer Sheet accordingly.",
+   "options": [
+    "reduced",
+    "induced",
+    "performed",
+    "transformed SPOTTING ERRORS"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q010.png",
+   "chapter": "B6"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Bread, butter and</u> (a) <u>jam common breakfast items</u> (b) <u>that are consumed by many households.</u> (c) No error (d)",
+   "options": [
+    "Bread, butter and",
+    "jam common breakfast items",
+    "that are consumed by many households.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Ten thousand dollars is</u> (a) <u>the prize money being offered</u> (b) <u>by the game show hosts.</u> (c) No error (d)",
+   "options": [
+    "Ten thousand dollars is",
+    "the prize money being offered",
+    "by the game show hosts.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Three hundred and sixty five</u> (a) <u>create up the number of days</u> (b) <u>in a calendar year.</u> (c) No error (d)",
+   "options": [
+    "Three hundred and sixty five",
+    "create up the number of days",
+    "in a calendar year.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The process of removing</u> (a) <u>wool from the body of</u> (b) <u>an animal is called sharing.</u> (c) No error (d)",
+   "options": [
+    "The process of removing",
+    "wool from the body of",
+    "an animal is called sharing.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>Many people came</u> (a) <u>from faraway places to prayed</u> (b) <u>at the temple on the auspicious day.</u> (c) No error (d)",
+   "options": [
+    "Many people came",
+    "from faraway places to prayed",
+    "at the temple on the auspicious day.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>After reading foreword of</u> (a) <u>the book on environmental issues in India,</u> (b) <u>I decided to meet its author.</u> (c) No error (d)",
+   "options": [
+    "After reading foreword of",
+    "the book on environmental issues in India,",
+    "I decided to meet its author.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The guidance from the mentors</u> (a) <u>and teachers facilitated the</u> (b) <u>smooth conduct of elections to the Students' council.</u> (c) No error (d)",
+   "options": [
+    "The guidance from the mentors",
+    "and teachers facilitated the",
+    "smooth conduct of elections to the Students' council.",
+    "No error"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>The Principal of our school</u> (a) <u>felicitated the students in</u> (b) <u>the prize distribution ceremony.</u> (c) No error (d)",
+   "options": [
+    "The Principal of our school",
+    "felicitated the students in",
+    "the prize distribution ceremony.",
+    "No error"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>If you were to</u> (a) <u>come to Chennai to settle down</u> (b) <u>it will be the best possible decision.</u> (c) No error (d)",
+   "options": [
+    "If you were to",
+    "come to Chennai to settle down",
+    "it will be the best possible decision.",
+    "No error"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section has a sentence with three underlined parts labelled (a), (b) and (c). Read each sentence to find out whether there is any error in any underlined part and indicate your response in the Answer Sheet against the corresponding letter, i.e., (a) or (b) or (c). If you find no error, your response should be indicated as (d).\n\n<u>They had promised to delivered</u> (a) <u>the bags before mid-March</u> (b) <u>to enable us to inaugurate the shop.</u> (c) No error (d)",
+   "options": [
+    "They had promised to delivered",
+    "the bags before mid-March",
+    "to enable us to inaugurate the shop.",
+    "No error"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "B1"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "worried",
+    "passionate",
+    "faultfinding",
+    "jovial"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q021.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q022.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "office",
+    "field",
+    "playground",
+    "canteen"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q023.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "stitched",
+    "dissected",
+    "plastered",
+    "splintered"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q024.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "secretary",
+    "accountant",
+    "coach",
+    "trainer"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q025.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "pious",
+    "inadvertent",
+    "deceitful",
+    "naive"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q026.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "inconsistent",
+    "peripheral",
+    "inherent",
+    "existential"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q027.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "smooth",
+    "complex",
+    "risky",
+    "wearying"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q028.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Monarch",
+    "lenient",
+    "liberal",
+    "democrat"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q029.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is nearest in meaning to the underlined word and mark your response in your Answer Sheet accordingly.\n\nI abandoned the task due to <u>indolence</u>.",
+   "options": [
+    "difficulty",
+    "laziness",
+    "ugliness",
+    "helplessness"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q031.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q032.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q033.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q034.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q035.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q036.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q037.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q038.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q039.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : In the following questions a pair of similar sounding words is provided. You are required to select the options that most appropriately describes the meaning of both the words and mark your response in the Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q040.png",
+   "chapter": "B3"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "hard",
+    "strong",
+    "tender",
+    "weak"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q041.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q042.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "tawdry",
+    "modest",
+    "gaudy",
+    "apparent"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q043.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.",
+   "options": [
+    "gnawing",
+    "gruelling",
+    "harrowing",
+    "mild"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q044.png",
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Each item in this section consists of a sentence with an underlined word followed by four words. Select the option that is opposite in meaning to the underlined word and mark your response in your Answer Sheet accordingly.\n\nA trip to the hills was <u>refreshing</u>.",
+   "options": [
+    "conniving",
+    "wearying",
+    "revivifying",
+    "rejuvenating"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "B2"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "I only",
+    "2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q046.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "When the substitution of resource is felicitated by NGOs",
+    "When the resource is about to expand",
+    "When the resources use has little impact",
+    "When they desire desperately for sustainable development"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q047.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "positively",
+    "erratically",
+    "affirmatively",
+    "indifferently"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q048.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "cause harm to available resources",
+    "generate resources",
+    "believe in conservation and reproduction of resources",
+    "consume resources freely"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q049.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "Directions : Carefully read the given passage and answer the questions that follow. You are required to select your answers solely based on the contents of the passage and the opinion of the author only.\nPeople by and large are concerned with and pursue self-interest. They are unlikely to be motivated to use renewable resources in a prudent and sustainable fashion. They are unlikely to be motivated under the following conditions : if their resource catchments are vast, so that degradation of any particular portion affects them very little; or if they have open before them possibilities of substitution as any one resource element is depleted; or if their control over the resource base is tenuous, so that others may, at any time, deplete a resource they value, even if they use it in a restrained fashion. Indeed, exhaustive use is highly likely when any one of these three conditions obtains. It is only when people perceive their resource catchments as limited, possibilities of substitution of exhausted resource elements as not readily feasible, and their own control over the resource base as secure, will they be motivated to use the resources in a prudent fashion. People, rooted in a locality, and retaining control over their resource base are most likely to fulfil all three prerequisites for sustainable resource use; and therefore to behave in ways conducive to the conservation of biodiversity within their localities.",
+   "options": [
+    "exhaust",
+    "complete",
+    "replete",
+    "desperate PART"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q050.png",
+   "chapter": "B7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q051.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "The flash of lightning is seen before the thunderstorm is heard. It verifies that",
+   "options": [
+    "sound travels much faster than light",
+    "light travels much faster than sound",
+    "light and sound both travel with same speed",
+    "intensity of flash of lightning is very high during thunderstorm"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q053.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Constantan",
+    "Tungsten",
+    "Nichrome",
+    "Copper"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q054.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "Sita, 1·5 m high, stands before a plane mirror fixed on a wall to view her full image. What should be the minimum height of the plane mirror so that Sita can view her image fully ?",
+   "options": [
+    "0·50 m",
+    "0·35 m",
+    "0·75 m",
+    "0·25 m"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "Galvanization is a method of protecting iron from rusting by coating with a <u>thin</u> layer of",
+   "options": [
+    "Gallium",
+    "Aluminum",
+    "Zinc",
+    "Silver"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following alloys contains a non-metal as one of its constituent ?",
+   "options": [
+    "Brass",
+    "Bronze",
+    "Amalgam",
+    "Steel"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Buckminster fullerene, which looks like a football, is an allotropic form of",
+   "options": [
+    "Phosphorus",
+    "Sulfur",
+    "Carbon",
+    "Tin"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q059.png",
+   "chapter": "C8"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q060.png",
+   "chapter": "E1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q061.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q062.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following processes involves chemical reaction ?",
+   "options": [
+    "Evaporation of petrol",
+    "Dissolution of salt in water",
+    "Storing of oxygen gas under pressure in a gas cylinder",
+    "Burning of magnesium ribbon in air"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following metals does NOT react with cold water to liberate hydrogen gas ?",
+   "options": [
+    "Potassium",
+    "Iron",
+    "Calcium",
+    "Sodium"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Liquid, solid, gas",
+    "Solid, solid, gas",
+    "Liquid, solid, liquid",
+    "Solid, liquid, gas"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q065.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "The two important features of sexual reproduction in higher organisms that create genetic diversity in offspring are",
+   "options": [
+    "Mitosis and fertilization",
+    "Meiosis and fertilization",
+    "Mitosis and binary fission",
+    "Meiosis and conjugation"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Eukaryotic cells are much more complex as compared to prokaryotes.\nWhich one of the following structures is exclusively present in a eukaryotic cell ?",
+   "options": [
+    "Cell wall",
+    "Plasma membrane",
+    "Nucleic acid",
+    "Mitochondria"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "An important cause of tooth decay by the bacterium Streptococcus mutans is because of their ability to attach to teeth surface by producing slime layer from",
+   "options": [
+    "Sugar",
+    "Alcohol",
+    "Saliva",
+    "Teichoic acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q069.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q070.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "Relationship between a flower and honey-bee will help the flower for/in",
+   "options": [
+    "Faster development",
+    "Pollination",
+    "Quick germination of pollen",
+    "Increase in size"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following was NOT a way in which kings in ancient India attempted to claim a higher status",
+   "options": [
+    "Identifying with a variety of deities",
+    "Assuming pompous titles",
+    "Imposing high taxes",
+    "Conquests and annexation of territories"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q073.png",
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q074.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q075.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "“...the immediate ending of British rule in India is an urgent necessity...” was a resolution of",
+   "options": [
+    "Non Co-operation Movement",
+    "Quit India Movement",
+    "Individual Movement",
+    "Civil Disobedience Movement"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q077.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following is the usual unit of measurement for Air Pressure used in India ?",
+   "options": [
+    "Centimeter",
+    "Millibar",
+    "Milligram",
+    "Milliliter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is the oldest era in Geological History determining the age of various rock types ?",
+   "options": [
+    "Precambrian",
+    "Mesozoic",
+    "Cenozoic",
+    "Paleozoic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q080.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "In which one of the following layers ofthe atmosphere all weather phenomenon occur ?",
+   "options": [
+    "Mesosphere",
+    "Troposphere",
+    "Thermosphere",
+    "Stratosphere"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "In which one of the following states ‘Roopkund’ lake is located ?",
+   "options": [
+    "Kerala",
+    "Manipur",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Ram records the odometer readings of his car for the distance covered from 2000 km at the start of his journey and 2400 km at the end of the journey after 8 hours. What is the average speed of the car?",
+   "options": [
+    "50 km/h",
+    "60 km/h",
+    "70 km/h",
+    "80 km/h"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q084.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q085.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q086.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q087.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q088.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one of the following acid is used by goldsmith for cleaning of gold and silver articles ?",
+   "options": [
+    "Sulphuric acid",
+    "Nitric acid",
+    "Hydrochloric acid",
+    "Phosphoric acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q090.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one of the following metal is NOT an essential component in stainless steel ?",
+   "options": [
+    "Iron",
+    "Nickel",
+    "Chromium",
+    "Tin"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q092.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following is NOT a requirement for photosynthesis ?",
+   "options": [
+    "Chlorophyll",
+    "CO₂",
+    "Water",
+    "O₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In flowering plants, DNA content of the parent plant gets halved during",
+   "options": [
+    "Seed germination",
+    "Fruit formation",
+    "Flower bud formation",
+    "Pollen formation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q095.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q096.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "The book ‘Nation First: The Golden Saga of 82 Years’ is the history of which one of the following organizations ?",
+   "options": [
+    "Indo-Tibetan Border Police",
+    "Border Security Force",
+    "Central Reserve Police Force",
+    "Central Industrial Security Force"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q098.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q099.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Chandimangala, a sixteenth century text, was composed by",
+   "options": [
+    "Hema Saraswati",
+    "Madhav Kandali",
+    "Tukaram",
+    "Mukundaram Chakrabarti"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "Consider the following statements regarding the royal center in Vijayanagara Empire :\n1. The royal center was located in the south-western part of the settlement\n2. It included over 60 temples\n3. About 30 building complexes at the site have been identified as palaces\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q102.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following soils is ideal for growing cotton ?",
+   "options": [
+    "Regur soil",
+    "Laterite soil",
+    "Desert soil",
+    "Mountainous soil"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Where is Central Institute of Buddhist Studies situated ?",
+   "options": [
+    "Leh",
+    "Kullu",
+    "Almora",
+    "Gangtok"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements about physical features of India :\n1. The southern point of the Peninsular Plateau is formed by the Nilgiri Hills where the Eastern and the Western Ghats meet\n2. The Cardamom Hills may be regarded as a continuation of the Eastern Ghats\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following is the narrow belt parallel to the Shiwalik foothills where streams and rivers coming from the mountains deposit heavy materials of rocks and boulders ?",
+   "options": [
+    "Tarai",
+    "Bhangar",
+    "Bhabar",
+    "Khadar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q107.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q108.png",
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q109.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q110.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q111.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q112.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Which one of the following metals can be extracted using carbon as reducing agent ?",
+   "options": [
+    "Zinc",
+    "Silver",
+    "Gold",
+    "Aluminum"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which among the following is NOT true with respect to colloidal solution ?",
+   "options": [
+    "Particles are uniformly distributed throughout the solution",
+    "Colloidal solution is homogenous in nature",
+    "They show Tyndal effect",
+    "They do not settle down when kept undisturbed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Kerosene and petrol mixture can be best separated by",
+   "options": [
+    "Sublimation",
+    "Separating funnel",
+    "Fractional distillation",
+    "Compressing and cooling"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q116.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q117.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Terracotta models of the plough have been found at sites in Cholistan and at Banawali (Haryana).\n2. There is evidence of a ploughed field at Kalibangan associated with the mature phase of the Harappan civilization.\n3. The ploughed field at Kalibangan had two sets of furrows crossing at right angles to each other suggesting two different crops were grown together in it.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1,2 and 3",
+    "2 and 3 only",
+    "1 and 3 only",
+    "None of the above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q119.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q120.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Which one of the following Ashokan Minor Rock Edicts, contains the personal name of the king - Ashoka ?",
+   "options": [
+    "Maski",
+    "Bahapur",
+    "Bairat",
+    "Sahasram"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q122.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "Which one of the following is NOT an example of Fold Mountain ?",
+   "options": [
+    "Mt. Fuji",
+    "Alps :",
+    "Andes",
+    "Rockies"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is an organic soil ?",
+   "options": [
+    "Aridisols",
+    "Histosols",
+    "Oxisols",
+    "Vertisols"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q125.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following climatic regions of the world have a typical characteristic of seasonal reversal of wind ?",
+   "options": [
+    "British type Climate",
+    "Mediterranean Climate",
+    "China type Climate",
+    "Monsoon Climate"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q127.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "How many of the following pairs of specialized agriculture and its products are correctly matched ?\n1. Apiculture : Honey\n2. Sericulture : Silk\n3. Silviculture : Forestry\n4. Viticulture : Grapes\nSelect the correct answer using the code given below :",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following crops is generally benefitted by the rain caused by western disturbances in India ?",
+   "options": [
+    "Rice",
+    "Wheat",
+    "Bajra",
+    "Cotton"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following pairs of city and industry is NOT correctly matched ?",
+   "options": [
+    "Saharanpur : Paper industry",
+    "Chanderi : Cotton textile industry",
+    "Bhadohi : Carpet industry",
+    "Raniganj : Iron and steel industry"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q131.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q132.png",
+   "chapter": "C5"
+  },
+  {
+   "q": "A 100 g sphere is moving at a speed of 20 m/s and collides with another sphere of mass 50g. If the second sphere was at rest prior to the collision and the first sphere comes at rest immediately after the collision, considering the collision to be elastic, the speed of the second sphere would be",
+   "options": [
+    "10 m/s",
+    "20 m/s",
+    "30 m/s",
+    "40 m/s"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C3"
+  },
+  {
+   "q": "Which one of the following optical phenomena supports that the light is a transverse wave ?",
+   "options": [
+    "Refraction",
+    "Diffraction",
+    "Interference",
+    "Polarization"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q135.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q136.png",
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q137.png",
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one of the following provisions of the Constitution of India deals with District Planning Committee ?",
+   "options": [
+    "243ZD",
+    "243ZB",
+    "243ZE",
+    "243ZC"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Consider the following statements about Attorney-General in India :\n1. She/he is the first law officer of the Government of India\n2. She/he has a right to speak in any House of Parliament without any right to vote\n3. She/he is appointed by the President of India\n4. She/he is a whole-time counsel for the Government in the court of law\nHow many of the statements given above is/are correct ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "H1"
+  },
+  {
+   "q": "Which one among the following states was NOT impacted by the Land Boundary Agreement Treaty between India and Bangladesh (2015) ?",
+   "options": [
+    "West Bengal",
+    "Assam",
+    "Tripura",
+    "Arunachal Pradesh"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "The 480 MW Phukot Karnali Hydro Electric Project is situated in",
+   "options": [
+    "Thailand",
+    "Indonesia",
+    "Nepal",
+    "Bhutan"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about a river: This river originates in the Hindu Kush mountain range and flows into Hamoun wetlands after covering a long stretch of about 1,100 km. There has been serious conflicts between two neighbouring nations regarding the sharing of water from this river.\nIdentify the river from the following :",
+   "options": [
+    "Mekong",
+    "Tarim",
+    "Indus",
+    "Helmand"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q143.png",
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about gallantry awards in India:\n1. Post-independence, first three gallantry awards were instituted on 26th January, 1950\n2. The first three gallantry awards were Ashoka Chakra Class-I, Ashoka Chakra Class-II and Ashoka Chakra Class-III\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about Centralized Laboratory Network (CLN) :\n1. CLN works to test vaccines which can be used during pandemic\n2. India is a member of CLN\n3. CLN is a part of the Coalition for Epidemic Preparedness Innovations (CEPI)\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Consider the following statements about Kavach, the automatic train protection system :\n1. It is designed and developed by Research Design and Standard Organisation (RDSO) in collaboration with Railway Technical Research Institute (RTRI), Japan\n2. The trials of Kavach were facilitated by the Southern Railway\n3. Kavach is a state-of-the-art electronic system with Safety Integrity Level-4 (SIL-4)\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "The Nova Kakhovka dam, which was in news recently, is situated in",
+   "options": [
+    "Belarus",
+    "Turkey",
+    "Ukraine",
+    "Poland"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Aaron Finch, who recently retired from international cricket, was captain of men’s cricket team of which one of the following countries ?",
+   "options": [
+    "South Africa",
+    "Australia",
+    "England",
+    "New Zealand"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "Which one of the following is the name of the dashboard launched recently by the Reserve Bank of India to assess and monitor the progress of financial inclusion by capturing relevant parameters ?",
+   "options": [
+    "Pragya",
+    "Antardrishti",
+    "Divyachakshu",
+    "Antahgyan"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Gupta Empire",
+    "Shunga Empire",
+    "Pandyan Empire",
+    "Chola Empire"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q150.png",
+   "chapter": "J1"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2023-II GAT Mini Test 3",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1663,
+ "questions": [
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q061.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q062.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following processes involves chemical reaction ?",
+   "options": [
+    "Evaporation of petrol",
+    "Dissolution of salt in water",
+    "Storing of oxygen gas under pressure in a gas cylinder",
+    "Burning of magnesium ribbon in air"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following metals does NOT react with cold water to liberate hydrogen gas ?",
+   "options": [
+    "Potassium",
+    "Iron",
+    "Calcium",
+    "Sodium"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Liquid, solid, gas",
+    "Solid, solid, gas",
+    "Liquid, solid, liquid",
+    "Solid, liquid, gas"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q065.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "The two important features of sexual reproduction in higher organisms that create genetic diversity in offspring are",
+   "options": [
+    "Mitosis and fertilization",
+    "Meiosis and fertilization",
+    "Mitosis and binary fission",
+    "Meiosis and conjugation"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Eukaryotic cells are much more complex as compared to prokaryotes.\nWhich one of the following structures is exclusively present in a eukaryotic cell ?",
+   "options": [
+    "Cell wall",
+    "Plasma membrane",
+    "Nucleic acid",
+    "Mitochondria"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "An important cause of tooth decay by the bacterium Streptococcus mutans is because of their ability to attach to teeth surface by producing slime layer from",
+   "options": [
+    "Sugar",
+    "Alcohol",
+    "Saliva",
+    "Teichoic acid"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q069.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q070.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "Relationship between a flower and honey-bee will help the flower for/in",
+   "options": [
+    "Faster development",
+    "Pollination",
+    "Quick germination of pollen",
+    "Increase in size"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "Which one of the following was NOT a way in which kings in ancient India attempted to claim a higher status",
+   "options": [
+    "Identifying with a variety of deities",
+    "Assuming pompous titles",
+    "Imposing high taxes",
+    "Conquests and annexation of territories"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q073.png",
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q074.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q075.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "“...the immediate ending of British rule in India is an urgent necessity...” was a resolution of",
+   "options": [
+    "Non Co-operation Movement",
+    "Quit India Movement",
+    "Individual Movement",
+    "Civil Disobedience Movement"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "G3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q077.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following is the usual unit of measurement for Air Pressure used in India ?",
+   "options": [
+    "Centimeter",
+    "Millibar",
+    "Milligram",
+    "Milliliter"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "Which one of the following is the oldest era in Geological History determining the age of various rock types ?",
+   "options": [
+    "Precambrian",
+    "Mesozoic",
+    "Cenozoic",
+    "Paleozoic"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q080.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "In which one of the following layers ofthe atmosphere all weather phenomenon occur ?",
+   "options": [
+    "Mesosphere",
+    "Troposphere",
+    "Thermosphere",
+    "Stratosphere"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "F1"
+  },
+  {
+   "q": "In which one of the following states ‘Roopkund’ lake is located ?",
+   "options": [
+    "Kerala",
+    "Manipur",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Ram records the odometer readings of his car for the distance covered from 2000 km at the start of his journey and 2400 km at the end of the journey after 8 hours. What is the average speed of the car?",
+   "options": [
+    "50 km/h",
+    "60 km/h",
+    "70 km/h",
+    "80 km/h"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q084.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q085.png",
+   "chapter": "C6"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q086.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q087.png",
+   "chapter": "C4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q088.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Which one of the following acid is used by goldsmith for cleaning of gold and silver articles ?",
+   "options": [
+    "Sulphuric acid",
+    "Nitric acid",
+    "Hydrochloric acid",
+    "Phosphoric acid"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q090.png",
+   "chapter": "D2"
+  }
+ ]
+}

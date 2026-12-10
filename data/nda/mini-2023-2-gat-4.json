@@ -1,0 +1,402 @@
+{
+ "series_id": "nda-1-2027",
+ "paper": "GAT",
+ "marks_correct": 4,
+ "marks_wrong": 1.3333,
+ "title": "NDA 2023-II GAT Mini Test 4",
+ "duration_minutes": 30,
+ "is_free": false,
+ "sort_order": 1664,
+ "questions": [
+  {
+   "q": "Which one of the following metal is NOT an essential component in stainless steel ?",
+   "options": [
+    "Iron",
+    "Nickel",
+    "Chromium",
+    "Tin"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q092.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "Which one of the following is NOT a requirement for photosynthesis ?",
+   "options": [
+    "Chlorophyll",
+    "CO₂",
+    "Water",
+    "O₂"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "In flowering plants, DNA content of the parent plant gets halved during",
+   "options": [
+    "Seed germination",
+    "Fruit formation",
+    "Flower bud formation",
+    "Pollen formation"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q095.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q096.png",
+   "chapter": "E2"
+  },
+  {
+   "q": "The book ‘Nation First: The Golden Saga of 82 Years’ is the history of which one of the following organizations ?",
+   "options": [
+    "Indo-Tibetan Border Police",
+    "Border Security Force",
+    "Central Reserve Police Force",
+    "Central Industrial Security Force"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "J1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q098.png",
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q099.png",
+   "chapter": "I1"
+  },
+  {
+   "q": "Chandimangala, a sixteenth century text, was composed by",
+   "options": [
+    "Hema Saraswati",
+    "Madhav Kandali",
+    "Tukaram",
+    "Mukundaram Chakrabarti"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "Consider the following statements regarding the royal center in Vijayanagara Empire :\n1. The royal center was located in the south-western part of the settlement\n2. It included over 60 temples\n3. About 30 building complexes at the site have been identified as palaces\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1, 2 and 3",
+    "1 and 2 only"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G2"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q102.png",
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following soils is ideal for growing cotton ?",
+   "options": [
+    "Regur soil",
+    "Laterite soil",
+    "Desert soil",
+    "Mountainous soil"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Where is Central Institute of Buddhist Studies situated ?",
+   "options": [
+    "Leh",
+    "Kullu",
+    "Almora",
+    "Gangtok"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Consider the following statements about physical features of India :\n1. The southern point of the Peninsular Plateau is formed by the Nilgiri Hills where the Eastern and the Western Ghats meet\n2. The Cardamom Hills may be regarded as a continuation of the Eastern Ghats\nWhich of the statements given above is/are correct ?",
+   "options": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "Which one of the following is the narrow belt parallel to the Shiwalik foothills where streams and rivers coming from the mountains deposit heavy materials of rocks and boulders ?",
+   "options": [
+    "Tarai",
+    "Bhangar",
+    "Bhabar",
+    "Khadar"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "F2"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q107.png",
+   "chapter": "F1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q108.png",
+   "chapter": "C3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q109.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q110.png",
+   "chapter": "C7"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q111.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q112.png",
+   "chapter": "C1"
+  },
+  {
+   "q": "Which one of the following metals can be extracted using carbon as reducing agent ?",
+   "options": [
+    "Zinc",
+    "Silver",
+    "Gold",
+    "Aluminum"
+   ],
+   "answer": "A",
+   "explanation": "",
+   "image": null,
+   "chapter": "D2"
+  },
+  {
+   "q": "Which among the following is NOT true with respect to colloidal solution ?",
+   "options": [
+    "Particles are uniformly distributed throughout the solution",
+    "Colloidal solution is homogenous in nature",
+    "They show Tyndal effect",
+    "They do not settle down when kept undisturbed"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "Kerosene and petrol mixture can be best separated by",
+   "options": [
+    "Sublimation",
+    "Separating funnel",
+    "Fractional distillation",
+    "Compressing and cooling"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "D",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q116.png",
+   "chapter": "D3"
+  },
+  {
+   "q": "",
+   "options": [
+    "I only",
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 4"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q117.png",
+   "chapter": "D2"
+  },
+  {
+   "q": "Consider the following statements :\n1. Terracotta models of the plough have been found at sites in Cholistan and at Banawali (Haryana).\n2. There is evidence of a ploughed field at Kalibangan associated with the mature phase of the Harappan civilization.\n3. The ploughed field at Kalibangan had two sets of furrows crossing at right angles to each other suggesting two different crops were grown together in it.\nWhich of the statements given above are correct ?",
+   "options": [
+    "1,2 and 3",
+    "2 and 3 only",
+    "1 and 3 only",
+    "None of the above"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": null,
+   "chapter": "G1"
+  },
+  {
+   "q": "",
+   "options": [
+    "1 and 2 only",
+    "1, 2 and 3",
+    "2 and 3 only",
+    "3 only"
+   ],
+   "answer": "B",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q119.png",
+   "chapter": "G4"
+  },
+  {
+   "q": "",
+   "options": [
+    "Option (a)",
+    "Option (b)",
+    "Option (c)",
+    "Option (d)"
+   ],
+   "answer": "C",
+   "explanation": "",
+   "image": "/pyq/nda/2023-2-gat/q120.png",
+   "chapter": "I1"
+  }
+ ]
+}
