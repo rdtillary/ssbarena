@@ -1,5 +1,7 @@
 'use client';
 
+import { useBrand } from '@/components/institute/BrandProvider';
+
 import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { X, Sparkles } from 'lucide-react';
@@ -28,6 +30,7 @@ export function ProUpsellMarker({ done }: { done: boolean }) {
 function UpsellPopup({ show }: { show: boolean }) {
   const [supabase] = useState(() => createClient());
   const [user, setUser] = useState<any>(null);
+  const { membership: { institute } } = useBrand();
   const [isPro, setIsPro] = useState<boolean | null>(null);
   const [proUntil, setProUntil] = useState<string | null>(null);
   const [dismissed, setDismissed] = useState(false);
@@ -61,7 +64,8 @@ function UpsellPopup({ show }: { show: boolean }) {
     if (!show) setDismissed(false);
   }, [show]);
 
-  if (!show || isPro === null) return null;
+  // Coaching students are never shown prices.
+  if (!show || isPro === null || institute) return null;
 
   return (
     <>

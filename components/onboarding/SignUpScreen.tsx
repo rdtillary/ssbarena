@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { createClient } from '@/lib/supabase/client';
-import { toLoginEmail } from '@/lib/login-id';
+import { isInstituteLoginId, toLoginEmail } from '@/lib/login-id';
 import { Logo } from '@/components/Logo';
 import { StudentCounter } from '@/components/home/StudentCounter';
 import { LiveFeed } from '@/components/home/LiveFeed';
@@ -32,13 +32,15 @@ export function SignUpScreen() {
     e.preventDefault();
     const email = toLoginEmail(loginId);
     if (!email) {
-      setMessage('Enter a valid mobile number or email address.');
+      setMessage('Enter a valid mobile number, email address or institute ID.');
       return;
     }
+    // Institute IDs are created by the coaching; they can only sign in.
+    const signingUp = isSignUp && !isInstituteLoginId(loginId);
     setLoading(true);
     setMessage('');
     const supabase = createClient();
-    const { data, error } = isSignUp
+    const { data, error } = signingUp
       ? await supabase.auth.signUp({ email, password })
       : await supabase.auth.signInWithPassword({ email, password });
     setLoading(false);
@@ -48,7 +50,7 @@ export function SignUpScreen() {
         setIsSignUp(false);
         setMessage('You already have an account. Enter your password to sign in.');
       } else if (/invalid login credentials/i.test(error.message)) {
-        setMessage('Wrong mobile/email or password.');
+        setMessage('Wrong mobile/email/ID or password.');
       } else {
         setMessage(error.message);
       }
@@ -86,7 +88,7 @@ export function SignUpScreen() {
 
         <form onSubmit={submit}>
           <label className="ob-field">
-            <span className="ob-label">Mobile number / Email</span>
+            <span className="ob-label">Mobile number / Email / Institute ID</span>
             <input
               className="ob-input"
               type="text"
@@ -138,6 +140,9 @@ export function SignUpScreen() {
         >
           {isSignUp ? 'Already have an account? Sign in' : 'New here? Create an account'}
         </button>
+        <a className="ob-link" href="/apply" style={{ display: 'block', textAlign: 'center' }}>
+          Coaching institute? Apply here
+        </a>
       </div>
     </main>
   );

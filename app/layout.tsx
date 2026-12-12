@@ -8,6 +8,7 @@ import { ActivityTracker } from '@/components/ActivityTracker';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
 import { DownloadAppButton } from '@/components/DownloadAppButton';
 import { ServiceWorker } from '@/components/ServiceWorker';
+import { BrandProvider } from '@/components/institute/BrandProvider';
 import { SITE_URL } from '@/lib/seo-pages';
 
 export const metadata: Metadata = {
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ReferralClaim />
         <VisitTracker />
         <ServiceWorker />
+        <BrandProvider>
         <div className="flex-1">
           <AuthGate>
             {children}
@@ -41,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </AuthGate>
         </div>
         <Footer />
+        </BrandProvider>
       </body>
     </html>
   );

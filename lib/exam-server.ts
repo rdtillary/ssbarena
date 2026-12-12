@@ -1,5 +1,6 @@
 import { createServerSupabase } from '@/lib/supabase/server';
 import { setProUntil } from '@/lib/pro';
+import { hasInstituteAccess } from '@/lib/institute-server';
 import { getSeries } from '@/lib/exams';
 
 export async function currentUser() {
@@ -23,6 +24,8 @@ export async function hasLifetime(admin: any, userId: string) {
 
 export async function ownsSeries(admin: any, userId: string, seriesId: string) {
   if (await hasLifetime(admin, userId)) return true;
+  // A running coaching batch includes every capsule.
+  if (await hasInstituteAccess(admin, userId)) return true;
   const { data, error } = await admin
     .from('exam_purchases')
     .select('expires_at')

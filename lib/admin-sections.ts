@@ -17,6 +17,7 @@ export const ADMIN_SECTIONS = [
     { href: '/admin/homepage', label: 'Home Page', hint: 'Candidates and centre images' },
   ] },
   { group: 'Growth & Tools', items: [
+    { href: '/admin/institutes', label: 'Coaching Institutes', hint: 'White-label portals and batches' },
     { href: '/admin/creators', label: 'Creators', hint: 'Creator partnerships' },
     { href: '/admin/optimize', label: 'Shrink Pictures', hint: 'Make large images smaller' },
   ] },

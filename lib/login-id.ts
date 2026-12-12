@@ -5,10 +5,15 @@
  */
 export const PHONE_DOMAIN = 'phone.ssbarena.onrender.com';
 
+/** Login IDs given to coaching students, e.g. VEER42-001. */
+export const ID_DOMAIN = 'id.ssbarena.onrender.com';
+export const isInstituteLoginId = (value: string) => /^[a-z]{2,4}\d{2}-\d{3,4}$/i.test(value.trim());
+
 export function toLoginEmail(input: string): string | null {
   const value = input.trim().toLowerCase();
+  if (isInstituteLoginId(value)) return `${value}@${ID_DOMAIN}`;
   if (value.includes('@')) {
-    if (value.endsWith(`@${PHONE_DOMAIN}`)) return null;
+    if (value.endsWith(`@${PHONE_DOMAIN}`) || value.endsWith(`@${ID_DOMAIN}`)) return null;
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? value : null;
   }
   if (!/^\+?[\d\s()-]+$/.test(value)) return null;
@@ -20,3 +25,5 @@ export function toLoginEmail(input: string): string | null {
 }
 
 export const isPhoneLogin = (email?: string | null) => Boolean(email?.endsWith(`@${PHONE_DOMAIN}`));
+
+export const isIdLogin = (email?: string | null) => Boolean(email?.endsWith(`@${ID_DOMAIN}`));

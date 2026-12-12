@@ -21,6 +21,8 @@ import { PRO_PRICE_INR } from '@/lib/pricing';
 import { getCentre } from '@/lib/ssb-centres';
 import { PPDTScenario, RecommendedCandidate, UserAttempt } from '@/lib/types';
 import { Logo } from '@/components/Logo';
+import { useBrand } from '@/components/institute/BrandProvider';
+import { ApplyButton } from '@/components/institute/ApplyButton';
 import { AuthModal } from '@/components/AuthModal';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { Carousel } from '@/components/Carousel';
@@ -53,6 +55,8 @@ const TABS = [
 
 export default function HomePage() {
   const supabase = createClient();
+  const { ready: brandReady, membership } = useBrand();
+  const institute = membership.institute;
   const [activeTab, setActiveTab] = useState<Tab>('home');
   // Which drill list is open inside the SSB tab (null = the drill tiles).
   const [drill, setDrill] = useState<Drill | null>(null);
@@ -292,11 +296,13 @@ export default function HomePage() {
   const freeTotal = freePpdt.length + freeOirTitles.size;
   const lockedPpdt = scenarios.filter((s) => !s.is_free);
   const lockedCount = lockedPpdt.length + oirList.filter((o) => !o.is_free).length;
-  const showUpsell = loaded && !isPro;
+  // Coaching students never see SSB Arena promotions or prices.
+  const direct = brandReady && !institute;
+  const showUpsell = loaded && !isPro && direct;
 
   const slides = [
     heroSlide,
-    ...candidateChunks.map((chunk, i) => <RecommendedSlide key={i} candidates={chunk} />),
+    ...(institute ? [] : candidateChunks.map((chunk, i) => <RecommendedSlide key={i} candidates={chunk} />)),
   ];
 
   return (
@@ -338,7 +344,7 @@ export default function HomePage() {
               >
                 <CheckCircle2 className="w-3.5 h-3.5 shrink-0" /> PRO<span className="hidden sm:inline"> ACTIVE</span>
               </button>
-            ) : (
+            ) : institute ? null : (
               <button
                 onClick={() => openCheckout()}
                 className="px-2.5 sm:px-3.5 py-1.5 whitespace-nowrap rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black transition flex items-center gap-1"
@@ -371,12 +377,22 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
-            <ChestHero onRequireAuth={() => setAuthOpen(true)} onGoPro={() => openCheckout('monthly')} />
-            <div className="flex flex-col items-center justify-center gap-3 md:flex-row">
-              <StudentCounter />
-              <LiveFeed />
-            </div>
-            {loaded && <InviteWelcome signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
+            {institute && (
+              <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">
+                <span className="text-sm font-black text-amber-400">Institute Study Material</span>
+                <span className="text-xs text-slate-400">{membership.batchName} →</span>
+              </Link>
+            )}
+            {direct && (
+              <>
+                <ChestHero onRequireAuth={() => setAuthOpen(true)} onGoPro={() => openCheckout('monthly')} />
+                <div className="flex flex-col items-center justify-center gap-3 md:flex-row">
+                  <StudentCounter />
+                  <LiveFeed />
+                </div>
+              </>
+            )}
+            {loaded && direct && <InviteWelcome signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && (
               <FreePlanBar
                 used={freeUsed}
@@ -390,7 +406,7 @@ export default function HomePage() {
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}
             </section>
-            {loaded && <ReferFriendCard signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
+            {loaded && direct && <ReferFriendCard signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && <LockedPreview locked={lockedPpdt} onUnlock={() => openCheckout('monthly')} />}
             <Carousel slides={slides} />
             {showUpsell && (
@@ -401,7 +417,12 @@ export default function HomePage() {
               />
             )}
             {reporting}
-            <Testimonials />
+            {direct && (
+              <>
+                <Testimonials />
+                <ApplyButton />
+              </>
+            )}
           </>
         )}
 
@@ -433,7 +454,7 @@ export default function HomePage() {
               <h2 className="text-lg font-black text-white">
                 PPDT Projector Scenarios ({scenarios.length})
               </h2>
-              {!isPro && (
+              {!isPro && direct && (
                 <button
                   onClick={() => openCheckout()}
                   className="text-xs font-bold text-amber-400 hover:underline"
@@ -649,7 +670,7 @@ export default function HomePage() {
           setTimeout(scrollToPlans, 50);
         }}
       />
-      {activeTab === 'home' && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
+      {activeTab === 'home' && direct && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
       <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-3 h-14">
         {TABS.map((item) => {

@@ -6,6 +6,8 @@ import { X, CheckCircle2, ShieldCheck, Sparkles } from 'lucide-react';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
+import { useBrand } from '@/components/institute/BrandProvider';
+import { expiredMessage } from '@/lib/institute';
 
 declare global {
   interface Window {
@@ -40,6 +42,7 @@ export function ProCheckoutModal({
   onRequireAuth,
   initialPlan = 'monthly',
 }: Props) {
+  const { membership } = useBrand();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
@@ -97,6 +100,21 @@ export function ProCheckoutModal({
   }, [open, userEmail, initialPlan]);
 
   if (!open) return null;
+
+  // Coaching students never pay here: their academy does.
+  if (membership.institute) {
+    const { name } = membership.institute;
+    return (
+      <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div className="bg-slate-900 border border-slate-700 rounded-2xl max-w-sm w-full p-6 text-center space-y-4">
+          <p className="text-sm font-bold text-white">
+            {membership.active ? `Your batch with ${name} already includes this.` : expiredMessage(name)}
+          </p>
+          <button onClick={onClose} className="w-full py-2.5 rounded-xl bg-amber-500 text-slate-950 text-sm font-black">Close</button>
+        </div>
+      </div>
+    );
+  }
 
   const loadRazorpayScript = () =>
     new Promise<boolean>((resolve) => {

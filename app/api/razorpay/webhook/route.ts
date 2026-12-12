@@ -4,6 +4,7 @@ import { createAdminSupabase } from '@/lib/supabase/admin';
 import { grantLifetime, grantProPeriod, paidUntil, setProUntil } from '@/lib/pro';
 import { recordCommission } from '@/lib/referral';
 import { grantExam } from '@/lib/exam-server';
+import { applyBatchPayment } from '@/lib/institute-server';
 
 export const runtime = 'nodejs';
 
@@ -67,6 +68,25 @@ export async function POST(req: Request) {
 
   // Autopay subscription events.
   const subEntity = event.payload?.subscription?.entity;
+
+  // Coaching institute batch autopay.
+  if (subEntity?.id && subEntity.notes?.batch_id) {
+    const { data: batch } = await admin
+      .from('batches')
+      .select('id')
+      .eq('razorpay_subscription_id', subEntity.id)
+      .maybeSingle();
+    if (batch) {
+      const status = STATUS_BY_EVENT[event.event];
+      if (status) await admin.from('batches').update({ autopay_status: status }).eq('id', batch.id);
+      const payment = event.payload?.payment?.entity;
+      if (event.event === 'subscription.charged' && payment?.id) {
+        await applyBatchPayment(admin, batch.id, payment.id, payment.amount);
+      }
+    }
+    return NextResponse.json({ received: true });
+  }
+
   if (typeof event.event === 'string' && event.event.startsWith('subscription.') && subEntity?.id) {
     const { data: row } = await admin
       .from('subscriptions')

@@ -1,5 +1,8 @@
 'use client';
 
+import { useBrand } from '@/components/institute/BrandProvider';
+import type { Branding } from '@/lib/institute';
+
 import React, { useEffect, useMemo, useState } from 'react';
 import { Download, Instagram, MessageCircle, Share2, Sparkles } from 'lucide-react';
 import { OLQS } from '@/lib/olq';
@@ -64,6 +67,17 @@ function loadLogo(): Promise<HTMLImageElement | null> {
     });
   }
   return logoPromise;
+}
+
+function loadBrandLogo(url: string | null): Promise<HTMLImageElement | null> {
+  if (!url) return Promise.resolve(null);
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => resolve(img);
+    img.onerror = () => resolve(null);
+    img.src = url;
+  });
 }
 
 /** The signed-in user's personal invite link, when the referral feature provides one. */
@@ -179,7 +193,7 @@ function topOlqs(scores: Record<string, number> | undefined, k: number) {
     .slice(0, k);
 }
 
-async function drawCard(data: ScorecardData, format: Format, link: string, invite: boolean): Promise<HTMLCanvasElement> {
+async function drawCard(data: ScorecardData, format: Format, link: string, invite: boolean, brand: Branding | null = null): Promise<HTMLCanvasElement> {
   const W = 1080;
   const H = format === 'story' ? 1920 : 1080;
   const story = format === 'story';
@@ -222,18 +236,25 @@ async function drawCard(data: ScorecardData, format: Format, link: string, invit
 
   // Header: logo + wordmark.
   const top = story ? 120 : 76;
-  const logo = await loadLogo();
+  const logo = brand ? await loadBrandLogo(brand.logoUrl) : await loadLogo();
   const logoH = 70;
-  if (logo) ctx.drawImage(logo, pad, top, (88 / 68) * logoH, logoH);
-  const wx = pad + (88 / 68) * logoH + 22;
+  const logoW = logo ? (brand ? Math.min(160, (logo.width / logo.height) * logoH) : (88 / 68) * logoH) : 0;
+  if (logo) ctx.drawImage(logo, pad, top, logoW, logoH);
+  const wx = pad + logoW + 22;
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
   ctx.font = `900 46px ${FONT}`;
   ctx.fillStyle = GOLD;
-  ctx.fillText('SSB', wx, top + logoH / 2);
-  const sw = ctx.measureText('SSB ').width;
-  ctx.fillStyle = WHITE;
-  ctx.fillText('ARENA', wx + sw, top + logoH / 2);
+  if (brand) {
+    fitText(ctx, brand.name, W - wx - pad - 280, 900, 40);
+    ctx.fillStyle = brand.primary;
+    ctx.fillText(brand.name, wx, top + logoH / 2);
+  } else {
+    ctx.fillText('SSB', wx, top + logoH / 2);
+    const sw = ctx.measureText('SSB ').width;
+    ctx.fillStyle = WHITE;
+    ctx.fillText('ARENA', wx + sw, top + logoH / 2);
+  }
 
   // Test badge on the right.
   const badge = data.kind === 'PPDT' ? 'PPDT RESULT' : 'OIR RESULT';
@@ -409,16 +430,18 @@ export function ResultScorecard({ data }: { data: ScorecardData }) {
   const [preview, setPreview] = useState<string>('');
   const [blob, setBlob] = useState<Blob | null>(null);
   const [note, setNote] = useState('');
-  const invite = useInviteLink();
+  const { brand, brandName } = useBrand();
+  const friendLink = useInviteLink();
+  const invite = brand ? null : friendLink;
   const siteLink = typeof window !== 'undefined' ? window.location.origin : 'https://ssbarena.in';
   const link = invite || siteLink;
 
-  const key = useMemo(() => JSON.stringify([data, format, link]), [data, format, link]);
+  const key = useMemo(() => JSON.stringify([data, format, link, brand]), [data, format, link, brand]);
 
   useEffect(() => {
     let alive = true;
     (async () => {
-      const canvas = await drawCard(data, format, link, !!invite);
+      const canvas = await drawCard(data, format, link, !!invite, brand);
       const b = await toBlob(canvas);
       if (!alive) return;
       setBlob(b);
@@ -433,13 +456,13 @@ export function ResultScorecard({ data }: { data: ScorecardData }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [key]);
 
-  const fileName = `ssb-arena-${data.kind.toLowerCase()}-${format === 'story' ? 'story' : 'square'}.png`;
+  const fileName = `${brand?.slug || 'ssb-arena'}-${data.kind.toLowerCase()}-${format === 'story' ? 'story' : 'square'}.png`;
   const scoreLine =
     data.kind === 'PPDT'
       ? data.olqAverage != null
-        ? `My OLQ score on the SSB Arena PPDT: ${data.olqAverage}%`
-        : `I scored ${data.totalScore}/60 on the SSB Arena PPDT`
-      : `I scored ${data.correct}/${data.total} on the SSB Arena OIR drill in ${mmss(data.secondsUsed)}`;
+        ? `My OLQ score on the ${brandName} PPDT: ${data.olqAverage}%`
+        : `I scored ${data.totalScore}/60 on the ${brandName} PPDT`
+      : `I scored ${data.correct}/${data.total} on the ${brandName} OIR drill in ${mmss(data.secondsUsed)}`;
   const shareText = `${scoreLine}. Can you beat me? ${invite ? 'Join free with my link' : 'Practice free'}: ${link}`;
 
   const file = () => (blob ? new File([blob], fileName, { type: 'image/png' }) : null);
@@ -488,7 +511,7 @@ export function ResultScorecard({ data }: { data: ScorecardData }) {
     if (canShareFile() && (await shareImage(shareText))) return;
     if (navigator.share) {
       try {
-        await navigator.share({ title: 'SSB Arena', text: shareText, url: link });
+        await navigator.share({ title: brandName, text: shareText, url: link });
         return;
       } catch (e: any) {
         if (e?.name === 'AbortError') return;
@@ -529,7 +552,7 @@ export function ResultScorecard({ data }: { data: ScorecardData }) {
         {preview ? (
           <img
             src={preview}
-            alt="Your SSB Arena scorecard"
+            alt="Your scorecard"
             className={`rounded-xl border border-slate-800 shadow-lg shadow-amber-500/10 ${
               format === 'story' ? 'w-48 sm:w-56' : 'w-64 sm:w-72'
             }`}

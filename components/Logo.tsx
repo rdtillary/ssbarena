@@ -1,6 +1,12 @@
+'use client';
+
 import React from 'react';
+import { useBrand } from '@/components/institute/BrandProvider';
+import { BrandMark } from '@/components/institute/BrandMark';
 
 export function Logo({ compact = false }: { compact?: boolean }) {
+  const { brand } = useBrand();
+  if (brand) return <BrandMark brand={brand} compact={compact} />;
   return (
     <div className="inline-flex items-center gap-2 sm:gap-2.5 shrink-0 select-none">
       <svg

@@ -3,6 +3,8 @@
 import React, { useState } from 'react';
 import { X } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import { isInstituteLoginId, toLoginEmail } from '@/lib/login-id';
+import { useBrand } from '@/components/institute/BrandProvider';
 
 interface Props {
   open: boolean;
@@ -12,6 +14,7 @@ interface Props {
 
 export function AuthModal({ open, onClose, onAuthenticated }: Props) {
   const supabase = createClient();
+  const { brandName } = useBrand();
   const [isSignUp, setIsSignUp] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -25,9 +28,15 @@ export function AuthModal({ open, onClose, onAuthenticated }: Props) {
     setLoading(true);
     setMessage('');
 
-    const { error } = isSignUp
-      ? await supabase.auth.signUp({ email, password })
-      : await supabase.auth.signInWithPassword({ email, password });
+    const loginEmail = toLoginEmail(email);
+    if (!loginEmail) {
+      setLoading(false);
+      setMessage('Enter a valid mobile number, email address or institute ID.');
+      return;
+    }
+    const { error } = isSignUp && !isInstituteLoginId(email)
+      ? await supabase.auth.signUp({ email: loginEmail, password })
+      : await supabase.auth.signInWithPassword({ email: loginEmail, password });
 
     setLoading(false);
     if (error) {
@@ -56,7 +65,7 @@ export function AuthModal({ open, onClose, onAuthenticated }: Props) {
         </button>
 
         <h2 className="text-xl font-black text-white">
-          {isSignUp ? 'Create Aspirant Account' : 'Sign In to SSB Arena'}
+          {isSignUp ? 'Create Aspirant Account' : `Sign In to ${brandName}`}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           Save your narration recordings, transcripts &amp; Pro pass.
@@ -76,9 +85,10 @@ export function AuthModal({ open, onClose, onAuthenticated }: Props) {
 
         <form onSubmit={handleEmailAuth} className="space-y-3">
           <input
-            type="email"
+            type="text"
+            autoCapitalize="none"
             required
-            placeholder="Email address"
+            placeholder="Email, mobile or institute ID"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white focus:border-amber-500 outline-none"

@@ -5,7 +5,8 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft, ChevronLeft, ChevronRight, Flame, LogOut, Sparkles, CheckCircle2 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { isPhoneLogin } from '@/lib/login-id';
+import { useBrand } from '@/components/institute/BrandProvider';
+import { isIdLogin, isPhoneLogin } from '@/lib/login-id';
 import { CRITERIA } from '@/lib/lecturette-assessment';
 import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
@@ -40,6 +41,7 @@ const fmt = (iso: string) =>
   });
 
 export default function ProfilePage() {
+  const { membership: { institute } } = useBrand();
   const router = useRouter();
   const [supabase] = useState(() => createClient());
   const [user, setUser] = useState<any>(null);
@@ -137,7 +139,8 @@ export default function ProfilePage() {
   const types = ['All', ...Array.from(new Set(tests.map((t) => t.type)))];
   const shown = filter === 'All' ? tests : tests.filter((t) => t.type === filter);
 
-  const contact = user ? (isPhoneLogin(user.email) ? user.email.split('@')[0] : user.email) : '';
+  const contact = !user ? '' : isIdLogin(user.email) ? `ID: ${user.email.split('@')[0].toUpperCase()}`
+    : isPhoneLogin(user.email) ? user.email.split('@')[0] : user.email;
   const name = profile?.full_name || contact;
 
   return (
@@ -176,7 +179,7 @@ export default function ProfilePage() {
                   }`}
                 >
                   {isPro ? <CheckCircle2 className="w-3.5 h-3.5" /> : <Sparkles className="w-3.5 h-3.5" />}
-                  {isPro ? planLabel : `${planLabel} • Go Pro`}
+                  {institute ? (isPro ? 'Batch access' : 'Batch ended') : isPro ? planLabel : `${planLabel} • Go Pro`}
                 </button>
               </div>
               <button onClick={signOut} title="Sign Out" aria-label="Sign Out" className="p-2 rounded-lg bg-slate-950 border border-slate-800 text-slate-400 hover:text-white">
@@ -186,9 +189,9 @@ export default function ProfilePage() {
 
             {stats && <PointsStrip stats={stats} />}
 
-            <ChestSettings onGoPro={() => setProOpen(true)} />
+            {!institute && <ChestSettings onGoPro={() => setProOpen(true)} />}
 
-            <ReferFriendCard signedIn />
+            {!institute && <ReferFriendCard signedIn />}
 
             <div className="grid grid-cols-3 gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
               {(['streak', 'badges', 'tests'] as const).map((t) => (

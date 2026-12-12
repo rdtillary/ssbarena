@@ -1,5 +1,7 @@
 'use client';
 
+import { useBrand } from '@/components/institute/BrandProvider';
+
 import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Download, X } from 'lucide-react';
@@ -7,6 +9,7 @@ import { isInstalledApp } from '@/lib/play-app';
 
 export function DownloadAppButton() {
   const pathname = usePathname();
+  const { brand } = useBrand();
   const [showApk, setShowApk] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -17,7 +20,7 @@ export function DownloadAppButton() {
   }, []);
 
   // Hidden on WAT, TAT and SRT drills so it never covers the word or the Next button.
-  if (!showApk || pathname?.startsWith('/admin') || pathname?.startsWith('/wat') || pathname?.startsWith('/tat') || pathname?.startsWith('/srt') || pathname?.startsWith('/custom') || pathname?.startsWith('/exams')) return null;
+  if (brand || !showApk || pathname?.startsWith('/admin') || pathname?.startsWith('/wat') || pathname?.startsWith('/tat') || pathname?.startsWith('/srt') || pathname?.startsWith('/custom') || pathname?.startsWith('/exams')) return null;
 
   return (
     <>

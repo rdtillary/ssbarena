@@ -7,15 +7,17 @@ import { SignUpScreen } from './SignUpScreen';
 import { OnboardingQuiz } from './OnboardingQuiz';
 import { SEO_PATHS } from '@/lib/seo-pages';
 import './onboarding.css';
+import { useBrand } from '@/components/institute/BrandProvider';
 
 // Legal and contact pages stay public (payment providers need to be able to read them).
 // /start is the Instagram link-in-bio page: people see what they get before signing up.
 // The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
-const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', ...SEO_PATHS];
+const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', ...SEO_PATHS];
 
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const { brandName } = useBrand();
   const [userId, setUserId] = useState<string | null | undefined>(undefined); // undefined = still checking
   const [quizFor, setQuizFor] = useState<{ userId: string; needed: boolean } | null>(null);
 
@@ -49,13 +51,13 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     };
   }, [userId]);
 
-  if (PUBLIC_PATHS.includes(pathname)) return <>{children}</>;
+  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/')) return <>{children}</>;
 
   if (userId === null) return <SignUpScreen />;
   if (!userId || quizFor?.userId !== userId) {
     return (
       <main className="ob">
-        <p className="ob-sub" role="status">Loading SSB Arena…</p>
+        <p className="ob-sub" role="status">Loading {brandName}…</p>
       </main>
     );
   }
