@@ -28,37 +28,57 @@ export function SignUpScreen() {
     } catch {}
   }, []);
 
-  const submit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    const email = toLoginEmail(loginId);
-    if (!email) {
-      setMessage('Enter a valid mobile number, email address or institute ID.');
-      return;
-    }
-    // Institute IDs are created by the coaching; they can only sign in.
-    const signingUp = isSignUp && !isInstituteLoginId(loginId);
-    setLoading(true);
-    setMessage('');
-    const supabase = createClient();
-    const { data, error } = signingUp
-      ? await supabase.auth.signUp({ email, password })
-      : await supabase.auth.signInWithPassword({ email, password });
-    setLoading(false);
+const submit = async (e: React.FormEvent) => {
+  e.preventDefault();
+  const email = toLoginEmail(loginId);
+  if (!email) {
+    setMessage('Enter a valid mobile number or email address.');
+    return;
+  }
+  setLoading(true);
+  setMessage('');
+  const supabase = createClient();
+  const signIn = () => supabase.auth.signInWithPassword({ email, password });
 
-    if (error) {
-      if (/already registered/i.test(error.message)) {
+  let error: any = null;
+  let session: any = null;
+
+  if (isSignUp) {
+    const res = await supabase.auth.signUp({ email, password });
+    error = res.error;
+    session = res.data.session;
+    // Existing account: Supabase returns an error, or a fake user with no identities.
+    const existing =
+      /already registered/i.test(error?.message || '') ||
+      (!error && res.data.user?.identities?.length === 0);
+    if (existing) {
+      const r = await signIn();
+      error = r.error;
+      session = r.data.session;
+      if (error) {
         setIsSignUp(false);
-        setMessage('You already have an account. Enter your password to sign in.');
-      } else if (/invalid login credentials/i.test(error.message)) {
-        setMessage('Wrong mobile/email/ID or password.');
-      } else {
-        setMessage(error.message);
+        setLoading(false);
+        setMessage('This account already exists but the password is different. Use your old password, or "Continue with Google" if you signed up with Google.');
+        return;
       }
-    } else if (!data.session) {
-      setMessage('Account created, but email confirmation is still on in Supabase.');
     }
-    // On success AuthGate notices the new session and moves on.
-  };
+  } else {
+    const r = await signIn();
+    error = r.error;
+    session = r.data.session;
+  }
+
+  setLoading(false);
+  if (error) {
+    setMessage(
+      /invalid login credentials/i.test(error.message)
+        ? 'Wrong mobile/email or password. If you signed up with Google, tap "Continue with Google".'
+        : error.message
+    );
+  } else if (!session) {
+    setMessage('Account created, but email confirmation is still on in Supabase.');
+  }
+};
 
   const google = async () => {
     await createClient().auth.signInWithOAuth({
