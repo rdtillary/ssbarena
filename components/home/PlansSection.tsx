@@ -40,6 +40,7 @@ export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
         'All TAT, WAT, SRT, CSSS & OPAM mocks',
         'Lecturette with spoken feedback',
         '15-OLQ report on your stories',
+        'Every exam capsule while subscribed',
       ],
       cta: 'Start SSB Pack',
       onClick: onMonthly,

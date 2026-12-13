@@ -22,8 +22,26 @@ export async function hasLifetime(admin: any, userId: string) {
   return Boolean(data && (data.lifetime_pass_at || (data.is_pro && !data.pro_expires_at)));
 }
 
+/**
+ * A running ₹99 SSB Pack subscription opens every capsule for as long as it is paid.
+ * Read from the subscriptions table (not profiles.is_pro), because buying a capsule also
+ * gives Pro till that exam, and that must not open the other capsules.
+ */
+export async function hasProSubscription(admin: any, userId: string) {
+  const since = new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(); // same grace as lib/pro.ts
+  const { data, error } = await admin
+    .from('subscriptions')
+    .select('current_end')
+    .eq('user_id', userId)
+    .gt('current_end', since)
+    .limit(1);
+  if (error) return false;
+  return Boolean(data?.length);
+}
+
 export async function ownsSeries(admin: any, userId: string, seriesId: string) {
   if (await hasLifetime(admin, userId)) return true;
+  if (await hasProSubscription(admin, userId)) return true;
   // A running coaching batch includes every capsule.
   if (await hasInstituteAccess(admin, userId)) return true;
   const { data, error } = await admin

@@ -359,6 +359,10 @@ export function ProCheckoutModal({
             <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
             Unlimited Lecturette practice
           </li>
+          <li className="flex items-center gap-2">
+            <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+            NDA, CDS &amp; AFCAT exam capsules while your plan is active
+          </li>
           {!isLifetime && (showManage || lifetimeSelected) && (
             <>
               <li className="flex items-center gap-2">
