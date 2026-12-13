@@ -63,7 +63,7 @@ export const EXAM_SERIES = [
     ssbValueInr: 199,
     ssbMonths: 2,
     language: 'English',
-    image: '/exams/afcat-1-academy.png',
+    image: '/exams/afcat-1-jet.jpg',
   },
   {
     id: 'afcat-2-2027',
@@ -76,7 +76,7 @@ export const EXAM_SERIES = [
     ssbValueInr: 799,
     ssbMonths: 8,
     language: 'English',
-    image: '/exams/afcat-2-academy.png',
+    image: '/exams/afcat-2-jet.jpg',
   },
 ];
 
