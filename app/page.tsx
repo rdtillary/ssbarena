@@ -42,6 +42,7 @@ import { HomeUpsellNudge } from '@/components/home/HomeUpsellNudge';
 import { StudentCounter } from '@/components/home/StudentCounter';
 import { LiveFeed } from '@/components/home/LiveFeed';
 import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
+import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
 
 type Tab = 'home' | 'exam' | 'ssb';
@@ -407,6 +408,7 @@ export default function HomePage() {
                 onUpgrade={scrollToPlans}
               />
             )}
+            {loaded && <MyGuideCard signedIn={Boolean(user)} />}
             <ExamSection />
             <section className="space-y-3">
               <h2 className="text-lg font-black text-white">SSB Drills</h2>

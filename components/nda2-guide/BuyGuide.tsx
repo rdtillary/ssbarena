@@ -40,7 +40,7 @@ export function BuyGuideButton({ label, className = '' }: { label: string; class
         theme: { color: '#F59E0B' },
         modal: { ondismiss: () => setBusy(false) },
         handler: async (response: any) => {
-          setMsg('Payment received. Unlocking your guide…');
+          setMsg('Payment received. Next, sign in to get your plan…');
           const v = await fetch('/api/nda2-guide/verify', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },

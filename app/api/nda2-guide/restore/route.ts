@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { guideCookie, guideToken, registerGuideStudent, isPaidGuideOrder, razorpayClient } from '@/lib/nda2-guide';
+import { guideCookie, guideToken, registerGuideStudent, currentSiteUser, isPaidGuideOrder, razorpayClient } from '@/lib/nda2-guide';
 
 export const runtime = 'nodejs';
 
@@ -18,7 +18,8 @@ export async function POST(req: Request) {
       payment && ['captured', 'authorized'].includes(payment.status) && payment.order_id &&
       (await isPaidGuideOrder(client.rzp, payment.order_id));
     if (!ok) return NextResponse.json({ error: 'No paid guide purchase found for this payment ID.' }, { status: 404 });
-    await registerGuideStudent(id);
+    const user = await currentSiteUser();
+    await registerGuideStudent(id, { userId: user?.id, email: payment.email, phone: payment.contact });
     const token = guideToken(id);
     const res = NextResponse.json({ success: true, token });
     res.cookies.set(guideCookie(token));

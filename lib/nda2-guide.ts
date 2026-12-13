@@ -2,7 +2,8 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 
-// ₹19 guide. No login and no database: Razorpay is the record. A paid payment id is turned
+// ₹19 guide. No login needed: Razorpay is the record, and guide_students links a purchase to a
+// site account when there is one. A paid payment id is turned
 // into an access token (payment id + HMAC) kept in a cookie; the payment id alone can restore it.
 export const NDA2_GUIDE_PRICE_INR = 19;
 export const NDA2_GUIDE_PRODUCT = 'nda2-2027-class11-guide';
@@ -61,13 +62,92 @@ export async function isPaidGuideOrder(rzp: any, orderId: string) {
   return order?.notes?.product === NDA2_GUIDE_PRODUCT && order.amount_paid >= NDA2_GUIDE_PRICE_INR * 100;
 }
 
-/** Records a buyer once. Never throws: a missing table must not block the guide. */
-export async function registerGuideStudent(paymentId: string) {
+const last10 = (v?: string | null) => {
+  const d = String(v || '').replace(/\D/g, '');
+  return d.length >= 10 ? d.slice(-10) : null;
+};
+
+/** The signed-in site user, or null. Never throws. */
+export async function currentSiteUser(): Promise<{ id: string; email: string | null } | null> {
+  try {
+    const { createServerSupabase } = await import('@/lib/supabase/server');
+    const { data } = await createServerSupabase().auth.getUser();
+    return data.user ? { id: data.user.id, email: data.user.email ?? null } : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Records a buyer once, and links the purchase to their site account: the signed-in user,
+ * plus the email and mobile they gave Razorpay (so signing in later with either finds it).
+ * Never throws: a missing table must not block the guide.
+ */
+export async function registerGuideStudent(paymentId: string, extra: { userId?: string | null; email?: string | null; phone?: string | null } = {}) {
   try {
     const { createAdminSupabase } = await import('@/lib/supabase/admin');
-    await createAdminSupabase().from('guide_students').upsert({ payment_id: paymentId }, { onConflict: 'payment_id', ignoreDuplicates: true });
+    const admin = createAdminSupabase();
+    await admin.from('guide_students').upsert({ payment_id: paymentId }, { onConflict: 'payment_id', ignoreDuplicates: true });
+    const patch: Record<string, string> = {};
+    if (extra.userId) patch.user_id = extra.userId;
+    if (extra.email) patch.email = extra.email.trim().toLowerCase();
+    const phone = last10(extra.phone);
+    if (phone) patch.phone = phone;
+    if (Object.keys(patch).length) await admin.from('guide_students').update(patch).eq('payment_id', paymentId);
   } catch (e) {
     console.error('Guide student not recorded', e);
+  }
+}
+
+/** Email and mobile the buyer typed into Razorpay checkout. */
+export async function razorpayBuyerContact(rzp: any, paymentId: string) {
+  try {
+    const p: any = await rzp.payments.fetch(paymentId);
+    return { email: p?.email || null, phone: p?.contact || null };
+  } catch {
+    return { email: null, phone: null };
+  }
+}
+
+/**
+ * The guide purchase that belongs to this site account: bought while signed in, or bought with
+ * the same email, or the same mobile (mobile sign-ups log in as <digits>@phone…). Null if none.
+ */
+export async function guidePaymentForUser(user: { id: string; email: string | null }): Promise<string | null> {
+  try {
+    const { createAdminSupabase } = await import('@/lib/supabase/admin');
+    const { PHONE_DOMAIN } = await import('@/lib/login-id');
+    const admin = createAdminSupabase();
+    const email = (user.email || '').toLowerCase();
+    const ors = [`user_id.eq.${user.id}`];
+    if (email.endsWith(`@${PHONE_DOMAIN}`)) {
+      const phone = last10(email.split('@')[0]);
+      if (phone) ors.push(`phone.eq.${phone}`);
+    } else if (/^[^\s@,()]+@[^\s@,()]+$/.test(email)) {
+      ors.push(`email.eq.${email}`);
+    }
+    const { data } = await admin
+      .from('guide_students')
+      .select('payment_id, user_id')
+      .or(ors.join(','))
+      .order('created_at', { ascending: true })
+      .limit(1);
+    const row = data?.[0];
+    if (!row) return null;
+    if (!row.user_id) await admin.from('guide_students').update({ user_id: user.id }).eq('payment_id', row.payment_id);
+    return row.payment_id as string;
+  } catch {
+    return null;
+  }
+}
+
+/** Links an already-unlocked purchase to the signed-in account, if it has no account yet. */
+export async function linkGuideToUser(paymentId: string, userId: string) {
+  try {
+    const { createAdminSupabase } = await import('@/lib/supabase/admin');
+    await createAdminSupabase().from('guide_students').update({ user_id: userId }).eq('payment_id', paymentId).is('user_id', null);
+  } catch {
+    /* table or column missing: ignore */
   }
 }
 

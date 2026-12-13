@@ -7,9 +7,14 @@ import {
   readGuideCss,
   readGuideHtml,
   readGuideToken,
+  currentSiteUser,
+  guidePaymentForUser,
+  guideToken,
+  linkGuideToUser,
 } from '@/lib/nda2-guide';
 import { BuyGuideButton, CleanUrl, RestoreGuide } from '@/components/nda2-guide/BuyGuide';
 import { GuideChat } from '@/components/nda2-guide/GuideChat';
+import { SignInToOpen } from '@/components/nda2-guide/SignInToOpen';
 
 // The ₹19 NDA 2 2027 guide (unlisted: see lib/nda2-guide-path.ts). The guide's text is read on
 // the server only after a valid purchase token, so it never ships to people who haven't paid.
@@ -26,12 +31,24 @@ export const metadata: Metadata = {
   },
 };
 
-export default function Nda2GuidePage({ searchParams }: { searchParams: { k?: string } }) {
+export default async function Nda2GuidePage({ searchParams }: { searchParams: { k?: string } }) {
   const fromLink = readGuideToken(searchParams.k);
   const fromCookie = readGuideToken(cookies().get(NDA2_GUIDE_COOKIE)?.value);
+  const user = await currentSiteUser();
   const paymentId = fromLink || fromCookie;
-  const token = fromLink ? searchParams.k! : cookies().get(NDA2_GUIDE_COOKIE)?.value || '';
-  if (paymentId) return <Guide paymentId={paymentId} token={fromLink ? token : null} chatToken={token} keepLink={!fromCookie} />;
+  if (paymentId) {
+    // A paid buyer signs in first, so the plan is saved to their account. Admin gift links open as they are.
+    if (paymentId.startsWith('pay_') && !user) return <SignInToOpen paymentId={paymentId} />;
+    if (user) await linkGuideToUser(paymentId, user.id);
+    const token = fromLink ? searchParams.k! : cookies().get(NDA2_GUIDE_COOKIE)?.value || '';
+    return <Guide paymentId={paymentId} token={fromLink ? token : null} chatToken={token} keepLink={!fromCookie} />;
+  }
+  // Signed in on any device: a purchase linked to the account opens the guide.
+  const owned = user ? await guidePaymentForUser(user) : null;
+  if (owned) {
+    const token = guideToken(owned);
+    return <Guide paymentId={owned} token={token} chatToken={token} keepLink />;
+  }
   return <SalesPage />;
 }
 
@@ -47,7 +64,7 @@ function Guide({ paymentId, token, chatToken, keepLink }: { paymentId: string; t
           <div>
             <b className="text-amber-300">Unlocked. Welcome aboard, future officer.</b>
             <br />
-            Payment ID <code className="text-white">{paymentId}</code>. Keep it: it opens this guide on any other device.
+            Payment ID <code className="text-white">{paymentId}</code>. Your plan is saved to your SSB Arena account: sign in on any device to open it.
             <br />
             Doubts about the plan? Tap <b>Ask the mentor</b> at the bottom right.
           </div>
@@ -173,6 +190,9 @@ function SalesPage() {
         </div>
         <div className="mt-6">
           <RestoreGuide />
+          <p className="mt-3 text-xs text-slate-500">
+            Already bought? Sign in to SSB Arena with the account you used, or with the same email or mobile number you paid with. Your plan opens here and on your home page.
+          </p>
         </div>
       </section>
     </main>

@@ -12,6 +12,7 @@ import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { Logo } from '@/components/Logo';
 import { ReferFriendCard } from '@/components/ReferFriendCard';
+import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestSettings } from '@/components/chest/ChestSettings';
 import { BadgesCard, CommunityCard, DailyTasksCard, PointsStrip, ProfileAvatar, randomAvatar, useMyStats } from '@/components/Gamify';
 
@@ -190,6 +191,8 @@ export default function ProfilePage() {
             {stats && <PointsStrip stats={stats} />}
 
             {!institute && <ChestSettings onGoPro={() => setProOpen(true)} />}
+
+            {!institute && <MyGuideCard signedIn />}
 
             {!institute && <ReferFriendCard signedIn />}
 
