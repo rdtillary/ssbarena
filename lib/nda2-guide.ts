@@ -24,7 +24,8 @@ export function readGuideToken(token?: string | null): string | null {
   const i = token.lastIndexOf('.');
   if (i < 1) return null;
   const id = token.slice(0, i);
-  if (!/^pay_[A-Za-z0-9]{6,40}$/.test(id)) return null;
+  // pay_… = a Razorpay payment; gift_… = a free link the admin made.
+  if (!/^(pay|gift)_[A-Za-z0-9]{6,40}$/.test(id)) return null;
   const a = Buffer.from(token.slice(i + 1));
   const b = Buffer.from(sign(id));
   return a.length === b.length && crypto.timingSafeEqual(a, b) ? id : null;
