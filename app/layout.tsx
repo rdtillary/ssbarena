@@ -18,7 +18,13 @@ export const metadata: Metadata = {
     'The SSB simulator: real 30-second PPDT perception, paper story writing, 1-minute voice narration with live transcription, timed OIR speed drills, Lecturette assessment and OLQ analysis.',
   applicationName: 'SSB Arena',
   appleWebApp: { capable: true, title: 'SSB Arena', statusBarStyle: 'black-translucent' },
-  openGraph: { siteName: 'SSB Arena', locale: 'en_IN', type: 'website' },
+  openGraph: {
+    siteName: 'SSB Arena',
+    locale: 'en_IN',
+    type: 'website',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'SSB Arena — SSB ka simulator. SSB Pack ₹99' }],
+  },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
   icons: { icon: [{ url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }] },
 };
 
