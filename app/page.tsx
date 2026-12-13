@@ -164,6 +164,12 @@ export default function HomePage() {
     } catch {}
     const wanted = new URLSearchParams(window.location.search).get('tab');
     if (wanted === 'exam' || wanted === 'ssb') setActiveTab(wanted);
+    // ?buy=pro (or ?buy=lifetime) opens Pro checkout straight away, for reel DM links.
+    const buy = new URLSearchParams(window.location.search).get('buy');
+    if (buy === 'pro' || buy === 'lifetime') {
+      setProPlan(buy === 'lifetime' ? 'lifetime' : 'monthly');
+      setProOpen(true);
+    }
     loadData();
   }, []);
 
