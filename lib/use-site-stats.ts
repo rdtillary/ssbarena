@@ -10,7 +10,7 @@ let cached: Promise<SiteStats> | null = null;
 export function useSiteStats(): SiteStats | null {
   const [stats, setStats] = useState<SiteStats | null>(null);
   useEffect(() => {
-    cached ??= fetch('/api/site-stats')
+    cached ??= fetch('/api/site-stats', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : { students: null, pro: null }))
       .catch(() => ({ students: null, pro: null }));
     let live = true;
