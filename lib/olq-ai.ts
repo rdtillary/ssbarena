@@ -22,7 +22,7 @@ Rules:
 {"scores":{"<OLQ>":number,...},"remarks":{"<OLQ>":"..."},"summary":"...","strengths":["..."],"improvements":["..."]}
 - Use exactly these OLQ names as keys: ${OLQS.join(', ')}.`;
 
-async function callAnthropic(system: string, user: string): Promise<string> {
+async function callAnthropic(system: string, user: string, maxTokens = 2500): Promise<string> {
   const res = await fetch('https://api.anthropic.com/v1/messages', {
     method: 'POST',
     headers: {
@@ -32,7 +32,7 @@ async function callAnthropic(system: string, user: string): Promise<string> {
     },
     body: JSON.stringify({
       model: process.env.AI_MODEL || 'claude-sonnet-5-5',
-      max_tokens: 2500,
+      max_tokens: maxTokens,
       system,
       messages: [{ role: 'user', content: user }],
     }),
@@ -106,7 +106,7 @@ async function callGroq(system: string, user: string): Promise<string> {
   return data?.choices?.[0]?.message?.content || '';
 }
 
-function extractJson(text: string): any {
+export function extractJson(text: string): any {
   const cleaned = text.replace(/```json|```/g, '').trim();
   const start = cleaned.indexOf('{');
   const end = cleaned.lastIndexOf('}');
@@ -115,9 +115,9 @@ function extractJson(text: string): any {
 }
 
 /** Sends one request to whichever provider has a key set. */
-export async function askAI(system: string, user: string): Promise<string> {
+export async function askAI(system: string, user: string, maxTokens?: number): Promise<string> {
   if (process.env.GROQ_API_KEY) return callGroq(system, user);
-  if (process.env.ANTHROPIC_API_KEY) return callAnthropic(system, user);
+  if (process.env.ANTHROPIC_API_KEY) return callAnthropic(system, user, maxTokens);
   if (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) return callGemini(system, user);
   if (process.env.OPENAI_API_KEY) return callOpenAI(system, user);
   throw new Error('No assessment key configured on the server.');

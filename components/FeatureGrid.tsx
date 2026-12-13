@@ -192,6 +192,20 @@ const IconCustom = () => (
   </svg>
 );
 
+const IconInterview = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="iv" />
+    <circle cx="48" cy="50" r="42" fill="url(#iv-glow)" />
+    <rect x="10" y="20" width="46" height="32" rx="9" fill="url(#iv-slate)" />
+    <path d="M20 52l-4 10 14-10z" fill="url(#iv-slate)" />
+    <path d="M20 31h26M20 40h18" stroke="#CBD5E1" strokeWidth="4" strokeLinecap="round" />
+    <rect x="44" y="40" width="42" height="28" rx="9" fill="url(#iv-gold)" />
+    <path d="M76 68l4 9-13-9z" fill="url(#iv-gold)" />
+    <rect x="61" y="46" width="8" height="13" rx="4" fill="#0F172A" />
+    <path d="M57 54a8 8 0 0 0 16 0M65 62v3" stroke="#0F172A" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+  </svg>
+);
+
 const IconVault = () => (
   <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
     <Defs id="va" />
@@ -222,6 +236,7 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir, onVault }: Pro
     { key: 'csss', label: 'CSSS', caption: 'Cognitive battery mocks', icon: <IconCsss />, href: '/csss' },
     { key: 'opam', label: 'OPAM', caption: 'Personality test', icon: <IconOpam />, href: '/opam' },
     { key: 'lect', label: 'Lecturette', caption: 'Spin a topic · 3 min', icon: <IconLecturette />, href: '/lecturette' },
+    { key: 'interview', label: 'AI Interview', caption: 'PIQ · IO cross-questions', icon: <IconInterview />, href: '/interview', badge: 'NEW' },
     { key: 'custom', label: 'Custom Test', caption: 'Your picture · Your mix', icon: <IconCustom />, href: '/custom' },
     { key: 'vault', label: 'Vault', caption: 'Saved audio & reports', icon: <IconVault />, onClick: onVault },
   ];
