@@ -59,3 +59,19 @@ export async function isPaidGuideOrder(rzp: any, orderId: string) {
   const order: any = await rzp.orders.fetch(orderId);
   return order?.notes?.product === NDA2_GUIDE_PRODUCT && order.amount_paid >= NDA2_GUIDE_PRICE_INR * 100;
 }
+
+/** Records a buyer once. Never throws: a missing table must not block the guide. */
+export async function registerGuideStudent(paymentId: string) {
+  try {
+    const { createAdminSupabase } = await import('@/lib/supabase/admin');
+    await createAdminSupabase().from('guide_students').upsert({ payment_id: paymentId }, { onConflict: 'payment_id', ignoreDuplicates: true });
+  } catch (e) {
+    console.error('Guide student not recorded', e);
+  }
+}
+
+/** The buyer's row (name), or null if not recorded. */
+export async function guideStudent(admin: any, paymentId: string): Promise<{ name: string | null } | null> {
+  const { data } = await admin.from('guide_students').select('name').eq('payment_id', paymentId).maybeSingle();
+  return data ? { name: data.name } : null;
+}

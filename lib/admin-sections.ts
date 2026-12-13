@@ -6,6 +6,7 @@ export const ADMIN_SECTIONS = [
   { group: 'People', items: [
     { href: '/admin/users', label: 'Users', hint: 'Search, give Pro, export, delete' },
     { href: '/admin/chats', label: 'Chats', hint: 'Reply to aspirants' },
+    { href: '/admin/guide-chats', label: 'NDA Guide Chats', hint: '₹19 guide buyers' },
     { href: '/admin/recordings', label: 'PPDT Recordings', hint: 'Results and OLQ reports' },
     { href: '/admin/lecturettes', label: 'Lecturettes', hint: 'Lecturette recordings' },
   ] },

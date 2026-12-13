@@ -9,6 +9,7 @@ import {
   readGuideToken,
 } from '@/lib/nda2-guide';
 import { BuyGuideButton, CleanUrl, RestoreGuide } from '@/components/nda2-guide/BuyGuide';
+import { GuideChat } from '@/components/nda2-guide/GuideChat';
 
 // The ₹19 NDA 2 2027 guide (unlisted: see lib/nda2-guide-path.ts). The guide's text is read on
 // the server only after a valid purchase token, so it never ships to people who haven't paid.
@@ -29,22 +30,26 @@ export default function Nda2GuidePage({ searchParams }: { searchParams: { k?: st
   const fromLink = readGuideToken(searchParams.k);
   const fromCookie = readGuideToken(cookies().get(NDA2_GUIDE_COOKIE)?.value);
   const paymentId = fromLink || fromCookie;
-  if (paymentId) return <Guide paymentId={paymentId} token={fromLink ? searchParams.k! : null} keepLink={!fromCookie} />;
+  const token = fromLink ? searchParams.k! : cookies().get(NDA2_GUIDE_COOKIE)?.value || '';
+  if (paymentId) return <Guide paymentId={paymentId} token={fromLink ? token : null} chatToken={token} keepLink={!fromCookie} />;
   return <SalesPage />;
 }
 
-function Guide({ paymentId, token, keepLink }: { paymentId: string; token: string | null; keepLink: boolean }) {
+function Guide({ paymentId, token, chatToken, keepLink }: { paymentId: string; token: string | null; chatToken: string; keepLink: boolean }) {
   const pdfHref = `/api/nda2-guide/pdf${token ? `?k=${encodeURIComponent(token)}` : ''}`;
   return (
     <main className="px-3 py-6 sm:px-6">
       <style dangerouslySetInnerHTML={{ __html: readGuideCss() }} />
       {/* Without the cookie (blocked or another browser) the ?k= link is what keeps the guide open. */}
       {!keepLink && <CleanUrl />}
+      <GuideChat token={chatToken} />
       <div className="g2-noprint mx-auto mb-6 flex max-w-[860px] flex-col items-start gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4 text-sm text-amber-100 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <b className="text-amber-300">Unlocked. Welcome aboard, future officer.</b>
             <br />
             Payment ID <code className="text-white">{paymentId}</code>. Keep it: it opens this guide on any other device.
+            <br />
+            Doubts about the plan? Tap <b>Ask the mentor</b> at the bottom right.
           </div>
           <a
             href={pdfHref}
@@ -71,6 +76,7 @@ const INSIDE = [
   'Score targets, when to guess (negative-marking maths) and an in-hall time plan',
   'Form, documents and medical self-check, 12 costly mistakes, last-30-days plan',
   'Printable trackers: chapter checklist and mock log',
+  'Chat with the SSB Arena mentor about your plan, right inside the guide',
 ];
 
 function SalesPage() {

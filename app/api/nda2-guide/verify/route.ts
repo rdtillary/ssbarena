@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import crypto from 'crypto';
-import { NDA2_GUIDE_PRODUCT, guideCookie, guideToken, razorpayClient } from '@/lib/nda2-guide';
+import { NDA2_GUIDE_PRODUCT, guideCookie, guideToken, registerGuideStudent, razorpayClient } from '@/lib/nda2-guide';
 
 export const runtime = 'nodejs';
 
@@ -30,6 +30,7 @@ export async function POST(req: Request) {
     console.error('Guide verify: order fetch failed', e?.error || e?.message || e);
   }
 
+  await registerGuideStudent(paymentId);
   const token = guideToken(paymentId);
   const res = NextResponse.json({ success: true, token });
   res.cookies.set(guideCookie(token));
