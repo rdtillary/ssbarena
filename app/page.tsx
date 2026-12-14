@@ -14,6 +14,7 @@ import {
   Sparkles,
   RotateCcw,
   UserRound,
+  Package,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { DEFAULT_PPDT_SCENARIOS, DEFAULT_OIR_SETS } from '@/lib/seed-data';
@@ -44,14 +45,16 @@ import { LiveFeed } from '@/components/home/LiveFeed';
 import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
 import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
+import { MiniPacksSection } from '@/components/MiniPacks';
 
-type Tab = 'home' | 'exam' | 'ssb';
+type Tab = 'home' | 'exam' | 'ssb' | 'packs';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
 
 const TABS = [
   { id: 'home', label: 'Home', icon: Shield },
   { id: 'exam', label: 'Exam', icon: GraduationCap },
   { id: 'ssb', label: 'SSB', icon: Mic },
+  { id: 'packs', label: 'Mini Packs', icon: Package },
 ] as const;
 
 export default function HomePage() {
@@ -164,7 +167,7 @@ export default function HomePage() {
       }
     } catch {}
     const wanted = new URLSearchParams(window.location.search).get('tab');
-    if (wanted === 'exam' || wanted === 'ssb') setActiveTab(wanted);
+    if (wanted === 'exam' || wanted === 'ssb' || wanted === 'packs') setActiveTab(wanted);
     // ?buy=pro (or ?buy=lifetime) opens Pro checkout straight away, for reel DM links.
     const buy = new URLSearchParams(window.location.search).get('buy');
     if (buy === 'pro' || buy === 'lifetime') {
@@ -307,6 +310,9 @@ export default function HomePage() {
   const direct = brandReady && !institute;
   const showUpsell = loaded && !isPro && direct;
 
+  // Coaching students never see prices, so they get no Mini Packs tab.
+  const tabs = TABS.filter((t) => t.id !== 'packs' || !institute);
+
   const slides = [
     heroSlide,
     ...(institute ? [] : candidateChunks.map((chunk, i) => <RecommendedSlide key={i} candidates={chunk} />)),
@@ -319,11 +325,11 @@ export default function HomePage() {
           <Logo />
 
           <nav className="hidden lg:flex items-center gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800">
-            {TABS.map((tab) => (
+            {tabs.map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => openTab(tab.id)}
-                className={`px-6 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition ${
+                className={`px-5 py-1.5 whitespace-nowrap rounded-lg text-xs font-bold uppercase tracking-wider transition ${
                   activeTab === tab.id ? 'bg-amber-500 text-slate-950' : 'text-slate-400 hover:text-white'
                 }`}
               >
@@ -435,6 +441,8 @@ export default function HomePage() {
         )}
 
         {activeTab === 'exam' && <ExamSection />}
+
+        {activeTab === 'packs' && !institute && <MiniPacksSection />}
 
         {activeTab === 'ssb' && !drill && (
           <>
@@ -680,8 +688,8 @@ export default function HomePage() {
       />
       {activeTab === 'home' && direct && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid grid-cols-3 h-14">
-        {TABS.map((item) => {
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid h-14" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
+        {tabs.map((item) => {
           const Icon = item.icon;
           return (
             <button

@@ -5,7 +5,8 @@ import path from 'path';
 // ₹19 guide. No login needed: Razorpay is the record, and guide_students links a purchase to a
 // site account when there is one. A paid payment id is turned
 // into an access token (payment id + HMAC) kept in a cookie; the payment id alone can restore it.
-export const NDA2_GUIDE_PRICE_INR = 19;
+export { NDA2_GUIDE_PRICE_INR } from './nda2-guide-path';
+import { NDA2_GUIDE_PRICE_INR } from './nda2-guide-path';
 export const NDA2_GUIDE_PRODUCT = 'nda2-2027-class11-guide';
 export const NDA2_GUIDE_COOKIE = 'nda2g';
 export const NDA2_GUIDE_PDF_NAME = 'SSB-Arena-NDA-2-2027-Class-11-Plan.pdf';
