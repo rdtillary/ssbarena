@@ -14,6 +14,8 @@ export default function AdminUsersPage() {
   const [proEmail, setProEmail] = useState('');
   const [duration, setDuration] = useState<'month' | 'year' | 'lifetime' | 'custom'>('month');
   const [until, setUntil] = useState('');
+  const [payKind, setPayKind] = useState<'paid' | 'free'>('paid');
+  const [paidAmount, setPaidAmount] = useState('');
   const [version, setVersion] = useState(0); // reloads the user list after a Pro change
 
   const handleGrantPro = async (e: React.FormEvent) => {
@@ -26,7 +28,14 @@ export default function AdminUsersPage() {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) return setStatusMsg(`Error: ${data.error || 'Could not activate Pro'}`);
-      setStatusMsg(data.message);
+      // Record whether they paid you directly (UPI/cash) or got it free, for the Revenue page.
+      const mark = await fetch('/api/admin/pro-mark', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: proEmail, paid: payKind === 'paid', amount_inr: Number(paidAmount || 0) }),
+      }).then((r) => r.json()).catch(() => ({ error: 'network' }));
+      setStatusMsg(mark?.error ? `${data.message}. Payment note not saved: ${mark.error}` : `${data.message} (${payKind === 'paid' ? `paid you ₹${paidAmount || 0}` : 'free'})`);
+      setPaidAmount('');
       setProEmail('');
       setUntil('');
       setVersion((v) => v + 1);
@@ -84,6 +93,25 @@ export default function AdminUsersPage() {
               aria-label="Pro valid until"
               title="Pro valid until (end of this day)"
               className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white [color-scheme:dark]"
+            />
+          )}
+          <select
+            value={payKind}
+            onChange={(e) => setPayKind(e.target.value as typeof payKind)}
+            aria-label="Did they pay you?"
+            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          >
+            <option value="paid">Paid me directly</option>
+            <option value="free">Free</option>
+          </select>
+          {payKind === 'paid' && (
+            <input
+              required
+              inputMode="decimal"
+              placeholder="₹ paid"
+              value={paidAmount}
+              onChange={(e) => setPaidAmount(e.target.value.replace(/[^\d.]/g, ''))}
+              className="w-24 px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
             />
           )}
           <button

@@ -133,6 +133,28 @@ export async function GET(req: Request) {
       pays.push({ id: g.payment_id, at: new Date(g.created_at).getTime(), amount: NDA2_GUIDE_PRICE_INR, fee: 0, product: 'NDA 2 guide ₹19', user_id: g.user_id, email: g.email || '', source: src?.utm_source || '', medium: src?.utm_medium || '', campaign: src?.utm_campaign || '' });
     }
   }
+  // Money paid to rd directly (marked on this page) and old approved UPI requests: never in Razorpay.
+  const upiRows = await readAll(admin, 'upi_payments', 'user_id, utr, amount_inr, status, created_at, reviewed_at', (q) => q.eq('status', 'approved'));
+  const extra = [
+    ...pro.marks.filter((m: any) => m.paid && Number(m.amount_inr) > 0).map((m: any) => ({
+      id: `manual_${m.user_id.slice(0, 8)}`, user_id: m.user_id, amount: Number(m.amount_inr),
+      at: new Date(m.paid_on ? `${m.paid_on}T12:00:00+05:30` : m.updated_at).getTime(), product: pro.byUser.get(m.user_id)?.type === 'paid_lifetime' ? 'Lifetime ₹999 (paid you directly)' : 'Paid you directly (UPI/cash)',
+    })),
+    ...upiRows.map((u: any) => ({
+      id: `upi_${u.utr}`, user_id: u.user_id, amount: Number(u.amount_inr) || 0,
+      at: new Date(u.reviewed_at || u.created_at).getTime(), product: 'UPI (approved on site)',
+    })),
+  ];
+  const extraEmails = new Map<string, string>();
+  const extraIds = Array.from(new Set(extra.map((e) => e.user_id)));
+  for (let i = 0; i < extraIds.length; i += 500) {
+    const { data } = await admin.from('profiles').select('id, email').in('id', extraIds.slice(i, i + 500));
+    (data || []).forEach((p: any) => extraEmails.set(p.id, p.email || ''));
+  }
+  for (const e of extra) {
+    const src = sourceByUser.get(e.user_id);
+    pays.push({ ...e, fee: 0, email: extraEmails.get(e.user_id) || '', source: src?.utm_source || '', medium: src?.utm_medium || '', campaign: src?.utm_campaign || '' });
+  }
   pays.sort((a, b) => b.at - a.at);
 
   // ---- totals ----
@@ -254,7 +276,10 @@ export async function GET(req: Request) {
     (data || []).forEach((p: any) => proEmails.set(p.id, p.email || p.full_name || p.id));
   }
   const proUsers = proIds
-    .map((id) => ({ email: proEmails.get(id) || id, type: pro.byUser.get(id)!.type, label: PRO_LABEL[pro.byUser.get(id)!.type], expires: pro.byUser.get(id)!.expires }))
+    .map((id) => {
+      const info = pro.byUser.get(id)!;
+      return { id, email: proEmails.get(id) || id, type: info.type, label: PRO_LABEL[info.type], expires: info.expires, mark: info.mark };
+    })
     .sort((a, b) => a.type.localeCompare(b.type) || (a.expires || 'z').localeCompare(b.expires || 'z'));
 
   return NextResponse.json({
@@ -266,6 +291,7 @@ export async function GET(req: Request) {
       free: pro.free,
       types: PRO_TYPES.map((t) => ({ ...t, count: pro.counts[t.type] })),
       users: proUsers,
+      marksReady: pro.marksReady,
     },
     totals,
     byProduct,

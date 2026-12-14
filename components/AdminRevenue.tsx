@@ -12,7 +12,8 @@ type Data = {
     paid: number;
     free: number;
     types: { type: string; label: string; paid: boolean; count: number }[];
-    users: { email: string; type: string; label: string; expires: string | null }[];
+    users: { id: string; email: string; type: string; label: string; expires: string | null; mark: { paid: boolean; amount_inr: number; paid_on: string | null } | null }[];
+    marksReady: boolean;
   };
   totals: { gross: number; fees: number; net: number; payments: number; today: number; thisMonth: number; last30: number; refunded: number };
   byProduct: Row[];
@@ -76,12 +77,45 @@ function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
   );
 }
 
+// Pro whose payment Razorpay can't see: rd marks it "paid you ₹X" or "free".
+const MARKABLE = new Set(['paid_personal', 'free_admin', 'free_no_expiry', 'free_referral', 'paid_lifetime']);
+function MarkControl({ u, onSaved }: { u: Data['pro']['users'][number]; onSaved: () => void }) {
+  const [amount, setAmount] = useState(u.mark?.paid ? String(u.mark.amount_inr || '') : '');
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState('');
+  if (!MARKABLE.has(u.type) || (u.type === 'paid_lifetime' && !u.mark)) return <span className="text-slate-500">via Razorpay</span>;
+  const save = async (body: any) => {
+    setBusy(true);
+    setMsg('');
+    const res = await fetch('/api/admin/pro-mark', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ user_id: u.id, ...body }) });
+    const j = await res.json().catch(() => ({}));
+    setBusy(false);
+    if (!res.ok) return setMsg(j.error || 'Could not save');
+    onSaved();
+  };
+  return (
+    <span className="inline-flex flex-wrap items-center gap-1 justify-end">
+      <span className="text-slate-500">{u.mark ? (u.mark.paid ? `marked paid ₹${u.mark.amount_inr}` : 'marked free') : 'not marked'}</span>
+      <input
+        value={amount}
+        onChange={(e) => setAmount(e.target.value.replace(/[^\d.]/g, ''))}
+        placeholder="₹"
+        inputMode="decimal"
+        className="w-16 px-1.5 py-1 rounded bg-slate-950 border border-slate-700 text-white"
+      />
+      <button disabled={busy || !amount} onClick={() => save({ paid: true, amount_inr: Number(amount) })} className="px-2 py-1 rounded bg-emerald-600 text-white font-bold disabled:opacity-40">Paid</button>
+      <button disabled={busy} onClick={() => save({ paid: false })} className="px-2 py-1 rounded bg-sky-700 text-white font-bold disabled:opacity-40">Free</button>
+      {msg && <span className="text-red-400 w-full text-right">{msg}</span>}
+    </span>
+  );
+}
+
 /** Pro counts (paid vs given), earnings, next autopay dates and which campaigns paid. */
 export function AdminRevenue({ compact = false }: { compact?: boolean }) {
   const [d, setD] = useState<Data | null>(null);
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
-  const [proList, setProList] = useState(false);
+  const [proList, setProList] = useState(!compact);
 
   const load = useCallback(async (fresh = false) => {
     setBusy(true);
@@ -130,7 +164,10 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
       </div>
 
       <div className="grid sm:grid-cols-2 gap-3">
-        <Card title="Who has Pro, and why" hint="Paid = a real payment we can see. Free = you gave it, or a friend referral.">
+        <Card title="Who has Pro, and why" hint="Pro you gave by hand with an end date counts as paid to you directly, unless you mark it Free. No-expiry passes count as free unless you mark them Paid.">
+          {!d.pro.marksReady && (
+            <p className="mb-2 text-xs text-amber-400">Run supabase/migrations/20261214_manual_pro_marks.sql in Supabase to mark users as paid or free.</p>
+          )}
           <Table
             head={['Type', 'Users']}
             rows={[
@@ -143,7 +180,10 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
           </button>
           {proList && (
             <div className="mt-2 max-h-72 overflow-y-auto">
-              <Table head={['User', 'Type', 'Pro until']} rows={d.pro.users.map((u) => [u.email, u.label, u.expires ? day(u.expires) : 'No expiry'])} />
+              <Table
+                head={['User', 'Type', 'Pro until', 'Paid you?']}
+                rows={d.pro.users.map((u) => [u.email, u.label, u.expires ? day(u.expires) : 'No expiry', <MarkControl key={u.id} u={u} onSaved={() => load(false)} />])}
+              />
             </div>
           )}
         </Card>

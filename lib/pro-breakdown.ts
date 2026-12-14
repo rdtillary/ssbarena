@@ -6,6 +6,7 @@ export type ProType =
   | 'paid_autopay'
   | 'paid_capsule'
   | 'paid_once'
+  | 'paid_personal'
   | 'free_no_expiry'
   | 'free_admin'
   | 'free_referral';
@@ -15,6 +16,7 @@ export const PRO_TYPES: { type: ProType; label: string; paid: boolean }[] = [
   { type: 'paid_autopay', label: 'Paid · ₹99 autopay', paid: true },
   { type: 'paid_capsule', label: 'Paid · Capsule', paid: true },
   { type: 'paid_once', label: 'Paid · one-time', paid: true },
+  { type: 'paid_personal', label: 'Paid you directly (UPI/cash)', paid: true },
   { type: 'free_no_expiry', label: 'Free · no expiry (given)', paid: false },
   { type: 'free_admin', label: 'Free · given by admin', paid: false },
   { type: 'free_referral', label: 'Free · friend referral', paid: false },
@@ -38,9 +40,11 @@ export async function readAll(admin: any, table: string, columns: string, filter
   return out;
 }
 
+export type ProMark = { user_id: string; paid: boolean; amount_inr: number; paid_on: string | null; note: string | null; updated_at: string };
 export type ProInfo = {
   type: ProType;
   expires: string | null;
+  mark: ProMark | null;
 };
 
 /** Map of user id -> why they have Pro, for every user whose Pro is running now. */
@@ -50,13 +54,16 @@ export async function loadProBreakdown(admin: any, now = Date.now()) {
   );
   const active = profiles.filter((p) => !p.pro_expires_at || new Date(p.pro_expires_at).getTime() > now);
 
-  const [orders, subs, exams, upi, refs] = await Promise.all([
+  const [orders, subs, exams, upi, refs, marks] = await Promise.all([
     readAll(admin, 'payment_orders', 'user_id, plan, status', (q) => q.eq('status', 'paid')),
     readAll(admin, 'subscriptions', 'user_id, status, current_end'),
     readAll(admin, 'exam_purchases', 'user_id, expires_at, amount_paise'),
     readAll(admin, 'upi_payments', 'user_id, status', (q) => q.eq('status', 'approved')),
     readAll(admin, 'friend_referrals', 'referred_id, referrer_id, rewarded_at, referrer_rewarded'),
+    readAll(admin, 'manual_pro_marks', 'user_id, paid, amount_inr, paid_on, note, updated_at'),
   ]);
+  const markByUser = new Map<string, ProMark>(marks.map((m) => [m.user_id, m]));
+  const upiPaid = new Set(upi.map((u) => u.user_id));
 
   const paidLifetime = new Set(orders.filter((o) => o.plan === 'lifetime').map((o) => o.user_id));
   const paidOnce = new Set([
@@ -81,18 +88,26 @@ export async function loadProBreakdown(admin: any, now = Date.now()) {
 
   const byUser = new Map<string, ProInfo>();
   for (const p of active) {
+    const mark = markByUser.get(p.id) || null;
     let type: ProType;
-    if (!p.pro_expires_at) type = p.lifetime_pass_at || paidLifetime.has(p.id) ? 'paid_lifetime' : 'free_no_expiry';
-    else if (autopay.has(p.id)) type = 'paid_autopay';
+    if (!p.pro_expires_at) {
+      // No-expiry passes are free unless Razorpay/UPI shows a payment or rd marked them paid.
+      if (p.lifetime_pass_at || paidLifetime.has(p.id) || upiPaid.has(p.id) || mark?.paid) type = 'paid_lifetime';
+      else type = 'free_no_expiry';
+    } else if (autopay.has(p.id)) type = 'paid_autopay';
     else if (capsule.has(p.id)) type = 'paid_capsule';
     else if (paidOnce.has(p.id)) type = 'paid_once';
+    else if (mark) type = mark.paid ? 'paid_personal' : 'free_admin';
     else if (referral.has(p.id)) type = 'free_referral';
-    else type = 'free_admin';
-    byUser.set(p.id, { type, expires: p.pro_expires_at || null });
+    // rd (14 Dec 2026): Pro given by hand with an end date was paid to rd directly,
+    // except a few marked free on the Revenue page.
+    else type = 'paid_personal';
+    byUser.set(p.id, { type, expires: p.pro_expires_at || null, mark });
   }
 
   const counts = Object.fromEntries(PRO_TYPES.map((t) => [t.type, 0])) as Record<ProType, number>;
   byUser.forEach((v) => counts[v.type]++);
   const paid = PRO_TYPES.filter((t) => t.paid).reduce((n, t) => n + counts[t.type], 0);
-  return { byUser, counts, total: byUser.size, paid, free: byUser.size - paid };
+  const { error: markErr } = await admin.from('manual_pro_marks').select('user_id').limit(1);
+  return { byUser, counts, total: byUser.size, paid, free: byUser.size - paid, marks, marksReady: !markErr };
 }
