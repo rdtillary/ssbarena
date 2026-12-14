@@ -167,9 +167,9 @@ export default function InterviewPage() {
   useEffect(() => {
     if (phase !== 'ASK' || !id) return;
     try {
-      localStorage.setItem(LIVE_KEY, JSON.stringify({ id, answers, index, draft, followRounds }));
+      localStorage.setItem(LIVE_KEY, JSON.stringify({ id, questions, answers, index, draft, followRounds }));
     } catch {}
-  }, [phase, id, answers, index, draft, followRounds]);
+  }, [phase, id, questions, answers, index, draft, followRounds]);
 
   useEffect(() => {
     if (!recording) return;
@@ -221,30 +221,51 @@ export default function InterviewPage() {
     }
   };
 
-  const resume = (a: Attempt) => {
+  // Resume from the saved row, read fresh: the list loaded earlier can miss cross-questions added since.
+  const resume = async (a: Attempt): Promise<void> => {
+    setError('');
+    let row: Attempt = a;
+    try {
+      const { data } = await supabase.from('interview_attempts').select('*').eq('id', a.id).single();
+      if (data) row = data as Attempt;
+    } catch {}
+    if (row.status === 'done' && row.report) {
+      viewPast(row);
+      return;
+    }
     let live: any = null;
     try {
       live = JSON.parse(localStorage.getItem(LIVE_KEY) || 'null');
     } catch {}
-    const qs = a.questions || [];
-    const fromDb = (a.answers || []).slice(0, qs.length);
-    const ans = live?.id === a.id && Array.isArray(live.answers) ? live.answers : fromDb;
-    const padded = qs.map((_, i) => String(ans[i] || ''));
-    const first = live?.id === a.id && Number.isInteger(live.index) ? live.index : Math.max(0, padded.findIndex((x) => !x.trim()));
-    setId(a.id);
-    setPiq(a.piq || {});
+    if (live?.id !== row.id) live = null;
+    const qs = row.questions || [];
+    // Match saved answers to questions by their text, so a changed order can never shift them.
+    const byText = new Map<string, string>();
+    qs.forEach((q, i) => row.answers?.[i] && byText.set(q.q, String(row.answers[i])));
+    if (live && Array.isArray(live.questions) && Array.isArray(live.answers)) {
+      live.questions.forEach((q: any, i: number) => live.answers[i] && byText.set(String(q?.q), String(live.answers[i])));
+    }
+    const padded = qs.map((q) => byText.get(q.q) || '');
+    const liveQ = live && Array.isArray(live.questions) ? live.questions[live.index]?.q : null;
+    let first = liveQ ? qs.findIndex((q) => q.q === liveQ) : -1;
+    if (first < 0) first = padded.findIndex((x) => !x.trim());
+    if (first < 0) first = qs.length - 1;
+    setId(row.id);
+    setPiq(row.piq || {});
     setQuestions(qs);
     setAnswers(padded);
-    setIndex(Math.min(first, qs.length - 1));
-    setDraft(live?.id === a.id ? String(live.draft || padded[first] || '') : padded[first] || '');
-    setFollowRounds(live?.id === a.id ? Number(live.followRounds) || 0 : MAX_FOLLOWUP_ROUNDS);
+    setIndex(Math.max(0, first));
+    setDraft(live && liveQ === qs[first]?.q ? String(live.draft || padded[first] || '') : padded[first] || '');
+    setFollowRounds(live ? Number(live.followRounds) || 0 : MAX_FOLLOWUP_ROUNDS);
     setReport(null);
-    setError('');
     setPhase('ASK');
   };
 
-  const viewPast = (a: Attempt) => {
-    if (!a.report) return resume(a);
+  const viewPast = (a: Attempt): void => {
+    if (!a.report) {
+      resume(a);
+      return;
+    }
     setId(a.id);
     setQuestions(a.questions || []);
     setAnswers(a.answers || []);
@@ -302,9 +323,15 @@ export default function InterviewPage() {
     }
     setPhase('ANALYSING');
     try {
-      const { ok, data } = await postJson('/api/interview/analyse', { id, answers: final }, 90000);
+      const { ok, data } = await postJson(
+        '/api/interview/analyse',
+        { id, answers: final, questions: questions.map((x) => x.q) },
+        90000
+      );
       if (!ok) throw new Error(data?.error || 'The assessment could not be completed.');
-      setAnswers(final);
+      // Show exactly the questions and answers the report was written on.
+      setQuestions(Array.isArray(data.questions) ? data.questions : questions);
+      setAnswers(Array.isArray(data.answers) ? data.answers : final);
       setReport(data.report);
       setPhase('RESULT');
       try {
@@ -326,6 +353,7 @@ export default function InterviewPage() {
 
   const backHome = () => {
     if (recording) stopRecording(true);
+    load();
     setPhase('HOME');
     setError('');
     setReport(null);
@@ -446,7 +474,13 @@ export default function InterviewPage() {
               >
                 Resume your interview <ArrowRight className="w-4 h-4" />
               </button>
-            ) : (
+            ) : null}
+            {unfinished && isPro && (
+              <button onClick={openPiq} className="w-full text-xs text-slate-400 hover:text-white underline">
+                Start a new interview instead
+              </button>
+            )}
+            {unfinished ? null : (
               <button
                 onClick={openPiq}
                 disabled={!loaded}
