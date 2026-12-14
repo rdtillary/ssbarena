@@ -44,12 +44,25 @@ export type ProMark = { user_id: string; paid: boolean; amount_inr: number; paid
 export type ProInfo = {
   type: ProType;
   expires: string | null;
+  since: string | null;
   mark: ProMark | null;
 };
 
+/**
+ * What a hand-given, unmarked Pro user paid rd (rd, 14 Dec 2026): ₹99 for a month,
+ * ₹149 for the longer ~40-day pass.
+ */
+export function defaultPersonalAmount(info: ProInfo) {
+  if (info.since && info.expires) {
+    const days = (new Date(info.expires).getTime() - new Date(info.since).getTime()) / DAY;
+    if (days > 35) return 149;
+  }
+  return 99;
+}
+
 /** Map of user id -> why they have Pro, for every user whose Pro is running now. */
 export async function loadProBreakdown(admin: any, now = Date.now()) {
-  const profiles = await readAll(admin, 'profiles', 'id, email, is_pro, pro_expires_at, lifetime_pass_at', (q) =>
+  const profiles = await readAll(admin, 'profiles', 'id, email, is_pro, pro_expires_at, lifetime_pass_at, pro_since', (q) =>
     q.eq('is_pro', true)
   );
   const active = profiles.filter((p) => !p.pro_expires_at || new Date(p.pro_expires_at).getTime() > now);
@@ -102,7 +115,7 @@ export async function loadProBreakdown(admin: any, now = Date.now()) {
     // rd (14 Dec 2026): Pro given by hand with an end date was paid to rd directly,
     // except a few marked free on the Revenue page.
     else type = 'paid_personal';
-    byUser.set(p.id, { type, expires: p.pro_expires_at || null, mark });
+    byUser.set(p.id, { type, expires: p.pro_expires_at || null, since: p.pro_since || null, mark });
   }
 
   const counts = Object.fromEntries(PRO_TYPES.map((t) => [t.type, 0])) as Record<ProType, number>;

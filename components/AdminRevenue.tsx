@@ -12,7 +12,7 @@ type Data = {
     paid: number;
     free: number;
     types: { type: string; label: string; paid: boolean; count: number }[];
-    users: { id: string; email: string; type: string; label: string; expires: string | null; mark: { paid: boolean; amount_inr: number; paid_on: string | null } | null }[];
+    users: { id: string; email: string; type: string; label: string; expires: string | null; since: string | null; assumed: number | null; mark: { paid: boolean; amount_inr: number; paid_on: string | null } | null }[];
     marksReady: boolean;
   };
   totals: { gross: number; fees: number; net: number; payments: number; today: number; thisMonth: number; last30: number; refunded: number };
@@ -95,7 +95,7 @@ function MarkControl({ u, onSaved }: { u: Data['pro']['users'][number]; onSaved:
   };
   return (
     <span className="inline-flex flex-wrap items-center gap-1 justify-end">
-      <span className="text-slate-500">{u.mark ? (u.mark.paid ? `marked paid ₹${u.mark.amount_inr}` : 'marked free') : 'not marked'}</span>
+      <span className="text-slate-500">{u.mark ? (u.mark.paid ? `marked paid ₹${u.mark.amount_inr}` : 'marked free') : u.assumed ? `counted ₹${u.assumed}` : 'not marked'}</span>
       <input
         value={amount}
         onChange={(e) => setAmount(e.target.value.replace(/[^\d.]/g, ''))}
@@ -164,7 +164,7 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
       </div>
 
       <div className="grid sm:grid-cols-2 gap-3">
-        <Card title="Who has Pro, and why" hint="Pro you gave by hand with an end date counts as paid to you directly, unless you mark it Free. No-expiry passes count as free unless you mark them Paid.">
+        <Card title="Who has Pro, and why" hint="Pro you gave by hand with an end date counts as paid to you directly (₹99, or ₹149 for a pass over 35 days) unless you mark it Free or enter another amount. No-expiry passes count as free unless you mark them Paid.">
           {!d.pro.marksReady && (
             <p className="mb-2 text-xs text-amber-400">Run supabase/migrations/20261214_manual_pro_marks.sql in Supabase to mark users as paid or free.</p>
           )}
@@ -181,8 +181,8 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
           {proList && (
             <div className="mt-2 max-h-72 overflow-y-auto">
               <Table
-                head={['User', 'Type', 'Pro until', 'Paid you?']}
-                rows={d.pro.users.map((u) => [u.email, u.label, u.expires ? day(u.expires) : 'No expiry', <MarkControl key={u.id} u={u} onSaved={() => load(false)} />])}
+                head={['User', 'Type', 'Pro from', 'Pro until', 'Paid you?']}
+                rows={d.pro.users.map((u) => [u.email, u.label, day(u.since), u.expires ? day(u.expires) : 'No expiry', <MarkControl key={u.id} u={u} onSaved={() => load(false)} />])}
               />
             </div>
           )}

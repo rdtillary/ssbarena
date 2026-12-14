@@ -5,7 +5,7 @@ import { getRazorpay } from '@/lib/razorpay-sub';
 import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
-import { loadProBreakdown, readAll, PRO_TYPES, PRO_LABEL } from '@/lib/pro-breakdown';
+import { loadProBreakdown, readAll, PRO_TYPES, PRO_LABEL, defaultPersonalAmount } from '@/lib/pro-breakdown';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -140,6 +140,13 @@ export async function GET(req: Request) {
       id: `manual_${m.user_id.slice(0, 8)}`, user_id: m.user_id, amount: Number(m.amount_inr),
       at: new Date(m.paid_on ? `${m.paid_on}T12:00:00+05:30` : m.updated_at).getTime(), product: pro.byUser.get(m.user_id)?.type === 'paid_lifetime' ? 'Lifetime ₹999 (paid you directly)' : 'Paid you directly (UPI/cash)',
     })),
+    // Hand-given Pro not marked yet: rd says each paid ₹99 (₹149 for the ~40-day pass).
+    ...Array.from(pro.byUser.entries())
+      .filter(([, info]) => info.type === 'paid_personal' && !info.mark)
+      .map(([uid, info]) => ({
+        id: `manual_${uid.slice(0, 8)}`, user_id: uid, amount: defaultPersonalAmount(info),
+        at: new Date(info.since || Date.now()).getTime(), product: 'Paid you directly (UPI/cash)',
+      })),
     ...upiRows.map((u: any) => ({
       id: `upi_${u.utr}`, user_id: u.user_id, amount: Number(u.amount_inr) || 0,
       at: new Date(u.reviewed_at || u.created_at).getTime(), product: 'UPI (approved on site)',
@@ -278,7 +285,10 @@ export async function GET(req: Request) {
   const proUsers = proIds
     .map((id) => {
       const info = pro.byUser.get(id)!;
-      return { id, email: proEmails.get(id) || id, type: info.type, label: PRO_LABEL[info.type], expires: info.expires, mark: info.mark };
+      return {
+        id, email: proEmails.get(id) || id, type: info.type, label: PRO_LABEL[info.type], expires: info.expires, since: info.since, mark: info.mark,
+        assumed: info.type === 'paid_personal' && !info.mark ? defaultPersonalAmount(info) : null,
+      };
     })
     .sort((a, b) => a.type.localeCompare(b.type) || (a.expires || 'z').localeCompare(b.expires || 'z'));
 
