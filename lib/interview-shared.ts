@@ -4,54 +4,107 @@ export const FREE_INTERVIEWS = 1;
 export const MAX_QUESTIONS = 30;
 
 export type Piq = {
-  name?: string;
-  age?: string;
+  entry?: string;
+  service?: string;
   hometown?: string;
-  entry?: string; // NDA / CDS / AFCAT / TES ...
-  service?: string; // Army / Navy / Air Force
+  education?: string; // current level
+  marks?: string;
   father?: string;
   mother?: string;
-  siblings?: string;
-  education?: string; // 10th, 12th, college, marks
-  currentStudy?: string;
+  sports?: string; // comma list
+  sportsLevel?: string;
+  hobbies?: string; // comma list
   ncc?: string;
-  sports?: string;
-  hobbies?: string;
-  interests?: string;
-  extracurricular?: string;
-  responsibilities?: string;
-  achievements?: string;
+  responsibilities?: string; // comma list
   previousSsb?: string;
-  why?: string; // why the armed forces
 };
 
-export const PIQ_FIELDS: {
+export type PiqField = {
   key: keyof Piq;
   label: string;
-  hint: string;
-  long?: boolean;
+  kind: 'select' | 'multi' | 'text';
+  options?: string[];
+  hint?: string;
   required?: boolean;
-}[] = [
-  { key: 'name', label: 'Name', hint: 'First name is enough' },
-  { key: 'age', label: 'Age', hint: 'e.g. 19' },
-  { key: 'hometown', label: 'Hometown and state', hint: 'e.g. Rewa, Madhya Pradesh', required: true },
-  { key: 'entry', label: 'Entry you are applying for', hint: 'e.g. NDA 1 2027, CDS (IMA), AFCAT, TES', required: true },
-  { key: 'service', label: 'Service preference', hint: 'e.g. Army > Air Force > Navy' },
-  { key: 'father', label: "Father's occupation", hint: 'e.g. Farmer, Govt teacher, Shopkeeper, Late' },
-  { key: 'mother', label: "Mother's occupation", hint: 'e.g. Homemaker, Nurse' },
-  { key: 'siblings', label: 'Brothers / sisters', hint: 'e.g. Elder sister, B.Sc final year' },
-  { key: 'education', label: 'Education and marks', hint: '10th: 86% (CBSE, 2023), 12th: 78% PCM (2025)...', long: true, required: true },
-  { key: 'currentStudy', label: 'What are you doing now?', hint: 'e.g. B.Tech 2nd year (ECE), dropper preparing for NDA' },
-  { key: 'ncc', label: 'NCC', hint: 'e.g. NCC Army wing, A certificate / None' },
-  { key: 'sports', label: 'Sports and games (with level)', hint: 'e.g. Football: school team, district level. Chess: casual', long: true, required: true },
-  { key: 'hobbies', label: 'Hobbies', hint: 'e.g. Reading novels, sketching, cooking', long: true, required: true },
-  { key: 'interests', label: 'Interests', hint: 'e.g. Space tech, military history, cricket stats', long: true },
-  { key: 'extracurricular', label: 'Extra-curricular activities', hint: 'e.g. Debate, school band, NSS', long: true },
-  { key: 'responsibilities', label: 'Positions of responsibility', hint: 'e.g. Class monitor (Class 9), house captain (Class 12)', long: true },
-  { key: 'achievements', label: 'Achievements / awards', hint: 'e.g. 2nd in inter-school quiz', long: true },
-  { key: 'previousSsb', label: 'Previous SSB attempts', hint: 'e.g. None, or 11 SSB Allahabad 2025: conference out' },
-  { key: 'why', label: 'Why do you want to join the forces?', hint: 'In a line or two, in your own words', long: true },
+  half?: boolean; // sits beside the next field on wider screens
+};
+
+/** Short PIQ: only what the IO's questions and the assessment use. Mostly taps, little typing. */
+export const PIQ_FIELDS: PiqField[] = [
+  {
+    key: 'entry',
+    label: 'Entry',
+    kind: 'select',
+    required: true,
+    half: true,
+    options: ['NDA', 'CDS (IMA)', 'CDS (OTA)', 'CDS (INA)', 'CDS (AFA)', 'AFCAT', 'TES (10+2)', 'Navy B.Tech (10+2)', 'NCC Special Entry', 'TGC / SSC Tech', 'Territorial Army', 'Other'],
+  },
+  { key: 'service', label: 'First choice of service', kind: 'select', half: true, options: ['Army', 'Navy', 'Air Force'] },
+  { key: 'hometown', label: 'Hometown', kind: 'text', required: true, hint: 'City, State e.g. Rewa, MP' },
+  {
+    key: 'education',
+    label: 'Education right now',
+    kind: 'select',
+    required: true,
+    half: true,
+    options: ['In Class 11', 'In Class 12', '12th passed (dropper)', 'In college (UG)', 'Graduate', 'Post-graduate', 'Working'],
+  },
+  { key: 'marks', label: 'Marks', kind: 'text', half: true, hint: '10th 86%, 12th 78%' },
+  {
+    key: 'father',
+    label: "Father's work",
+    kind: 'select',
+    half: true,
+    options: ['Farmer', 'Govt job', 'Armed forces / Ex-serviceman', 'Police / CAPF', 'Teacher', 'Business / Shop', 'Private job', 'Doctor / Engineer', 'Daily wage', 'Late', 'Other'],
+  },
+  {
+    key: 'mother',
+    label: "Mother's work",
+    kind: 'select',
+    half: true,
+    options: ['Homemaker', 'Govt job', 'Teacher', 'Private job', 'Business', 'Doctor / Nurse', 'Late', 'Other'],
+  },
+  {
+    key: 'sports',
+    label: 'Sports you play',
+    kind: 'multi',
+    required: true,
+    options: ['Cricket', 'Football', 'Volleyball', 'Basketball', 'Kabaddi', 'Badminton', 'Hockey', 'Athletics / Running', 'Chess', 'Swimming', 'Gym / Fitness', 'Yoga', 'None'],
+  },
+  {
+    key: 'sportsLevel',
+    label: 'Highest level played',
+    kind: 'select',
+    options: ['Just for fun', 'School / college team', 'District', 'State', 'National'],
+  },
+  {
+    key: 'hobbies',
+    label: 'Hobbies',
+    kind: 'multi',
+    required: true,
+    options: ['Reading', 'Music', 'Singing', 'Drawing / Sketching', 'Writing', 'Cooking', 'Gardening', 'Photography', 'Travelling', 'Dancing', 'Movies / Series', 'Gaming', 'Social service'],
+  },
+  {
+    key: 'responsibilities',
+    label: 'Responsibilities held',
+    kind: 'multi',
+    options: ['Class monitor', 'House captain', 'Sports captain', 'School / college head', 'Club / NSS head', 'Event organiser', 'None'],
+  },
+  { key: 'ncc', label: 'NCC', kind: 'select', half: true, options: ['No NCC', 'NCC cadet', 'A certificate', 'B certificate', 'C certificate'] },
+  { key: 'previousSsb', label: 'SSB attempts before', kind: 'select', half: true, options: ['This is my first', '1', '2', '3 or more'] },
 ];
+
+/** A multi-pick field's value: chips that match the options, the rest as typed extras. */
+export function splitMulti(value: string | undefined, options: string[]) {
+  const parts = (value || '').split(',').map((s) => s.trim()).filter(Boolean);
+  return {
+    picked: parts.filter((p) => options.includes(p)),
+    other: parts.filter((p) => !options.includes(p)).join(', '),
+  };
+}
+
+export const joinMulti = (picked: string[], other: string) =>
+  [...picked, ...other.split(',').map((s) => s.trim()).filter(Boolean)].join(', ');
 
 export const AREAS = [
   'Opening',

@@ -11,7 +11,7 @@ const cut = (s: unknown, n: number) => String(s ?? '').trim().slice(0, n);
 export function cleanPiq(raw: any): Piq {
   const out: Piq = {};
   for (const f of PIQ_FIELDS) {
-    const v = cut(raw?.[f.key], f.long ? 600 : 160);
+    const v = cut(raw?.[f.key], f.kind === 'multi' ? 400 : 160);
     if (v) out[f.key] = v;
   }
   return out;

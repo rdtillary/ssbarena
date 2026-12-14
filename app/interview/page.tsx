@@ -20,6 +20,7 @@ import { AuthModal } from '@/components/AuthModal';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { ProUpsellMarker } from '@/components/ProUpsellPopup';
 import { VoiceWave } from '@/components/VoiceWave';
+import { PiqFieldInput } from '@/components/PiqFieldInput';
 import { InterviewReportView } from '@/components/InterviewReportView';
 import {
   answered,
@@ -55,6 +56,17 @@ const pickMimeType = () => {
       MediaRecorder.isTypeSupported(m)
     ) || ''
   );
+};
+
+// Old saved PIQs used free text: keep only values the current form can show.
+const fitPiq = (raw: any): Piq => {
+  const out: Piq = {};
+  for (const f of PIQ_FIELDS) {
+    const v = typeof raw?.[f.key] === 'string' ? raw[f.key].trim() : '';
+    if (!v || (f.kind === 'select' && !f.options!.includes(v))) continue;
+    out[f.key] = v;
+  }
+  return out;
 };
 
 const fmt = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -131,9 +143,9 @@ export default function InterviewPage() {
     }
     try {
       const saved = JSON.parse(localStorage.getItem(PIQ_KEY) || 'null');
-      setPiq((p) => (Object.keys(p).length ? p : saved || lastPiq || {}));
+      setPiq((p) => (Object.keys(p).length ? p : fitPiq(saved || lastPiq || {})));
     } catch {
-      if (lastPiq) setPiq((p) => (Object.keys(p).length ? p : lastPiq!));
+      if (lastPiq) setPiq((p) => (Object.keys(p).length ? p : fitPiq(lastPiq)));
     }
     setLoaded(true);
   }, [supabase]);
@@ -489,38 +501,21 @@ export default function InterviewPage() {
         <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
           <div>
             <p className="text-[11px] font-bold uppercase text-amber-400">Personal Information Questionnaire</p>
-            <h2 className="text-lg font-black text-white">Fill it like you would at the SSB</h2>
+            <h2 className="text-lg font-black text-white">Your PIQ in 1 minute</h2>
             <p className="text-xs text-slate-400 mt-1">
-              The IO builds every question from this. Be honest and specific: whatever you write here, you will be asked about.
+              Mostly taps. The IO builds the questions from this, so pick only what is true: whatever you pick, you will be asked about.
             </p>
           </div>
           <div className="grid sm:grid-cols-2 gap-3">
-            {PIQ_FIELDS.map((f) => (
-              <label key={f.key} className={`block space-y-1 ${f.long ? 'sm:col-span-2' : ''}`}>
-                <span className="text-xs font-bold text-slate-200">
-                  {f.label}
-                  {f.required && <span className="text-amber-400"> *</span>}
-                </span>
-                {f.long ? (
-                  <textarea
-                    value={piq[f.key] || ''}
-                    onChange={(e) => setPiq({ ...piq, [f.key]: e.target.value })}
-                    placeholder={f.hint}
-                    rows={2}
-                    maxLength={600}
-                    className="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white placeholder:text-slate-600 focus:border-amber-500 outline-none"
-                  />
-                ) : (
-                  <input
-                    value={piq[f.key] || ''}
-                    onChange={(e) => setPiq({ ...piq, [f.key]: e.target.value })}
-                    placeholder={f.hint}
-                    maxLength={160}
-                    className="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white placeholder:text-slate-600 focus:border-amber-500 outline-none"
-                  />
-                )}
-              </label>
-            ))}
+            {PIQ_FIELDS.map((f) => {
+              const noSports = !piq.sports || piq.sports === 'None';
+              if (f.key === 'sportsLevel' && noSports) return null;
+              return (
+                <div key={f.key} className={f.half ? '' : 'sm:col-span-2'}>
+                  <PiqFieldInput f={f} value={piq[f.key] || ''} onChange={(v) => setPiq((p) => ({ ...p, [f.key]: v }))} />
+                </div>
+              );
+            })}
           </div>
           {error && (
             <p className="text-sm text-red-400 font-bold flex items-center gap-1.5">
