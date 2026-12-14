@@ -13,6 +13,9 @@ interface UserRow {
   email_confirmed: boolean;
   plan: 'Free' | 'Pro' | 'No expiry';
   pro_expires_at: string | null;
+  pro_type: string | null;
+  pro_label: string | null;
+  pro_paid: boolean;
   subscription_status: string | null;
   subscription_end: string | null;
   ppdt_attempts: number;
@@ -31,7 +34,7 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [q, setQ] = useState('');
-  const [filter, setFilter] = useState<'all' | 'pro' | 'free'>('all');
+  const [filter, setFilter] = useState<'all' | 'pro' | 'paid' | 'given' | 'free'>('all');
   const [open, setOpen] = useState<string | null>(null);
   const [deleting, setDeleting] = useState<string | null>(null);
 
@@ -82,11 +85,14 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
   };
 
   const proCount = users.filter((u) => u.plan !== 'Free').length;
+  const paidCount = users.filter((u) => u.pro_paid).length;
 
   const shown = useMemo(() => {
     const needle = q.trim().toLowerCase();
     return users.filter((u) => {
       if (filter === 'pro' && u.plan === 'Free') return false;
+      if (filter === 'paid' && !u.pro_paid) return false;
+      if (filter === 'given' && (u.plan === 'Free' || u.pro_paid)) return false;
       if (filter === 'free' && u.plan !== 'Free') return false;
       if (!needle) return true;
       return (
@@ -105,7 +111,7 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
     const esc = (v: any) => `"${String(v ?? '').replace(/"/g, '""')}"`;
     const rows = shown.map((u) =>
       [
-        u.email, u.name, u.plan, u.pro_expires_at ? fmt(u.pro_expires_at) : u.plan === 'No expiry' ? 'No expiry' : '',
+        u.email, u.name, u.pro_label || u.plan, u.pro_expires_at ? fmt(u.pro_expires_at) : u.plan === 'No expiry' ? 'No expiry' : '',
         u.subscription_status || '', fmt(u.created_at), fmt(u.last_sign_in_at),
         u.ppdt_attempts, u.oir_attempts, fmt(u.last_attempt_at), u.target_board || '', u.reporting_date || '',
       ].map(esc).join(',')
@@ -126,8 +132,9 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
           <p className="text-2xl font-black text-white">{users.length}</p>
         </div>
         <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
-          <p className="text-[10px] font-bold uppercase text-slate-400">Pro</p>
-          <p className="text-2xl font-black text-emerald-400">{proCount}</p>
+          <p className="text-[10px] font-bold uppercase text-slate-400">Paid Pro</p>
+          <p className="text-2xl font-black text-emerald-400">{paidCount}</p>
+          <p className="text-[10px] text-slate-400">+ {proCount - paidCount} given free</p>
         </div>
         <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
           <p className="text-[10px] font-bold uppercase text-slate-400">Free</p>
@@ -142,7 +149,7 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
           placeholder="Search email, name or centre..."
           className="flex-1 min-w-[200px] px-3 py-2 rounded-xl bg-slate-900 border border-slate-800 text-sm text-white"
         />
-        {(['all', 'pro', 'free'] as const).map((f) => (
+        {(['all', 'pro', 'paid', 'given', 'free'] as const).map((f) => (
           <button
             key={f}
             onClick={() => setFilter(f)}
@@ -196,10 +203,10 @@ export function AdminUsers({ onViewActivity }: { onViewActivity?: (email: string
                   <td className="p-3">
                     <span
                       className={`px-2 py-0.5 rounded font-black ${
-                        u.plan === 'Free' ? 'bg-slate-800 text-slate-300' : 'bg-emerald-500/15 text-emerald-400'
+                        u.plan === 'Free' ? 'bg-slate-800 text-slate-300' : u.pro_paid ? 'bg-emerald-500/15 text-emerald-400' : 'bg-sky-500/15 text-sky-300'
                       }`}
                     >
-                      {u.plan}
+                      {u.pro_label || u.plan}
                     </span>
                   </td>
                   <td className="p-3 text-slate-300">{fmt(u.created_at)}</td>

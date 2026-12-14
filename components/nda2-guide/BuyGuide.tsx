@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { razorpayAppOptions } from '@/lib/play-app';
+import { utmNotes } from '@/lib/utm';
 
 const loadRazorpay = () =>
   new Promise<boolean>((resolve) => {
@@ -38,6 +39,7 @@ export function BuyGuideButton({ label, className = '' }: { label: string; class
         name: 'SSB Arena',
         description: 'NDA 2 2027 · 280-Day Plan for Class 11',
         theme: { color: '#F59E0B' },
+        notes: utmNotes(),
         modal: { ondismiss: () => setBusy(false) },
         handler: async (response: any) => {
           setMsg('Payment received. Next, sign in to get your plan…');

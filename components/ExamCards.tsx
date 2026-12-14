@@ -8,6 +8,7 @@ import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { isPhoneLogin } from '@/lib/login-id';
+import { utmNotes } from '@/lib/utm';
 
 const examDay = (d: string) =>
   new Date(`${d}T00:00:00+05:30`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
@@ -50,6 +51,7 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
         description: `${s.short} Capsule + SSB Pack till exam`,
         prefill: !email ? {} : isPhoneLogin(email) ? { contact: email.split('@')[0] } : { email },
         theme: { color: '#F59E0B' },
+        notes: utmNotes(),
         modal: { ondismiss: () => setBusy(false) },
         handler: async (response: any) => {
           const v = await fetch('/api/razorpay/verify', {

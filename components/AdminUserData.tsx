@@ -328,7 +328,7 @@ function GrowthChart({ growth }: { growth: Growth }) {
       <p className="text-xs font-bold text-white">Sign-ups and new Pro users, last 14 days</p>
       <div className="flex flex-wrap gap-x-4 gap-y-1 mt-1 mb-3 text-[11px] text-slate-400">
         <span><i className="inline-block w-2 h-2 rounded-sm bg-sky-400 mr-1" />Signed up ({growth.totalUsers} total)</span>
-        <span><i className="inline-block w-2 h-2 rounded-sm bg-emerald-400 mr-1" />Got Pro ({growth.activePro} active now)</span>
+        <span><i className="inline-block w-2 h-2 rounded-sm bg-emerald-400 mr-1" />Got Pro ({growth.activePro} with Pro now, paid + free)</span>
       </div>
       <div className="flex items-end gap-1.5 h-28">
         {growth.days.map((d) => (

@@ -8,6 +8,7 @@ import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { useBrand } from '@/components/institute/BrandProvider';
 import { expiredMessage } from '@/lib/institute';
+import { utmNotes } from '@/lib/utm';
 
 declare global {
   interface Window {
@@ -155,6 +156,7 @@ export function ProCheckoutModal({
         description: `Pro Subscription: ₹${priceInr}/month (autopay, cancel any time)`,
         prefill: isPhoneLogin(userEmail) ? { contact: userEmail!.split('@')[0] } : { email: userEmail },
         theme: { color: '#F59E0B' },
+        notes: utmNotes(),
         modal: {
           ondismiss: () => setError('Payment cancelled. You can try again any time.'),
         },
@@ -222,6 +224,7 @@ export function ProCheckoutModal({
         description: `Lifetime Pass: ₹${LIFETIME_PRICE_INR} one-time`,
         prefill: isPhoneLogin(userEmail) ? { contact: userEmail!.split('@')[0] } : { email: userEmail },
         theme: { color: '#F59E0B' },
+        notes: utmNotes(),
         modal: {
           ondismiss: () => setError('Payment cancelled. You can try again any time.'),
         },

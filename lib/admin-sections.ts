@@ -1,6 +1,7 @@
 export const ADMIN_SECTIONS = [
   { group: 'Overview', items: [
     { href: '/admin', label: 'Dashboard', hint: 'Today at a glance' },
+    { href: '/admin/revenue', label: 'Revenue', hint: 'Paid Pro, earnings, autopay dates, campaigns' },
     { href: '/admin/analytics', label: 'Analytics', hint: 'Visits, growth, app downloads' },
   ] },
   { group: 'People', items: [

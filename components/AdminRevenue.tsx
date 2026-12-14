@@ -1,0 +1,194 @@
+'use client';
+
+import React, { useCallback, useEffect, useState } from 'react';
+import { RefreshCw } from 'lucide-react';
+
+type Row = { key: string; count: number; amount: number };
+type Data = {
+  source: 'razorpay' | 'database';
+  razorpayError: string;
+  pro: {
+    total: number;
+    paid: number;
+    free: number;
+    types: { type: string; label: string; paid: boolean; count: number }[];
+    users: { email: string; type: string; label: string; expires: string | null }[];
+  };
+  totals: { gross: number; fees: number; net: number; payments: number; today: number; thisMonth: number; last30: number; refunded: number };
+  byProduct: Row[];
+  byMonth: Row[];
+  byCampaign: Row[];
+  renewals: { email: string; status: string; next_charge: string | null; access_until: string | null; amount: number; paid_count: number; since: string }[];
+  expectedNext30: number;
+  recent: { id: string; at: string; amount: number; product: string; email: string; source: string; medium: string; campaign: string }[];
+};
+
+const inr = (n: number) => `₹${n.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
+const day = (d: string | null) =>
+  d ? new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' }) : '—';
+const when = (d: string) =>
+  new Date(d).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata' });
+const monthName = (k: string) => new Date(`${k}-01T00:00:00+05:30`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
+
+function Tile({ label, value, sub, tone = 'text-white' }: { label: string; value: React.ReactNode; sub?: string; tone?: string }) {
+  return (
+    <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+      <p className="text-[10px] font-bold uppercase text-slate-400">{label}</p>
+      <p className={`text-2xl font-black ${tone}`}>{value}</p>
+      {sub && <p className="text-[10px] text-slate-500 mt-0.5">{sub}</p>}
+    </div>
+  );
+}
+
+function Card({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
+  return (
+    <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+      <p className="text-xs font-bold text-white">{title}</p>
+      {hint && <p className="text-[10px] text-slate-500 mb-3">{hint}</p>}
+      <div className={hint ? '' : 'mt-3'}>{children}</div>
+    </div>
+  );
+}
+
+function Table({ head, rows }: { head: string[]; rows: React.ReactNode[][] }) {
+  if (!rows.length) return <p className="text-xs text-slate-400">Nothing yet.</p>;
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full text-xs">
+        <thead>
+          <tr className="text-left text-[10px] uppercase text-slate-400">
+            {head.map((h, i) => (
+              <th key={h} className={`py-1 pr-2 ${i > 0 && i === head.length - 1 ? 'text-right' : ''}`}>{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => (
+            <tr key={i} className="border-t border-slate-800 text-slate-200">
+              {r.map((c, j) => (
+                <td key={j} className={`py-1.5 pr-2 ${j > 0 && j === r.length - 1 ? 'text-right font-bold text-white' : ''}`}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/** Pro counts (paid vs given), earnings, next autopay dates and which campaigns paid. */
+export function AdminRevenue({ compact = false }: { compact?: boolean }) {
+  const [d, setD] = useState<Data | null>(null);
+  const [err, setErr] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [proList, setProList] = useState(false);
+
+  const load = useCallback(async (fresh = false) => {
+    setBusy(true);
+    setErr('');
+    try {
+      const res = await fetch(`/api/admin/revenue${fresh ? '?fresh=1' : ''}`, { cache: 'no-store' });
+      const j = await res.json();
+      if (!res.ok) throw new Error(j.error || 'Could not load');
+      setD(j);
+    } catch (e: any) {
+      setErr(e.message || 'Could not load');
+    } finally {
+      setBusy(false);
+    }
+  }, []);
+  useEffect(() => {
+    load();
+  }, [load]);
+
+  if (err) return <p className="text-xs text-red-400">Revenue: {err}</p>;
+  if (!d) return <p className="text-xs text-slate-400">Loading Pro and revenue…</p>;
+
+  const paidTypes = d.pro.types.filter((t) => t.paid);
+  const freeTypes = d.pro.types.filter((t) => !t.paid);
+  const guide = d.byProduct.find((r) => r.key.startsWith('NDA 2 guide'));
+
+  return (
+    <section className="space-y-3">
+      <div className="flex items-center justify-between">
+        <h2 className="text-base font-black text-white">Pro and revenue</h2>
+        <button onClick={() => load(true)} disabled={busy} className="flex items-center gap-1 text-xs text-slate-300 hover:text-white">
+          <RefreshCw className={`w-3.5 h-3.5 ${busy ? 'animate-spin' : ''}`} /> Refresh
+        </button>
+      </div>
+      {d.source === 'database' && (
+        <p className="text-xs text-amber-400">
+          Razorpay could not be reached ({d.razorpayError}), so money is counted from our own records at list prices.
+        </p>
+      )}
+
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <Tile label="Paid Pro" value={d.pro.paid} tone="text-emerald-400" sub={`of ${d.pro.total} with Pro now`} />
+        <Tile label="Given free" value={d.pro.free} tone="text-sky-300" sub="admin grants + referrals" />
+        <Tile label="Earned till now" value={inr(d.totals.gross)} tone="text-amber-400" sub={`${d.totals.payments} payments · ${inr(d.totals.net)} after Razorpay fees`} />
+        <Tile label="This month" value={inr(d.totals.thisMonth)} sub={`Today ${inr(d.totals.today)} · last 30 days ${inr(d.totals.last30)}`} />
+      </div>
+
+      <div className="grid sm:grid-cols-2 gap-3">
+        <Card title="Who has Pro, and why" hint="Paid = a real payment we can see. Free = you gave it, or a friend referral.">
+          <Table
+            head={['Type', 'Users']}
+            rows={[
+              ...paidTypes.map((t) => [<span key="l" className="text-emerald-400">{t.label}</span>, t.count]),
+              ...freeTypes.map((t) => [<span key="l" className="text-sky-300">{t.label}</span>, t.count]),
+            ]}
+          />
+          <button onClick={() => setProList((v) => !v)} className="mt-2 text-[11px] font-bold text-amber-400">
+            {proList ? 'Hide' : 'Show'} every Pro user
+          </button>
+          {proList && (
+            <div className="mt-2 max-h-72 overflow-y-auto">
+              <Table head={['User', 'Type', 'Pro until']} rows={d.pro.users.map((u) => [u.email, u.label, u.expires ? day(u.expires) : 'No expiry'])} />
+            </div>
+          )}
+        </Card>
+
+        <Card title="Earnings by product" hint={guide ? `NDA 2 guide: ${guide.count} sold, ${inr(guide.amount)}` : 'Every captured Razorpay payment, after refunds.'}>
+          <Table head={['Product', 'Payments', 'Amount']} rows={d.byProduct.map((r) => [r.key, r.count, inr(r.amount)])} />
+          {d.totals.refunded > 0 && <p className="mt-2 text-[10px] text-slate-500">Refunded so far: {inr(d.totals.refunded)} (already taken off).</p>}
+        </Card>
+      </div>
+
+      <Card
+        title="Next autopay charges"
+        hint={`₹${d.renewals[0]?.amount ?? 99}/month subscriptions. Expected in the next 30 days: ${inr(d.expectedNext30)}.`}
+      >
+        <Table
+          head={['User', 'Status', 'Months paid', 'Next charge']}
+          rows={d.renewals.map((r) => [
+            r.email,
+            r.status === 'cancelling' || r.status === 'cancelled' ? `cancelled (Pro till ${day(r.access_until)})` : r.status,
+            r.paid_count,
+            r.next_charge ? day(r.next_charge) : 'No renewal',
+          ])}
+        />
+      </Card>
+
+      {!compact && (
+        <>
+          <div className="grid sm:grid-cols-2 gap-3">
+            <Card title="Which campaigns paid" hint="From the utm link a buyer first came from (saved at payment, or at sign-up).">
+              <Table head={['Source · campaign', 'Payments', 'Amount']} rows={d.byCampaign.map((r) => [r.key, r.count, inr(r.amount)])} />
+            </Card>
+            <Card title="Earnings by month" hint="Indian time.">
+              <Table head={['Month', 'Payments', 'Amount']} rows={d.byMonth.map((r) => [monthName(r.key), r.count, inr(r.amount)])} />
+            </Card>
+          </div>
+          <Card title="Latest payments" hint="Newest first, up to 100.">
+            <div className="max-h-96 overflow-y-auto">
+              <Table
+                head={['When', 'Who', 'Product', 'Campaign', 'Amount']}
+                rows={d.recent.map((p) => [when(p.at), p.email || '—', p.product, p.campaign || (p.source ? p.source : '—'), inr(p.amount)])}
+              />
+            </div>
+          </Card>
+        </>
+      )}
+    </section>
+  );
+}

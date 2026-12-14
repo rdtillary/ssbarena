@@ -58,3 +58,14 @@ export function isMetaInAppBrowser(): boolean {
   if (typeof navigator === 'undefined') return false;
   return /Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent);
 }
+
+/** Campaign tags to put in Razorpay checkout notes, so the admin Revenue page can tell which link paid. */
+export function utmNotes(): Record<string, string> {
+  const u = storedUtm() || utmFromUrl();
+  if (!u) return {};
+  const n: Record<string, string> = {};
+  if (u.source) n.utm_source = u.source;
+  if (u.medium) n.utm_medium = u.medium;
+  if (u.campaign) n.utm_campaign = u.campaign;
+  return n;
+}

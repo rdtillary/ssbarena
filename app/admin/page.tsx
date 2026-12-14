@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { ADMIN_SECTIONS } from '@/lib/admin-sections';
 import { AdminHeader } from '@/components/AdminUi';
 import { AdminUserData } from '@/components/AdminUserData';
+import { AdminRevenue } from '@/components/AdminRevenue';
 
 const get = async (url: string) => {
   try {
@@ -17,17 +18,17 @@ const get = async (url: string) => {
 
 export default function AdminDashboardPage() {
   const [unread, setUnread] = useState<number | null>(null);
-  const [users, setUsers] = useState<{ total: number; pro: number } | null>(null);
+  const [users, setUsers] = useState<{ total: number; paid: number; free: number } | null>(null);
 
   useEffect(() => {
     get('/api/admin/messages').then((d) => d && setUnread((d.threads || []).reduce((n: number, t: any) => n + t.unread, 0)));
-    get('/api/admin/users').then((d) => d && setUsers({ total: d.users.length, pro: d.users.filter((u: any) => u.plan !== 'Free').length }));
+    get('/api/admin/users').then((d) => d && setUsers({ total: d.users.length, paid: d.pro?.paid ?? 0, free: d.pro?.free ?? 0 }));
   }, []);
 
   const stats = [
     { label: 'Unread messages', value: unread, href: '/admin/chats' },
     { label: 'Total users', value: users?.total, href: '/admin/users' },
-    { label: 'Pro users', value: users?.pro, href: '/admin/users' },
+    { label: 'Paid Pro', value: users?.paid, href: '/admin/revenue', sub: users ? `+ ${users.free} given free` : '' },
   ];
 
   return (
@@ -38,9 +39,11 @@ export default function AdminDashboardPage() {
           <Link key={s.label} href={s.href} className={`p-4 rounded-xl bg-slate-900 border ${s.label === 'Unread messages' && s.value ? 'border-amber-500' : 'border-slate-800'}`}>
             <p className="text-[10px] font-bold uppercase text-slate-400">{s.label}</p>
             <p className="text-2xl font-black text-white">{s.value ?? '—'}</p>
+            {'sub' in s && s.sub && <p className="text-[10px] text-slate-500">{s.sub}</p>}
           </Link>
         ))}
       </div>
+      <AdminRevenue compact />
       <AdminUserData view="analytics" />
       {ADMIN_SECTIONS.map((section) => (
         <section key={section.group} className="space-y-2">

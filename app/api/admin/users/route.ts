@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
+import { loadProBreakdown, PRO_LABEL, isPaidType } from '@/lib/pro-breakdown';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -49,12 +50,15 @@ export async function GET() {
   for (const s of subs || []) if (!subByUser.has(s.user_id)) subByUser.set(s.user_id, s);
 
   const now = Date.now();
+  // Why each Pro user has Pro (paid vs given free), so counts match real payments.
+  const breakdown = await loadProBreakdown(admin, now);
   const users = authUsers.map((u) => {
     const p = profileById.get(u.id) || {};
     const act = activity.get(u.id);
     const sub = subByUser.get(u.id);
     const expires = p.pro_expires_at ? new Date(p.pro_expires_at).getTime() : null;
     const proActive = Boolean(p.is_pro && (expires === null || expires > now));
+    const pro = breakdown.byUser.get(u.id);
     return {
       id: u.id,
       email: u.email || p.email || '',
@@ -65,6 +69,9 @@ export async function GET() {
       email_confirmed: Boolean(u.email_confirmed_at),
       plan: proActive ? (expires === null ? 'No expiry' : 'Pro') : 'Free',
       pro_expires_at: p.pro_expires_at || null,
+      pro_type: pro?.type || null,
+      pro_label: pro ? PRO_LABEL[pro.type] : null,
+      pro_paid: isPaidType(pro?.type),
       subscription_status: sub?.status || null,
       subscription_end: sub?.current_end || null,
       ppdt_attempts: act?.ppdt || 0,
@@ -76,5 +83,8 @@ export async function GET() {
   });
 
   users.sort((a, b) => (b.created_at || '').localeCompare(a.created_at || ''));
-  return NextResponse.json({ users });
+  return NextResponse.json({
+    users,
+    pro: { total: breakdown.total, paid: breakdown.paid, free: breakdown.free, counts: breakdown.counts },
+  });
 }
