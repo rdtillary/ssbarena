@@ -180,21 +180,60 @@ export async function GET(req: Request) {
   const running = subs.filter(
     (s) => ['active', 'authenticated', 'pending', 'halted', 'cancelling'].includes(s.status) || (s.current_end && new Date(s.current_end).getTime() > now - 2 * DAY)
   );
+  // Token (mandate) used by each subscription, from its latest charge.
+  const tokenBySub = new Map<string, string>();
+  const rawById = new Map(raw.map((p) => [p.id, p]));
+  for (const sp of [...subPays].sort((a, b) => String(a.created_at).localeCompare(String(b.created_at)))) {
+    const t = rawById.get(sp.razorpay_payment_id)?.token_id;
+    if (t) tokenBySub.set(sp.razorpay_subscription_id, t);
+  }
   const renewals = await Promise.all(
     running.slice(0, 100).map(async (s) => {
       let status = s.status;
       let next: string | null = s.current_end || null;
       let paid = paidCount.get(s.razorpay_subscription_id) || 0;
+      let checked = false;
+      let mandate: string | null = null; // confirmed / paused / cancelled / rejected, from the bank or UPI app
+      let method: string | null = null;
+      const rz = getRazorpay();
       try {
-        const live: any = await getRazorpay().subscriptions.fetch(s.razorpay_subscription_id);
-        status = s.status === 'cancelling' && live.status === 'active' ? 'cancelling' : live.status;
+        const live: any = await rz.subscriptions.fetch(s.razorpay_subscription_id);
+        checked = true;
+        status = live.status;
         next = live.charge_at ? new Date(live.charge_at * 1000).toISOString() : live.current_end ? new Date(live.current_end * 1000).toISOString() : next;
         paid = live.paid_count ?? paid;
+        if (live.customer_id) {
+          const tokens: any = await rz.customers.fetchTokens(live.customer_id);
+          const list: any[] = (tokens?.items || []).filter((t: any) => t.recurring);
+          const want = tokenBySub.get(s.razorpay_subscription_id);
+          const tok = list.find((t) => t.id === want) || list.sort((a, b) => b.created_at - a.created_at)[0];
+          if (tok) {
+            mandate = tok.recurring_details?.status || null;
+            method = tok.method || null;
+          }
+        }
       } catch {}
-      const renews = ['active', 'authenticated', 'pending'].includes(status);
+      // Cancelled by the user on our Pro screen: Razorpay stops it at the end of the paid month.
+      const cancelledHere = s.status === 'cancelling';
+      const mandateDead = mandate === 'cancelled' || mandate === 'paused' || mandate === 'rejected';
+      let state: string;
+      if (status === 'cancelled' || status === 'completed' || status === 'expired') state = cancelledHere ? 'Cancelled on SSB Arena' : 'Cancelled (UPI app / bank / Razorpay)';
+      else if (cancelledHere) state = 'Cancelled on SSB Arena (ends this month)';
+      else if (mandate === 'cancelled') state = 'Mandate cancelled in UPI app / bank';
+      else if (mandate === 'paused') state = 'Mandate paused by user';
+      else if (status === 'halted') state = 'Halted (charges failed)';
+      else if (status === 'pending') state = 'Charge failing, Razorpay retrying';
+      else if (status === 'active' && mandate === 'confirmed') state = 'Active, mandate OK';
+      else state = status === 'active' ? 'Active' : status;
+      const renews = !cancelledHere && !mandateDead && ['active', 'authenticated', 'pending'].includes(status);
       return {
         email: emailById.get(s.user_id) || s.user_id,
         status,
+        state,
+        checked,
+        mandate,
+        method,
+        renews,
         next_charge: renews ? next : null,
         access_until: s.current_end || null,
         amount: PRO_PRICE_INR,

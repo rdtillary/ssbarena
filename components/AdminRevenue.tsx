@@ -18,7 +18,7 @@ type Data = {
   byProduct: Row[];
   byMonth: Row[];
   byCampaign: Row[];
-  renewals: { email: string; status: string; next_charge: string | null; access_until: string | null; amount: number; paid_count: number; since: string }[];
+  renewals: { email: string; status: string; state: string; checked: boolean; mandate: string | null; method: string | null; renews: boolean; next_charge: string | null; access_until: string | null; amount: number; paid_count: number; since: string }[];
   expectedNext30: number;
   recent: { id: string; at: string; amount: number; product: string; email: string; source: string; medium: string; campaign: string }[];
 };
@@ -156,13 +156,18 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
 
       <Card
         title="Next autopay charges"
-        hint={`₹${d.renewals[0]?.amount ?? 99}/month subscriptions. Expected in the next 30 days: ${inr(d.expectedNext30)}.`}
+        hint={`₹${d.renewals[0]?.amount ?? 99}/month. Status and mandate are read live from Razorpay each time, so a mandate cancelled or paused in a UPI app shows here. Expected in the next 30 days: ${inr(d.expectedNext30)}.`}
       >
         <Table
-          head={['User', 'Status', 'Months paid', 'Next charge']}
+          head={['User', 'Status (live from Razorpay)', 'Mandate', 'Months paid', 'Next charge']}
           rows={d.renewals.map((r) => [
             r.email,
-            r.status === 'cancelling' || r.status === 'cancelled' ? `cancelled (Pro till ${day(r.access_until)})` : r.status,
+            <span key="s" className={r.renews ? 'text-emerald-400' : 'text-red-400'}>
+              {r.state}
+              {!r.renews && r.access_until ? `, Pro till ${day(r.access_until)}` : ''}
+              {!r.checked && <span className="text-amber-400"> (could not check Razorpay)</span>}
+            </span>,
+            r.mandate ? `${r.mandate}${r.method ? ` · ${r.method}` : ''}` : '—',
             r.paid_count,
             r.next_charge ? day(r.next_charge) : 'No renewal',
           ])}
