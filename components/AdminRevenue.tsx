@@ -237,3 +237,22 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
     </section>
   );
 }
+
+/** One number: ₹99 autopay subscriptions that will really renew (live status + UPI/bank mandate). */
+export function ActiveAutopayTile() {
+  const [n, setN] = useState<number | null>(null);
+  const [err, setErr] = useState(false);
+  useEffect(() => {
+    fetch('/api/admin/revenue', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((d) => setN(d.activeAutopay ?? 0))
+      .catch(() => setErr(true));
+  }, []);
+  return (
+    <a href="/admin/revenue" className="block p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500">
+      <p className="text-[10px] font-bold uppercase text-slate-400">Active autopay</p>
+      <p className="text-3xl font-black text-emerald-400">{err ? '—' : n ?? '…'}</p>
+      <p className="text-[10px] text-slate-500">₹99/month, checked live with Razorpay (cancelled or paused mandates not counted)</p>
+    </a>
+  );
+}

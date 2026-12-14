@@ -308,6 +308,7 @@ export async function GET(req: Request) {
     byMonth,
     byCampaign,
     renewals: keep,
+    activeAutopay: keep.filter((r) => r.renews).length,
     expectedNext30,
     recent: pays.slice(0, 100).map(({ user_id, ...p }) => ({ ...p, at: new Date(p.at).toISOString() })),
   });
