@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import type { EvaluationResult, RecommendationLevel, TranscriptToken } from '@/lib/types';
 import { OLQS } from '@/lib/olq';
 import { generateOlqReport } from '@/lib/olq-ai';
+import { transcribe } from '@/lib/speech-analysis';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -13,8 +14,8 @@ export const maxDuration = 60;
  * Create a free key at https://console.groq.com and set GROQ_API_KEY.
  */
 const GROQ = 'https://api.groq.com/openai/v1';
-const STT_MODEL = process.env.GROQ_STT_MODEL || 'whisper-large-v3-turbo';
 const LLM_MODEL = process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b';
+const LLM_FALLBACK = process.env.GROQ_LLM_FALLBACK || 'openai/gpt-oss-20b';
 
 // Nudges Whisper to keep "uh", "um" and repeated words instead of cleaning them up.
 const STT_PROMPT = 'Umm, let me think. Uh, so, the- the villager, uh, he, he was, um, standing there.';
@@ -55,34 +56,6 @@ function emptyResult(message: string, transcript = '', tokens: TranscriptToken[]
     strengths: [],
     improvements: ['Speak clearly into the microphone for about a minute and try again.'],
   };
-}
-
-async function transcribe(file: File, apiKey: string) {
-  const fd = new FormData();
-  fd.append('file', file, file.name || 'narration.webm');
-  fd.append('model', STT_MODEL);
-  fd.append('response_format', 'verbose_json');
-  fd.append('timestamp_granularities[]', 'word');
-  fd.append('timestamp_granularities[]', 'segment');
-  fd.append('language', 'en');
-  fd.append('temperature', '0');
-  fd.append('prompt', STT_PROMPT);
-
-  const res = await fetch(`${GROQ}/audio/transcriptions`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${apiKey}` },
-    body: fd,
-  });
-  if (!res.ok) {
-    const body = await res.text().catch(() => '');
-    console.error('Groq STT error', res.status, body);
-    throw new Error(
-      res.status === 429
-        ? 'The free speech service is busy. Wait a few seconds and press Retry.'
-        : `Transcription failed (${res.status}).`
-    );
-  }
-  return res.json();
 }
 
 function analyseWords(raw: RawWord[]) {
@@ -225,19 +198,26 @@ Return ONLY valid JSON in exactly this shape (use the OLQ names exactly as writt
     transcript: input.transcript,
   });
 
-  const res = await fetch(`${GROQ}/chat/completions`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model: LLM_MODEL,
-      temperature: 0.2,
-      response_format: { type: 'json_object' },
-      messages: [
-        { role: 'system', content: system },
-        { role: 'user', content: user },
-      ],
-    }),
-  });
+  // Each Groq model has its own free-tier limit, so fall back to a lighter model when the main one is full.
+  const ask = (model: string) =>
+    fetch(`${GROQ}/chat/completions`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model,
+        temperature: 0.2,
+        response_format: { type: 'json_object' },
+        messages: [
+          { role: 'system', content: system },
+          { role: 'user', content: user },
+        ],
+      }),
+    });
+  let res = await ask(LLM_MODEL);
+  if (res.status === 429 && LLM_MODEL !== LLM_FALLBACK) {
+    console.error('Groq LLM 429 on', LLM_MODEL, '- trying', LLM_FALLBACK);
+    res = await ask(LLM_FALLBACK);
+  }
   if (!res.ok) {
     const body = await res.text().catch(() => '');
     console.error('Groq LLM error', res.status, body);
@@ -332,7 +312,7 @@ export async function POST(req: Request) {
   }
 
   try {
-    const stt = await transcribe(audio, apiKey);
+    const stt = await transcribe(audio, apiKey, STT_PROMPT);
 
     let words: RawWord[] = Array.isArray(stt.words) ? stt.words : [];
     const segments: any[] = Array.isArray(stt.segments) ? stt.segments : [];

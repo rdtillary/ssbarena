@@ -13,30 +13,59 @@ export type RawWord = { word: string; start: number; end: number };
 const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9'-]/g, '');
 export const flat = (s: string) => s.toLowerCase().replace(/[^a-z]/g, '');
 
-export async function transcribe(file: File, apiKey: string) {
-  const fd = new FormData();
-  fd.append('file', file, file.name || 'narration.webm');
-  fd.append('model', STT_MODEL);
-  fd.append('response_format', 'verbose_json');
-  fd.append('timestamp_granularities[]', 'word');
-  fd.append('timestamp_granularities[]', 'segment');
-  fd.append('language', 'en');
-  fd.append('temperature', '0');
-  fd.append('prompt', STT_PROMPT);
-  const res = await fetch(`${GROQ}/audio/transcriptions`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${apiKey}` },
-    body: fd,
-  });
-  if (!res.ok) {
-    console.error('Groq STT error', res.status, await res.text().catch(() => ''));
-    throw new Error(
-      res.status === 429
-        ? 'The free speech service is busy. Wait a few seconds and press Retry.'
-        : `Transcription failed (${res.status}).`
-    );
+// Groq free-tier limits are per model (about 20 requests/min and 2 hours of audio/hour each),
+// so when one Whisper model is rate-limited we fall back to the other instead of failing.
+const STT_MODELS = Array.from(new Set([STT_MODEL, 'whisper-large-v3-turbo', 'whisper-large-v3']));
+const MAX_WAIT_MS = 12_000;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+function retryAfterMs(res: Response) {
+  const h = res.headers.get('retry-after');
+  const n = h ? Number(h) : NaN;
+  return Number.isFinite(n) ? n * 1000 : 5000;
+}
+
+export async function transcribe(file: File, apiKey: string, prompt: string = STT_PROMPT) {
+  const send = (model: string) => {
+    const fd = new FormData();
+    fd.append('file', file, file.name || 'narration.webm');
+    fd.append('model', model);
+    fd.append('response_format', 'verbose_json');
+    fd.append('timestamp_granularities[]', 'word');
+    fd.append('timestamp_granularities[]', 'segment');
+    fd.append('language', 'en');
+    fd.append('temperature', '0');
+    fd.append('prompt', prompt);
+    return fetch(`${GROQ}/audio/transcriptions`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}` },
+      body: fd,
+    });
+  };
+
+  let shortestWait = Infinity;
+  for (let round = 0; round < 2; round++) {
+    shortestWait = Infinity;
+    for (const model of STT_MODELS) {
+      const res = await send(model).catch(() => null);
+      if (res?.ok) return res.json();
+      if (!res || res.status >= 500) continue; // network blip or Groq outage: try the other model
+      const body = await res.text().catch(() => '');
+      console.error('Groq STT error', model, res.status, body.slice(0, 300));
+      if (res.status !== 429) throw new Error(`Transcription failed (${res.status}).`);
+      shortestWait = Math.min(shortestWait, retryAfterMs(res));
+    }
+    // Every model is rate-limited. If the limit clears within a few seconds, wait and try once more.
+    if (round === 0 && shortestWait <= MAX_WAIT_MS) await sleep(shortestWait + 300);
+    else break;
   }
-  return res.json();
+  if (shortestWait === Infinity) throw new Error('The speech service could not be reached. Press Retry.');
+  const mins = Math.ceil(shortestWait / 60_000);
+  throw new Error(
+    shortestWait > 90_000
+      ? `Lots of aspirants are practising right now, so the free speech service is full. Your recording is saved: press Retry in about ${mins} minute${mins > 1 ? 's' : ''}.`
+      : 'The free speech service is busy. Wait a few seconds and press Retry.'
+  );
 }
 
 export function analyseWords(raw: RawWord[]) {
