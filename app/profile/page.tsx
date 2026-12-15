@@ -3,13 +3,14 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, ChevronLeft, ChevronRight, Flame, LogOut, Sparkles, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, ChevronLeft, ChevronRight, Flame, LogOut, Pencil, Sparkles, CheckCircle2 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { useBrand } from '@/components/institute/BrandProvider';
 import { isIdLogin, isPhoneLogin } from '@/lib/login-id';
 import { CRITERIA } from '@/lib/lecturette-assessment';
 import { dayKey, streaks, MILESTONES } from '@/lib/streak';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
+import { EditProfileSheet } from '@/components/EditProfileSheet';
 import { Logo } from '@/components/Logo';
 import { ReferFriendCard } from '@/components/ReferFriendCard';
 import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
@@ -55,6 +56,7 @@ export default function ProfilePage() {
   const [filter, setFilter] = useState('All');
   const [monthOffset, setMonthOffset] = useState(0);
   const [proOpen, setProOpen] = useState(false);
+  const [editOpen, setEditOpen] = useState(false);
 
   const load = useCallback(async () => {
     const { data: auth } = await supabase.auth.getUser();
@@ -170,7 +172,23 @@ export default function ProfilePage() {
             <div className={`${card} flex items-center gap-3`}>
               <ProfileAvatar stats={stats} fallback={name} onShuffle={shuffleAvatar} />
               <div className="min-w-0 flex-1">
-                <h1 className="text-lg font-black text-white truncate">{name}</h1>
+                <div className="flex items-center gap-1.5 min-w-0">
+                  <h1 className="text-lg font-black text-white truncate">{name}</h1>
+                  <button
+                    type="button"
+                    onClick={() => setEditOpen(true)}
+                    title="Edit name and username"
+                    aria-label="Edit name and username"
+                    className="shrink-0 p-1 rounded-md text-slate-400 hover:text-amber-400"
+                  >
+                    <Pencil className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+                {profile?.username && (
+                  <button type="button" onClick={() => setEditOpen(true)} className="block max-w-full text-left text-xs font-bold text-amber-400 truncate">
+                    @{profile.username}
+                  </button>
+                )}
                 <p className="text-xs text-slate-400 truncate">{contact}</p>
                 <button
                   type="button"
@@ -312,6 +330,15 @@ export default function ProfilePage() {
           </>
         )}
       </main>
+
+      <EditProfileSheet
+        supabase={supabase}
+        open={editOpen}
+        onClose={() => setEditOpen(false)}
+        fullName={profile?.full_name}
+        username={profile?.username}
+        onSaved={(next) => setProfile((p: any) => ({ ...(p || {}), ...next }))}
+      />
 
       <ProCheckoutModal
         open={proOpen}

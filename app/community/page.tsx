@@ -58,7 +58,9 @@ export default function CommunityPage() {
   }, [members]);
 
   const q = query.trim().toLowerCase();
-  const filtered = q ? ranked.filter((m) => m.name.toLowerCase().includes(q)) : ranked;
+  const filtered = q
+    ? ranked.filter((m) => m.name.toLowerCase().includes(q) || (m.handle.startsWith('@') && m.handle.includes(q.replace(/^@/, ''))))
+    : ranked;
   const top = sort === 'points' && !q ? ranked.slice(0, 3) : [];
   const mine = me ? members?.find((m) => m.handle === me) : undefined;
 
@@ -138,7 +140,7 @@ export default function CommunityPage() {
               setQuery(e.target.value);
               setLimit(PAGE);
             }}
-            placeholder="Search cadets by name"
+            placeholder="Search cadets by name or @username"
             className="h-10 flex-1 bg-transparent text-sm text-white outline-none placeholder:text-slate-500"
           />
         </div>
@@ -179,6 +181,7 @@ export default function CommunityPage() {
                   <p className="truncate text-sm font-bold text-white">
                     {m.name} {m.is_pro && <span className="ml-1 rounded bg-cyan-500/15 px-1.5 py-0.5 text-[9px] font-black text-cyan-300">PRO</span>}
                   </p>
+                  {m.handle.startsWith('@') && <p className="truncate text-[11px] text-slate-500">{m.handle}</p>}
                   <div className="mt-1 flex items-center gap-1 overflow-hidden">
                     {m.badges.slice(0, 5).map((id) => BADGE_BY_ID[id] && <BadgeDisc key={id} badge={BADGE_BY_ID[id]} size="sm" />)}
                     {m.badges.length > 5 && <span className="text-[10px] font-bold text-slate-400">+{m.badges.length - 5}</span>}
@@ -206,7 +209,7 @@ export default function CommunityPage() {
         )}
 
         <p className="pt-2 text-center text-[11px] text-slate-500">
-          Only names, avatars, points and badges are shown here. To hide yourself, open your profile and switch on &quot;Hide me&quot;.
+          Only names, usernames, avatars, points and badges are shown here. To hide yourself, open your profile and switch on &quot;Hide me&quot;.
         </p>
       </main>
 
@@ -243,6 +246,7 @@ function MemberSheet({ member: m, rank, onClose }: { member: Member; rank: numbe
         <div className="flex flex-col items-center text-center">
           <AnimalAvatar seed={m.avatar} size={84} />
           <h2 className="mt-2 text-lg font-black text-white">{m.name}</h2>
+          {m.handle.startsWith('@') && <p className="text-xs font-bold text-slate-400">{m.handle}</p>}
           <p className="text-xs font-bold text-amber-400">
             {rankFor(m.points)} • #{rank} • {m.points.toLocaleString('en-IN')} points
           </p>
