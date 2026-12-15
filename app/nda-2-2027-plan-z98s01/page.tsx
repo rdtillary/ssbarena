@@ -64,7 +64,11 @@ function Guide({ paymentId, token, chatToken, keepLink }: { paymentId: string; t
           <div>
             <b className="text-amber-300">Unlocked. Welcome aboard, future officer.</b>
             <br />
-            Payment ID <code className="text-white">{paymentId}</code>. Your plan is saved to your SSB Arena account: sign in on any device to open it.
+            {paymentId.startsWith('cap_') ? (
+              <>Included free with your NDA capsule. Sign in to SSB Arena on any device to open it.</>
+            ) : (
+              <>Payment ID <code className="text-white">{paymentId}</code>. Your plan is saved to your SSB Arena account: sign in on any device to open it.</>
+            )}
             <br />
             Doubts about the plan? Tap <b>Ask the mentor</b> at the bottom right.
           </div>
@@ -191,7 +195,7 @@ function SalesPage() {
         <div className="mt-6">
           <RestoreGuide />
           <p className="mt-3 text-xs text-slate-500">
-            Already bought? Sign in to SSB Arena with the account you used, or with the same email or mobile number you paid with. Your plan opens here and on your home page.
+            Already bought, or have an NDA 1 or NDA 2 2027 capsule (the plan comes free with it)? Sign in to SSB Arena with the account you used, or with the same email or mobile number you paid with. Your plan opens here and on your home page.
           </p>
         </div>
       </section>

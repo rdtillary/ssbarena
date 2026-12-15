@@ -26,8 +26,8 @@ export function readGuideToken(token?: string | null): string | null {
   const i = token.lastIndexOf('.');
   if (i < 1) return null;
   const id = token.slice(0, i);
-  // pay_… = a Razorpay payment; gift_… = a free link the admin made.
-  if (!/^(pay|gift)_[A-Za-z0-9]{6,40}$/.test(id)) return null;
+  // pay_… = a Razorpay payment; gift_… = a free link the admin made; cap_… = included with an NDA capsule.
+  if (!/^(pay|gift|cap)_[A-Za-z0-9]{6,40}$/.test(id)) return null;
   const a = Buffer.from(token.slice(i + 1));
   const b = Buffer.from(sign(id));
   return a.length === b.length && crypto.timingSafeEqual(a, b) ? id : null;
@@ -134,9 +134,37 @@ export async function guidePaymentForUser(user: { id: string; email: string | nu
       .order('created_at', { ascending: true })
       .limit(1);
     const row = data?.[0];
-    if (!row) return null;
+    if (!row) return await capsuleGuideForUser(admin, user);
     if (!row.user_id) await admin.from('guide_students').update({ user_id: user.id }).eq('payment_id', row.payment_id);
     return row.payment_id as string;
+  } catch {
+    return null;
+  }
+}
+
+/** NDA capsules that include the guide for free (bonusGuide in lib/exams.ts). */
+export const GUIDE_CAPSULES = ['nda-1-2027', 'nda-2-2027'];
+
+/** The guide id given to a capsule owner: one per account, so their mentor chat stays the same. */
+export const capsuleGuideId = (userId: string) => `cap_${userId.replace(/-/g, '')}`;
+
+/**
+ * The guide comes free with either NDA capsule (and with anything that opens one: Lifetime,
+ * a running SSB Pack subscription, a coaching batch). Records the account in guide_students
+ * so the mentor chat and the admin inbox know them, then returns its cap_ id. Null if not owned.
+ */
+async function capsuleGuideForUser(admin: any, user: { id: string; email: string | null }): Promise<string | null> {
+  try {
+    const { ownsSeries } = await import('@/lib/exam-server');
+    let owns = false;
+    for (const id of GUIDE_CAPSULES) if (!owns) owns = await ownsSeries(admin, user.id, id).catch(() => false);
+    if (!owns) return null;
+    const id = capsuleGuideId(user.id);
+    const { PHONE_DOMAIN } = await import('@/lib/login-id');
+    const mail = (user.email || '').toLowerCase();
+    const byPhone = mail.endsWith(`@${PHONE_DOMAIN}`);
+    await registerGuideStudent(id, { userId: user.id, email: byPhone ? null : mail || null, phone: byPhone ? mail.split('@')[0] : null });
+    return id;
   } catch {
     return null;
   }

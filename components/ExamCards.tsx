@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { GraduationCap, Languages, Zap, ShieldCheck, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FALLBACK_EXAM_IMAGE, SeriesInfo, seriesOpen } from '@/lib/exams';
+import { NDA2_GUIDE_PATH, NDA2_GUIDE_PRICE_INR } from '@/lib/nda2-guide-path';
 import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
@@ -148,6 +149,21 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
               <span className="font-black text-emerald-400">₹0 FREE</span>
             </span>
           </p>
+          {'bonusGuide' in s && s.bonusGuide && (
+            <p className="flex justify-between gap-2 text-slate-300">
+              {s.owned ? (
+                <a href={NDA2_GUIDE_PATH} className="underline decoration-amber-500/60 hover:text-amber-300">
+                  NDA 2 2027 Class 11 plan (PDF + mentor chat): open
+                </a>
+              ) : (
+                <span>NDA 2 2027 Class 11 plan (PDF + mentor chat)</span>
+              )}
+              <span className="whitespace-nowrap">
+                <s className="text-slate-500 mr-1.5">₹{NDA2_GUIDE_PRICE_INR}</s>
+                <span className="font-black text-emerald-400">₹0 FREE</span>
+              </span>
+            </p>
+          )}
         </div>
 
         {message && (

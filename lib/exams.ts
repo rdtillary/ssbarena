@@ -15,6 +15,8 @@ export const EXAM_SERIES = [
     ssbMonths: 4,
     language: 'English',
     image: '/exams/nda-academy.jpg',
+    // The ₹19 NDA 2 2027 Class 11 plan (lib/nda2-guide.ts) comes free with this capsule.
+    bonusGuide: true,
   },
   {
     id: 'nda-2-2027',
@@ -27,6 +29,8 @@ export const EXAM_SERIES = [
     ssbMonths: 9,
     language: 'English',
     image: '/exams/nda-2-academy.png',
+    // The ₹19 NDA 2 2027 Class 11 plan (lib/nda2-guide.ts) comes free with this capsule.
+    bonusGuide: true,
   },
   {
     id: 'cds-1-2027',
