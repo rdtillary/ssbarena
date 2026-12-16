@@ -21,7 +21,7 @@ plugins {
 }
 
 def twaManifest = [
-    applicationId: 'com.ssbarena.app',
+    applicationId: 'com.ssbarena.android',
     hostName: 'ssbarena.onrender.com', // The domain being opened in the TWA.
     launchUrl: '/?source=play-app', // The start path for the TWA. Must be relative to the domain.
     name: 'SSB Arena', // The application name.
@@ -54,7 +54,7 @@ android {
     compileSdkVersion 36
     namespace "com.ssbarena.app"
     defaultConfig {
-        applicationId "com.ssbarena.app"
+        applicationId "com.ssbarena.android"
         minSdkVersion 24
         targetSdkVersion 36
         // CI passes -PversionCode=<n> so every Play upload has a higher number.
@@ -206,7 +206,7 @@ task generateShorcutsFile {
                     'intent'(
                             'android:action': 'android.intent.action.MAIN',
                             'android:targetPackage': twaManifest.applicationId,
-                            'android:targetClass': twaManifest.applicationId + '.LauncherActivity',
+                            'android:targetClass': 'com.ssbarena.app.LauncherActivity',
                             'android:data': s.url)
                     'categories'('android:name': 'android.intent.category.LAUNCHER')
                 }

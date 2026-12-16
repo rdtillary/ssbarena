@@ -4,7 +4,7 @@
 // The Play app opens /?source=play-app, and Chrome passes the app as the referrer.
 // The flag is kept in sessionStorage: the app's tab has its own session, so normal
 // Chrome tabs on the same site are not affected.
-export const PLAY_APP_PACKAGE = 'com.ssbarena.app';
+export const PLAY_APP_PACKAGE = 'com.ssbarena.android';
 
 export function isPlayApp(): boolean {
   if (typeof window === 'undefined') return false;
