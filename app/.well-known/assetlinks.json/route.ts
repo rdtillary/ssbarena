@@ -19,6 +19,8 @@ const UPLOAD_KEY_SHA256 =
 
 // Google Play app signing keys (Play Console > Play app signing): classical and post-quantum.
 const PLAY_SIGNING_SHA256 = [
+  // Certificate read from the Play-installed app on a test phone.
+  'ED:8B:E8:3D:6E:A7:DB:F7:E9:4E:A1:54:D7:6C:EB:F4:78:1B:29:72:B6:3C:05:E9:A0:CB:D4:C6:F6:72:A4:7C',
   '30:C0:CB:06:B1:9A:CC:1A:29:F1:CA:E8:FD:E8:87:9C:91:0B:C1:D9:3F:6A:1A:86:FD:27:9D:67:A1:90:67:95',
   'D9:8C:76:BB:1B:0D:7E:E0:BF:D7:84:38:3A:9A:15:12:1C:B5:56:1A:12:03:28:1B:1A:FF:A2:A4:74:12:91:0C',
 ];
