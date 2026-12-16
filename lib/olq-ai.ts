@@ -84,26 +84,40 @@ async function callOpenAI(system: string, user: string): Promise<string> {
   return data?.choices?.[0]?.message?.content || '';
 }
 
+// Groq retires models and rate-limits each one separately, so try the next on failure.
+const GROQ_FALLBACKS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
+
 async function callGroq(system: string, user: string): Promise<string> {
-  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-    method: 'POST',
-    headers: {
-      'content-type': 'application/json',
-      authorization: `Bearer ${process.env.GROQ_API_KEY}`,
-    },
-    body: JSON.stringify({
-      model: process.env.GROQ_LLM_MODEL || process.env.AI_MODEL || 'llama-3.3-70b-versatile',
-      temperature: 0.3,
-      response_format: { type: 'json_object' },
-      messages: [
-        { role: 'system', content: system },
-        { role: 'user', content: user },
-      ],
-    }),
-  });
-  if (!res.ok) throw new Error(`Assessment request failed (${res.status}): ${await res.text()}`);
-  const data = await res.json();
-  return data?.choices?.[0]?.message?.content || '';
+  const preferred = process.env.GROQ_LLM_MODEL || process.env.AI_MODEL;
+  const models = Array.from(new Set([preferred, ...GROQ_FALLBACKS].filter(Boolean))) as string[];
+  let lastError = '';
+  for (const model of models) {
+    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: {
+        'content-type': 'application/json',
+        authorization: `Bearer ${process.env.GROQ_API_KEY}`,
+      },
+      body: JSON.stringify({
+        model,
+        temperature: 0.3,
+        response_format: { type: 'json_object' },
+        ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
+        messages: [
+          { role: 'system', content: system },
+          { role: 'user', content: user },
+        ],
+      }),
+    });
+    if (res.ok) {
+      const data = await res.json();
+      return data?.choices?.[0]?.message?.content || '';
+    }
+    lastError = `Assessment request failed (${model}, ${res.status}): ${await res.text()}`;
+    console.error(lastError);
+    if (res.status === 401) break; // bad key: another model will not help
+  }
+  throw new Error(lastError);
 }
 
 export function extractJson(text: string): any {
