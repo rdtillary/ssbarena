@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { AUTOPAY_CLOSED, clearAutopayTry, hasAutopayTry } from '@/lib/autopay-try';
+import { AUTOPAY_CLOSED, clearAutopayTry, clearFamPayLink, hasAutopayTry, hasFamPayLink } from '@/lib/autopay-try';
 import { ONE_TIME_MONTHS, PRO_PRICE_INR } from '@/lib/pricing';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
@@ -18,7 +18,8 @@ export function FamPayPrompt() {
 
   useEffect(() => {
     const check = async () => {
-      if (!hasAutopayTry()) return;
+      const fromLink = hasFamPayLink(); // read first, so it is saved before any sign-in
+      if (!fromLink && !hasAutopayTry()) return;
       const supabase = createClient();
       const { data: auth } = await supabase.auth.getUser();
       if (!auth?.user) return;
@@ -27,22 +28,33 @@ export function FamPayPrompt() {
         .select('is_pro, pro_expires_at')
         .eq('id', auth.user.id)
         .maybeSingle();
-      if (p?.is_pro && (!p.pro_expires_at || new Date(p.pro_expires_at) > new Date())) {
+      const active = p?.is_pro && (!p.pro_expires_at || new Date(p.pro_expires_at) > new Date());
+      // The link also lets a monthly member renew early; lifetime members never pay again.
+      if (active && (!fromLink || !p.pro_expires_at)) {
         clearAutopayTry();
+        clearFamPayLink();
         return;
       }
       setLogin(auth.user.email || '');
-      setStep((s) => (s === 'hidden' ? 'ask' : s));
+      setStep((s) => (s === 'hidden' ? (fromLink ? 'pay' : 'ask') : s));
     };
     check();
     window.addEventListener(AUTOPAY_CLOSED, check);
-    return () => window.removeEventListener(AUTOPAY_CLOSED, check);
+    // Someone opening the link signed out should see it right after signing in.
+    const { data: listener } = createClient().auth.onAuthStateChange((event) => {
+      if (event === 'SIGNED_IN') setTimeout(check, 0);
+    });
+    return () => {
+      window.removeEventListener(AUTOPAY_CLOSED, check);
+      listener.subscription.unsubscribe();
+    };
   }, []);
 
   if (step === 'hidden') return null;
 
   const close = () => {
     clearAutopayTry();
+    clearFamPayLink();
     setStep('hidden');
     setError('');
   };
@@ -87,6 +99,7 @@ export function FamPayPrompt() {
             .then((r) => r.ok)
             .catch(() => false);
           clearAutopayTry();
+          clearFamPayLink();
           if (ok) window.location.reload();
           else setError('Payment received, activation pending. Refresh in 10 seconds.');
         },

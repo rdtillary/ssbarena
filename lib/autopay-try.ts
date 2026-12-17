@@ -19,3 +19,20 @@ export function hasAutopayTry() {
     return false;
   }
 }
+
+// Set by the shareable link (?fampay=1). Stored so it survives signing in.
+const LINK_KEY = 'ssb_fampay_link';
+
+export function hasFamPayLink() {
+  try {
+    if (new URLSearchParams(window.location.search).get('fampay') === '1') localStorage.setItem(LINK_KEY, '1');
+    return Boolean(localStorage.getItem(LINK_KEY));
+  } catch {
+    return false;
+  }
+}
+export function clearFamPayLink() {
+  try {
+    localStorage.removeItem(LINK_KEY);
+  } catch {}
+}

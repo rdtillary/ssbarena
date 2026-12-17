@@ -40,13 +40,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ReferralClaim />
         <VisitTracker />
         <ServiceWorker />
+        {/* Outside AuthGate so a ?fampay=1 link is remembered before sign-up. */}
+        <FamPayPrompt />
         <BrandProvider>
         <div className="flex-1">
           <AuthGate>
             {children}
             <DownloadAppButton />
             <ProUpsellPopup />
-            <FamPayPrompt />
             <ActivityTracker />
           </AuthGate>
         </div>
