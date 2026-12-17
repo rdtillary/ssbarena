@@ -36,7 +36,7 @@ export function FamPayPrompt() {
         return;
       }
       setLogin(auth.user.email || '');
-      setStep((s) => (s === 'hidden' ? (fromLink ? 'pay' : 'ask') : s));
+      setStep((s) => (s === 'hidden' ? 'ask' : s));
     };
     check();
     window.addEventListener(AUTOPAY_CLOSED, check);
@@ -118,7 +118,7 @@ export function FamPayPrompt() {
       <div className="bg-slate-900 border border-slate-700 rounded-2xl max-w-sm w-full p-5 space-y-3 text-center">
         {step === 'ask' ? (
           <>
-            <h2 className="text-lg font-black text-white">Payment did not go through?</h2>
+            <h2 className="text-lg font-black text-white">Autopay not working?</h2>
             <p className="text-sm text-slate-300">Are you a FamPay user?</p>
             <button onClick={() => setStep('pay')} className="w-full py-3 rounded-xl bg-amber-500 text-slate-950 font-black">
               Yes, I use FamPay
