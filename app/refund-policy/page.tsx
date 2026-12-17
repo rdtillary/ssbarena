@@ -1,3 +1,4 @@
+import { GovDisclaimer } from '@/components/GovDisclaimer';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
 
 export default function RefundPolicyPage() {
@@ -22,6 +23,7 @@ export default function RefundPolicyPage() {
         activate within 24 hours, email us with your Razorpay Payment ID within 48 hours for a
         full refund to your original payment method within 5–7 business days.
       </p>
-    </main>
+          <GovDisclaimer className="pt-4 border-t border-slate-800" />
+</main>
   );
 }

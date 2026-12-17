@@ -1,3 +1,4 @@
+import { GovDisclaimer } from '@/components/GovDisclaimer';
 import Link from 'next/link';
 
 export const metadata = { title: 'Privacy Policy — SSB Arena' };
@@ -79,6 +80,7 @@ export default function PrivacyPage() {
         We will post any changes on this page. Questions or requests: <b>support@ssbarena.in</b> or the{' '}
         <Link href="/contact" className="text-amber-400 underline">contact page</Link>.
       </p>
+      <GovDisclaimer className="pt-4 border-t border-slate-800" />
     </main>
   );
 }

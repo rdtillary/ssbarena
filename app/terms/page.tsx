@@ -1,3 +1,4 @@
+import { GovDisclaimer } from '@/components/GovDisclaimer';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
 
 export default function TermsPage() {
@@ -22,6 +23,7 @@ export default function TermsPage() {
         after purchase and may be replaced if unavailable. Mentoring is guidance only; selection is
         not guaranteed.
       </p>
+      <GovDisclaimer className="pt-4 border-t border-slate-800" />
     </main>
   );
 }

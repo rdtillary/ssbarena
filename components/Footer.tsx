@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { GovDisclaimer } from '@/components/GovDisclaimer';
 import { useBrand } from '@/components/institute/BrandProvider';
 
 export function Footer() {
@@ -35,6 +36,7 @@ export function Footer() {
           <Link href="/contact" className="hover:text-amber-400">Contact</Link>
         </div>
       </div>
+      <GovDisclaimer className="max-w-5xl mx-auto mt-6 pt-6 border-t border-slate-800/80 text-[11px]" />
     </footer>
   );
 }
