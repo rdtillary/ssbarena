@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { AUTOPAY_CLOSED, clearAutopayTry, clearFamPayLink, hasAutopayTry, hasFamPayLink } from '@/lib/autopay-try';
+import { AUTOPAY_CLOSED, clearAutopayTry, clearPayLink, hasAutopayTry, payLink } from '@/lib/autopay-try';
 import { ONE_TIME_MONTHS, PRO_PRICE_INR } from '@/lib/pricing';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
@@ -11,6 +11,7 @@ import { utmNotes } from '@/lib/utm';
 /** After an unfinished autopay: ask about FamPay, and only then offer to pay once. */
 export function FamPayPrompt() {
   const [step, setStep] = useState<'hidden' | 'ask' | 'pay'>('hidden');
+  const [plain, setPlain] = useState(false); // ?pay=1: no FamPay wording
   const [login, setLogin] = useState('');
   const [months, setMonths] = useState(1);
   const [loading, setLoading] = useState(false);
@@ -18,7 +19,8 @@ export function FamPayPrompt() {
 
   useEffect(() => {
     const check = async () => {
-      const fromLink = hasFamPayLink(); // read first, so it is saved before any sign-in
+      const link = payLink(); // read first, so it is saved before any sign-in
+      const fromLink = Boolean(link);
       if (!fromLink && !hasAutopayTry()) return;
       const supabase = createClient();
       const { data: auth } = await supabase.auth.getUser();
@@ -32,11 +34,12 @@ export function FamPayPrompt() {
       // The link also lets a monthly member renew early; lifetime members never pay again.
       if (active && (!fromLink || !p.pro_expires_at)) {
         clearAutopayTry();
-        clearFamPayLink();
+        clearPayLink();
         return;
       }
       setLogin(auth.user.email || '');
-      setStep((s) => (s === 'hidden' ? 'ask' : s));
+      setPlain(link === 'pay');
+      setStep((s) => (s === 'hidden' ? (link === 'pay' ? 'pay' : 'ask') : s));
     };
     check();
     window.addEventListener(AUTOPAY_CLOSED, check);
@@ -54,7 +57,7 @@ export function FamPayPrompt() {
 
   const close = () => {
     clearAutopayTry();
-    clearFamPayLink();
+    clearPayLink();
     setStep('hidden');
     setError('');
   };
@@ -99,7 +102,7 @@ export function FamPayPrompt() {
             .then((r) => r.ok)
             .catch(() => false);
           clearAutopayTry();
-          clearFamPayLink();
+          clearPayLink();
           if (ok) window.location.reload();
           else setError('Payment received, activation pending. Refresh in 10 seconds.');
         },
@@ -129,8 +132,10 @@ export function FamPayPrompt() {
           </>
         ) : (
           <>
-            <h2 className="text-lg font-black text-white">FamPay doesn&apos;t allow autopay</h2>
-            <p className="text-sm text-slate-300">Pay once instead. No autopay, nothing is charged later.</p>
+            <h2 className="text-lg font-black text-white">{plain ? 'Get SSB Arena Pro' : <>FamPay doesn&apos;t allow autopay</>}</h2>
+            <p className="text-sm text-slate-300">
+              {plain ? 'Pay once. Nothing is charged later.' : 'Pay once instead. No autopay, nothing is charged later.'}
+            </p>
             <div className="grid grid-cols-3 gap-2">
               {ONE_TIME_MONTHS.map((m) => (
                 <button

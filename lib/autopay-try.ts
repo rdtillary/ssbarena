@@ -20,18 +20,22 @@ export function hasAutopayTry() {
   }
 }
 
-// Set by the shareable link (?fampay=1). Stored so it survives signing in.
-const LINK_KEY = 'ssb_fampay_link';
+// Shareable links: ?pay=1 opens the pay-once plans, ?fampay=1 asks about FamPay first.
+// Stored so the link survives signing in.
+const LINK_KEY = 'ssb_pay_link';
 
-export function hasFamPayLink() {
+export function payLink(): 'pay' | 'fampay' | null {
   try {
-    if (new URLSearchParams(window.location.search).get('fampay') === '1') localStorage.setItem(LINK_KEY, '1');
-    return Boolean(localStorage.getItem(LINK_KEY));
+    const q = new URLSearchParams(window.location.search);
+    if (q.get('pay') === '1') localStorage.setItem(LINK_KEY, 'pay');
+    else if (q.get('fampay') === '1') localStorage.setItem(LINK_KEY, 'fampay');
+    const v = localStorage.getItem(LINK_KEY);
+    return v === 'pay' || v === 'fampay' ? v : null;
   } catch {
-    return false;
+    return null;
   }
 }
-export function clearFamPayLink() {
+export function clearPayLink() {
   try {
     localStorage.removeItem(LINK_KEY);
   } catch {}
