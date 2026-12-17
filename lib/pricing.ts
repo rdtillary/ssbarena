@@ -1,6 +1,8 @@
 // Single place to change the Pro subscription price.
 export const PRO_PRICE_INR = 99;
 export const PRO_PERIOD_DAYS = 30;
+// Pay-once durations (months), offered only when autopay fails and the user uses FamPay.
+export const ONE_TIME_MONTHS = [1, 2, 3, 6, 12];
 
 // One-time Lifetime Pass: no expiry, includes a personal mentor.
 export const LIFETIME_PRICE_INR = 999;

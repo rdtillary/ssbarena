@@ -3,10 +3,18 @@ import Razorpay from 'razorpay';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { LIFETIME_PRICE_INR } from '@/lib/config';
+import { ONE_TIME_MONTHS, PRO_PRICE_INR } from '@/lib/pricing';
 
 const MIN_AMOUNT_PAISE = 100;
 
-export async function POST() {
+export async function POST(req: Request) {
+  // { months } = pay once for that long; no body = Lifetime Pass.
+  const body = await req.json().catch(() => null);
+  const months: number | null = body?.months ?? null;
+  if (months !== null && !ONE_TIME_MONTHS.includes(months)) {
+    return NextResponse.json({ error: 'Invalid duration.' }, { status: 400 });
+  }
+
   const supabase = createServerSupabase();
   const { data: auth } = await supabase.auth.getUser();
   const user = auth?.user;
@@ -21,7 +29,7 @@ export async function POST() {
     return NextResponse.json({ error: 'Payments are not configured on the server.' }, { status: 500 });
   }
 
-  const amountPaise = Math.round(LIFETIME_PRICE_INR * 100);
+  const amountPaise = Math.round((months ? months * PRO_PRICE_INR : LIFETIME_PRICE_INR) * 100);
   if (!Number.isFinite(amountPaise) || amountPaise < MIN_AMOUNT_PAISE) {
     return NextResponse.json({ error: 'Invalid amount (minimum is 100 paise).' }, { status: 400 });
   }
@@ -57,7 +65,7 @@ export async function POST() {
     razorpay_order_id: order.id,
     amount_paise: amountPaise,
     status: 'created',
-    plan: 'lifetime',
+    plan: months ? `months:${months}` : 'lifetime',
   });
   if (insertError) {
     console.error('Saving payment order failed', insertError.message);

@@ -5,6 +5,7 @@ import { ReferralClaim } from '@/components/ReferralClaim';
 import { VisitTracker } from '@/components/VisitTracker';
 import { AuthGate } from '@/components/onboarding/AuthGate';
 import { ActivityTracker } from '@/components/ActivityTracker';
+import { FamPayPrompt } from '@/components/FamPayPrompt';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
 import { DownloadAppButton } from '@/components/DownloadAppButton';
 import { ServiceWorker } from '@/components/ServiceWorker';
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {children}
             <DownloadAppButton />
             <ProUpsellPopup />
+            <FamPayPrompt />
             <ActivityTracker />
           </AuthGate>
         </div>

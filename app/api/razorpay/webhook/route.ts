@@ -61,7 +61,8 @@ export async function POST(req: Request) {
       await grantExam(admin, order.user_id, payment.order_id, order.plan.slice(5));
       await recordCommission(admin, order.user_id, payment.id, payment.amount);
     } else if (claimed && claimed.length > 0 && claimed[0].user_id) {
-      await grantProPeriod(admin, claimed[0].user_id);
+      const months = order?.plan?.startsWith('months:') ? Number(order.plan.slice(7)) : 1;
+      await grantProPeriod(admin, claimed[0].user_id, months);
       await recordCommission(admin, claimed[0].user_id, payment.id, payment.amount);
     }
   }

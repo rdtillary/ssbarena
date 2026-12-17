@@ -74,6 +74,11 @@ export async function POST(req: Request) {
   } else if (order.plan?.startsWith('exam:')) {
     await grantExam(admin, auth.user.id, razorpay_order_id, order.plan.slice(5));
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
+  } else if (order.plan?.startsWith('months:')) {
+    if (claimed && claimed.length > 0) {
+      await grantProPeriod(admin, auth.user.id, Number(order.plan.slice(7)));
+      await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
+    }
   } else if (claimed && claimed.length > 0) {
     await grantProPeriod(admin, auth.user.id);
   }

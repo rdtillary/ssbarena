@@ -9,6 +9,7 @@ import { razorpayAppOptions } from '@/lib/play-app';
 import { useBrand } from '@/components/institute/BrandProvider';
 import { expiredMessage } from '@/lib/institute';
 import { utmNotes } from '@/lib/utm';
+import { AUTOPAY_CLOSED, clearAutopayTry, markAutopayTry } from '@/lib/autopay-try';
 
 declare global {
   interface Window {
@@ -158,9 +159,13 @@ export function ProCheckoutModal({
         theme: { color: '#F59E0B' },
         notes: utmNotes(),
         modal: {
-          ondismiss: () => setError('Payment cancelled. You can try again any time.'),
+          ondismiss: () => {
+            setError('Payment cancelled. You can try again any time.');
+            window.dispatchEvent(new Event(AUTOPAY_CLOSED));
+          },
         },
         handler: async function (response: any) {
+          clearAutopayTry();
           setError('');
           try {
             const verifyRes = await fetch('/api/razorpay/verify-subscription', {
@@ -188,6 +193,7 @@ export function ProCheckoutModal({
       rzp.on('payment.failed', (resp: any) => {
         setError(resp?.error?.description || 'Payment failed. Please try again.');
       });
+      markAutopayTry();
       rzp.open();
     } catch (err: any) {
       setError(err.message || 'Payment initialization failed');

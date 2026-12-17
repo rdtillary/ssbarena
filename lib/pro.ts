@@ -18,11 +18,11 @@ async function readPro(admin: any, userId: string) {
 }
 
 /** Adds one paid period of Pro (one-time orders). Never shortens a no-expiry pass. */
-export async function grantProPeriod(admin: any, userId: string) {
+export async function grantProPeriod(admin: any, userId: string, months = 1) {
   const cur = await readPro(admin, userId);
   if (cur.lifetime) return;
   const base = cur.end > Date.now() ? cur.end : Date.now();
-  const newEnd = new Date(base + PRO_PERIOD_DAYS * DAY).toISOString();
+  const newEnd = new Date(base + months * PRO_PERIOD_DAYS * DAY).toISOString();
   await admin.from('profiles').update({ is_pro: true, pro_expires_at: newEnd })
     .eq('id', userId)
     .or('is_pro.is.null,is_pro.eq.false,pro_expires_at.not.is.null');
