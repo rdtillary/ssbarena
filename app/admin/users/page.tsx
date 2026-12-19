@@ -6,9 +6,10 @@ import { UserCheck } from 'lucide-react';
 import { BulkAddPanel } from '@/components/BulkAddPanel';
 import { AdminUsers } from '@/components/AdminUsers';
 import { AdminHeader, Tabs, Status } from '@/components/AdminUi';
+import { PACKS } from '@/lib/packs';
 
 export default function AdminUsersPage() {
-  const [tab, setTab] = useState<'all' | 'pro'>('all');
+  const [tab, setTab] = useState<'all' | 'pro' | 'pack'>('all');
   const [statusMsg, setStatusMsg] = useState('');
   const router = useRouter();
   const [proEmail, setProEmail] = useState('');
@@ -16,6 +17,10 @@ export default function AdminUsersPage() {
   const [until, setUntil] = useState('');
   const [payKind, setPayKind] = useState<'paid' | 'free'>('paid');
   const [paidAmount, setPaidAmount] = useState('');
+  const [packEmail, setPackEmail] = useState('');
+  const [packId, setPackId] = useState(PACKS[0]?.id || '');
+  const [packPaid, setPackPaid] = useState<'paid' | 'free'>('paid');
+  const [packAmount, setPackAmount] = useState('');
   const [version, setVersion] = useState(0); // reloads the user list after a Pro change
 
   const handleGrantPro = async (e: React.FormEvent) => {
@@ -44,15 +49,86 @@ export default function AdminUsersPage() {
     }
   };
 
+  const handleGrantPack = async (e: React.FormEvent) => {
+    e.preventDefault();
+    try {
+      const res = await fetch('/api/admin/grant-pack', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: packEmail, packId, paid: packPaid === 'paid', amount_inr: Number(packAmount || 0) }),
+      });
+      const data = await res.json().catch(() => ({}));
+      setStatusMsg(res.ok ? data.message : `Error: ${data.error || 'Could not unlock the pack'}`);
+      if (res.ok) {
+        setPackEmail('');
+        setPackAmount('');
+      }
+    } catch {
+      setStatusMsg('Error: Network problem. Try again.');
+    }
+  };
+
   return (
     <div className="space-y-5">
       <AdminHeader title="Users" description="Find users, see their plan and activity, give Pro, export or delete." />
-      <Tabs items={[['all', 'All users'], ['pro', 'Give Pro']]} value={tab} onChange={(t) => { setTab(t as typeof tab); setStatusMsg(''); }} />
+      <Tabs items={[['all', 'All users'], ['pro', 'Give Pro'], ['pack', 'Give Mini Pack']]} value={tab} onChange={(t) => { setTab(t as typeof tab); setStatusMsg(''); }} />
       <Status message={statusMsg} />
       {tab === 'all' && (
         <>
         <AdminUsers key={version} onViewActivity={(email) => router.push(`/admin/recordings?q=${encodeURIComponent(email)}`)} />
         </>
+      )}
+      {tab === 'pack' && (
+        <form
+          onSubmit={handleGrantPack}
+          className="p-5 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row gap-3 items-stretch sm:items-center"
+        >
+          <div className="flex-1">
+            <p className="text-xs font-black text-white flex items-center gap-1.5">
+              <UserCheck className="w-4 h-4 text-emerald-400" /> Manually Unlock a Mini Pack
+            </p>
+          </div>
+          <input
+            type="email"
+            required
+            placeholder="Aspirant email..."
+            value={packEmail}
+            onChange={(e) => setPackEmail(e.target.value)}
+            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          />
+          <select
+            value={packId}
+            onChange={(e) => setPackId(e.target.value)}
+            aria-label="Mini pack"
+            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          >
+            {PACKS.map((p) => (
+              <option key={p.id} value={p.id}>{p.title} (₹{p.priceInr})</option>
+            ))}
+          </select>
+          <select
+            value={packPaid}
+            onChange={(e) => setPackPaid(e.target.value as typeof packPaid)}
+            aria-label="Did they pay you?"
+            className="px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          >
+            <option value="paid">Paid me directly</option>
+            <option value="free">Free</option>
+          </select>
+          {packPaid === 'paid' && (
+            <input
+              required
+              inputMode="decimal"
+              placeholder="₹ paid"
+              value={packAmount}
+              onChange={(e) => setPackAmount(e.target.value.replace(/[^\d.]/g, ''))}
+              className="w-24 px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+            />
+          )}
+          <button type="submit" className="px-4 py-2 rounded-xl bg-emerald-500 text-slate-950 font-black text-xs">
+            Unlock pack
+          </button>
+        </form>
       )}
       {tab === 'pro' && (
         <>
