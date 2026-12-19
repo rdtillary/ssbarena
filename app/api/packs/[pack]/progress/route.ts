@@ -7,7 +7,7 @@ import { getPack } from '@/lib/packs';
 // Marks one day complete.
 export async function POST(req: Request, { params }: { params: { pack: string } }) {
   const user = await currentUser();
-  if (!user) return NextResponse.json({ error: 'Please sign in first' }, { status: 401 });
+  if (!user) return NextResponse.json({ success: true, saved: false }); // free day tried without an account
 
   const pack = getPack(params.pack);
   const { day } = await req.json().catch(() => ({}));

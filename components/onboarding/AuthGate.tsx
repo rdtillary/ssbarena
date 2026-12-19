@@ -52,7 +52,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     };
   }, [userId]);
 
-  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/')) return <>{children}</>;
+  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/')) return <>{children}</>;
 
   if (userId === null) return <SignUpScreen />;
   if (!userId || quizFor?.userId !== userId) {

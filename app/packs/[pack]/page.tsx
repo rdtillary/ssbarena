@@ -6,10 +6,11 @@ import { useParams } from 'next/navigation';
 import { ArrowLeft, CheckCircle2, Lock } from 'lucide-react';
 import { ENGLISH_WEEKS, SESSION_PLAN, titlesFor } from '@/lib/packs';
 import { usePackBuy, usePacks } from '@/components/PackBuy';
+import { PackSignIn } from '@/components/PackSignIn';
 
 export default function PackOverviewPage() {
   const id = String(useParams().pack);
-  const { packs, error, load } = usePacks();
+  const { packs, error, load, pending } = usePacks();
   useEffect(() => {
     load();
   }, []);
@@ -40,6 +41,8 @@ export default function PackOverviewPage() {
             </div>
             {p.owned ? (
               <p className="text-xs font-bold text-emerald-400">Unlocked. {p.completed.length} of {p.days} days complete.</p>
+            ) : pending ? (
+              <PackSignIn onDone={() => window.location.reload()} />
             ) : (
               <>
                 {message && <p role="status" className="p-2.5 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold text-amber-300">{message}</p>}

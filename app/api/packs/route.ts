@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { currentUser, isAdminUser } from '@/lib/exam-server';
-import { ownsPack } from '@/lib/pack-server';
+import { claimFromCookie, hasPendingPack, ownsPack } from '@/lib/pack-server';
 import { PACKS } from '@/lib/packs';
 
 export const dynamic = 'force-dynamic';
@@ -11,6 +11,7 @@ export async function GET() {
   try {
     const user = await currentUser();
     const admin = createAdminSupabase();
+    if (user) await claimFromCookie(admin, user.id);
     const packs = [];
     for (const p of PACKS) {
       let owned = false;
@@ -22,7 +23,7 @@ export async function GET() {
       }
       packs.push({ ...p, owned, completed });
     }
-    return NextResponse.json({ packs });
+    return NextResponse.json({ packs, pending: !user && hasPendingPack() });
   } catch (e: any) {
     console.error('Loading packs failed', e?.message);
     return NextResponse.json({ error: 'Could not load the packs.' }, { status: 500 });

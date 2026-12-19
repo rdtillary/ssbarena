@@ -25,14 +25,15 @@ export function usePackBuy(packId: string, title: string, onBought: () => void |
     setMessage('');
     try {
       if (!(await loadRazorpay())) throw new Error('Could not load Razorpay checkout. Check your connection.');
-      const res = await fetch('/api/packs/order', {
+      const email = (await createClient().auth.getUser()).data.user?.email;
+      const guest = !email; // no account yet: pay first, sign in after
+      const res = await fetch(guest ? '/api/packs/guest-order' : '/api/packs/order', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ packId }),
       });
       const order = await res.json();
       if (!res.ok) throw new Error(order.error || 'Could not start the payment');
-      const email = (await createClient().auth.getUser()).data.user?.email;
       const checkout = new (window as any).Razorpay({
         key: order.keyId,
         order_id: order.orderId,
@@ -44,15 +45,17 @@ export function usePackBuy(packId: string, title: string, onBought: () => void |
         theme: { color: '#F59E0B' },
         modal: { ondismiss: () => setBusy(false) },
         handler: async (response: any) => {
-          const v = await fetch('/api/razorpay/verify', {
+          const v = await fetch(guest ? '/api/packs/verify' : '/api/razorpay/verify', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(response),
           });
           setMessage(
-            v.ok
-              ? 'Payment successful. All 30 days are unlocked.'
-              : 'Payment received but not confirmed yet. Refresh in a minute; contact us if it stays locked.'
+            !v.ok
+              ? 'Payment received but not confirmed yet. Refresh in a minute; contact us if it stays locked.'
+              : guest
+              ? 'Payment successful. Sign in to open your pack.'
+              : 'Payment successful. All 30 days are unlocked.'
           );
           await onBought();
           setBusy(false);
@@ -83,6 +86,7 @@ export interface PackInfo {
 
 export function usePacks() {
   const [packs, setPacks] = useState<PackInfo[] | null>(null);
+  const [pending, setPending] = useState(false); // paid as a guest, not signed in yet
   const [error, setError] = useState('');
   const load = async () => {
     try {
@@ -90,10 +94,11 @@ export function usePacks() {
       const d = await res.json();
       if (!res.ok) throw new Error(d.error);
       setPacks(d.packs);
+      setPending(Boolean(d.pending));
       setError('');
     } catch (e: any) {
       setError(e.message || 'Could not load the packs.');
     }
   };
-  return { packs, error, load };
+  return { packs, error, load, pending };
 }

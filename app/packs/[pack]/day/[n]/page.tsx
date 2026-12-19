@@ -6,6 +6,7 @@ import { useParams } from 'next/navigation';
 import { ArrowLeft, CheckCircle2, Lock, Mic, Square } from 'lucide-react';
 import { getPack, SESSION_PLAN, titlesFor } from '@/lib/packs';
 import { usePackBuy } from '@/components/PackBuy';
+import { PackSignIn } from '@/components/PackSignIn';
 
 type Day = {
   day: number;
@@ -144,13 +145,18 @@ export default function PackDayPage() {
   const [saveMsg, setSaveMsg] = useState('');
   const end = useRef(0);
 
+  const [pending, setPending] = useState(false);
+
   const load = async () => {
     setError('');
     setLocked(false);
     try {
       const res = await fetch(`/api/packs/${packId}/day/${n}`, { cache: 'no-store' });
       const d = await res.json();
-      if (res.status === 402) return setLocked(true);
+      if (res.status === 402) {
+        setPending(Boolean(d.pending));
+        return setLocked(true);
+      }
       if (!res.ok) throw new Error(d.error);
       setDay(d.day);
     } catch (e: any) {
@@ -206,6 +212,7 @@ export default function PackDayPage() {
 
   if (!pack || !Number.isInteger(n) || n < 1 || n > pack.days) return shell(<p className="text-sm text-slate-300">Day not found.</p>);
   if (locked) {
+    if (pending) return shell(<PackSignIn onDone={() => window.location.reload()} />);
     return shell(
       <div className={`${box} text-center space-y-3 py-8`}>
         <Lock className="w-7 h-7 text-amber-400 mx-auto" />

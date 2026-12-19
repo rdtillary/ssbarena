@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { currentUser, isAdminUser } from '@/lib/exam-server';
-import { ownsPack } from '@/lib/pack-server';
+import { claimFromCookie, hasPendingPack, ownsPack } from '@/lib/pack-server';
 import { getPack } from '@/lib/packs';
 import { englishDay } from '@/lib/english-pack-data';
 
@@ -10,8 +10,6 @@ export const dynamic = 'force-dynamic';
 // A day's content. Only sent to the owner (or on a free sample day), so it never sits in the browser bundle.
 export async function GET(_req: Request, { params }: { params: { pack: string; n: string } }) {
   const user = await currentUser();
-  if (!user) return NextResponse.json({ error: 'Please sign in first' }, { status: 401 });
-
   const pack = getPack(params.pack);
   const n = Number(params.n);
   if (!pack || !Number.isInteger(n) || n < 1 || n > pack.days) {
@@ -19,10 +17,14 @@ export async function GET(_req: Request, { params }: { params: { pack: string; n
   }
 
   try {
-    if (!pack.freeDays.includes(n) && !isAdminUser(user.email)) {
+    if (!pack.freeDays.includes(n)) {
       const admin = createAdminSupabase();
-      if (!(await ownsPack(admin, user.id, pack.id))) {
-        return NextResponse.json({ error: 'Buy this pack to open this day.', packId: pack.id }, { status: 402 });
+      if (user) await claimFromCookie(admin, user.id);
+      if (!user || (!isAdminUser(user.email) && !(await ownsPack(admin, user.id, pack.id)))) {
+        return NextResponse.json(
+          { error: 'Buy this pack to open this day.', packId: pack.id, pending: !user && hasPendingPack() },
+          { status: 402 }
+        );
       }
     }
     const day = pack.id === 'english-30' ? englishDay(n) : null;
