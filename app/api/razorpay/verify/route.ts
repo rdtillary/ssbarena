@@ -4,6 +4,7 @@ import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { grantLifetime, grantProPeriod } from '@/lib/pro';
 import { grantExam } from '@/lib/exam-server';
+import { grantPack } from '@/lib/pack-server';
 import { recordCommission } from '@/lib/referral';
 
 export async function POST(req: Request) {
@@ -73,6 +74,9 @@ export async function POST(req: Request) {
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
   } else if (order.plan?.startsWith('exam:')) {
     await grantExam(admin, auth.user.id, razorpay_order_id, order.plan.slice(5));
+    await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
+  } else if (order.plan?.startsWith('pack:')) {
+    await grantPack(admin, auth.user.id, razorpay_order_id, order.plan.slice(5));
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
   } else if (order.plan?.startsWith('months:')) {
     if (claimed && claimed.length > 0) {

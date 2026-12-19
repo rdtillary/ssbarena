@@ -1,3 +1,4 @@
+import { PACKS } from './packs';
 import { NDA2_GUIDE_PATH, NDA2_GUIDE_PRICE_INR } from './nda2-guide-path';
 
 // Small paid packs shown in the home page's "Mini Packs" tab, newest first.
@@ -14,6 +15,15 @@ export type MiniPack = {
 };
 
 export const MINI_PACKS: MiniPack[] = [
+  ...PACKS.map((p) => ({
+    id: p.id,
+    title: p.title,
+    blurb: p.tagline,
+    points: p.bullets.slice(0, 3),
+    priceInr: p.priceInr,
+    href: `/packs/${p.id}`,
+    tag: 'ENGLISH',
+  })),
   {
     id: 'nda2-2027-class11',
     title: 'NDA 2 2027: 280-Day Plan for Class 11',

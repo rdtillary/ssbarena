@@ -1,5 +1,6 @@
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
 import { EXAM_SERIES } from '@/lib/exams';
+import { PACKS } from '@/lib/packs';
 
 export default function PricingPage() {
   return (
@@ -27,6 +28,17 @@ export default function PricingPage() {
             recommended candidate, till you become an officer. Selection is not guaranteed.
           </p>
         </div>
+        {PACKS.map((p) => (
+          <div key={p.id} className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">
+            <h2 className="text-lg font-bold text-amber-400">{p.title} — ₹{p.priceInr} one-time</h2>
+            <p className="text-xs text-slate-300">
+              A {p.days}-day course of {p.minutesPerDay} minutes a day: vocabulary, speaking drills,
+              grammar workouts and interview practice. Day 1 is free to try. One-time payment with no
+              auto-renewal and lifetime access to the course content. Practice material only; selection is
+              not guaranteed.
+            </p>
+          </div>
+        ))}
         {EXAM_SERIES.map((s) => (
           <div key={s.id} className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">
             <h2 className="text-lg font-bold text-amber-400">{s.short} Capsule — ₹{s.priceInr} one-time</h2>
