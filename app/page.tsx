@@ -32,6 +32,7 @@ import { ReportingTimer } from '@/components/ReportingTimer';
 import { FeatureGrid } from '@/components/FeatureGrid';
 import { ContactCadetButton } from '@/components/ContactCadetButton';
 import { Testimonials } from '@/components/Testimonials';
+import { VideoSection } from '@/components/VideoSection';
 import { WatSection } from '@/components/WatSection';
 import { TatSection } from '@/components/TatSection';
 import { SrtSection } from '@/components/SrtSection';
@@ -272,12 +273,8 @@ export default function HomePage() {
     </section>
   );
 
-  // Recommended candidates: 4 per slide.
-  const candidateChunks: RecommendedCandidate[][] = [];
-  for (let i = 0; i < candidates.length; i += 4) {
-    candidateChunks.push(candidates.slice(i, i + 4));
-  }
-  if (candidateChunks.length === 0) candidateChunks.push([]);
+  // Recommended candidates: the first 3, one per slide.
+  const featured = candidates.slice(0, 3);
 
   const oirList = [
     ...DEFAULT_OIR_SETS.map((set) => ({
@@ -313,10 +310,12 @@ export default function HomePage() {
   // Coaching students never see prices, so they get no Mini Packs tab.
   const tabs = TABS.filter((t) => t.id !== 'packs' || !institute);
 
-  const slides = [
-    heroSlide,
-    ...(institute ? [] : candidateChunks.map((chunk, i) => <RecommendedSlide key={i} candidates={chunk} />)),
-  ];
+  // Coaching students keep the hero slide; everyone else sees the recommended candidates.
+  const slides = institute
+    ? [heroSlide]
+    : featured.length > 0
+    ? featured.map((c) => <RecommendedSlide key={c.id} candidate={c} />)
+    : [<RecommendedSlide key="empty" />];
 
   return (
     <div className="min-h-screen pb-20 lg:pb-10">
@@ -433,6 +432,7 @@ export default function HomePage() {
             {reporting}
             {direct && (
               <>
+                <VideoSection />
                 <Testimonials />
                 <ApplyButton />
               </>
