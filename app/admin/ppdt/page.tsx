@@ -8,6 +8,7 @@ import { uploadViaApi, adminRequest } from '@/lib/admin-client';
 import { BulkAddPanel } from '@/components/BulkAddPanel';
 import { BulkPhotoPanel } from '@/components/BulkPhotoPanel';
 import { AdminHeader, Tabs, Status } from '@/components/AdminUi';
+import { mediaUrl } from '@/lib/media';
 
 export default function AdminPpdtPage() {
   const [tab, setTab] = useState<'list' | 'add' | 'bulk' | 'photos'>('list');
@@ -124,7 +125,7 @@ export default function AdminPpdtPage() {
               <div className="flex items-center gap-3">
                 {sc.image_url ? (
                   <img
-                    src={sc.image_url}
+                    src={mediaUrl(sc.image_url, { thumb: true })}
                     alt={sc.title}
                     className="w-14 h-10 rounded object-cover grayscale"
                   />

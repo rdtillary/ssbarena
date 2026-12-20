@@ -467,7 +467,8 @@ export default function PPDTSimulatorPage() {
       if (!uploadErr) {
         const { data: pub } = supabase.storage.from('narration-audio').getPublicUrl(filePath);
         uploadedAudioUrl = pub.publicUrl;
-        setAudioUrl(uploadedAudioUrl);
+        // Keep playing the local recording: swapping to the uploaded link would download it again.
+        setAudioUrl((cur) => cur || uploadedAudioUrl);
       }
     }
 

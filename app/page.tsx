@@ -48,6 +48,7 @@ import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
 import { MiniPacksSection } from '@/components/MiniPacks';
 import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
+import { mediaUrl } from '@/lib/media';
 
 type Tab = 'home' | 'exam' | 'ssb' | 'packs';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -236,7 +237,7 @@ export default function HomePage() {
       <ReportingTimer
         centreCode={centre}
         reportingDate={reportingDate}
-        imageUrl={centreImages[centre]}
+        imageUrl={mediaUrl(centreImages[centre])}
         onSave={handleSaveTarget}
       />
       <p className="text-[11px] text-slate-500 text-center">
@@ -493,7 +494,7 @@ export default function HomePage() {
                     <div className="flex items-center gap-3 min-w-0">
                       {sc.image_url ? (
                         <img
-                          src={sc.image_url}
+                          src={mediaUrl(sc.image_url, { thumb: true })}
                           alt={sc.title}
                           loading="lazy"
                           className={`w-16 h-12 rounded-lg object-cover grayscale shrink-0 ring-1 ring-white/10 ${
@@ -654,7 +655,7 @@ export default function HomePage() {
                     </div>
 
                     {att.audio_url && (
-                      <audio controls src={att.audio_url} className="w-full h-9" />
+                      <audio controls preload="none" src={att.audio_url} className="w-full h-9" />
                     )}
 
                     {att.transcript && (

@@ -3,6 +3,7 @@
 import React from 'react';
 import { Lock } from 'lucide-react';
 import { PPDTScenario } from '@/lib/types';
+import { mediaUrl } from '@/lib/media';
 
 interface Props {
   locked: PPDTScenario[];
@@ -38,7 +39,7 @@ export function LockedPreview({ locked, onUnlock }: Props) {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={s.image_url!}
+              src={mediaUrl(s.image_url, { thumb: true })}
               alt=""
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover grayscale blur-[6px] scale-110 group-hover:blur-[3px] transition-[filter] duration-500"

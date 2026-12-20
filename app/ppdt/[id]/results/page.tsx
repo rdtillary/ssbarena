@@ -192,7 +192,7 @@ export default function PPDTResultsPage() {
           </div>
         )}
 
-        {att.audio_url && <audio controls src={att.audio_url} className="w-full h-9" />}
+        {att.audio_url && <audio controls preload="none" src={att.audio_url} className="w-full h-9" />}
 
         {att.transcript && (
           <div className="p-3.5 rounded-xl bg-slate-950 border border-slate-800 space-y-1.5">

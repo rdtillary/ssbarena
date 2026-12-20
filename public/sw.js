@@ -50,8 +50,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Next.js build files and icons never change at the same URL: cache first.
-  if (url.pathname.startsWith('/_next/static/') || url.pathname.startsWith('/icons/')) {
+  // Next.js build files, icons and /media pictures never change at the same URL: cache first.
+  if (url.pathname.startsWith('/_next/static/') || url.pathname.startsWith('/icons/') || url.pathname.startsWith('/media/')) {
     event.respondWith(
       caches.match(req).then(
         (hit) =>

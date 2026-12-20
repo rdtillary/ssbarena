@@ -16,6 +16,7 @@ import {
   TAT_WRITE_SECONDS,
   type TatResult,
 } from '@/lib/tat';
+import { mediaUrl } from '@/lib/media';
 
 type Phase = 'intro' | 'view' | 'write' | 'done';
 type Story = { status: 'working' | 'done' | 'error'; result?: TatResult; error?: string };
@@ -74,7 +75,7 @@ export default function TatPage() {
       const { data: row } = await supabase.from('tat_sets').select('scenario_ids').eq('id', set.id).maybeSingle();
       const ids: number[] = row?.scenario_ids || [];
       const { data: rows } = await supabase.from('ppdt_scenarios').select('id, image_url').in('id', ids);
-      const urls = ids.map((id) => rows?.find((r) => r.id === id)?.image_url).filter(Boolean) as string[];
+      const urls = ids.map((id) => rows?.find((r) => r.id === id)?.image_url).filter(Boolean).map((u) => mediaUrl(u)) as string[];
       if (urls.length === TAT_PICTURES) {
         urls.forEach((u) => {
           new Image().src = u;

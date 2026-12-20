@@ -1,6 +1,7 @@
 import React from 'react';
 import { Award, MapPin, Sparkles } from 'lucide-react';
 import { RecommendedCandidate } from '@/lib/types';
+import { mediaUrl } from '@/lib/media';
 
 /** One recommended candidate per slide: a large portrait with name and SSB centre. */
 export function RecommendedSlide({ candidate }: { candidate?: RecommendedCandidate }) {
@@ -22,7 +23,7 @@ export function RecommendedSlide({ candidate }: { candidate?: RecommendedCandida
             <div aria-hidden className="absolute -inset-2 rounded-[28px] bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 opacity-70 blur-md" />
             <div className="relative rounded-[24px] bg-gradient-to-br from-amber-200 via-amber-500 to-amber-700 p-[3px]">
               <div className="aspect-[4/5] overflow-hidden rounded-[21px] bg-slate-800">
-                <img src={candidate.photo_url} alt={candidate.name} className="h-full w-full object-cover" />
+                <img src={mediaUrl(candidate.photo_url)} alt={candidate.name} className="h-full w-full object-cover" />
               </div>
             </div>
             <span className="absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded-full bg-slate-950 px-3 py-1 text-[10px] font-black tracking-widest text-amber-300 ring-1 ring-amber-500/50">

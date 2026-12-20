@@ -8,6 +8,7 @@ import { SSB_CENTRES } from '@/lib/ssb-centres';
 import { uploadViaApi, adminRequest } from '@/lib/admin-client';
 import { BulkAddPanel } from '@/components/BulkAddPanel';
 import { AdminHeader, Tabs, Status } from '@/components/AdminUi';
+import { mediaUrl } from '@/lib/media';
 
 export default function AdminHomepagePage() {
   const [tab, setTab] = useState<'candidates' | 'bulk' | 'centres'>('candidates');
@@ -167,7 +168,7 @@ export default function AdminHomepagePage() {
               className="p-3 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3"
             >
               <div className="flex items-center gap-3 min-w-0">
-                <img src={c.photo_url} alt={c.name} className="w-10 h-12 rounded object-cover" />
+                <img src={mediaUrl(c.photo_url)} alt={c.name} className="w-10 h-12 rounded object-cover" />
                 <div className="min-w-0">
                   <p className="text-xs font-bold text-white truncate">{c.name}</p>
                   <p className="text-[11px] text-amber-400 truncate">{c.ssb_name}</p>
@@ -205,7 +206,7 @@ export default function AdminHomepagePage() {
                 <div className="flex items-center gap-3 min-w-0">
                   {centreImages[c.code] ? (
                     <img
-                      src={centreImages[c.code]}
+                      src={mediaUrl(centreImages[c.code])}
                       alt={c.short}
                       className="w-14 h-10 rounded object-cover"
                     />

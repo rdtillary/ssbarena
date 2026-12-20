@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef } from 'react';
+import { mediaUrl } from '@/lib/media';
 
 interface Props {
   imageUrl?: string | null;
@@ -78,7 +79,7 @@ export function HazyProjectorCanvas({ imageUrl, preset = 'village_panchayat' }: 
     <div className="relative w-full aspect-[16/10] bg-slate-900 rounded-xl overflow-hidden border border-slate-700 shadow-inner">
       {imageUrl ? (
         <img
-          src={imageUrl}
+          src={mediaUrl(imageUrl)}
           alt="SSB PPDT Projector Scene"
           className="w-full h-full object-cover grayscale contrast-75 brightness-95 blur-[1.4px] scale-[1.02] select-none pointer-events-none"
         />
