@@ -144,7 +144,12 @@ async function askJson(system: string, user: string, tries = 3, onFail?: (note: 
   let last: any;
   for (let i = 0; i < tries; i++) {
     try {
-      return extractJson(await askAI(system, user, 6000));
+      // A stuck AI request must not hold the day forever.
+      const reply = await Promise.race([
+        askAI(system, user, 6000),
+        new Promise<string>((_, rej) => setTimeout(() => rej(new Error('AI took over 100s')), 100_000)),
+      ]);
+      return extractJson(reply);
     } catch (err) {
       last = err;
       console.error('CA AI attempt failed', i + 1, String(err).slice(0, 300));
