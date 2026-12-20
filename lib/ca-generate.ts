@@ -83,7 +83,7 @@ async function readFeed(feed: { url: string; hint: string; source?: string }): P
       const snippet = tag(it, 'description');
       return {
         title,
-        snippet: snippet && !snippet.startsWith(title.slice(0, 30)) ? snippet.slice(0, 260) : '',
+        snippet: snippet && !snippet.startsWith(title.slice(0, 30)) ? snippet.slice(0, 140) : '',
         link: tag(it, 'link'),
         source: source || 'News',
         published: Date.parse(tag(it, 'pubDate')) || Date.now(),
@@ -114,7 +114,7 @@ async function collectNews(): Promise<NewsItem[]> {
       out.push(it);
     }
   }
-  return out.slice(0, 90);
+  return out.slice(0, 60); // keeps the AI request inside free-tier token limits
 }
 
 const CARD_PROMPT = `You write the daily "Current Affairs" swipe cards for SSB Arena, an app for Indian defence aspirants (NDA, CDS, AFCAT, SSB interview).
@@ -140,7 +140,7 @@ Respond with ONLY JSON: {"quiz":[{"q":"...","options":["...","...","...","..."],
 
 const clip = (v: any, n: number) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
 
-async function askJson(system: string, user: string, tries = 3): Promise<any> {
+async function askJson(system: string, user: string, tries = 3, onFail?: (note: string) => void): Promise<any> {
   let last: any;
   for (let i = 0; i < tries; i++) {
     try {
@@ -148,6 +148,7 @@ async function askJson(system: string, user: string, tries = 3): Promise<any> {
     } catch (err) {
       last = err;
       console.error('CA AI attempt failed', i + 1, String(err).slice(0, 300));
+      onFail?.(`AI attempt ${i + 1} failed: ${String(err).slice(0, 240)}`);
       await new Promise((r) => setTimeout(r, 25000 * (i + 1))); // free tiers limit tokens per minute
     }
   }
@@ -253,7 +254,7 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
     if (news.length < 20) throw new Error(`Only ${news.length} news items found`);
 
     const list = news.map((n, i) => `[${i + 1}] (${n.hint}; ${n.source}) ${n.title}${n.snippet ? ` — ${n.snippet}` : ''}`).join('\n');
-    const parsed = await askJson(CARD_PROMPT, `Date: ${day}\n\nNews list:\n${list}`);
+    const parsed = await askJson(CARD_PROMPT, `Date: ${day}\n\nNews list:\n${list}`, 3, step);
 
     const used = new Set<number>();
     const picked: any[] = [];
@@ -314,7 +315,7 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
       const cardsText = rows
         .map((r, i) => `${i + 1}. [${r.category}] ${r.headline}\n- ${r.points.join('\n- ')}`)
         .join('\n\n');
-      const q = await askJson(QUIZ_PROMPT, cardsText, 2);
+      const q = await askJson(QUIZ_PROMPT, cardsText, 2, step);
       quiz = (Array.isArray(q?.quiz) ? q.quiz : [])
         .map((x: any) => ({
           q: clip(x?.q, 220),
