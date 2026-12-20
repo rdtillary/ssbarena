@@ -5,6 +5,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ssbarena.o
 
 export const SEO_PAGES = [
   { path: '/free-ssb-practice', label: 'Free SSB practice', daily: true },
+  { path: '/current-affairs', label: 'Defence current affairs today', daily: true },
   { path: '/wat-practice-today', label: 'WAT word of the day', daily: true },
   { path: '/srt-practice-today', label: 'SRT situations of the day', daily: true },
   { path: '/oir-question-of-the-day', label: 'OIR question of the day', daily: true },

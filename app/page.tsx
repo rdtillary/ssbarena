@@ -47,6 +47,7 @@ import { InviteWelcome, ReferFriendCard } from '@/components/ReferFriendCard';
 import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
 import { MiniPacksSection } from '@/components/MiniPacks';
+import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
 
 type Tab = 'home' | 'exam' | 'ssb' | 'packs';
 type Drill = 'ppdt' | 'tat' | 'wat' | 'srt' | 'oir' | 'vault';
@@ -389,6 +390,7 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
+            <CurrentAffairsButton />
             {institute && (
               <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">
                 <span className="text-sm font-black text-amber-400">Institute Study Material</span>
@@ -414,11 +416,11 @@ export default function HomePage() {
               />
             )}
             {loaded && <MyGuideCard signedIn={Boolean(user)} />}
-            <ExamSection />
             <section className="space-y-3">
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}
             </section>
+            <ExamSection />
             {loaded && direct && <ReferFriendCard signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
             {showUpsell && <LockedPreview locked={lockedPpdt} onUnlock={() => openCheckout('monthly')} />}
             <Carousel slides={slides} />
