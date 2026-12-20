@@ -56,8 +56,10 @@ export async function GET(req: Request) {
       last_sender: m.sender,
       last_at: m.created_at,
       unread: 0,
+      count: 0,
       needs_reply: m.sender === 'user' || CANNED_REPLY.test(m.body),
     };
+    t.count += 1;
     if (m.sender === 'user' && !m.read_by_admin) t.unread += 1;
     threads.set(m.user_id, t);
   }
@@ -73,7 +75,10 @@ export async function GET(req: Request) {
     });
   }
 
-  const list = Array.from(threads.values()).map((t) => ({
+  // Newest activity (last message from either side) on top.
+  const list = Array.from(threads.values())
+    .sort((a, b) => (a.last_at < b.last_at ? 1 : a.last_at > b.last_at ? -1 : 0))
+    .map((t) => ({
     ...t,
     email: emails[t.user_id] || 'unknown',
     name: names[t.user_id] || '',

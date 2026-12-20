@@ -12,6 +12,15 @@ interface Thread {
   last_at: string;
   unread: number;
   needs_reply?: boolean;
+  count?: number;
+}
+
+function ago(iso: string) {
+  const s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+  if (s < 60) return 'just now';
+  if (s < 3600) return `${Math.floor(s / 60)} min ago`;
+  if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  return new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 }
 interface Msg {
   id: number;
@@ -101,9 +110,10 @@ export function AdminInbox() {
   const totalUnread = threads.reduce((n, t) => n + t.unread, 0);
   const waiting = threads.filter((t) => t.needs_reply ?? t.last_sender === 'user').length;
   const q = filter.trim().toLowerCase();
-  const shown = q
+  let shown = q
     ? threads.filter((t) => `${t.email} ${t.name || ''} ${t.last_body}`.toLowerCase().includes(q))
     : threads;
+  shown = [...shown].sort((a, b) => (a.last_at < b.last_at ? 1 : -1));
 
   const sweep = async () => {
     setSweepBusy(true);
@@ -181,11 +191,14 @@ export function AdminInbox() {
                   {t.last_body}
                 </p>
               </div>
+              <span className="shrink-0 flex flex-col items-end gap-1">
+                <span className="text-[10px] text-slate-500 whitespace-nowrap">{ago(t.last_at)}</span>
               {t.unread > 0 && (
                 <span className="shrink-0 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-black">
                   {t.unread}
                 </span>
               )}
+              </span>
             </button>
           ))}
         </div>
