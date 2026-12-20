@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { sweepUnanswered } from '@/lib/ask-server';
-import { askAiConfigured } from '@/lib/ask-ai';
+import { askAiConfigured, askAiStatus } from '@/lib/ask-ai';
 
 export const runtime = 'nodejs';
 export const maxDuration = 300;
@@ -10,7 +10,7 @@ export const maxDuration = 300;
 export async function POST() {
   if (!(await verifyAdmin())) return NextResponse.json({ error: 'Unauthorized' }, { status: 403 });
   const result = await sweepUnanswered({ force: true });
-  return NextResponse.json({ ...result, ai: askAiConfigured() });
+  return NextResponse.json({ ...result, ai: askAiConfigured(), aiStatus: askAiStatus });
 }
 
 export async function GET() {

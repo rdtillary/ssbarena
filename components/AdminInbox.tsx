@@ -11,6 +11,7 @@ interface Thread {
   last_sender: 'user' | 'cadet';
   last_at: string;
   unread: number;
+  needs_reply?: boolean;
 }
 interface Msg {
   id: number;
@@ -27,6 +28,7 @@ export function AdminInbox() {
   const [sending, setSending] = useState(false);
   const [error, setError] = useState('');
   const [ai, setAi] = useState<boolean | null>(null);
+  const [aiStatus, setAiStatus] = useState<{ lastError: string; lastErrorAt: string; lastOkAt: string; lastModel: string } | null>(null);
   const [sweepMsg, setSweepMsg] = useState('');
   const [sweepBusy, setSweepBusy] = useState(false);
   const [filter, setFilter] = useState('');
@@ -39,6 +41,7 @@ export function AdminInbox() {
         const data = await res.json();
         setThreads(data.threads || []);
         setAi(Boolean(data.ai));
+        setAiStatus(data.aiStatus || null);
       }
     } catch {}
   }, []);
@@ -96,7 +99,7 @@ export function AdminInbox() {
   };
 
   const totalUnread = threads.reduce((n, t) => n + t.unread, 0);
-  const waiting = threads.filter((t) => t.last_sender === 'user').length;
+  const waiting = threads.filter((t) => t.needs_reply ?? t.last_sender === 'user').length;
   const q = filter.trim().toLowerCase();
   const shown = q
     ? threads.filter((t) => `${t.email} ${t.name || ''} ${t.last_body}`.toLowerCase().includes(q))
@@ -109,7 +112,10 @@ export function AdminInbox() {
       const res = await fetch('/api/admin/messages/sweep', { method: 'POST' });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || 'Failed');
-      setSweepMsg(`Replied to ${data.replied} of ${data.pending} unanswered chats${data.ai ? ' with AI' : ' (link replies: no AI key set)'}.`);
+      setSweepMsg(
+        `Replied to ${data.replied} of ${data.pending} unanswered chats.` +
+          (data.replied < data.pending && data.aiStatus?.lastError ? ` AI error: ${data.aiStatus.lastError}` : '')
+      );
       loadThreads();
     } catch (err: any) {
       setSweepMsg(err.message || 'Failed');
@@ -131,7 +137,7 @@ export function AdminInbox() {
 
       <div className="flex flex-wrap items-center gap-2 text-[11px]">
         <span className={`flex items-center gap-1 px-2 py-1 rounded-full font-bold ${ai ? 'bg-emerald-500/15 text-emerald-300' : 'bg-slate-800 text-slate-400'}`}>
-          <Bot className="w-3.5 h-3.5" /> {ai === null ? '...' : ai ? 'AI auto-reply on' : 'AI key not set: replies with links only'}
+          <Bot className="w-3.5 h-3.5" /> {ai === null ? '...' : ai ? 'AI auto-reply on' : 'AI key not set (ASK_AI_KEYS)'}
         </span>
         <span className="text-slate-400">{waiting} waiting for a reply</span>
         <button
@@ -143,6 +149,10 @@ export function AdminInbox() {
           {sweepBusy ? 'Replying...' : 'AI reply to all unanswered'}
         </button>
       </div>
+      {aiStatus?.lastError && (!aiStatus.lastOkAt || aiStatus.lastErrorAt > aiStatus.lastOkAt) && (
+        <p className="text-[11px] text-red-300 break-words">Last AI error: {aiStatus.lastError}</p>
+      )}
+      {aiStatus?.lastOkAt && <p className="text-[11px] text-emerald-300/80">Last AI reply OK ({aiStatus.lastModel}) at {new Date(aiStatus.lastOkAt).toLocaleTimeString()}</p>}
       {sweepMsg && <p className="text-[11px] text-slate-300">{sweepMsg}</p>}
 
       {!active ? (

@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { replyToThread } from '@/lib/ask-server';
+import { replyToThread, retryIfUnanswered } from '@/lib/ask-server';
 
 export const runtime = 'nodejs';
 
@@ -25,6 +25,9 @@ export async function GET(req: Request) {
       .eq('read_by_user', false);
     return NextResponse.json({ unread: count || 0 });
   }
+  // If an earlier message is still unanswered (AI was busy), try again now.
+  retryIfUnanswered(admin, auth.user.id);
+
   const { data, error } = await admin
     .from('candidate_messages')
     .select('id, sender, body, created_at')

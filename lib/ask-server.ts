@@ -1,5 +1,9 @@
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { askAnythingReply, askAiConfigured } from '@/lib/ask-ai';
+import { askAnythingReply, askAiConfigured, CANNED_REPLY } from '@/lib/ask-ai';
+
+/** True when the user's last message has no real answer yet (none, or only an old link dump). */
+export const needsReply = (last?: { sender: string; body: string }) =>
+  Boolean(last && (last.sender === 'user' || CANNED_REPLY.test(last.body)));
 
 type Admin = ReturnType<typeof createAdminSupabase>;
 
@@ -15,10 +19,12 @@ export async function replyToThread(admin: Admin, userId: string, opts: { seen?:
     .order('created_at', { ascending: false })
     .limit(20);
   const history = (msgs || []).reverse() as { sender: 'user' | 'cadet'; body: string }[];
-  if (!history.length || history[history.length - 1].sender !== 'user') return null;
+  if (!needsReply(history[history.length - 1])) return null;
 
   const { data: profile } = await admin.from('profiles').select('full_name').eq('id', userId).maybeSingle();
-  const { body } = await askAnythingReply(history, (profile as any)?.full_name);
+  const answer = await askAnythingReply(history, (profile as any)?.full_name);
+  if (!answer) return null; // AI unavailable right now: retried later, no canned line.
+  const body = answer.body;
 
   const { data, error } = await admin
     .from('candidate_messages')
@@ -42,20 +48,21 @@ export function sweepUnanswered(opts: { force?: boolean } = {}) {
   lastSweep = Date.now();
   sweeping = (async () => {
     const admin = createAdminSupabase();
-    const latest = new Map<string, string>();
+    const latest = new Map<string, { sender: string; body: string }>();
     for (let page = 0; page < 20; page++) {
       const { data } = await admin
         .from('candidate_messages')
-        .select('user_id, sender')
+        .select('user_id, sender, body')
         .order('created_at', { ascending: false })
         .range(page * 1000, page * 1000 + 999);
-      for (const m of data || []) if (!latest.has(m.user_id)) latest.set(m.user_id, m.sender);
+      for (const m of data || []) if (!latest.has(m.user_id)) latest.set(m.user_id, m);
       if (!data || data.length < 1000) break;
     }
-    const pending = Array.from(latest.entries()).filter(([, s]) => s === 'user').map(([id]) => id);
+    const pending = Array.from(latest.entries()).filter(([, m]) => needsReply(m)).map(([id]) => id);
     let replied = 0;
     for (const userId of pending) {
       if (await replyToThread(admin, userId)) replied++;
+      else if (!askAiConfigured()) continue;
       // Stay well under free-tier requests-per-minute limits.
       if (askAiConfigured()) await new Promise((r) => setTimeout(r, 2500));
     }
@@ -64,4 +71,12 @@ export function sweepUnanswered(opts: { force?: boolean } = {}) {
     sweeping = null;
   });
   return sweeping;
+}
+
+// Retry for one user whose message is still unanswered (AI was busy). Once a minute at most.
+const lastTry = new Map<string, number>();
+export async function retryIfUnanswered(admin: Admin, userId: string) {
+  if (Date.now() - (lastTry.get(userId) || 0) < 60_000) return null;
+  lastTry.set(userId, Date.now());
+  return replyToThread(admin, userId, { seen: true }).catch(() => null);
 }

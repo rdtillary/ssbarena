@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { sweepUnanswered } from '@/lib/ask-server';
-import { askAiConfigured } from '@/lib/ask-ai';
+import { askAiConfigured, askAiStatus, CANNED_REPLY } from '@/lib/ask-ai';
 
 export const runtime = 'nodejs';
 
@@ -56,6 +56,7 @@ export async function GET(req: Request) {
       last_sender: m.sender,
       last_at: m.created_at,
       unread: 0,
+      needs_reply: m.sender === 'user' || CANNED_REPLY.test(m.body),
     };
     if (m.sender === 'user' && !m.read_by_admin) t.unread += 1;
     threads.set(m.user_id, t);
@@ -77,7 +78,7 @@ export async function GET(req: Request) {
     email: emails[t.user_id] || 'unknown',
     name: names[t.user_id] || '',
   }));
-  return NextResponse.json({ threads: list, ai: askAiConfigured() });
+  return NextResponse.json({ threads: list, ai: askAiConfigured(), aiStatus: askAiStatus });
 }
 
 // Reply as the Cadet.
