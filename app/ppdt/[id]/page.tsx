@@ -143,6 +143,7 @@ export default function PPDTSimulatorPage() {
 
   const visitorIdRef = useRef('');
   const recPromiseRef = useRef<Promise<string | null> | null>(null);
+  const recUrlRef = useRef<Promise<string | null> | null>(null); // link of the uploaded recording
 
   const recogRef = useRef<any>(null);
   const recogOnRef = useRef(false);
@@ -360,6 +361,9 @@ export default function PPDTSimulatorPage() {
 
   // Saves every recording on the server under the anonymous visitor ID (guest or signed in).
   const uploadRecording = async (blob: Blob): Promise<string | null> => {
+    let recAudioUrl: string | null = null;
+    let doneUrl: (u: string | null) => void = () => {};
+    recUrlRef.current = new Promise((r) => (doneUrl = r));
     try {
       const fd = new FormData();
       fd.append('audio', blob, `narration.${extOf()}`);
@@ -370,9 +374,12 @@ export default function PPDTSimulatorPage() {
       fd.append('main_action', mainAction);
       const res = await fetch('/api/ppdt/recording', { method: 'POST', body: fd });
       const d = await res.json().catch(() => ({}));
+      if (res.ok && d.audio_url) recAudioUrl = d.audio_url as string;
       return res.ok ? (d.id as string) : null;
     } catch {
       return null;
+    } finally {
+      doneUrl(recAudioUrl);
     }
   };
 
@@ -458,7 +465,11 @@ export default function PPDTSimulatorPage() {
     const user = authData?.user;
     let uploadedAudioUrl: string | null = null;
 
-    if (user && blob) {
+    // The recording was already uploaded once for the admin; reuse that file
+    // rather than storing the same audio twice.
+    const shared = recUrlRef.current ? await recUrlRef.current.catch(() => null) : null;
+    if (user && shared) uploadedAudioUrl = shared;
+    else if (user && blob) {
       const ext = (mimeRef.current || '').includes('mp4') ? 'mp4' : 'webm';
       const filePath = `${user.id}/${Date.now()}-ppdt-${scenario.id}.${ext}`;
       const { error: uploadErr } = await supabase.storage

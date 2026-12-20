@@ -73,7 +73,7 @@ export async function POST(req: Request) {
       .select('id')
       .single();
     if (error || !row) return NextResponse.json({ error: error?.message || 'Could not save.' }, { status: 500 });
-    return NextResponse.json({ id: row.id });
+    return NextResponse.json({ id: row.id, audio_url: audioUrl });
   }
 
   let b: any;
