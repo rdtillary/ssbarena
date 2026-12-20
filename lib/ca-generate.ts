@@ -229,9 +229,10 @@ export type GenerateResult = { day: string; status: string; cards?: number; mess
  * and a day being built is not started twice. force=true rebuilds it (admin only).
  */
 export async function generateCaDay(admin: any, day = istDay(), force = false): Promise<GenerateResult> {
-  const { data: existing } = await admin.from('ca_days').select('status, updated_at, error').eq('day', day).maybeSingle();
+  const { data: existing } = await admin.from('ca_days').select('status, updated_at, error, item_count, quiz').eq('day', day).maybeSingle();
   if (existing && !force) {
-    if (existing.status === 'ready') return { day, status: 'ready', message: 'already made' };
+    if (existing.status === 'ready')
+      return { day, status: 'ready', cards: existing.item_count, message: `already made, quiz has ${Array.isArray(existing.quiz) ? existing.quiz.length : 0} questions` };
     // A run updates updated_at at every step, so a quiet row means the server restarted mid-run.
     const age = Date.now() - Date.parse(existing.updated_at);
     if (existing.status === 'generating' && age < 6 * 60_000)
