@@ -3,6 +3,14 @@
 import React, { useMemo, useState } from 'react';
 import { evaluate, STAGES, type Profile, type Stage, type EntryResult } from '@/lib/attempt-calc';
 
+type Stream = 'pcm' | 'pcb' | 'commerce' | 'arts';
+const STREAMS: [Stream, string][] = [
+  ['pcm', 'Science with Maths (PCM)'],
+  ['pcb', 'Science without Maths (PCB)'],
+  ['commerce', 'Commerce'],
+  ['arts', 'Arts / Humanities'],
+];
+
 const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const fmtM = (d: Date) => d.toLocaleDateString('en-IN', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
@@ -42,15 +50,20 @@ export function AttemptCalculator() {
   const [married, setMarried] = useState(false);
   const [stage, setStage] = useState<Stage>('e3');
   const [degree, setDegree] = useState<Profile['degree']>('other');
-  const [pcm12, setPcm12] = useState(true);
+  const [stream, setStream] = useState<Stream | ''>('');
+  const pcm12 = stream === 'pcm';
   const [jee, setJee] = useState(false);
   const [ncc, setNcc] = useState(false);
   const [done, setDone] = useState(false);
 
   const needsDegreeKind = ['d1', 'd2', 'd3', 'grad'].includes(stage);
+  const future = stage === 'c10';
+  // A BSc with Physics and Maths only counts when 12th had Physics and Maths.
+  const effDegree: Profile['degree'] = degree === 'bscpm' && !pcm12 ? 'other' : degree;
+  const streamLabel = STREAMS.find(([v]) => v === stream)?.[1] ?? '';
   const results = useMemo<EntryResult[]>(
-    () => (done && dob ? evaluate({ dob, female, married, stage, degree, pcm12, ncc, jee }) : []),
-    [done, dob, female, married, stage, degree, pcm12, ncc, jee],
+    () => (done && dob && stream ? evaluate({ dob, female, married, stage, degree: effDegree, pcm12, ncc, jee: pcm12 && jee }) : []),
+    [done, dob, stream, female, married, stage, effDegree, pcm12, ncc, jee],
   );
   const now = results.filter((r) => r.status === 'now');
   const later = results.filter((r) => r.status === 'later');
@@ -69,7 +82,7 @@ export function AttemptCalculator() {
       </section>
 
       <form
-        onSubmit={(e) => { e.preventDefault(); if (dob) setDone(true); }}
+        onSubmit={(e) => { e.preventDefault(); if (dob && stream) setDone(true); }}
         className="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 sm:p-5 space-y-4"
       >
         <div>
@@ -93,6 +106,25 @@ export function AttemptCalculator() {
             {STAGES.map((s) => <option key={s.v} value={s.v}>{s.label}</option>)}
           </select>
         </div>
+        <div>
+          <Label>{future ? 'Stream you will take in Class 11' : 'Your stream in Class 11-12'}</Label>
+          <div className="grid grid-cols-2 gap-2">
+            {STREAMS.map(([v, l]) => (
+              <button
+                key={v} type="button"
+                onClick={() => { setStream(v); if (v !== 'pcm' && degree === 'bscpm') setDegree('other'); setDone(false); }}
+                className={`rounded-xl border px-3 py-2.5 text-sm font-semibold ${
+                  stream === v ? 'border-amber-500 bg-amber-500/15 text-amber-300' : 'border-slate-700 bg-slate-900 text-slate-300'
+                }`}
+              >
+                {l}
+              </button>
+            ))}
+          </div>
+          <p className="text-[11px] text-slate-500 mt-1.5">
+            Navy, Air Force and technical entries need Physics and Maths in 12th. Arts, Commerce and PCB students still have Army entries.
+          </p>
+        </div>
         {needsDegreeKind && (
           <div>
             <Label>Your degree</Label>
@@ -100,18 +132,18 @@ export function AttemptCalculator() {
               value={degree} onChange={(e) => { setDegree(e.target.value as Profile['degree']); setDone(false); }}
               className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2.5 text-white"
             >
-              <option value="bscpm">BSc with Physics and Maths</option>
+              {pcm12 && <option value="bscpm">BSc with Physics and Maths</option>}
               <option value="other">Any other degree (BA, BCom, BSc, BBA, LLB...)</option>
               <option value="eng">Engineering degree (BE / BTech)</option>
             </select>
           </div>
         )}
-        <div className="grid sm:grid-cols-3 gap-4">
-          <div><Label>12th: Physics, Chem, Maths?</Label><Seg value={pcm12} onChange={(v) => { setPcm12(v); setDone(false); }} opts={[[true, 'Yes'], [false, 'No']]} /></div>
-          <div><Label>JEE Main score?</Label><Seg value={jee} onChange={(v) => { setJee(v); setDone(false); }} opts={[[true, 'Yes'], [false, 'No']]} /></div>
+        <div className={`grid gap-4 ${pcm12 ? 'sm:grid-cols-2' : ''}`}>
+          {pcm12 && <div><Label>JEE Main score?</Label><Seg value={jee} onChange={(v) => { setJee(v); setDone(false); }} opts={[[true, 'Yes'], [false, 'No']]} /></div>}
           <div><Label>NCC C certificate?</Label><Seg value={ncc} onChange={(v) => { setNcc(v); setDone(false); }} opts={[[true, 'Yes'], [false, 'No']]} /></div>
         </div>
-        <button type="submit" className="w-full rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 text-base">
+        {!stream && dob && <p className="text-xs text-amber-300">Pick your stream so we only show entries you qualify for.</p>}
+        <button type="submit" disabled={!stream} className="w-full rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black py-3 text-base disabled:opacity-50">
           Show my entries and attempts
         </button>
       </form>
@@ -121,7 +153,7 @@ export function AttemptCalculator() {
           <div className="rounded-2xl border border-amber-500/50 bg-gradient-to-br from-amber-500/10 to-slate-900 p-5">
             <p className="text-3xl font-black text-white">{now.length + later.length} entries open to you</p>
             <p className="text-sm text-slate-300 mt-1">
-              {now.length} in the next 12 months{later.length ? `, ${later.length} more once you qualify or reach the age` : ''}. A chance is one exam cycle you can still apply in.
+              {now.length} in the next 12 months{later.length ? `, ${later.length} more once you qualify or reach the age` : ''}. Worked out for the {streamLabel} stream. A chance is one exam cycle you can still apply in.
             </p>
           </div>
 
