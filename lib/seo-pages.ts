@@ -11,6 +11,7 @@ export const SEO_PAGES = [
   { path: '/oir-question-of-the-day', label: 'OIR question of the day', daily: true },
   { path: '/nda-exam-2027', label: 'NDA 2027 dates and cutoffs', daily: false },
   { path: '/cds-exam-2027', label: 'CDS 2027 dates and cutoffs', daily: false },
+  { path: '/attempt-calculator', label: 'Free SSB attempt calculator', daily: false },
   { path: '/ssb-centres', label: 'SSB centres list', daily: false },
 ] as const;
 

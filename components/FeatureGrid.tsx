@@ -58,6 +58,23 @@ const IconPpdt = () => (
   </svg>
 );
 
+const IconCalc = () => (
+  <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
+    <Defs id="ac" />
+    <circle cx="48" cy="50" r="42" fill="url(#ac-glow)" />
+    <rect x="18" y="12" width="60" height="72" rx="12" fill="url(#ac-slate)" />
+    <rect x="25" y="19" width="46" height="18" rx="6" fill="url(#ac-sky)" />
+    <path d="M32 28h14" stroke="#0C4A6E" strokeWidth="4" strokeLinecap="round" />
+    <circle cx="33" cy="50" r="5" fill="url(#ac-steel)" />
+    <circle cx="48" cy="50" r="5" fill="url(#ac-steel)" />
+    <circle cx="63" cy="50" r="5" fill="url(#ac-steel)" />
+    <circle cx="33" cy="64" r="5" fill="url(#ac-steel)" />
+    <circle cx="48" cy="64" r="5" fill="url(#ac-steel)" />
+    <rect x="57" y="58" width="12" height="20" rx="6" fill="url(#ac-gold)" />
+    <circle cx="33" cy="76" r="0" />
+  </svg>
+);
+
 const IconOir = () => (
   <svg viewBox="0 0 96 96" className="w-full h-full" aria-hidden>
     <Defs id="oi" />
@@ -229,6 +246,7 @@ export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir, onVault }: Pro
   const tiles: Tile[] = [
     { key: 'ppdt', label: 'PPDT', caption: 'Picture · Story · Voice', icon: <IconPpdt />, onClick: onPpdt },
     { key: 'oir', label: 'OIR', caption: '10-min speed drills', icon: <IconOir />, onClick: onOir },
+    { key: 'calc', label: 'Attempt Calculator', caption: 'NDA · CDS · AFCAT · Army', icon: <IconCalc />, href: '/attempt-calculator', badge: 'FREE' },
     { key: 'tat', label: 'TAT', caption: '12 slides · 5 mocks', icon: <IconTat />, onClick: onTat },
     { key: 'wat', label: 'WAT', caption: '60 words · Type or write', icon: <IconWat />, onClick: onWat },
     { key: 'srt', label: 'SRT', caption: '60 situations · 30 min', icon: <IconSrt />, onClick: onSrt },
