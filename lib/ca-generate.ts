@@ -223,11 +223,13 @@ export type GenerateResult = { day: string; status: string; cards?: number; mess
  * and a day being built is not started twice. force=true rebuilds it (admin only).
  */
 export async function generateCaDay(admin: any, day = istDay(), force = false): Promise<GenerateResult> {
-  const { data: existing } = await admin.from('ca_days').select('status, updated_at').eq('day', day).maybeSingle();
+  const { data: existing } = await admin.from('ca_days').select('status, updated_at, error').eq('day', day).maybeSingle();
   if (existing && !force) {
     if (existing.status === 'ready') return { day, status: 'ready', message: 'already made' };
+    // A run updates updated_at at every step, so a quiet row means the server restarted mid-run.
     const age = Date.now() - Date.parse(existing.updated_at);
-    if (existing.status === 'generating' && age < 15 * 60_000) return { day, status: 'generating', message: 'already running' };
+    if (existing.status === 'generating' && age < 6 * 60_000)
+      return { day, status: 'generating', message: `running: ${existing.error || 'starting'} (${Math.round(age / 1000)}s since last step)` };
   }
 
   // Claim the day (a second caller sees "generating" and stops).
@@ -240,8 +242,14 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
     if (error) return { day, status: 'generating', message: 'another run claimed it' };
   }
 
+  // Progress goes in the error column while running, so the cron URL can show where a run is.
+  const step = (note: string) =>
+    admin.from('ca_days').update({ error: note, updated_at: new Date().toISOString() }).eq('day', day).then(() => {}, () => {});
+
   try {
+    await step('reading news feeds');
     const news = await collectNews();
+    await step(`AI writing cards from ${news.length} news items`);
     if (news.length < 20) throw new Error(`Only ${news.length} news items found`);
 
     const list = news.map((n, i) => `[${i + 1}] (${n.hint}; ${n.source}) ${n.title}${n.snippet ? ` — ${n.snippet}` : ''}`).join('\n');
@@ -271,11 +279,20 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
     // Defence first, then the rest in the AI's order.
     picked.sort((a, b) => Number(b.category === 'Defence') - Number(a.category === 'Defence'));
 
+    await step(`finding images for ${picked.length} cards`);
     const usedImages = new Set<string>();
+    const imgs: (Img | null)[] = new Array(picked.length).fill(null);
+    // 3 at a time: quick, and gentle on Wikimedia.
+    for (let i = 0; i < picked.length; i += 3) {
+      const part = await Promise.all(
+        picked.slice(i, i + 3).map((p) => findImage(p.image_query || p.headline, p.category, usedImages).catch(() => null))
+      );
+      part.forEach((img, k) => (imgs[i + k] = img));
+    }
     const rows: any[] = [];
     for (let i = 0; i < picked.length; i++) {
       const p = picked[i];
-      const img = await findImage(p.image_query || p.headline, p.category, usedImages);
+      const img = imgs[i];
       rows.push({
         day,
         position: i + 1,
@@ -291,6 +308,7 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
       });
     }
 
+    await step('AI writing the quiz');
     let quiz: CaQuizQuestion[] = [];
     try {
       const cardsText = rows
