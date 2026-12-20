@@ -107,7 +107,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth, onRe
               <MessageCircle className="w-4 h-4 text-amber-400" /> Ask Anything
             </h2>
             <p className="text-[11px] text-slate-400 mt-0.5">
-              SSB doubts, courses, tests, payments: ask anything, get an instant reply with the link. 24/7.
+              SSB doubts, courses, tests: ask anything. We reply instantly, 24/7.
             </p>
           </div>
           <button onClick={onClose} className="text-slate-400 hover:text-white p-1" aria-label="Close">
