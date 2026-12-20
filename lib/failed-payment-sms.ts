@@ -1,12 +1,15 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 
-// Sends one Fast2SMS message when a Razorpay payment fails, so the buyer
+// Sends one Fast2SMS WhatsApp (or SMS) message when a Razorpay payment fails, so the buyer
 // gets a nudge to retry. Settings (all server-side env vars):
 //   FAST2SMS_API_KEY        required, from Fast2SMS > Dev API
+//   FAST2SMS_WA_MESSAGE_ID  WhatsApp template's Message ID (Fast2SMS > WhatsApp Manager)
+//   FAST2SMS_WA_PHONE_NUMBER_ID  WhatsApp phone number id; with the line above, sends WhatsApp
+//   FAST2SMS_WA_MEDIA_URL   public image/PDF link if the template has a media header
 //   FAST2SMS_ROUTE          'dlt' (DLT template, default when a template id is set) or 'q' (Quick SMS)
 //   FAST2SMS_SENDER_ID      DLT sender id (6 letters), dlt route only
 //   FAST2SMS_TEMPLATE_ID    DLT message/template id from Fast2SMS, dlt route only
-//   FAST2SMS_VARS           dlt variables joined with |, e.g. "{name}|{amount}|{link}"
+//   FAST2SMS_VARS           template variables joined with |, e.g. "{name}|{amount}|{link}"
 //   FAST2SMS_MESSAGE        text for the q route; same {placeholders}
 //   FAILED_PAYMENT_LINK     link to put in {link}; default site /pricing
 // Placeholders: {name} {amount} {product} {link}
@@ -68,30 +71,50 @@ export async function sendFailedPaymentSms(admin: SupabaseClient, payment: any) 
   };
   const fill = (s: string) => s.replace(/\{(\w+)\}/g, (_, k) => vals[k] ?? '');
 
+  const waMessageId = process.env.FAST2SMS_WA_MESSAGE_ID;
+  const waPhoneId = process.env.FAST2SMS_WA_PHONE_NUMBER_ID;
   const templateId = process.env.FAST2SMS_TEMPLATE_ID;
-  const route = process.env.FAST2SMS_ROUTE || (templateId ? 'dlt' : 'q');
-  const body: Record<string, unknown> =
-    route === 'dlt'
-      ? {
-          route: 'dlt',
-          sender_id: process.env.FAST2SMS_SENDER_ID,
-          message: templateId,
-          variables_values: fill(process.env.FAST2SMS_VARS || '{name}|{amount}|{link}'),
-          numbers: phone,
-          flash: 0,
-        }
-      : { route: 'q', message: fill(process.env.FAST2SMS_MESSAGE || DEFAULT_MESSAGE), numbers: phone, flash: 0 };
+
+  let url = 'https://www.fast2sms.com/dev/bulkV2';
+  let init: RequestInit;
+  if (waMessageId && waPhoneId) {
+    // WhatsApp template message (default when the WhatsApp ids are set).
+    const q = new URLSearchParams({
+      message_id: waMessageId,
+      phone_number_id: waPhoneId,
+      numbers: phone,
+      udf1: String(payment.id),
+    });
+    if (process.env.FAST2SMS_VARS) q.set('variables_values', fill(process.env.FAST2SMS_VARS));
+    if (process.env.FAST2SMS_WA_MEDIA_URL) q.set('media_url', process.env.FAST2SMS_WA_MEDIA_URL);
+    url = `https://www.fast2sms.com/dev/whatsapp?${q}`;
+    init = { method: 'GET', headers: { authorization: key } };
+  } else {
+    const route = process.env.FAST2SMS_ROUTE || (templateId ? 'dlt' : 'q');
+    const body =
+      route === 'dlt'
+        ? {
+            route: 'dlt',
+            sender_id: process.env.FAST2SMS_SENDER_ID,
+            message: templateId,
+            variables_values: fill(process.env.FAST2SMS_VARS || '{name}|{amount}|{link}'),
+            numbers: phone,
+            flash: 0,
+          }
+        : { route: 'q', message: fill(process.env.FAST2SMS_MESSAGE || DEFAULT_MESSAGE), numbers: phone, flash: 0 };
+    init = {
+      method: 'POST',
+      headers: { authorization: key, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    };
+  }
 
   let ok = false;
   let reply = '';
   try {
-    const res = await fetch('https://www.fast2sms.com/dev/bulkV2', {
-      method: 'POST',
-      headers: { authorization: key, 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-    });
+    const res = await fetch(url, init);
     reply = (await res.text()).slice(0, 500);
-    ok = res.ok && /"return"\s*:\s*true/.test(reply);
+    ok = res.ok && !/"return"\s*:\s*false/.test(reply);
   } catch (e: any) {
     reply = String(e?.message || e).slice(0, 500);
   }
