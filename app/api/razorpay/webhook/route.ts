@@ -6,6 +6,7 @@ import { recordCommission } from '@/lib/referral';
 import { grantExam } from '@/lib/exam-server';
 import { grantPack } from '@/lib/pack-server';
 import { applyBatchPayment } from '@/lib/institute-server';
+import { sendFailedPaymentSms } from '@/lib/failed-payment-sms';
 
 export const runtime = 'nodejs';
 
@@ -36,6 +37,16 @@ export async function POST(req: Request) {
 
   const event = JSON.parse(rawBody);
   const admin = createAdminSupabase();
+
+  // Failed payment: text the buyer through Fast2SMS so they retry.
+  if (event.event === 'payment.failed') {
+    try {
+      await sendFailedPaymentSms(admin, event.payload?.payment?.entity);
+    } catch (e) {
+      console.error('failed-payment sms', e);
+    }
+    return NextResponse.json({ received: true });
+  }
 
   // One-time orders (kept for any older checkout).
   if (event.event === 'payment.captured') {
