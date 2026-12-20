@@ -10,14 +10,39 @@ interface Msg {
   created_at: string;
 }
 
+// Turns https:// links in a message into tappable links.
+function Linkified({ text, mine }: { text: string; mine: boolean }) {
+  const parts = text.split(/(https?:\/\/[^\s)]+)/g);
+  return (
+    <p className="whitespace-pre-wrap break-words">
+      {parts.map((part, i) =>
+        /^https?:\/\//.test(part) ? (
+          <a
+            key={i}
+            href={part}
+            target={part.includes('ssbarena') ? '_self' : '_blank'}
+            rel="noopener noreferrer"
+            className={`underline font-bold ${mine ? 'text-slate-950' : 'text-amber-400'}`}
+          >
+            {part.replace(/^https?:\/\/(www\.)?/, '')}
+          </a>
+        ) : (
+          <React.Fragment key={i}>{part}</React.Fragment>
+        )
+      )}
+    </p>
+  );
+}
+
 interface Props {
   open: boolean;
   onClose: () => void;
   signedIn: boolean;
   onRequireAuth: () => void;
+  onRead?: () => void;
 }
 
-export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Props) {
+export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth, onRead }: Props) {
   const [messages, setMessages] = useState<Msg[]>([]);
   const [text, setText] = useState('');
   const [sending, setSending] = useState(false);
@@ -30,8 +55,9 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
       if (!res.ok) return;
       const data = await res.json();
       setMessages(data.messages || []);
+      onRead?.();
     } catch {}
-  }, []);
+  }, [onRead]);
 
   useEffect(() => {
     if (!open || !signedIn) return;
@@ -42,7 +68,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
 
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: 'smooth' });
-  }, [messages.length, open]);
+  }, [messages.length, open, sending]);
 
   if (!open) return null;
 
@@ -52,6 +78,8 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
     if (!body || sending) return;
     setSending(true);
     setError('');
+    setText('');
+    setMessages((m) => [...m, { id: -Date.now(), sender: 'user', body, created_at: new Date().toISOString() }]);
     try {
       const res = await fetch('/api/contact/messages', {
         method: 'POST',
@@ -60,9 +88,10 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || 'Could not send.');
-      setMessages((m) => [...m, data.message]);
-      setText('');
+      setMessages((m) => [...m.filter((x) => x.id > 0), data.message, ...(data.reply ? [data.reply] : [])]);
     } catch (err: any) {
+      setMessages((m) => m.filter((x) => x.id > 0));
+      setText(body);
       setError(err.message || 'Could not send.');
     } finally {
       setSending(false);
@@ -75,10 +104,10 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
         <div className="flex items-center justify-between p-4 border-b border-slate-800">
           <div>
             <h2 className="text-base font-black text-white flex items-center gap-2">
-              <MessageCircle className="w-4 h-4 text-amber-400" /> Ask a Recommended Cadet
+              <MessageCircle className="w-4 h-4 text-amber-400" /> Ask Anything
             </h2>
             <p className="text-[11px] text-slate-400 mt-0.5">
-              Doubts about SSB, PPDT or OIR? Message directly. Replies appear here.
+              SSB doubts, courses, tests, payments: ask anything, get an instant reply with the link. 24/7.
             </p>
           </div>
           <button onClick={onClose} className="text-slate-400 hover:text-white p-1" aria-label="Close">
@@ -88,7 +117,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
 
         {!signedIn ? (
           <div className="p-6 text-center space-y-3">
-            <p className="text-sm text-slate-300">Sign in so the cadet can reply to you.</p>
+            <p className="text-sm text-slate-300">Sign in so we can reply to you.</p>
             <button
               onClick={() => {
                 onClose();
@@ -96,7 +125,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
               }}
               className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm"
             >
-              Sign In to Message
+              Sign In to Ask
             </button>
           </div>
         ) : (
@@ -104,7 +133,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
             <div className="flex-1 overflow-y-auto p-4 space-y-2.5 min-h-[220px]">
               {messages.length === 0 && (
                 <p className="text-xs text-slate-500 text-center mt-8">
-                  No messages yet. Say hello to a recommended cadet!
+                  Ask anything, e.g. &quot;I want the English course&quot; or &quot;How do I prepare for PPDT?&quot;
                 </p>
               )}
               {messages.map((m) => {
@@ -118,12 +147,17 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
                           : 'bg-slate-800 text-slate-100 rounded-bl-sm'
                       }`}
                     >
-                      {!mine && <p className="text-[10px] font-black text-amber-400 mb-0.5">Cadet</p>}
-                      <p className="whitespace-pre-wrap break-words">{m.body}</p>
+                      {!mine && <p className="text-[10px] font-black text-amber-400 mb-0.5">SSB Arena</p>}
+                      <Linkified text={m.body} mine={mine} />
                     </div>
                   </div>
                 );
               })}
+              {sending && (
+                <div className="flex justify-start">
+                  <div className="px-3 py-2 rounded-2xl rounded-bl-sm bg-slate-800 text-slate-400 text-xs">Typing…</div>
+                </div>
+              )}
               <div ref={endRef} />
             </div>
 
@@ -141,7 +175,7 @@ export function ContactCadetModal({ open, onClose, signedIn, onRequireAuth }: Pr
                       send(e as any);
                     }
                   }}
-                  placeholder="Type your message..."
+                  placeholder="Ask anything..."
                   className="flex-1 px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white resize-none"
                 />
                 <button

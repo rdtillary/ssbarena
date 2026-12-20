@@ -1,19 +1,30 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
+import { replyToThread } from '@/lib/ask-server';
 
 export const runtime = 'nodejs';
 
 const MAX_LEN = 1000;
 const MAX_PER_MINUTE = 5;
 
-// The signed-in aspirant's own conversation with the Cadet.
-export async function GET() {
+// The signed-in aspirant's own "Ask Anything" conversation.
+// GET ?count=1 -> just the number of unread replies (does not mark them read).
+export async function GET(req: Request) {
   const supabase = createServerSupabase();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth?.user) return NextResponse.json({ error: 'Please sign in first' }, { status: 401 });
 
   const admin = createAdminSupabase();
+  if (new URL(req.url).searchParams.get('count')) {
+    const { count } = await admin
+      .from('candidate_messages')
+      .select('id', { count: 'exact', head: true })
+      .eq('user_id', auth.user.id)
+      .eq('sender', 'cadet')
+      .eq('read_by_user', false);
+    return NextResponse.json({ unread: count || 0 });
+  }
   const { data, error } = await admin
     .from('candidate_messages')
     .select('id, sender, body, created_at')
@@ -69,5 +80,8 @@ export async function POST(req: Request) {
     .select('id, sender, body, created_at')
     .single();
   if (error) return NextResponse.json({ error: error.message }, { status: 400 });
-  return NextResponse.json({ message: data });
+
+  // Instant answer (AI with links, or the link list if the AI is unavailable).
+  const reply = await replyToThread(admin, auth.user.id, { seen: true }).catch(() => null);
+  return NextResponse.json({ message: data, reply });
 }

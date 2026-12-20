@@ -1,11 +1,12 @@
 'use client';
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { Inbox, Send, ArrowLeft } from 'lucide-react';
+import { Inbox, Send, ArrowLeft, Bot } from 'lucide-react';
 
 interface Thread {
   user_id: string;
   email: string;
+  name?: string;
   last_body: string;
   last_sender: 'user' | 'cadet';
   last_at: string;
@@ -25,12 +26,20 @@ export function AdminInbox() {
   const [reply, setReply] = useState('');
   const [sending, setSending] = useState(false);
   const [error, setError] = useState('');
+  const [ai, setAi] = useState<boolean | null>(null);
+  const [sweepMsg, setSweepMsg] = useState('');
+  const [sweepBusy, setSweepBusy] = useState(false);
+  const [filter, setFilter] = useState('');
   const endRef = useRef<HTMLDivElement | null>(null);
 
   const loadThreads = useCallback(async () => {
     try {
       const res = await fetch('/api/admin/messages', { cache: 'no-store' });
-      if (res.ok) setThreads((await res.json()).threads || []);
+      if (res.ok) {
+        const data = await res.json();
+        setThreads(data.threads || []);
+        setAi(Boolean(data.ai));
+      }
     } catch {}
   }, []);
 
@@ -87,11 +96,32 @@ export function AdminInbox() {
   };
 
   const totalUnread = threads.reduce((n, t) => n + t.unread, 0);
+  const waiting = threads.filter((t) => t.last_sender === 'user').length;
+  const q = filter.trim().toLowerCase();
+  const shown = q
+    ? threads.filter((t) => `${t.email} ${t.name || ''} ${t.last_body}`.toLowerCase().includes(q))
+    : threads;
+
+  const sweep = async () => {
+    setSweepBusy(true);
+    setSweepMsg('Replying to every unanswered chat. This can take a few minutes...');
+    try {
+      const res = await fetch('/api/admin/messages/sweep', { method: 'POST' });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || 'Failed');
+      setSweepMsg(`Replied to ${data.replied} of ${data.pending} unanswered chats${data.ai ? ' with AI' : ' (link replies: no AI key set)'}.`);
+      loadThreads();
+    } catch (err: any) {
+      setSweepMsg(err.message || 'Failed');
+    } finally {
+      setSweepBusy(false);
+    }
+  };
 
   return (
     <section className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-3.5">
       <h2 className="text-base font-black text-white flex items-center gap-2">
-        <Inbox className="w-4 h-4 text-amber-400" /> Cadet Inbox
+        <Inbox className="w-4 h-4 text-amber-400" /> Ask Anything chats ({threads.length})
         {totalUnread > 0 && (
           <span className="px-2 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-black">
             {totalUnread} new
@@ -99,10 +129,32 @@ export function AdminInbox() {
         )}
       </h2>
 
+      <div className="flex flex-wrap items-center gap-2 text-[11px]">
+        <span className={`flex items-center gap-1 px-2 py-1 rounded-full font-bold ${ai ? 'bg-emerald-500/15 text-emerald-300' : 'bg-slate-800 text-slate-400'}`}>
+          <Bot className="w-3.5 h-3.5" /> {ai === null ? '...' : ai ? 'AI auto-reply on' : 'AI key not set: replies with links only'}
+        </span>
+        <span className="text-slate-400">{waiting} waiting for a reply</span>
+        <button
+          type="button"
+          onClick={sweep}
+          disabled={sweepBusy || waiting === 0}
+          className="ml-auto px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-black disabled:opacity-40"
+        >
+          {sweepBusy ? 'Replying...' : 'AI reply to all unanswered'}
+        </button>
+      </div>
+      {sweepMsg && <p className="text-[11px] text-slate-300">{sweepMsg}</p>}
+
       {!active ? (
         <div className="space-y-2">
+          <input
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+            placeholder="Search email, name or message"
+            className="w-full px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs text-white"
+          />
           {threads.length === 0 && <p className="text-xs text-slate-400">No messages yet.</p>}
-          {threads.map((t) => (
+          {shown.map((t) => (
             <button
               key={t.user_id}
               type="button"
@@ -110,9 +162,12 @@ export function AdminInbox() {
               className="w-full text-left p-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-amber-500/50 flex items-center justify-between gap-3"
             >
               <div className="min-w-0">
-                <p className="text-xs font-bold text-white truncate">{t.email}</p>
+                <p className="text-xs font-bold text-white truncate">
+                  {t.name ? `${t.name} · ` : ''}
+                  {t.email}
+                </p>
                 <p className="text-[11px] text-slate-400 truncate">
-                  {t.last_sender === 'cadet' ? 'You: ' : ''}
+                  {t.last_sender === 'cadet' ? 'Reply: ' : ''}
                   {t.last_body}
                 </p>
               </div>
@@ -136,7 +191,10 @@ export function AdminInbox() {
           >
             <ArrowLeft className="w-4 h-4" /> All conversations
           </button>
-          <p className="text-xs font-bold text-amber-400">{active.email}</p>
+          <p className="text-xs font-bold text-amber-400">
+            {active.name ? `${active.name} · ` : ''}
+            {active.email}
+          </p>
 
           <div className="max-h-80 overflow-y-auto space-y-2 p-3 rounded-xl bg-slate-950 border border-slate-800">
             {messages.map((m) => {
@@ -167,7 +225,7 @@ export function AdminInbox() {
                 maxLength={1000}
                 value={reply}
                 onChange={(e) => setReply(e.target.value)}
-                placeholder="Reply as Cadet..."
+                placeholder="Reply yourself (shows as SSB Arena)..."
                 className="flex-1 px-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white resize-none"
               />
               <button

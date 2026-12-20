@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
+import { sweepUnanswered } from '@/lib/ask-server';
+import { askAiConfigured } from '@/lib/ask-ai';
 
 export const runtime = 'nodejs';
 
@@ -30,15 +32,24 @@ export async function GET(req: Request) {
     return NextResponse.json({ messages: data || [] });
   }
 
-  const { data, error } = await admin
-    .from('candidate_messages')
-    .select('user_id, sender, body, created_at, read_by_admin')
-    .order('created_at', { ascending: false })
-    .limit(1000);
-  if (error) return NextResponse.json({ error: error.message }, { status: 400 });
+  // Every conversation, not just the latest 1000 messages.
+  const data: any[] = [];
+  for (let page = 0; page < 20; page++) {
+    const { data: rows, error } = await admin
+      .from('candidate_messages')
+      .select('user_id, sender, body, created_at, read_by_admin')
+      .order('created_at', { ascending: false })
+      .range(page * 1000, page * 1000 + 999);
+    if (error) return NextResponse.json({ error: error.message }, { status: 400 });
+    data.push(...(rows || []));
+    if (!rows || rows.length < 1000) break;
+  }
+
+  // Answer any chat the AI missed (at most every 10 minutes, in the background).
+  if (askAiConfigured()) sweepUnanswered().catch(() => {});
 
   const threads = new Map<string, any>();
-  for (const m of data || []) {
+  for (const m of data) {
     const t = threads.get(m.user_id) || {
       user_id: m.user_id,
       last_body: m.body,
@@ -52,13 +63,21 @@ export async function GET(req: Request) {
 
   const ids = Array.from(threads.keys());
   const emails: Record<string, string> = {};
-  if (ids.length) {
-    const { data: profiles } = await admin.from('profiles').select('id, email').in('id', ids);
-    (profiles || []).forEach((p: any) => (emails[p.id] = p.email));
+  const names: Record<string, string> = {};
+  for (let i = 0; i < ids.length; i += 200) {
+    const { data: profiles } = await admin.from('profiles').select('id, email, full_name').in('id', ids.slice(i, i + 200));
+    (profiles || []).forEach((p: any) => {
+      emails[p.id] = p.email;
+      names[p.id] = p.full_name || '';
+    });
   }
 
-  const list = Array.from(threads.values()).map((t) => ({ ...t, email: emails[t.user_id] || 'unknown' }));
-  return NextResponse.json({ threads: list });
+  const list = Array.from(threads.values()).map((t) => ({
+    ...t,
+    email: emails[t.user_id] || 'unknown',
+    name: names[t.user_id] || '',
+  }));
+  return NextResponse.json({ threads: list, ai: askAiConfigured() });
 }
 
 // Reply as the Cadet.
