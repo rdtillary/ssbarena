@@ -5,18 +5,27 @@ import type { SupabaseClient } from '@supabase/supabase-js';
  * Recordings (PPDT narration, lecturette) go to Cloudflare R2 when it is set up, so they
  * no longer fill Supabase's 1 GB storage or use its egress. R2 has no egress fees.
  *
- * Env on the server (all five needed; without them recordings keep going to Supabase):
- *   R2_ACCOUNT_ID         Cloudflare account id
+ * Works with any S3-compatible store (Cloudflare R2, Backblaze B2, ...).
+ *
+ * Env on the server (without them recordings keep going to Supabase):
+ *   R2_ENDPOINT           S3 endpoint host, e.g. s3.us-east-005.backblazeb2.com (B2).
+ *                         Optional for R2: built from R2_ACCOUNT_ID when not set.
+ *   R2_REGION             signing region, e.g. us-east-005 (B2). Default "auto" (R2).
+ *   R2_ACCOUNT_ID         Cloudflare account id (only for R2 without R2_ENDPOINT)
  *   R2_ACCESS_KEY_ID      R2 API token: Access Key ID (Object Read & Write on the bucket)
  *   R2_SECRET_ACCESS_KEY  R2 API token: Secret Access Key
  *   R2_BUCKET             bucket name, e.g. ssbarena-audio
- *   R2_PUBLIC_URL         the bucket's public address, e.g. https://pub-xxxx.r2.dev or https://audio.example.com
+ *   R2_PUBLIC_URL         the bucket's public address, e.g. https://pub-xxxx.r2.dev,
+ *                         or https://f005.backblazeb2.com/file/<bucket> for a public B2 bucket
  *
  * Files saved earlier stay in Supabase and keep working; their links are unchanged.
  */
 
 const env = () => ({
-  account: process.env.R2_ACCOUNT_ID || '',
+  endpoint: (process.env.R2_ENDPOINT || '')
+    .replace(/^https?:\/\//, '')
+    .replace(/\/+$/, '') || (process.env.R2_ACCOUNT_ID ? `${process.env.R2_ACCOUNT_ID}.r2.cloudflarestorage.com` : ''),
+  region: process.env.R2_REGION || 'auto',
   keyId: process.env.R2_ACCESS_KEY_ID || '',
   secret: process.env.R2_SECRET_ACCESS_KEY || '',
   bucket: process.env.R2_BUCKET || '',
@@ -25,17 +34,17 @@ const env = () => ({
 
 export const r2Configured = () => {
   const e = env();
-  return Boolean(e.account && e.keyId && e.secret && e.bucket && e.publicUrl);
+  return Boolean(e.endpoint && e.keyId && e.secret && e.bucket && e.publicUrl);
 };
 
 const sha256 = (data: string | Buffer) => crypto.createHash('sha256').update(data).digest('hex');
 const hmac = (key: crypto.BinaryLike, data: string) => crypto.createHmac('sha256', key).update(data).digest();
 const encodeKey = (key: string) => key.split('/').map((p) => encodeURIComponent(p)).join('/');
 
-/** One signed S3-API request to R2 (AWS Signature V4, region "auto"). */
+/** One signed S3-API request (AWS Signature V4, path-style). */
 async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, contentType?: string) {
   const e = env();
-  const host = `${e.account}.r2.cloudflarestorage.com`;
+  const host = e.endpoint;
   const path = `/${e.bucket}/${encodeKey(key)}`;
   const now = new Date();
   const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, ''); // 20261221T071000Z
@@ -57,9 +66,9 @@ async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, c
     names.join(';'),
     payloadHash,
   ].join('\n');
-  const scope = `${day}/auto/s3/aws4_request`;
+  const scope = `${day}/${e.region}/s3/aws4_request`;
   const toSign = ['AWS4-HMAC-SHA256', amzDate, scope, sha256(canonical)].join('\n');
-  const kSigning = hmac(hmac(hmac(hmac(`AWS4${e.secret}`, day), 'auto'), 's3'), 'aws4_request');
+  const kSigning = hmac(hmac(hmac(hmac(`AWS4${e.secret}`, day), e.region), 's3'), 'aws4_request');
   const signature = crypto.createHmac('sha256', kSigning).update(toSign).digest('hex');
 
   const { host: _host, ...sendHeaders } = headers;
