@@ -1,0 +1,143 @@
+/**
+ * Gemini as the backup AI whenever Groq fails (busy, out of quota, down or retired model).
+ *
+ * Keys: GEMINI_API_KEYS on the server, comma-separated, used in order; the next key is tried
+ * when one hits its limit. GEMINI_API_KEY / GOOGLE_API_KEY are also picked up.
+ * Models: GEMINI_MODELS (comma-separated) or the defaults below; if Google retires them,
+ * the models the key currently offers are looked up and used instead.
+ */
+
+const BASE = 'https://generativelanguage.googleapis.com/v1beta';
+const DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+
+const clean = (k: string) => k.replace(/^\s*[A-Z_]+\s*=\s*/, '').replace(/^["'\s]+|["'\s]+$/g, '');
+
+export function geminiKeys(): string[] {
+  const raw = [process.env.GEMINI_API_KEYS, process.env.GEMINI_API_KEY, process.env.GOOGLE_API_KEY]
+    .filter(Boolean)
+    .join(',');
+  return Array.from(new Set(raw.split(/[,\s]+/).map(clean).filter((k) => k.length > 20)));
+}
+
+export const hasGemini = () => geminiKeys().length > 0;
+
+function envModels(): string[] {
+  const list = (process.env.GEMINI_MODELS || '').split(',').map((m) => m.trim()).filter(Boolean);
+  return list.length ? list : DEFAULT_MODELS;
+}
+
+// Models this key can use right now, used only after a default model is refused as unknown.
+let discovered: string[] | null = null;
+async function discoverModels(key: string): Promise<string[]> {
+  if (discovered) return discovered;
+  try {
+    const res = await fetch(`${BASE}/models?pageSize=200&key=${key}`, { signal: AbortSignal.timeout(10_000) });
+    if (!res.ok) return [];
+    const data = await res.json();
+    const ids: string[] = (data?.models || [])
+      .filter((m: any) => (m.supportedGenerationMethods || []).includes('generateContent'))
+      .map((m: any) => String(m.name).replace(/^models\//, ''))
+      .filter((id: string) => /flash/i.test(id) && !/image|tts|live|audio-dialog|thinking-exp|embedding/i.test(id));
+    const rank = (id: string) => (/lite/i.test(id) ? 1 : 0) + (/preview|exp/i.test(id) ? 0.5 : 0);
+    discovered = ids.sort((a, b) => rank(a) - rank(b)).slice(0, 4);
+    return discovered;
+  } catch {
+    return [];
+  }
+}
+
+type Part = { text: string } | { inlineData: { mimeType: string; data: string } };
+
+/** One request through every key and model until one answers. Throws the last error. */
+async function generate(system: string, parts: Part[], opts: { json?: boolean; temperature?: number; timeoutMs?: number } = {}) {
+  const keys = geminiKeys();
+  if (!keys.length) throw new Error('No Gemini backup key on the server (GEMINI_API_KEYS).');
+  let lastError = 'Gemini backup failed.';
+  for (const key of keys) {
+    const models = [...envModels()];
+    const tried = new Set<string>();
+    for (let i = 0; i < models.length && tried.size < 6; i++) {
+      const model = models[i];
+      if (tried.has(model)) continue;
+      tried.add(model);
+      let res: Response;
+      try {
+        res = await fetch(`${BASE}/models/${model}:generateContent?key=${key}`, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: system }] },
+            contents: [{ role: 'user', parts }],
+            generationConfig: {
+              temperature: opts.temperature ?? 0.3,
+              ...(opts.json ? { responseMimeType: 'application/json' } : {}),
+            },
+          }),
+          signal: AbortSignal.timeout(opts.timeoutMs ?? 60_000),
+        });
+      } catch (e: any) {
+        lastError = `Gemini ${model}: ${e?.name === 'TimeoutError' ? 'timed out' : 'unreachable'}`;
+        console.error('[gemini-backup]', lastError);
+        continue;
+      }
+      if (res.ok) {
+        const data = await res.json();
+        const text = (data?.candidates?.[0]?.content?.parts || []).map((p: any) => p.text || '').join('');
+        if (text.trim()) return text;
+        lastError = `Gemini ${model}: empty answer`;
+        continue;
+      }
+      const body = (await res.text().catch(() => '')).slice(0, 300);
+      lastError = `Gemini ${model} (${res.status}): ${body}`;
+      console.error('[gemini-backup]', lastError);
+      if (res.status === 429 || res.status === 401 || res.status === 403) break; // this key is used up or bad: next key
+      if (res.status === 404 || res.status === 400) {
+        for (const m of await discoverModels(key)) if (!models.includes(m)) models.push(m);
+      }
+    }
+  }
+  throw new Error(lastError);
+}
+
+/** Chat-style request; returns the model's text (JSON when json is true). */
+export function geminiText(system: string, user: string, opts: { json?: boolean; temperature?: number } = {}) {
+  return generate(system, [{ text: user }], opts);
+}
+
+const STT_SYSTEM = `You transcribe English speech (Indian accent, sometimes mixed with Hindi words) for a speaking test.
+Write EXACTLY what is said, word for word. Keep every filler (uh, um, umm, er, hmm) and every repeated or broken word ("the- the", "he, he"). Do not correct grammar, do not summarise, do not add words.
+Give each word its start and end time in seconds from the beginning of the recording, as accurately as you can; leave gaps where the speaker is silent.
+If there is no speech, return an empty list.
+Return ONLY JSON: {"words":[{"word":"...","start":0.0,"end":0.0}]}`;
+
+/**
+ * Speech-to-text backup. Returns the same shape the Whisper code reads:
+ * { text, words: [{ word, start, end }], segments: [] }. Word times are Gemini's estimate.
+ */
+export async function geminiTranscribe(file: File) {
+  const mimeType = (file.type || 'audio/webm').split(';')[0];
+  const data = Buffer.from(await file.arrayBuffer()).toString('base64');
+  const raw = await generate(
+    STT_SYSTEM,
+    [{ inlineData: { mimeType, data } }, { text: 'Transcribe this recording.' }],
+    { json: true, temperature: 0, timeoutMs: 90_000 }
+  );
+  const cleaned = raw.replace(/```json|```/g, '').trim();
+  let parsed: any = {};
+  try {
+    parsed = JSON.parse(cleaned.slice(cleaned.indexOf('{'), cleaned.lastIndexOf('}') + 1));
+  } catch {
+    parsed = { text: cleaned };
+  }
+  let words: { word: string; start: number; end: number }[] = (Array.isArray(parsed.words) ? parsed.words : [])
+    .map((w: any) => ({ word: ` ${String(w?.word ?? '').trim()}`, start: Number(w?.start), end: Number(w?.end) }))
+    .filter((w: any) => w.word.trim());
+
+  // No usable times: spread the words evenly (about 2.5 words a second) so counts still work.
+  const timed = words.length > 0 && words.every((w, i) => Number.isFinite(w.start) && Number.isFinite(w.end) && w.end >= w.start && (i === 0 || w.start >= words[i - 1].start));
+  if (!timed) {
+    const list = words.length ? words.map((w) => w.word.trim()) : String(parsed.text || '').split(/\s+/).filter(Boolean);
+    words = list.map((w, i) => ({ word: ` ${w}`, start: i * 0.4, end: i * 0.4 + 0.35 }));
+  }
+  return { text: words.map((w) => w.word.trim()).join(' '), words, segments: [] as any[], provider: 'gemini' };
+}

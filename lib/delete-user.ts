@@ -1,5 +1,6 @@
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { getRazorpay } from '@/lib/razorpay-sub';
+import { deleteFromR2, r2KeyOf } from '@/lib/r2';
 
 const BUCKET = 'narration-audio';
 
@@ -34,6 +35,7 @@ export async function deleteUserCompletely(userId: string): Promise<{ error: str
 
   // 2) Delete their audio files from storage.
   const paths = new Set<string>();
+  const r2Keys = new Set<string>();
   for (const [table, col] of [
     ['ppdt_recordings', 'audio_url'],
     ['lecturette_attempts', 'audio_url'],
@@ -41,7 +43,9 @@ export async function deleteUserCompletely(userId: string): Promise<{ error: str
   ] as const) {
     const { data } = await admin.from(table).select(col).eq('user_id', userId).limit(10000);
     (data || []).forEach((r: any) => {
-      const p = pathOf(r[col]);
+      const k = r2KeyOf(r[col]);
+      if (k) r2Keys.add(k);
+      const p = k ? null : pathOf(r[col]);
       if (p) paths.add(p);
     });
   }
@@ -50,6 +54,9 @@ export async function deleteUserCompletely(userId: string): Promise<{ error: str
     const { error } = await admin.storage.from(BUCKET).remove(all.slice(i, i + 100));
     if (error) notes.push(`Some audio files could not be removed: ${error.message}`);
   }
+
+  const r2Failed = await deleteFromR2(Array.from(r2Keys));
+  if (r2Failed) notes.push(`${r2Failed} audio files could not be removed from Cloudflare R2.`);
 
   // 3) Delete rows that do not cascade automatically, plus a safety pass over the rest.
   for (const table of [

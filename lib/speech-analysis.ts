@@ -1,4 +1,5 @@
 import type { TranscriptToken } from '@/lib/types';
+import { geminiTranscribe, hasGemini } from '@/lib/gemini-backup';
 
 const GROQ = 'https://api.groq.com/openai/v1';
 const STT_MODEL = process.env.GROQ_STT_MODEL || 'whisper-large-v3-turbo';
@@ -25,7 +26,30 @@ function retryAfterMs(res: Response) {
   return Number.isFinite(n) ? n * 1000 : 5000;
 }
 
-export async function transcribe(file: File, apiKey: string, prompt: string = STT_PROMPT) {
+/** True when at least one speech-to-text service (Groq, or the Gemini backup) has a key. */
+export const sttConfigured = () => Boolean(process.env.GROQ_API_KEY) || hasGemini();
+
+/** Groq Whisper first; when it fails for any reason, the Gemini backup keys transcribe instead. */
+export async function transcribe(file: File, apiKey: string | undefined, prompt: string = STT_PROMPT) {
+  let groqError: any = null;
+  if (apiKey) {
+    try {
+      return await transcribeGroq(file, apiKey, prompt);
+    } catch (e) {
+      groqError = e;
+    }
+  }
+  if (hasGemini()) {
+    try {
+      return await geminiTranscribe(file);
+    } catch (e) {
+      console.error('Gemini STT backup failed', e);
+    }
+  }
+  throw groqError || new Error('The speech service could not be reached. Press Retry.');
+}
+
+async function transcribeGroq(file: File, apiKey: string, prompt: string) {
   const send = (model: string) => {
     const fd = new FormData();
     fd.append('file', file, file.name || 'narration.webm');
@@ -56,7 +80,7 @@ export async function transcribe(file: File, apiKey: string, prompt: string = ST
       shortestWait = Math.min(shortestWait, retryAfterMs(res));
     }
     // Every model is rate-limited. If the limit clears within a few seconds, wait and try once more.
-    if (round === 0 && shortestWait <= MAX_WAIT_MS) await sleep(shortestWait + 300);
+    if (round === 0 && !hasGemini() && shortestWait <= MAX_WAIT_MS) await sleep(shortestWait + 300);
     else break;
   }
   if (shortestWait === Infinity) throw new Error('The speech service could not be reached. Press Retry.');

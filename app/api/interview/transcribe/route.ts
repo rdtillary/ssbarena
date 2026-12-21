@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { interviewUser } from '@/lib/interview-server';
-import { flat, STT_PROMPT, transcribe } from '@/lib/speech-analysis';
+import { flat, STT_PROMPT, sttConfigured, transcribe } from '@/lib/speech-analysis';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -10,7 +10,7 @@ const MAX_BYTES = 12 * 1024 * 1024;
 // Turns one spoken interview answer into text.
 export async function POST(req: Request) {
   const apiKey = process.env.GROQ_API_KEY;
-  if (!apiKey) return NextResponse.json({ error: 'Voice answers are not set up yet. Please type your answer.' }, { status: 503 });
+  if (!sttConfigured()) return NextResponse.json({ error: 'Voice answers are not set up yet. Please type your answer.' }, { status: 503 });
   const { user } = await interviewUser();
   if (!user) return NextResponse.json({ error: 'Please sign in first.' }, { status: 401 });
 

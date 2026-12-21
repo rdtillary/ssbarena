@@ -2,7 +2,8 @@ import { NextResponse } from 'next/server';
 import type { EvaluationResult, RecommendationLevel, TranscriptToken } from '@/lib/types';
 import { OLQS } from '@/lib/olq';
 import { generateOlqReport } from '@/lib/olq-ai';
-import { transcribe } from '@/lib/speech-analysis';
+import { sttConfigured, transcribe } from '@/lib/speech-analysis';
+import { groqThenGemini, parseJsonReply } from '@/lib/llm-json';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -198,37 +199,10 @@ Return ONLY valid JSON in exactly this shape (use the OLQ names exactly as writt
     transcript: input.transcript,
   });
 
-  // Each Groq model has its own free-tier limit, so fall back to a lighter model when the main one is full.
-  const ask = (model: string) =>
-    fetch(`${GROQ}/chat/completions`, {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model,
-        temperature: 0.2,
-        response_format: { type: 'json_object' },
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: user },
-        ],
-      }),
-    });
-  let res = await ask(LLM_MODEL);
-  if (res.status === 429 && LLM_MODEL !== LLM_FALLBACK) {
-    console.error('Groq LLM 429 on', LLM_MODEL, '- trying', LLM_FALLBACK);
-    res = await ask(LLM_FALLBACK);
-  }
-  if (!res.ok) {
-    const body = await res.text().catch(() => '');
-    console.error('Groq LLM error', res.status, body);
-    throw new Error(
-      res.status === 429
-        ? 'The assessment service is busy. Wait a few seconds and press Retry.'
-        : `Assessment failed (${res.status}).`
-    );
-  }
-  const data = await res.json();
-  const parsed = JSON.parse(data.choices?.[0]?.message?.content || '{}');
+  // Each Groq model has its own free-tier limit: main model, lighter model, then the Gemini backup keys.
+  const parsed = parseJsonReply(
+    await groqThenGemini({ system, user, models: [LLM_MODEL, LLM_FALLBACK], temperature: 0.2 })
+  );
   const dim = (v: unknown) => clamp(Math.round(Number(v) || 0), 0, 10);
   const list = (v: unknown) =>
     Array.isArray(v) ? v.filter((s) => typeof s === 'string' && s.trim()).slice(0, 3).map(String) : [];
@@ -285,8 +259,8 @@ Return ONLY valid JSON in exactly this shape (use the OLQ names exactly as writt
 }
 
 export async function POST(req: Request) {
-  const apiKey = process.env.GROQ_API_KEY;
-  if (!apiKey) {
+  const apiKey = process.env.GROQ_API_KEY || '';
+  if (!sttConfigured()) {
     return NextResponse.json(
       { error: 'Assessment is not set up yet. Add GROQ_API_KEY in the server environment.' },
       { status: 503 }

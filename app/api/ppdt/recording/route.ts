@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
+import { saveRecording } from '@/lib/r2';
 
 export const runtime = 'nodejs';
 
@@ -52,12 +53,8 @@ export async function POST(req: Request) {
     const ext = baseType.includes('mp4') ? 'mp4' : baseType.includes('ogg') ? 'ogg' : 'webm';
     const path = `guest/${visitor}/${Date.now()}-${Math.random().toString(36).slice(2, 7)}.${ext}`;
 
-    let audioUrl: string | null = null;
-    const up = await admin.storage
-      .from('narration-audio')
-      .upload(path, Buffer.from(await audio.arrayBuffer()), { contentType: baseType, upsert: false });
-    if (!up.error) audioUrl = admin.storage.from('narration-audio').getPublicUrl(path).data.publicUrl;
-    else console.error('recording upload failed', up.error.message);
+    // Cloudflare R2 when set up (no Supabase storage or egress), else Supabase Storage.
+    const audioUrl = await saveRecording(admin, path, Buffer.from(await audio.arrayBuffer()), baseType);
 
     const { data: row, error } = await admin
       .from('ppdt_recordings')

@@ -1,3 +1,4 @@
+import { geminiKeys } from '@/lib/gemini-backup';
 // "Ask Anything" chat: instant AI replies with links to the right page.
 //
 // Uses its OWN free AI keys, separate from the keys the tests use, so chat traffic
@@ -136,6 +137,8 @@ function providers(): Provider[] {
     .split(/[,\s]+/)
     .map(cleanKey)
     .filter((k) => k.length > 10);
+  // The shared Gemini keys are the last resort, after the chat's own keys.
+  for (const k of geminiKeys()) if (!keys.includes(k)) keys.push(k);
   const envModels = (process.env.ASK_AI_MODELS || '').split(',').map((m) => m.trim()).filter(Boolean);
   return keys.map((key) => {
     const p = PROVIDERS.find((x) => x.test.test(key)) || PROVIDERS[0];

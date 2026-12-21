@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { analyseWords, flat, STT_PROMPT, transcribe, type RawWord } from '@/lib/speech-analysis';
+import { analyseWords, flat, STT_PROMPT, sttConfigured, transcribe, type RawWord } from '@/lib/speech-analysis';
+import { groqThenGemini, parseJsonReply } from '@/lib/llm-json';
 import { getTatSet, TAT_CRITERIA, TAT_SLIDES } from '@/lib/tat';
 
 export const runtime = 'nodejs';
@@ -24,7 +25,7 @@ Return ONLY valid JSON: {"hero":0,"timeline":0,"action":0,"olq":0,"outcome":0,"f
 // Transcribes one narrated TAT story and marks it out of 10.
 export async function POST(req: Request) {
   const apiKey = process.env.GROQ_API_KEY;
-  if (!apiKey) {
+  if (!sttConfigured()) {
     return NextResponse.json({ error: 'Transcription is not set up yet. Add GROQ_API_KEY on the server.' }, { status: 503 });
   }
   const { data: auth } = await createServerSupabase().auth.getUser();
@@ -75,25 +76,15 @@ export async function POST(req: Request) {
     const transcript = words.map((w) => w.word.trim()).join(' ').trim();
     if (!transcript || analyseWords(words).wordCount === 0) return NextResponse.json({ transcript: '', score: null });
 
-    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        model: process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b',
+    const parsed = parseJsonReply(
+      await groqThenGemini({
+        system: SYSTEM,
+        user: JSON.stringify({ transcript: transcript.slice(0, 5000) }),
+        models: [process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'],
         temperature: 0,
-        response_format: { type: 'json_object' },
-        messages: [
-          { role: 'system', content: SYSTEM },
-          { role: 'user', content: JSON.stringify({ transcript: transcript.slice(0, 5000) }) },
-        ],
-      }),
-    });
-    if (!res.ok) {
-      console.error('TAT marking error', res.status, await res.text().catch(() => ''));
-      throw new Error(res.status === 429 ? 'The service is busy. Wait a few seconds and press Retry.' : `Marking failed (${res.status}).`);
-    }
-    const data = await res.json();
-    const parsed = JSON.parse(data.choices?.[0]?.message?.content || '{}');
+        busyMessage: 'The service is busy. Wait a few seconds and press Retry.',
+      })
+    );
     if (!TAT_CRITERIA.every((c) => Number.isFinite(Number(parsed[c.key])))) {
       throw new Error('Marking returned no result. Press Retry.');
     }

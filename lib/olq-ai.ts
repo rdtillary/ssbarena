@@ -1,10 +1,11 @@
+import { geminiText, hasGemini } from '@/lib/gemini-backup';
 import { OLQS, OlqReport } from '@/lib/olq';
 
 /**
  * Sends the narration to an AI model and returns a validated 15-OLQ report.
  * The provider is picked from whichever API key is set on the server:
  *   ANTHROPIC_API_KEY  ->  Claude
- *   GEMINI_API_KEY (or GOOGLE_API_KEY)  ->  Gemini
+ *   GEMINI_API_KEYS (comma-separated; or GEMINI_API_KEY)  ->  Gemini, the backup when Groq fails
  *   OPENAI_API_KEY  ->  OpenAI
  * Optionally set AI_MODEL to choose the model name.
  */
@@ -40,26 +41,6 @@ async function callAnthropic(system: string, user: string, maxTokens = 2500): Pr
   if (!res.ok) throw new Error(`Assessment request failed (${res.status}): ${await res.text()}`);
   const data = await res.json();
   return (data.content || []).map((c: any) => c.text || '').join('');
-}
-
-async function callGemini(system: string, user: string): Promise<string> {
-  const key = (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) as string;
-  const model = process.env.AI_MODEL || 'gemini-2.0-flash';
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
-    {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: system }] },
-        contents: [{ role: 'user', parts: [{ text: user }] }],
-        generationConfig: { responseMimeType: 'application/json', temperature: 0.3 },
-      }),
-    }
-  );
-  if (!res.ok) throw new Error(`Assessment request failed (${res.status}): ${await res.text()}`);
-  const data = await res.json();
-  return data?.candidates?.[0]?.content?.parts?.map((p: any) => p.text || '').join('') || '';
 }
 
 async function callOpenAI(system: string, user: string): Promise<string> {
@@ -108,7 +89,12 @@ async function callGroq(system: string, user: string): Promise<string> {
           { role: 'user', content: user },
         ],
       }),
+      signal: AbortSignal.timeout(90_000),
+    }).catch((e) => {
+      lastError = `Assessment request failed (${model}): ${e?.name === 'TimeoutError' ? 'timed out' : 'unreachable'}`;
+      return null;
     });
+    if (!res) continue;
     if (res.ok) {
       const data = await res.json();
       return data?.choices?.[0]?.message?.content || '';
@@ -130,11 +116,25 @@ export function extractJson(text: string): any {
 
 /** Sends one request to whichever provider has a key set. */
 export async function askAI(system: string, user: string, maxTokens?: number): Promise<string> {
-  if (process.env.GROQ_API_KEY) return callGroq(system, user);
-  if (process.env.ANTHROPIC_API_KEY) return callAnthropic(system, user, maxTokens);
-  if (process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY) return callGemini(system, user);
-  if (process.env.OPENAI_API_KEY) return callOpenAI(system, user);
-  throw new Error('No assessment key configured on the server.');
+  // Every provider with a key, in this order; when one fails (busy, quota, down) the next one answers.
+  const chain: (() => Promise<string>)[] = [];
+  if (process.env.GROQ_API_KEY) chain.push(() => callGroq(system, user));
+  if (hasGemini()) chain.push(() => geminiText(system, user, { json: true, temperature: 0.3 }));
+  if (process.env.ANTHROPIC_API_KEY) chain.push(() => callAnthropic(system, user, maxTokens));
+  if (process.env.OPENAI_API_KEY) chain.push(() => callOpenAI(system, user));
+  if (!chain.length) throw new Error('No assessment key configured on the server.');
+  let lastError: any = null;
+  for (const call of chain) {
+    try {
+      const out = await call();
+      if (out && out.trim()) return out;
+      lastError = new Error('Empty answer from the AI.');
+    } catch (e) {
+      lastError = e;
+      console.error('[askAI] provider failed, trying the next one:', String((e as any)?.message || e).slice(0, 300));
+    }
+  }
+  throw lastError;
 }
 
 export async function generateOlqReport(input: {

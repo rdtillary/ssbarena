@@ -3,7 +3,8 @@ import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { getTopic } from '@/lib/lecturette-topics';
 import { assessLecturette, type LecturetteAssessment, type VoiceStats } from '@/lib/lecturette-assessment';
-import { analyseWords, flat, STT_PROMPT, transcribe, type RawWord } from '@/lib/speech-analysis';
+import { analyseWords, flat, STT_PROMPT, sttConfigured, transcribe, type RawWord } from '@/lib/speech-analysis';
+import { saveRecording } from '@/lib/r2';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -14,7 +15,7 @@ const VID = /^[\w-]{8,64}$/;
 // Receives the lecturette audio, transcribes it, saves everything, returns the transcript + fumbles.
 export async function POST(req: Request) {
   const apiKey = process.env.GROQ_API_KEY;
-  if (!apiKey) {
+  if (!sttConfigured()) {
     return NextResponse.json({ error: 'Transcription is not set up yet. Add GROQ_API_KEY on the server.' }, { status: 503 });
   }
 
@@ -117,12 +118,8 @@ export async function POST(req: Request) {
     const baseType = (audio.type || 'audio/webm').split(';')[0];
     const ext = baseType.includes('mp4') ? 'mp4' : baseType.includes('ogg') ? 'ogg' : 'webm';
     const path = `lecturette/${user.id}/${Date.now()}-${Math.random().toString(36).slice(2, 7)}.${ext}`;
-    let audioUrl: string | null = null;
-    const up = await admin.storage
-      .from('narration-audio')
-      .upload(path, Buffer.from(await audio.arrayBuffer()), { contentType: baseType, upsert: false });
-    if (!up.error) audioUrl = admin.storage.from('narration-audio').getPublicUrl(path).data.publicUrl;
-    else console.error('lecturette audio upload failed', up.error.message);
+    // Cloudflare R2 when set up (no Supabase storage or egress), else Supabase Storage.
+    const audioUrl = await saveRecording(admin, path, Buffer.from(await audio.arrayBuffer()), baseType);
 
     const row = {
       user_id: user.id,

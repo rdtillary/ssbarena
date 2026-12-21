@@ -1,3 +1,4 @@
+import { groqThenGemini, parseJsonReply } from '@/lib/llm-json';
 // Lecturette assessment: the five things a GTO judges, scored from the transcript, timing and voice.
 
 export const LECTURETTE_BELL_SECONDS = 150; // 2.5-minute warning bell
@@ -71,32 +72,14 @@ Return ONLY valid JSON in exactly this shape:
 {"scores":{"expression":0,"structure":0,"confidence":0,"topicJudgment":0,"engagementTime":0},"feedback":{"expression":"","structure":"","confidence":"","topicJudgment":"","engagementTime":""},"strengths":[""],"improvements":[""]}`;
 
 async function callLlm(user: string): Promise<any> {
-  const key = process.env.GROQ_API_KEY;
-  if (!key) throw new Error('Assessment is not set up yet. Add GROQ_API_KEY on the server.');
-  const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model: process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b',
-      temperature: 0.2,
-      response_format: { type: 'json_object' },
-      messages: [
-        { role: 'system', content: SYSTEM },
-        { role: 'user', content: user },
-      ],
-    }),
+  // Groq first, then the Gemini backup keys.
+  const text = await groqThenGemini({
+    system: SYSTEM,
+    user,
+    models: [process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'],
+    temperature: 0.2,
   });
-  if (!res.ok) {
-    console.error('Lecturette assessment error', res.status, await res.text().catch(() => ''));
-    throw new Error(res.status === 429 ? 'The assessment service is busy.' : `Assessment failed (${res.status}).`);
-  }
-  const data = await res.json();
-  const text: string = data?.choices?.[0]?.message?.content || '';
-  const cleaned = text.replace(/```json|```/g, '').trim();
-  const s = cleaned.indexOf('{');
-  const e = cleaned.lastIndexOf('}');
-  if (s === -1 || e === -1) throw new Error('Assessment returned no result.');
-  return JSON.parse(cleaned.slice(s, e + 1));
+  return parseJsonReply(text);
 }
 
 export async function assessLecturette(input: AssessmentInput): Promise<LecturetteAssessment> {
