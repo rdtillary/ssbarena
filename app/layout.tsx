@@ -9,6 +9,7 @@ import { FamPayPrompt } from '@/components/FamPayPrompt';
 import { ProUpsellPopup } from '@/components/ProUpsellPopup';
 import { DownloadAppButton } from '@/components/DownloadAppButton';
 import { ServiceWorker } from '@/components/ServiceWorker';
+import { ErrorReporter } from '@/components/ErrorReporter';
 import { BrandProvider } from '@/components/institute/BrandProvider';
 import { SITE_URL } from '@/lib/seo-pages';
 
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ReferralClaim />
         <VisitTracker />
         <ServiceWorker />
+        <ErrorReporter />
         {/* Outside AuthGate so a ?fampay=1 link is remembered before sign-up. */}
         <FamPayPrompt />
         <BrandProvider>

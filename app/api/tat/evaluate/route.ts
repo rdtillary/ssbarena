@@ -3,6 +3,7 @@ import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { analyseWords, flat, STT_PROMPT, sttConfigured, transcribe, type RawWord } from '@/lib/speech-analysis';
 import { groqThenGemini, parseJsonReply } from '@/lib/llm-json';
+import { checkAiCap, countAiUse } from '@/lib/ai-cap';
 import { getTatSet, TAT_CRITERIA, TAT_SLIDES } from '@/lib/tat';
 
 export const runtime = 'nodejs';
@@ -57,6 +58,10 @@ export async function POST(req: Request) {
     }
   }
 
+  // One TAT mock (all its slides) counts as one AI check: counted on slide 1.
+  const cap = slide === 1 ? await checkAiCap(req) : null;
+  if (cap && !cap.ok) return NextResponse.json({ error: cap.message, capped: true }, { status: 429 });
+
   try {
     const stt = await transcribe(audio, apiKey);
     let words: RawWord[] = Array.isArray(stt.words) ? stt.words : [];
@@ -92,6 +97,7 @@ export async function POST(req: Request) {
     TAT_CRITERIA.forEach((c) => {
       breakdown[c.key] = Math.min(2, Math.max(0, Math.round(Number(parsed[c.key]))));
     });
+    if (cap) await countAiUse(cap);
     return NextResponse.json({
       transcript,
       breakdown,

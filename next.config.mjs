@@ -1,5 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // instrumentation.ts: stores server errors for the daily health report (lib/ops.ts).
+  experimental: { instrumentationHook: true },
   images: {
     unoptimized: true,
   },

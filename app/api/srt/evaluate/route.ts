@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
+import { checkAiCap, countAiUse } from '@/lib/ai-cap';
 import { generateSrtReport, type SrtResponse } from '@/lib/srt-ai';
 
 export const runtime = 'nodejs';
@@ -37,8 +38,12 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'This attempt has no typed reactions to review.' }, { status: 422 });
   }
 
+  const cap = await checkAiCap(req);
+  if (!cap.ok) return NextResponse.json({ error: cap.message, capped: true }, { status: 429 });
+
   try {
     const report = await generateSrtReport(responses);
+    await countAiUse(cap);
     await admin.from('user_attempts').update({ payload: { ...payload, ai: report } }).eq('id', attempt.id);
     return NextResponse.json({ ...base, report });
   } catch (err: any) {

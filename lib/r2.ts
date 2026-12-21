@@ -82,7 +82,7 @@ async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, c
       authorization: `AWS4-HMAC-SHA256 Credential=${e.keyId}/${scope}, SignedHeaders=${names.join(';')}, Signature=${signature}`,
     },
     body: body ? new Uint8Array(body) : undefined,
-    signal: AbortSignal.timeout(30_000),
+    signal: AbortSignal.timeout(body && body.length > 2_000_000 ? 180_000 : 30_000),
   });
 }
 
@@ -172,4 +172,11 @@ export async function deleteFromR2(keys: string[]): Promise<number> {
     }
   }
   return failed;
+}
+
+/** Saves any file (e.g. a database backup) in the bucket under `key`. Not served by /api/rec. */
+export async function putObject(key: string, data: Buffer, contentType: string): Promise<void> {
+  if (!r2Configured()) throw new Error('Bucket is not set up (R2_* env missing)');
+  const res = await r2Request('PUT', key, data, contentType);
+  if (!res.ok) throw new Error(`Bucket upload failed (${res.status}): ${(await res.text().catch(() => '')).slice(0, 200)}`);
 }

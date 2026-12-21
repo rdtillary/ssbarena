@@ -1,0 +1,125 @@
+name: Site health
+
+# Free monitoring for https://ssbarena.onrender.com (no accounts or keys needed).
+#  - Every 15 min: is the site up? If not, opens an issue that @mentions rdtillary, so GitHub
+#    emails them. When the site is back, comments and closes it.
+#  - Daily 8:00 AM IST: posts the health report (/api/health?report=1) as a comment on the
+#    "Daily health report" issue, @mentioning rdtillary (GitHub emails it).
+#  - Each run re-enables this workflow, so GitHub never turns the schedule off after 60 quiet days.
+# Turn email on: GitHub > Settings > Notifications > "Participating, @mentions and custom" > Email.
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+    - cron: '30 2 * * *'
+  workflow_dispatch:
+    inputs:
+      report:
+        description: 'Post the daily report now'
+        type: boolean
+        default: true
+
+permissions:
+  issues: write
+  actions: write
+  contents: read
+
+concurrency:
+  group: site-health
+  cancel-in-progress: false
+
+env:
+  SITE: https://ssbarena.onrender.com
+  OWNER: rdtillary
+  GH_TOKEN: ${{ github.token }}
+  REPO: ${{ github.repository }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Keep this schedule switched on
+        run: gh api -X PUT "repos/$REPO/actions/workflows/site-health.yml/enable" || true
+
+      - name: Is the site up?
+        id: up
+        run: |
+          ok=0
+          for i in 1 2 3 4; do
+            code=$(curl -s -o /tmp/h.json -w '%{http_code}' --max-time 70 "$SITE/api/health" || echo 000)
+            echo "try $i: $code"
+            if [ "$code" = "200" ]; then ok=1; break; fi
+            sleep 30
+          done
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+
+      - name: Open or close the "site is down" issue
+        env:
+          OK: ${{ steps.up.outputs.ok }}
+          CODE: ${{ steps.up.outputs.code }}
+        run: |
+          title="SSB Arena is DOWN"
+          num=$(gh api "repos/$REPO/issues?state=open&labels=site-down&per_page=1" --jq '.[0].number // empty')
+          now=$(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')
+          if [ "$OK" != "1" ]; then
+            if [ -z "$num" ]; then
+              gh api "repos/$REPO/labels" -f name=site-down -f color=d73a4a >/dev/null 2>&1 || true
+              gh api "repos/$REPO/issues" -f title="$title" -f labels[]=site-down \
+                -f body="@$OWNER $SITE is not answering (last status $CODE) since $now. Checked 4 times over 3 minutes.
+
+          What to check: Render dashboard (https://dashboard.render.com) > ssbarena > Events and Logs. This issue closes by itself when the site answers again."
+            fi
+            exit 1
+          elif [ -n "$num" ]; then
+            gh api "repos/$REPO/issues/$num/comments" -f body="@$OWNER Site is back up at $now." >/dev/null
+            gh api -X PATCH "repos/$REPO/issues/$num" -f state=closed >/dev/null
+          fi
+
+      - name: Daily report
+        if: github.event.schedule == '30 2 * * *' || (github.event_name == 'workflow_dispatch' && inputs.report)
+        run: |
+          curl -s --max-time 90 "$SITE/api/health?report=1" -o /tmp/r.json || echo '{"status":"error","problems":["Report did not load"]}' > /tmp/r.json
+          cat /tmp/r.json
+          body=$(python3 - <<'PY'
+          import json, os
+          try: r = json.load(open('/tmp/r.json'))
+          except Exception: r = {"status": "error", "problems": ["Report was not valid JSON"]}
+          owner = os.environ["OWNER"]
+          p = r.get("problems") or []
+          head = "All good" if r.get("status") == "ok" else f"{len(p)} thing(s) need a look"
+          lines = [f"@{owner} **{head}**", ""]
+          if p:
+              lines += ["**Needs a look**"] + [f"- {x}" for x in p] + [""]
+          ai = r.get("ai") or {}
+          up = r.get("uptime") or {}
+          b = r.get("lastBackup") or {}
+          ca = r.get("currentAffairs") or {}
+          def mb(x): return f"{(x or 0)/1024/1024:.1f} MB"
+          lines += [
+            "| Check | Now |", "|---|---|",
+            f"| Uptime pings answered (24 h) | {up.get('beats24h')} of 144 |",
+            f"| Groq key | {ai.get('groq')} |",
+            f"| Gemini backup keys working | {ai.get('geminiWorking')} of {ai.get('geminiKeys')} |",
+            f"| AI checks used today | {ai.get('callsToday')} |",
+            f"| Recordings bucket | {'on' if r.get('recordingsBucket') else 'off'} |",
+            f"| Supabase storage | {r.get('storageGB')} GB of 1 GB |",
+            f"| Database | {r.get('databaseMB')} MB of 500 MB |",
+            f"| Server errors (24 h) | {r.get('errors24h')} |",
+            f"| Last backup | {b.get('status', 'none')} {(b.get('finished_at') or '')[:16]} {mb(b.get('bytes'))} |",
+            f"| Current affairs | {ca.get('day')} {ca.get('status')} ({ca.get('item_count')} cards) |",
+          ]
+          errs = r.get("topErrors") or []
+          if errs:
+              lines += ["", "**Most frequent errors (24 h)**"] + [f"- {e['count']}x {e['source']}: `{e['message'][:120].replace('`', '')}`" for e in errs]
+          print("\n".join(lines))
+          PY
+          )
+          num=$(gh api "repos/$REPO/issues?state=open&labels=health-report&per_page=1" --jq '.[0].number // empty')
+          if [ -z "$num" ]; then
+            gh api "repos/$REPO/labels" -f name=health-report -f color=0e8a16 >/dev/null 2>&1 || true
+            num=$(gh api "repos/$REPO/issues" -f title="Daily health report" -f labels[]=health-report \
+              -f body="@$OWNER A comment lands here every morning at 8 AM IST with the site's health. Keep this issue open." --jq .number)
+          fi
+          gh api "repos/$REPO/issues/$num/comments" -f body="$body" >/dev/null

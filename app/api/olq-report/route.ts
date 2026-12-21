@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
+import { checkAiCap, countAiUse } from '@/lib/ai-cap';
 import { generateOlqReport } from '@/lib/olq-ai';
 
 export const runtime = 'nodejs';
@@ -44,11 +45,15 @@ export async function POST(req: Request) {
     );
   }
 
+  const cap = await checkAiCap(req);
+  if (!cap.ok) return NextResponse.json({ error: cap.message, capped: true }, { status: 429 });
+
   try {
     const report = await generateOlqReport({
       scenarioTitle: attempt.scenario_title || 'PPDT',
       transcript,
     });
+    await countAiUse(cap);
     await admin.from('user_attempts').update({ olq_report: report }).eq('id', attempt.id);
     return NextResponse.json({ report, scenario_title: attempt.scenario_title });
   } catch (err: any) {

@@ -4,6 +4,7 @@ import { OLQS } from '@/lib/olq';
 import { generateOlqReport } from '@/lib/olq-ai';
 import { sttConfigured, transcribe } from '@/lib/speech-analysis';
 import { groqThenGemini, parseJsonReply } from '@/lib/llm-json';
+import { checkAiCap, countAiUse } from '@/lib/ai-cap';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -285,6 +286,9 @@ export async function POST(req: Request) {
     return NextResponse.json(emptyResult('No audio was recorded. Allow microphone access and try again.'));
   }
 
+  const cap = await checkAiCap(req);
+  if (!cap.ok) return NextResponse.json({ error: cap.message, capped: true }, { status: 429 });
+
   try {
     // The browser's own live transcript, kept as a backup for when every speech service is full.
     const liveTranscript = String(form.get('liveTranscript') || '').replace(/\s+/g, ' ').trim().slice(0, 4000);
@@ -449,6 +453,7 @@ export async function POST(req: Request) {
           }
         : {}),
     };
+    await countAiUse(cap);
     return NextResponse.json(result);
   } catch (err: any) {
     console.error('PPDT evaluate failed', err);

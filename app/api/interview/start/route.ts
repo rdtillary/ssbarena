@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { checkAiCap, countAiUse } from '@/lib/ai-cap';
 import { interviewUser } from '@/lib/interview-server';
 import { cleanPiq, FREE_INTERVIEWS, generateQuestions, missingPiq } from '@/lib/interview';
 
@@ -36,9 +37,13 @@ export async function POST(req: Request) {
     );
   }
 
+  const cap = await checkAiCap(req);
+  if (!cap.ok) return NextResponse.json({ error: cap.message, capped: true }, { status: 429 });
+
   let questions;
   try {
     questions = await generateQuestions(piq);
+    await countAiUse(cap);
   } catch (e: any) {
     console.error('interview questions failed', e);
     return NextResponse.json({ error: 'Could not prepare your interview. Please try again.' }, { status: 502 });
