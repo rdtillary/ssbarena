@@ -11,10 +11,13 @@ import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { SwipeDeck, SwipeDir } from './SwipeDeck';
 import { CaCardView } from './CaCardView';
 import { CaQuiz } from './CaQuiz';
+import { CaProPrompt } from './CaProPrompt';
 
 type View = 'cards' | 'saved' | 'quiz';
 
 const swipeKey = (day: string) => `ca_swipes_${day}`;
+const PRO_PROMPT_AFTER = 5; // cards swiped before free users are asked about Pro
+const promptKey = (day: string) => `ca_pro_prompt_${day}`;
 
 function readSwipes(day: string): Record<number, SwipeDir> {
   try {
@@ -37,6 +40,7 @@ export function CurrentAffairsApp() {
   const [authOpen, setAuthOpen] = useState(false);
   const [proOpen, setProOpen] = useState(false);
   const [toast, setToast] = useState('');
+  const [askPro, setAskPro] = useState(false);
 
   const load = useCallback(async (wanted?: string | null) => {
     setError('');
@@ -106,6 +110,15 @@ export function CurrentAffairsApp() {
           persistSave(card.id, true);
           flash('Saved ✓');
         } else flash('Sign in to keep saved cards');
+      }
+      // Free users: after the 5th card, ask once a day whether they want Pro.
+      if (!data.isPro && index + 1 === PRO_PROMPT_AFTER && index + 1 < data.cards.length) {
+        let asked = false;
+        try {
+          asked = Boolean(localStorage.getItem(promptKey(data.day)));
+          localStorage.setItem(promptKey(data.day), '1');
+        } catch {}
+        if (!asked) window.setTimeout(() => setAskPro(true), 350);
       }
       // Guests see a short preview, then sign in for the full set.
       if (data.locked === 'signin' && index + 1 >= data.cards.length) window.setTimeout(() => setAuthOpen(true), 350);
@@ -401,6 +414,15 @@ export function CurrentAffairsApp() {
           const { data: u } = await createClient().auth.getUser();
           setUser(u?.user || null);
           load(day);
+        }}
+      />
+      <CaProPrompt
+        open={askPro}
+        onNo={() => setAskPro(false)}
+        onYes={() => {
+          setAskPro(false);
+          if (user) setProOpen(true);
+          else setAuthOpen(true);
         }}
       />
       <ProCheckoutModal
