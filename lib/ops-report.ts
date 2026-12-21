@@ -37,6 +37,7 @@ async function geminiKeysOk(): Promise<number> {
 /** Everything the daily health email needs, plus a list of problems in plain words. */
 export async function healthReport() {
   const problems: string[] = [];
+  let expected = 144;
   let stats: any = null;
   try {
     const { data, error } = await createAdminSupabase().rpc('ops_stats');
@@ -55,7 +56,10 @@ export async function healthReport() {
 
   if (stats) {
     const beats = Number(stats.beats_24h) || 0;
-    if (beats < 130) problems.push(`Site answered ${beats} of 144 checks in the last 24 hours (about ${Math.round((144 - beats) * 10)} minutes down or asleep).`);
+    // Checks started on 21 Dec 2026; before a full day has passed, expect fewer.
+    const sinceFirst = stats.first_beat ? (Date.now() - new Date(stats.first_beat).getTime()) / 600_000 : 144;
+    expected = Math.max(1, Math.min(144, Math.floor(sinceFirst)));
+    if (beats < expected - 10) problems.push(`Site answered ${beats} of ${expected} checks in the last 24 hours (about ${(expected - beats) * 10} minutes down or asleep).`);
     if (stats.storage_bytes > 0.9 * GB) problems.push(`Supabase storage is ${(stats.storage_bytes / GB).toFixed(2)} GB of the 1 GB free limit.`);
     if (stats.db_bytes > 400 * MB) problems.push(`Database is ${Math.round(stats.db_bytes / MB)} MB of the 500 MB free limit.`);
     if (Number(stats.errors_24h) > 300) problems.push(`${stats.errors_24h} server errors in the last 24 hours.`);
@@ -76,7 +80,7 @@ export async function healthReport() {
     problems,
     ai: { groq, geminiKeys: geminiTotal, geminiWorking, callsToday: stats?.ai_calls_today ?? null, usersAt10Plus: stats?.ai_capped_today ?? null },
     recordingsBucket: r2Configured(),
-    uptime: { beats24h: stats?.beats_24h ?? null, lastBeat: stats?.last_beat ?? null },
+    uptime: { beats24h: stats?.beats_24h ?? null, expected24h: expected, lastBeat: stats?.last_beat ?? null },
     storageGB: stats ? +(stats.storage_bytes / GB).toFixed(3) : null,
     databaseMB: stats ? Math.round(stats.db_bytes / MB) : null,
     errors24h: stats?.errors_24h ?? null,

@@ -82,6 +82,7 @@ returns json language sql security definer set search_path = public, storage as 
     'storage_bytes', (select coalesce(sum((metadata->>'size')::bigint), 0) from storage.objects),
     'beats_24h', (select count(*) from public.uptime_beats where at > now() - interval '24 hours'),
     'last_beat', (select max(at) from public.uptime_beats),
+    'first_beat', (select min(at) from public.uptime_beats),
     'errors_24h', (select coalesce(sum(count), 0) from public.app_errors where last_seen > now() - interval '24 hours'),
     'top_errors', (select coalesce(json_agg(e), '[]'::json) from (
         select source, left(message, 160) message, count from public.app_errors

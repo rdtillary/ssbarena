@@ -99,7 +99,7 @@ jobs:
           def mb(x): return f"{(x or 0)/1024/1024:.1f} MB"
           lines += [
             "| Check | Now |", "|---|---|",
-            f"| Uptime pings answered (24 h) | {up.get('beats24h')} of 144 |",
+            f"| Uptime pings answered (24 h) | {up.get('beats24h')} of {up.get('expected24h', 144)} |",
             f"| Groq key | {ai.get('groq')} |",
             f"| Gemini backup keys working | {ai.get('geminiWorking')} of {ai.get('geminiKeys')} |",
             f"| AI checks used today | {ai.get('callsToday')} |",
@@ -112,7 +112,7 @@ jobs:
           ]
           errs = r.get("topErrors") or []
           if errs:
-              lines += ["", "**Most frequent errors (24 h)**"] + [f"- {e['count']}x {e['source']}: `{e['message'][:120].replace('`', '')}`" for e in errs]
+              lines += ["", "**Most frequent errors (24 h)**"] + [f"- {e['count']}x {e['source']}: `{' '.join(str(e['message']).split())[:120].replace('`', '')}`" for e in errs]
           print("\n".join(lines))
           PY
           )
