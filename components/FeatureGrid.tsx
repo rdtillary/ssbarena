@@ -245,7 +245,7 @@ interface Props {
 export function FeatureGrid({ onPpdt, onTat, onWat, onSrt, onOir, onVault }: Props) {
   const tiles: Tile[] = [
     { key: 'ppdt', label: 'PPDT', caption: 'Picture · Story · Voice', icon: <IconPpdt />, onClick: onPpdt },
-    { key: 'oir', label: 'OIR', caption: '10-min speed drills', icon: <IconOir />, onClick: onOir },
+    { key: 'oir', label: 'OIR', caption: '20 mock tests · figures', icon: <IconOir />, onClick: onOir },
     { key: 'calc', label: 'Attempt Calculator', caption: 'NDA · CDS · AFCAT · Army', icon: <IconCalc />, href: '/attempt-calculator', badge: 'FREE' },
     { key: 'tat', label: 'TAT', caption: '12 slides · 5 mocks', icon: <IconTat />, onClick: onTat },
     { key: 'wat', label: 'WAT', caption: '60 words · Type or write', icon: <IconWat />, onClick: onWat },

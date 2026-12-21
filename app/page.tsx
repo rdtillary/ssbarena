@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { DEFAULT_PPDT_SCENARIOS, DEFAULT_OIR_SETS } from '@/lib/seed-data';
+import { OIR_MOCK_TESTS } from '@/lib/oir-mock';
 import { PRO_PRICE_INR } from '@/lib/pricing';
 import { getCentre } from '@/lib/ssb-centres';
 import { PPDTScenario, RecommendedCandidate, UserAttempt } from '@/lib/types';
@@ -266,10 +267,10 @@ export default function HomePage() {
           <Play className="w-4 h-4 fill-current" /> Start Free PPDT #01
         </Link>
         <Link
-          href="/oir/default"
+          href="/oir/m1"
           className="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm flex items-center gap-2 transition"
         >
-          <Timer className="w-4 h-4 text-amber-400" /> Take 10-Min OIR Drill
+          <Timer className="w-4 h-4 text-amber-400" /> Take Free OIR Mock Test
         </Link>
       </div>
     </section>
@@ -278,7 +279,14 @@ export default function HomePage() {
   // Recommended candidates: the first 3, one per slide.
   const featured = candidates.slice(0, 3);
 
+  // The 20 full mock tests come first, then the older drills.
   const oirList = [
+    ...OIR_MOCK_TESTS.map((t) => ({
+      key: `mock-${t.id}`,
+      href: `/oir/${t.slug}`,
+      title: t.title,
+      is_free: t.is_free,
+    })),
     ...DEFAULT_OIR_SETS.map((set) => ({
       key: `default-${set.id}`,
       href: '/oir/default',
@@ -568,7 +576,7 @@ export default function HomePage() {
 
         {activeTab === 'ssb' && drill === 'oir' && (
           <section className="space-y-3">
-            <h2 className="text-lg font-black text-white">OIR Speed Drills (10-Min Timer)</h2>
+            <h2 className="text-lg font-black text-white">OIR Tests (Verbal + Figure Reasoning)</h2>
             <div className="grid sm:grid-cols-2 gap-3.5">
               {oirList.map((set) => {
                 const locked = !set.is_free && !isPro;

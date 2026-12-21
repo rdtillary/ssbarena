@@ -33,10 +33,10 @@ const TESTS: Record<TestKey, { href: string; title: string; line: string; cta: s
     icon: Play,
   },
   oir: {
-    href: '/oir/default',
-    title: 'OIR speed drill',
-    line: 'Verbal and non-verbal reasoning under the real clock. See your score and the answers at the end.',
-    cta: 'Start OIR drill',
+    href: '/oir/m1',
+    title: 'Free OIR mock test',
+    line: '40 verbal and figure reasoning questions (series, dice, mirror images, paper folding) in 25 minutes. See your score and every answer explained.',
+    cta: 'Start OIR test',
     icon: Timer,
   },
   wat: {

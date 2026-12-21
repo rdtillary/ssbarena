@@ -1,0 +1,623 @@
+{
+ "id": 1009,
+ "title": "OIR Test 09 · Full Mock (40 Qs, Verbal + Figures)",
+ "is_free": false,
+ "duration_seconds": 1500,
+ "questions": [
+  {
+   "id": 1,
+   "set_id": 1009,
+   "question_number": 1,
+   "category": "Jumbled Words",
+   "question_text": "Rearrange the letters LINO to make a meaningful word. The word is a / an:",
+   "options": [
+    "Day",
+    "Animal",
+    "Month",
+    "Vegetable"
+   ],
+   "correct_index": 1,
+   "explanation": "The word is LION, which is an animal."
+  },
+  {
+   "id": 2,
+   "set_id": 1009,
+   "question_number": 2,
+   "category": "Seating Arrangement",
+   "question_text": "Five friends A, B, C, D and E sit in a row facing North (right = East). D sits immediately to the right of E. C sits immediately to the right of A. B sits somewhere to the left of C. C sits at one of the ends. There is exactly one person between A and E. Who sits at the extreme left end?",
+   "options": [
+    "E",
+    "A",
+    "C",
+    "B"
+   ],
+   "correct_index": 3,
+   "explanation": "The only order that fits every clue, from left to right, is B E D A C."
+  },
+  {
+   "id": 3,
+   "set_id": 1009,
+   "question_number": 3,
+   "category": "Coding-Decoding",
+   "question_text": "If BUGLE is coded as 47, how is METAL coded?",
+   "options": [
+    "47",
+    "54",
+    "51",
+    "56"
+   ],
+   "correct_index": 2,
+   "explanation": "Code = sum of letter positions (A=1, B=2 ... Z=26). METAL: 13 + 5 + 20 + 1 + 12 = 51."
+  },
+  {
+   "id": 4,
+   "set_id": 1009,
+   "question_number": 4,
+   "category": "Dictionary Order",
+   "question_text": "If these words are arranged in dictionary order, which word comes 3rd? Defeat, Define, Defect, Defence",
+   "options": [
+    "Defect",
+    "Defence",
+    "Define",
+    "Defeat"
+   ],
+   "correct_index": 1,
+   "explanation": "Dictionary order: Defeat, Defect, Defence, Define."
+  },
+  {
+   "id": 5,
+   "set_id": 1009,
+   "question_number": 5,
+   "category": "Analogy",
+   "question_text": "Lion : Roar :: Elephant : ?",
+   "options": [
+    "Howl",
+    "Trumpet",
+    "Bark",
+    "Hiss"
+   ],
+   "correct_index": 1,
+   "explanation": "Lion is related to Roar in the same way as Elephant is related to Trumpet."
+  },
+  {
+   "id": 6,
+   "set_id": 1009,
+   "question_number": 6,
+   "category": "Number Series",
+   "question_text": "Find the next number: 2, 5, 7, 12, 19, ?",
+   "options": [
+    "31",
+    "37",
+    "32",
+    "30"
+   ],
+   "correct_index": 0,
+   "explanation": "Each number is the sum of the two numbers before it."
+  },
+  {
+   "id": 7,
+   "set_id": 1009,
+   "question_number": 7,
+   "category": "Blood Relations",
+   "question_text": "Varun said, \"Simran's father is my father's only son.\" How is Simran related to Varun?",
+   "options": [
+    "Daughter",
+    "Sister",
+    "Cousin",
+    "Niece"
+   ],
+   "correct_index": 0,
+   "explanation": "Varun's father's only son is Varun himself. So Simran's father is Varun: she is his daughter."
+  },
+  {
+   "id": 8,
+   "set_id": 1009,
+   "question_number": 8,
+   "category": "Direction Sense",
+   "question_text": "Meera walks 15 m towards North, turns right and walks 12 m, turns right and walks 3 m, turns right and walks 3 m. In which direction is she now from the starting point?",
+   "options": [
+    "West",
+    "South-West",
+    "North-East",
+    "South"
+   ],
+   "correct_index": 2,
+   "explanation": "Net movement: 9 m East and 12 m North, so she is North-East of the start."
+  },
+  {
+   "id": 9,
+   "set_id": 1009,
+   "question_number": 9,
+   "category": "Number Series",
+   "question_text": "Find the next number: 27, 64, 125, 216, 343, ?",
+   "options": [
+    "596",
+    "513",
+    "512",
+    "511"
+   ],
+   "correct_index": 2,
+   "explanation": "Cubes: 3³, 4³, ... so next is 8³ = 512."
+  },
+  {
+   "id": 10,
+   "set_id": 1009,
+   "question_number": 10,
+   "category": "Alphabet Test",
+   "question_text": "In the English alphabet, which letter is 4th to the right of the 16th letter from the right?",
+   "options": [
+    "Q",
+    "N",
+    "P",
+    "O"
+   ],
+   "correct_index": 3,
+   "explanation": "The 16th letter from the right is K. Count 4 to the right: O."
+  },
+  {
+   "id": 11,
+   "set_id": 1009,
+   "question_number": 11,
+   "category": "Odd One Out",
+   "question_text": "Which one is different from the other three?",
+   "options": [
+    "Lotus",
+    "Rose",
+    "Lily",
+    "Neem"
+   ],
+   "correct_index": 3,
+   "explanation": "The others are flowers; neem is a tree."
+  },
+  {
+   "id": 12,
+   "set_id": 1009,
+   "question_number": 12,
+   "category": "Synonym",
+   "question_text": "Choose the word closest in meaning to CANDID.",
+   "options": [
+    "Frank",
+    "Shy",
+    "Secret",
+    "Rude"
+   ],
+   "correct_index": 0,
+   "explanation": "Candid means frank."
+  },
+  {
+   "id": 13,
+   "set_id": 1009,
+   "question_number": 13,
+   "category": "Blood Relations",
+   "question_text": "Vikram is the brother of Pooja. Pooja is the daughter of Rahul. How is Vikram related to Rahul?",
+   "options": [
+    "Nephew",
+    "Father",
+    "Brother",
+    "Son"
+   ],
+   "correct_index": 3,
+   "explanation": "Pooja is Rahul's daughter and Vikram is her brother, so Vikram is Rahul's son."
+  },
+  {
+   "id": 14,
+   "set_id": 1009,
+   "question_number": 14,
+   "category": "Number Series",
+   "question_text": "Find the next number: 1, 1, 2, 6, 24, ?",
+   "options": [
+    "120",
+    "168",
+    "119",
+    "121"
+   ],
+   "correct_index": 0,
+   "explanation": "Multiply by 1, 2, 3, 4, 5 in turn."
+  },
+  {
+   "id": 15,
+   "set_id": 1009,
+   "question_number": 15,
+   "category": "Arithmetic",
+   "question_text": "Harsh's father is 3 times as old as Harsh. Harsh is 14 years old. How old will his father be after 5 years?",
+   "options": [
+    "52",
+    "42",
+    "57",
+    "47"
+   ],
+   "correct_index": 3,
+   "explanation": "Father now = 3 × 14 = 42; after 5 years = 47."
+  },
+  {
+   "id": 16,
+   "set_id": 1009,
+   "question_number": 16,
+   "category": "Odd One Out",
+   "question_text": "Which number is different from the others?",
+   "options": [
+    "33",
+    "47",
+    "13",
+    "59"
+   ],
+   "correct_index": 0,
+   "explanation": "13, 47, 59 are prime numbers; 33 is not (33 = 3 × 11)."
+  },
+  {
+   "id": 17,
+   "set_id": 1009,
+   "question_number": 17,
+   "category": "Ranking",
+   "question_text": "In a row of 40 students, Vikram is 12th from the left and Kavya is 18th from the right. How many students are between them?",
+   "options": [
+    "10",
+    "12",
+    "11",
+    "9"
+   ],
+   "correct_index": 0,
+   "explanation": "Students between = total − (left rank + right rank) = 40 − (12 + 18) = 10."
+  },
+  {
+   "id": 18,
+   "set_id": 1009,
+   "question_number": 18,
+   "category": "Coding-Decoding",
+   "question_text": "If HONOUR is written as 81514152118, how is BUGLE written in that code?",
+   "options": [
+    "3228136",
+    "256201522",
+    "2217125",
+    "5217122"
+   ],
+   "correct_index": 2,
+   "explanation": "Each letter is written as its position in the alphabet: B=2, U=21, G=7, L=12, E=5."
+  },
+  {
+   "id": 19,
+   "set_id": 1009,
+   "question_number": 19,
+   "category": "Syllogism",
+   "question_text": "Statements: All roses are doctors. Some doctors are officers. Conclusions: I. Some roses are officers. II. Some officers are doctors. Which conclusion(s) follow?",
+   "options": [
+    "Only conclusion I follows",
+    "Only conclusion II follows",
+    "Both I and II follow",
+    "Neither I nor II follows"
+   ],
+   "correct_index": 1,
+   "explanation": "The doctors that are officers need not be roses, so I does not follow. \"Some doctors are officers\" turns round to \"some officers are doctors\", so II follows."
+  },
+  {
+   "id": 20,
+   "set_id": 1009,
+   "question_number": 20,
+   "category": "Letter Series",
+   "question_text": "Find the next term: DFH, EGI, FHJ, ?",
+   "options": [
+    "GIL",
+    "HJL",
+    "GJK",
+    "GIK"
+   ],
+   "correct_index": 3,
+   "explanation": "Each group is three letters 2 apart, and each new group starts one letter later."
+  },
+  {
+   "id": 21,
+   "set_id": 1009,
+   "question_number": 21,
+   "category": "Calendar",
+   "question_text": "If 3 February 2026 was a Tuesday, what day of the week was 3 February 2027?",
+   "options": [
+    "Wednesday",
+    "Tuesday",
+    "Friday",
+    "Thursday"
+   ],
+   "correct_index": 0,
+   "explanation": "There are 365 days between the dates (no 29 February in between). 365 = 52 weeks + 1 odd day, so the day moves 1 forward."
+  },
+  {
+   "id": 22,
+   "set_id": 1009,
+   "question_number": 22,
+   "category": "Coding-Decoding",
+   "question_text": "If TANK is written as MPCV, how is PILOT written in that code?",
+   "options": [
+    "VQNKR",
+    "RKNQV",
+    "RMJGN",
+    "TOLIP"
+   ],
+   "correct_index": 0,
+   "explanation": "Write the word backwards, then move each letter 2 forward: PILOT → TOLIP → VQNKR."
+  },
+  {
+   "id": 23,
+   "set_id": 1009,
+   "question_number": 23,
+   "category": "Analogy",
+   "question_text": "3 : 28 :: 6 : ?",
+   "options": [
+    "223",
+    "217",
+    "216",
+    "218"
+   ],
+   "correct_index": 1,
+   "explanation": "The rule is n³ + 1: 6 → 217."
+  },
+  {
+   "id": 24,
+   "set_id": 1009,
+   "question_number": 24,
+   "category": "Direction Sense",
+   "question_text": "Diya walks 15 m towards West, turns right and walks 12 m, turns right and walks 15 m, turns right and walks 10 m. How far is she from the starting point?",
+   "options": [
+    "2 m",
+    "3 m",
+    "7 m",
+    "4 m"
+   ],
+   "correct_index": 0,
+   "explanation": "Net movement: 2 m North, so the distance is 2 m."
+  },
+  {
+   "id": 25,
+   "set_id": 1009,
+   "question_number": 25,
+   "category": "Mathematical Operations",
+   "question_text": "If '+' means '×', '−' means '÷', '×' means '−', '÷' means '+', then what is the value of 17 × 12 − 12 ÷ 3?",
+   "options": [
+    "23",
+    "19",
+    "16",
+    "38"
+   ],
+   "correct_index": 1,
+   "explanation": "Replace the signs: 17 − 12 ÷ 12 + 3 = 19 (do × and ÷ before + and −)."
+  },
+  {
+   "id": 26,
+   "set_id": 1009,
+   "question_number": 26,
+   "category": "Figure Analogy",
+   "question_text": "The first two figures are related in a certain way. Which answer figure is related to the third figure in the same way?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 0,
+   "explanation": "The big outer shape and the small black inner shape swap places. So the circle with a small square becomes a big square with a small black circle.",
+   "image_url": "/oir/mock/t09/q26.svg"
+  },
+  {
+   "id": 27,
+   "set_id": 1009,
+   "question_number": 27,
+   "category": "Paper Folding & Punching",
+   "question_text": "The paper is folded along the dotted line (top half down onto the bottom half) and then punched. How will the paper look when it is opened?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 3,
+   "explanation": "Unfolding copies every hole to the top half, as a mirror image across the horizontal fold line. So the opened paper has 2 holes.",
+   "image_url": "/oir/mock/t09/q27.svg"
+  },
+  {
+   "id": 28,
+   "set_id": 1009,
+   "question_number": 28,
+   "category": "Pattern Completion",
+   "question_text": "Which answer figure fits in the place of the question mark?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 2,
+   "explanation": "Every row and every column has each of the three shapes (square, circle, diamond) and each shading (white, black, striped) exactly once. The last row is missing a circle and the last column is missing white shading, so the answer is a white circle.",
+   "image_url": "/oir/mock/t09/q28.svg"
+  },
+  {
+   "id": 29,
+   "set_id": 1009,
+   "question_number": 29,
+   "category": "Odd Figure Out",
+   "question_text": "Three of these figures are the same figure turned in different directions. Which one is different?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 2,
+   "explanation": "Turn the figures in your mind: three of them are the same figure rotated. The odd one is a mirror image, and no amount of turning can make it match.",
+   "image_url": "/oir/mock/t09/q29.svg"
+  },
+  {
+   "id": 30,
+   "set_id": 1009,
+   "question_number": 30,
+   "category": "Figure Series",
+   "question_text": "Which answer figure comes next in the series?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 0,
+   "explanation": "One line is added each time (2, 3, 4, 5, so next 6) and the lines switch between standing and lying. The 5th figure has standing lines like the 1st.",
+   "image_url": "/oir/mock/t09/q30.svg"
+  },
+  {
+   "id": 31,
+   "set_id": 1009,
+   "question_number": 31,
+   "category": "Figure Series",
+   "question_text": "Which answer figure comes next in the series?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 1,
+   "explanation": "The number of sides goes up by one each time (4, 5, 6, 7, so next is 8), and the shading alternates, so the 5th figure has the same shading as the 1st.",
+   "image_url": "/oir/mock/t09/q31.svg"
+  },
+  {
+   "id": 32,
+   "set_id": 1009,
+   "question_number": 32,
+   "category": "Figure Series",
+   "question_text": "Which answer figure comes next in the series? Watch both the main figure and the small dot.",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 0,
+   "explanation": "Two changes happen together: the main figure turns 45° anticlockwise, and the dot moves one corner clockwise at every step.",
+   "image_url": "/oir/mock/t09/q32.svg"
+  },
+  {
+   "id": 33,
+   "set_id": 1009,
+   "question_number": 33,
+   "category": "Counting Figures",
+   "question_text": "How many squares are there in the figure?",
+   "options": [
+    "9",
+    "11",
+    "15",
+    "13"
+   ],
+   "correct_index": 1,
+   "explanation": "Count by size: 8 of size 1×1 + 3 of size 2×2 = 11.",
+   "image_url": "/oir/mock/t09/q33.svg"
+  },
+  {
+   "id": 34,
+   "set_id": 1009,
+   "question_number": 34,
+   "category": "Clock Mirror Image",
+   "question_text": "The figure shows a clock as it appears in a mirror. What is the actual time? (The clock has no numbers; 12 is at the top.)",
+   "options": [
+    "12:25",
+    "6:05",
+    "12:35",
+    "11:35"
+   ],
+   "correct_index": 3,
+   "explanation": "The mirror shows 12:25. Actual time = 11:60 − mirror time = 11:60 − 12:25 = 11:35.",
+   "image_url": "/oir/mock/t09/q34.svg"
+  },
+  {
+   "id": 35,
+   "set_id": 1009,
+   "question_number": 35,
+   "category": "Mirror Image",
+   "question_text": "Which answer figure is the mirror image (mirror on the right) of the problem figure?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 3,
+   "explanation": "A side mirror swaps left and right: the right-hand part comes to the left, and each part is also flipped. Top and bottom do not change.",
+   "image_url": "/oir/mock/t09/q35.svg"
+  },
+  {
+   "id": 36,
+   "set_id": 1009,
+   "question_number": 36,
+   "category": "Paper Folding & Punching",
+   "question_text": "The paper is folded twice along the dotted lines, as shown, and then punched. How will the paper look when it is opened?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 0,
+   "explanation": "Unfold one step at a time: the last fold doubles the holes top to bottom, the first fold doubles them again left to right, so each punch makes 4 holes. So the opened paper has 4 holes.",
+   "image_url": "/oir/mock/t09/q36.svg"
+  },
+  {
+   "id": 37,
+   "set_id": 1009,
+   "question_number": 37,
+   "category": "Counting Figures",
+   "question_text": "How many triangles are there in the figure?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "15"
+   ],
+   "correct_index": 1,
+   "explanation": "Every triangle uses the top corner. Pick any 2 of the 4 lines from the top (6 ways) and any 1 of the 2 flat lines (base included): 6 × 2 = 12.",
+   "image_url": "/oir/mock/t09/q37.svg"
+  },
+  {
+   "id": 38,
+   "set_id": 1009,
+   "question_number": 38,
+   "category": "Dice",
+   "question_text": "Three different positions of the same dice are shown. Which number is on the face opposite 2?",
+   "options": [
+    "1",
+    "6",
+    "4",
+    "3"
+   ],
+   "correct_index": 1,
+   "explanation": "Numbers seen next to 2 are its neighbours: 1, 3, 4, 5. A face has only 4 neighbours, so the one number left over, 6, must be opposite 2.",
+   "image_url": "/oir/mock/t09/q38.svg"
+  },
+  {
+   "id": 39,
+   "set_id": 1009,
+   "question_number": 39,
+   "category": "Water Image",
+   "question_text": "Which answer figure is the correct water image (as seen in water below it) of the problem figure?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 1,
+   "explanation": "In a water image, top and bottom swap but left and right stay the same.",
+   "image_url": "/oir/mock/t09/q39.svg"
+  },
+  {
+   "id": 40,
+   "set_id": 1009,
+   "question_number": 40,
+   "category": "Figure Analogy",
+   "question_text": "The first two figures are related in a certain way. Which answer figure is related to the third figure in the same way?",
+   "options": [
+    "Figure A",
+    "Figure B",
+    "Figure C",
+    "Figure D"
+   ],
+   "correct_index": 0,
+   "explanation": "The second figure is the first one turned 45° clockwise. Do the same to the third figure.",
+   "image_url": "/oir/mock/t09/q40.svg"
+  }
+ ]
+}

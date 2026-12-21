@@ -9,6 +9,7 @@ import { ResultScorecard } from '@/components/ResultScorecard';
 import { createClient } from '@/lib/supabase/client';
 import { DEFAULT_OIR_SETS } from '@/lib/seed-data';
 import { OIRSet } from '@/lib/types';
+import { mockBySlug, mockJsonUrl } from '@/lib/oir-mock';
 
 // Figure questions carry an image (the cropped question from the source paper).
 function QuestionImage({ src }: { src?: string | null }) {
@@ -31,6 +32,9 @@ export default function OIRDrillPage() {
 
   const [oirSet, setOirSet] = useState<OIRSet | null>(null);
   const [loadError, setLoadError] = useState('');
+  // Mock tests show the question text above the figure (their figures carry no text).
+  const [isMock, setIsMock] = useState(false);
+  const [needsPro, setNeedsPro] = useState(false);
 
   const [currentIdx, setCurrentIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -40,6 +44,37 @@ export default function OIRDrillPage() {
 
   useEffect(() => {
     (async () => {
+      const mock = mockBySlug(idParam);
+      if (mock) {
+        if (!mock.is_free) {
+          const { data: auth } = await supabase.auth.getUser();
+          let pro = false;
+          if (auth?.user) {
+            const { data: profile } = await supabase
+              .from('profiles')
+              .select('is_pro, pro_expires_at')
+              .eq('id', auth.user.id)
+              .maybeSingle();
+            pro = Boolean(
+              profile?.is_pro && (!profile.pro_expires_at || new Date(profile.pro_expires_at) > new Date())
+            );
+          }
+          if (!pro) {
+            setNeedsPro(true);
+            return;
+          }
+        }
+        try {
+          const res = await fetch(mockJsonUrl(mock));
+          const data = (await res.json()) as OIRSet;
+          setIsMock(true);
+          setTotalSecondsLeft(data.duration_seconds);
+          setOirSet(data);
+        } catch {
+          setLoadError('This test could not be loaded. Check your internet and try again.');
+        }
+        return;
+      }
       if (/^\d+$/.test(idParam)) {
         const { data } = await supabase
           .from('oir_sets')
@@ -110,6 +145,20 @@ export default function OIRDrillPage() {
     })();
   }, [submitted]);
 
+  if (needsPro) {
+    return (
+      <div className="max-w-md mx-auto px-4 py-16 text-center space-y-3">
+        <p className="text-base font-black text-white">This OIR test is part of Pro</p>
+        <p className="text-sm text-slate-400">
+          OIR Test 01 is free. Unlock Pro to take all 20 full mock tests with figure questions.
+        </p>
+        <Link href="/?buy=pro" className="inline-block px-4 py-2 rounded-lg bg-amber-500 text-slate-950 text-xs font-bold">
+          Unlock Pro
+        </Link>
+      </div>
+    );
+  }
+
   if (loadError) {
     return (
       <div className="max-w-md mx-auto px-4 py-16 text-center space-y-3">
@@ -172,7 +221,12 @@ export default function OIRDrillPage() {
           </div>
 
           {imgOf(currentQ) ? (
-            <QuestionImage src={imgOf(currentQ)} />
+            <>
+              {isMock && (
+                <p className="text-base font-bold text-white leading-relaxed">{currentQ.question_text}</p>
+              )}
+              <QuestionImage src={imgOf(currentQ)} />
+            </>
           ) : (
             <p className="text-base font-bold text-white leading-relaxed">{currentQ.question_text}</p>
           )}
@@ -193,7 +247,7 @@ export default function OIRDrillPage() {
                   <span className="font-black text-amber-400 mr-2">
                     {String.fromCharCode(65 + idx)}.
                   </span>
-                  {opt}
+                  {/^Figure [A-D]$/.test(opt) ? `Figure (${opt.slice(-1)})` : opt}
                 </button>
               );
             })}
@@ -248,7 +302,7 @@ export default function OIRDrillPage() {
                 <div key={q.id ?? idx} className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <span className="font-bold text-white">
-                      Q{q.question_number}. {imgOf(q) ? q.category : q.question_text}
+                      Q{q.question_number}. {imgOf(q) && !isMock ? q.category : q.question_text}
                     </span>
                     <span className={spent >= 45 ? 'text-red-400 font-bold' : 'text-slate-400'}>
                       {spent}s
