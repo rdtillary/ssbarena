@@ -680,6 +680,15 @@ export default function HomePage() {
                         <Sparkles className="w-3.5 h-3.5" /> View Full 15-OLQ Report
                       </Link>
                     )}
+
+                    {user && att.id && att.attempt_type === 'SRT' && (att as any).payload?.mode === 'type' && (
+                      <Link
+                        href={`/srt/report/${att.id}`}
+                        className="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black"
+                      >
+                        <Sparkles className="w-3.5 h-3.5" /> View AI Psychologist Feedback
+                      </Link>
+                    )}
                   </div>
                 ))}
               </div>

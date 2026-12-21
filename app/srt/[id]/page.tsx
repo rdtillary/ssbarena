@@ -7,6 +7,7 @@ import { ProUpsellMarker } from '@/components/ProUpsellPopup';
 import { createClient } from '@/lib/supabase/client';
 import { getSrtSet, SRT_SECONDS } from '@/lib/srt';
 import { SRT_CSS } from '@/components/srt-styles';
+import SrtAiReport from '@/components/SrtAiReport';
 
 type Mode = 'type' | 'write';
 type Phase = 'mode' | 'run' | 'done';
@@ -26,6 +27,7 @@ export default function SrtPage() {
   const [answers, setAnswers] = useState<string[]>([]);
   const [left, setLeft] = useState(SRT_SECONDS);
   const [saved, setSaved] = useState('');
+  const [attemptId, setAttemptId] = useState<string | number | null>(null);
   const endRef = useRef(0);
   const inputRef = useRef<HTMLTextAreaElement | null>(null);
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -74,6 +76,7 @@ export default function SrtPage() {
     setIdx(0);
     setAnswers([]);
     setSaved('');
+    setAttemptId(null);
     setLeft(SRT_SECONDS);
     endRef.current = Date.now() + SRT_SECONDS * 1000;
     setPhase('run');
@@ -86,8 +89,11 @@ export default function SrtPage() {
     if (mode !== 'type' || answered === 0) return;
     try {
       const { data: auth } = await supabase.auth.getUser();
-      if (!auth?.user) return;
-      const { error } = await supabase.from('user_attempts').insert({
+      if (!auth?.user) {
+        setSaved('Sign in to save this attempt and get AI psychologist feedback.');
+        return;
+      }
+      const { data: row, error } = await supabase.from('user_attempts').insert({
         user_id: auth.user.id,
         attempt_type: 'SRT',
         scenario_id: set.id,
@@ -97,7 +103,8 @@ export default function SrtPage() {
         total_score: answered,
         max_score: total,
         payload: { mode, responses: set.situations.map((situation, i) => ({ situation, reaction: (answers[i] || '').trim() })) },
-      });
+      }).select('id').single();
+      if (!error && row?.id) setAttemptId(row.id);
       setSaved(error ? 'Could not save this attempt to your Vault.' : 'Saved to your Vault.');
     } catch {
       setSaved('Could not save this attempt to your Vault.');
@@ -160,7 +167,7 @@ export default function SrtPage() {
           <button type="button" className="sr-mode" onClick={() => begin('type')}>
             <span className="sr-eyebrow">Option A</span>
             <h3>Type</h3>
-            <p>One situation at a time. Type your reaction, move back and forth freely.</p>
+            <p>One situation at a time. Type your reaction, move back and forth freely. You get AI psychologist feedback on every answer.</p>
             <span className="go">Start the clock →</span>
           </button>
           <button type="button" className="sr-mode" onClick={() => begin('write')}>
@@ -254,19 +261,23 @@ export default function SrtPage() {
       <p className="sr-lead">
         Time used: {clock(SRT_SECONDS - left)}. {mode === 'write' ? 'Compare each situation with what you wrote.' : saved}
       </p>
-      <ol className="sr-sheet sr-list">
-        {set.situations.map((s, i) => (
-          <li key={i}>
-            <span className="n">{i + 1}</span>
-            <div>
-              <p className="t">{s} He…</p>
-              {mode === 'type' && (
-                <p className={`sr-ans ${answers[i]?.trim() ? '' : 'none'}`}>{answers[i]?.trim() || 'Not answered'}</p>
-              )}
-            </div>
-          </li>
-        ))}
-      </ol>
+      {attemptId ? (
+        <SrtAiReport attemptId={attemptId} />
+      ) : (
+        <ol className="sr-sheet sr-list">
+          {set.situations.map((s, i) => (
+            <li key={i}>
+              <span className="n">{i + 1}</span>
+              <div>
+                <p className="t">{s} He…</p>
+                {mode === 'type' && (
+                  <p className={`sr-ans ${answers[i]?.trim() ? '' : 'none'}`}>{answers[i]?.trim() || 'Not answered'}</p>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
+      )}
       <div className="sr-row">
         <button type="button" className="sr-btn alt" onClick={() => setPhase('mode')}>Try again</button>
         <Link href="/" className="sr-btn">Back to home</Link>
