@@ -15,8 +15,11 @@ import type { SupabaseClient } from '@supabase/supabase-js';
  *   R2_ACCESS_KEY_ID      R2 API token: Access Key ID (Object Read & Write on the bucket)
  *   R2_SECRET_ACCESS_KEY  R2 API token: Secret Access Key
  *   R2_BUCKET             bucket name, e.g. ssbarena-audio
- *   R2_PUBLIC_URL         the bucket's public address, e.g. https://pub-xxxx.r2.dev,
- *                         or https://f005.backblazeb2.com/file/<bucket> for a public B2 bucket
+ *   R2_PUBLIC_URL         optional: the bucket's public address, e.g. https://pub-xxxx.r2.dev.
+ *                         Leave it out for a PRIVATE bucket (Backblaze free accounts can't make
+ *                         public ones): links are then /api/rec/<key>, which redirects to a
+ *                         short-lived signed link, so the audio still downloads straight from
+ *                         the bucket and not through the server.
  *
  * Files saved earlier stay in Supabase and keep working; their links are unchanged.
  */
@@ -34,7 +37,7 @@ const env = () => ({
 
 export const r2Configured = () => {
   const e = env();
-  return Boolean(e.endpoint && e.keyId && e.secret && e.bucket && e.publicUrl);
+  return Boolean(e.endpoint && e.keyId && e.secret && e.bucket);
 };
 
 const sha256 = (data: string | Buffer) => crypto.createHash('sha256').update(data).digest('hex');
@@ -83,12 +86,50 @@ async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, c
   });
 }
 
-/** Public link of a file stored in R2, or null if the link is not an R2 one. */
+/** Links to private-bucket files go through this app route (app/api/rec/[...key]). */
+export const REC_ROUTE = '/api/rec/';
+
+/** The link saved for a stored file: the public bucket address, else the app's redirect route. */
+const fileUrl = (key: string) => {
+  const base = env().publicUrl;
+  return base ? `${base}/${encodeKey(key)}` : `${REC_ROUTE}${encodeKey(key)}`;
+};
+
+/** Key of a file stored in the bucket, or null if the link is not one of ours (e.g. Supabase). */
 export function r2KeyOf(url?: string | null): string | null {
   const base = env().publicUrl;
   const u = String(url || '');
-  if (!base || !u.startsWith(`${base}/`)) return null;
-  return decodeURIComponent(u.slice(base.length + 1).split('?')[0]);
+  for (const prefix of [base ? `${base}/` : '', REC_ROUTE].filter(Boolean)) {
+    if (u.startsWith(prefix)) return decodeURIComponent(u.slice(prefix.length).split('?')[0]);
+  }
+  return null;
+}
+
+/** A signed GET link (AWS SigV4 query auth) that works for `seconds` on a private bucket. */
+export function presignGet(key: string, seconds = 3600): string {
+  const e = env();
+  const host = e.endpoint;
+  const path = `/${e.bucket}/${encodeKey(key)}`;
+  const amzDate = new Date().toISOString().replace(/[:-]|\.\d{3}/g, '');
+  const day = amzDate.slice(0, 8);
+  const scope = `${day}/${e.region}/s3/aws4_request`;
+  const q: Record<string, string> = {
+    'X-Amz-Algorithm': 'AWS4-HMAC-SHA256',
+    'X-Amz-Credential': `${e.keyId}/${scope}`,
+    'X-Amz-Date': amzDate,
+    'X-Amz-Expires': String(seconds),
+    'X-Amz-SignedHeaders': 'host',
+  };
+  const rfc = (v: string) => encodeURIComponent(v).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+  const query = Object.keys(q)
+    .sort()
+    .map((k) => `${rfc(k)}=${rfc(q[k])}`)
+    .join('&');
+  const canonical = ['GET', path, query, `host:${host}\n`, 'host', 'UNSIGNED-PAYLOAD'].join('\n');
+  const toSign = ['AWS4-HMAC-SHA256', amzDate, scope, sha256(canonical)].join('\n');
+  const kSigning = hmac(hmac(hmac(hmac(`AWS4${e.secret}`, day), e.region), 's3'), 'aws4_request');
+  const signature = crypto.createHmac('sha256', kSigning).update(toSign).digest('hex');
+  return `https://${host}${path}?${query}&X-Amz-Signature=${signature}`;
 }
 
 /**
@@ -104,7 +145,7 @@ export async function saveRecording(
   if (r2Configured()) {
     try {
       const res = await r2Request('PUT', `narration-audio/${path}`, data, contentType);
-      if (res.ok) return `${env().publicUrl}/narration-audio/${encodeKey(path)}`;
+      if (res.ok) return fileUrl(`narration-audio/${path}`);
       console.error('R2 upload failed', res.status, (await res.text().catch(() => '')).slice(0, 300));
     } catch (e) {
       console.error('R2 upload failed', e);
