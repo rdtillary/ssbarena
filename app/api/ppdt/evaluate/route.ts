@@ -286,7 +286,26 @@ export async function POST(req: Request) {
   }
 
   try {
-    const stt = await transcribe(audio, apiKey, STT_PROMPT);
+    // The browser's own live transcript, kept as a backup for when every speech service is full.
+    const liveTranscript = String(form.get('liveTranscript') || '').replace(/\s+/g, ' ').trim().slice(0, 4000);
+    let usedLive = false;
+    let stt: any;
+    try {
+      stt = await transcribe(audio, apiKey, STT_PROMPT);
+    } catch (e) {
+      const liveWords = liveTranscript.split(' ').filter(Boolean);
+      if (liveWords.length < 15) throw e;
+      // Grade from the live transcript. Word times are spread evenly over the narration,
+      // so pauses and fillers cannot be measured this time.
+      console.error('PPDT STT failed, grading from live transcript', (e as any)?.message);
+      usedLive = true;
+      const span = Math.max(10, Math.min(durationSeconds || liveWords.length * 0.45, 90));
+      const step = span / liveWords.length;
+      stt = {
+        words: liveWords.map((w, i) => ({ word: ` ${w}`, start: i * step, end: i * step + step * 0.8 })),
+        segments: [],
+      };
+    }
 
     let words: RawWord[] = Array.isArray(stt.words) ? stt.words : [];
     const segments: any[] = Array.isArray(stt.segments) ? stt.segments : [];
@@ -423,6 +442,12 @@ export async function POST(req: Request) {
       improvements: improvements.slice(0, 6),
       olq: olqData,
       recommendation: { level, probability, reason: ai.recommendationDraft.reason },
+      ...(usedLive
+        ? {
+            notice:
+              'The speech service was busy, so this was graded from your live transcript. Pauses and fillers could not be measured this time.',
+          }
+        : {}),
     };
     return NextResponse.json(result);
   } catch (err: any) {

@@ -420,6 +420,10 @@ export default function PPDTSimulatorPage() {
       if (blob) fd.append('audio', blob, `narration.${extOf()}`);
       fd.append('durationSeconds', String(durationRef.current));
       fd.append(
+        'liveTranscript',
+        `${liveBaseRef.current} ${liveSessionRef.current}`.trim() || liveFinal
+      );
+      fd.append(
         'context',
         JSON.stringify({
           scenarioTitle: scenario.title,
@@ -964,6 +968,11 @@ export default function PPDTSimulatorPage() {
                 </div>
               ) : (
                 <>
+                  {report.notice && (
+                    <p className="p-3 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs text-amber-300">
+                      {report.notice}
+                    </p>
+                  )}
                   <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <h2 className="text-xl font-black text-white">

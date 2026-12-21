@@ -59,6 +59,7 @@ export interface Recommendation {
 export interface EvaluationResult {
   valid: boolean; // false when no usable speech was detected
   message?: string; // shown when valid is false
+  notice?: string; // shown on a valid report, e.g. when graded from the live transcript
   transcript: string;
   tokens: TranscriptToken[];
   storyScore: number; // /40 (AI graded)
