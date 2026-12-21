@@ -8,7 +8,14 @@
  */
 
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
-const DEFAULT_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+// "-latest" aliases follow Google's current Flash models, so they survive retirements
+// (gemini-2.x was retired for new keys in Dec 2026). Named ones are what Google pointed to then.
+const DEFAULT_MODELS = ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.8-flash'];
+
+// Models Google answered 404/400 for (retired or unknown): skipped until the server restarts.
+const deadModels = new Set<string>();
+// The model that answered last: tried first next time, so a retired default costs nothing.
+let lastGood: string | null = null;
 
 const clean = (k: string) => k.replace(/^\s*[A-Z_]+\s*=\s*/, '').replace(/^["'\s]+|["'\s]+$/g, '');
 
@@ -38,8 +45,13 @@ async function discoverModels(key: string): Promise<string[]> {
       .filter((m: any) => (m.supportedGenerationMethods || []).includes('generateContent'))
       .map((m: any) => String(m.name).replace(/^models\//, ''))
       .filter((id: string) => /flash/i.test(id) && !/image|tts|live|audio-dialog|thinking-exp|embedding/i.test(id));
+    // Newest version first; stable before preview; full Flash before Lite.
+    const ver = (id: string) => parseFloat((id.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || '0');
     const rank = (id: string) => (/lite/i.test(id) ? 1 : 0) + (/preview|exp/i.test(id) ? 0.5 : 0);
-    discovered = ids.sort((a, b) => rank(a) - rank(b)).slice(0, 4);
+    discovered = ids
+      .filter((id) => !deadModels.has(id))
+      .sort((a, b) => ver(b) - ver(a) || rank(a) - rank(b))
+      .slice(0, 6);
     return discovered;
   } catch {
     return [];
@@ -54,11 +66,12 @@ async function generate(system: string, parts: Part[], opts: { json?: boolean; t
   if (!keys.length) throw new Error('No Gemini backup key on the server (GEMINI_API_KEYS).');
   let lastError = 'Gemini backup failed.';
   for (const key of keys) {
-    const models = [...envModels()];
+    const models = [...(lastGood ? [lastGood] : []), ...envModels()].filter((m) => !deadModels.has(m));
+    if (!models.length) models.push(...(await discoverModels(key)));
     const tried = new Set<string>();
-    for (let i = 0; i < models.length && tried.size < 6; i++) {
+    for (let i = 0; i < models.length && tried.size < 10; i++) {
       const model = models[i];
-      if (tried.has(model)) continue;
+      if (tried.has(model) || deadModels.has(model)) continue;
       tried.add(model);
       let res: Response;
       try {
@@ -83,7 +96,10 @@ async function generate(system: string, parts: Part[], opts: { json?: boolean; t
       if (res.ok) {
         const data = await res.json();
         const text = (data?.candidates?.[0]?.content?.parts || []).map((p: any) => p.text || '').join('');
-        if (text.trim()) return text;
+        if (text.trim()) {
+          lastGood = model;
+          return text;
+        }
         lastError = `Gemini ${model}: empty answer`;
         continue;
       }
@@ -91,7 +107,11 @@ async function generate(system: string, parts: Part[], opts: { json?: boolean; t
       lastError = `Gemini ${model} (${res.status}): ${body}`;
       console.error('[gemini-backup]', lastError);
       if (res.status === 429 || res.status === 401 || res.status === 403) break; // this key is used up or bad: next key
-      if (res.status === 404 || res.status === 400) {
+      if (res.status === 404 || (res.status === 400 && /model|not found|not supported/i.test(body))) {
+        deadModels.add(model);
+        if (lastGood === model) lastGood = null;
+      }
+      if (res.status === 404 || res.status === 400 || res.status === 503) {
         for (const m of await discoverModels(key)) if (!models.includes(m)) models.push(m);
       }
     }
