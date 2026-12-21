@@ -17,6 +17,7 @@ export function scrub(text: string): string {
     .replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '<email>')
     .replace(/\b(?:\+?91[- ]?)?[6-9]\d{9}\b/g, '<phone>')
     .replace(/\b(?:eyJ|sk-|gsk_|AIza|AQ\.)[\w.-]{10,}/g, '<token>')
+    .replace(/\borg_[a-z0-9]{10,}/gi, 'org_<id>')
     .replace(/([?&](?:key|token|secret|code)=)[^&\s]+/gi, '$1<hidden>');
 }
 
