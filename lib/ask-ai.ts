@@ -123,7 +123,7 @@ interface Provider {
 // Which free service a key belongs to, from its prefix (unless ASK_AI_BASE_URL is set).
 const PROVIDERS: { test: RegExp; baseUrl: string; models: string[] }[] = [
   { test: /^gsk_/, baseUrl: 'https://api.groq.com/openai/v1', models: ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b', 'llama-3.1-8b-instant'] },
-  { test: /^AIza/, baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai', models: ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'] },
+  { test: /^AIza/, baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai', models: ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest'] },
   { test: /^sk-or-/, baseUrl: 'https://openrouter.ai/api/v1', models: ['meta-llama/llama-3.3-70b-instruct:free', 'google/gemini-2.0-flash-exp:free'] },
   { test: /^csk-/, baseUrl: 'https://api.cerebras.ai/v1', models: ['llama-3.3-70b', 'llama3.1-8b'] },
 ];
