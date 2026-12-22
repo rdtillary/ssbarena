@@ -59,10 +59,14 @@ export const REGIMENTS = [
   { id: 'mahar', name: 'Mahar Regiment', cry: 'Bolo Hindustan ki Jai!' },
   { id: 'rajput', name: 'Rajput Regiment', cry: 'Bol Bajrang Bali ki Jai!' },
   { id: 'para', name: 'Parachute Regiment', cry: 'बलिदान परम धर्म' },
+  { id: 'arty', name: 'Regiment of Artillery', cry: 'Sarvatra Izzat-o-Iqbal!' },
 ];
 
+// Defaults come from the first 12 only, so adding a regiment never changes the one a member already has.
+const DEFAULT_REGIMENTS = 12;
+
 export const regimentFor = (c: ChestCtx, no: number) =>
-  REGIMENTS.find((r) => r.id === c.regiment) || REGIMENTS[(no * 7 + 3) % REGIMENTS.length];
+  REGIMENTS.find((r) => r.id === c.regiment) || REGIMENTS[(no * 7 + 3) % DEFAULT_REGIMENTS];
 
 // Mostly Hindi and Hinglish, with one Indian Army regiment's war cry, the way candidates fill their bibs.
 const HI: PenFont[] = ['kalam'];
