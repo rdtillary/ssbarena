@@ -1,25 +1,21 @@
 // Exam capsules (sold as one-time packs). Add a new object here to launch another capsule.
 // The id must start with "nda", "cds" or "afcat": that picks the chapter list (see lib/chapters.ts).
-// The array order is the order on the site: the two NDA capsules stay first.
+// The array order is the order on the site: the two capsules with a ribbon stay first.
 // `ribbon` (optional) is the red corner ribbon on the card.
 // NDA and CDS dates are from the UPSC calendar 2027; AFCAT dates are from the IAF notice.
 export const EXAM_SERIES = [
   {
-    id: 'nda-1-2027',
+    id: 'cds-1-2027',
     ribbon: 'Most loved',
-    title: 'UPSC NDA 1 2027 Capsule',
-    short: 'NDA 1 2027',
+    title: 'UPSC CDS 1 2027 Capsule',
+    short: 'CDS 1 2027',
     examDate: '2027-04-11',
-    // Capsule access and the free SSB Pack both end when the exam day ends (IST).
     endsAt: '2027-04-11T23:59:59+05:30',
     priceInr: 199,
-    // Struck-through value of the SSB Pack that is included free.
     ssbValueInr: 399,
     ssbMonths: 4,
     language: 'English',
-    image: '/exams/nda-academy.jpg',
-    // The ₹19 NDA 2 2027 Class 11 plan (lib/nda2-guide.ts) comes free with this capsule.
-    bonusGuide: true,
+    image: '/exams/cds-1-academy.png',
   },
   {
     id: 'nda-2-2027',
@@ -37,16 +33,20 @@ export const EXAM_SERIES = [
     bonusGuide: true,
   },
   {
-    id: 'cds-1-2027',
-    title: 'UPSC CDS 1 2027 Capsule',
-    short: 'CDS 1 2027',
+    id: 'nda-1-2027',
+    title: 'UPSC NDA 1 2027 Capsule',
+    short: 'NDA 1 2027',
     examDate: '2027-04-11',
+    // Capsule access and the free SSB Pack both end when the exam day ends (IST).
     endsAt: '2027-04-11T23:59:59+05:30',
     priceInr: 199,
+    // Struck-through value of the SSB Pack that is included free.
     ssbValueInr: 399,
     ssbMonths: 4,
     language: 'English',
-    image: '/exams/cds-1-academy.png',
+    image: '/exams/nda-academy.jpg',
+    // The ₹19 NDA 2 2027 Class 11 plan (lib/nda2-guide.ts) comes free with this capsule.
+    bonusGuide: true,
   },
   {
     id: 'cds-2-2027',

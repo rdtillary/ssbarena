@@ -8,7 +8,7 @@ import { isChapterTest } from '@/lib/chapters';
 import { ExamImagePanel } from '@/components/ExamImagePanel';
 
 const SAMPLE = {
-  series_id: EXAM_SERIES[0].id,
+  series_id: 'nda-1-2027',
   title: 'Mathematics Full Mock 1',
   paper: 'Mathematics',
   duration_minutes: 150,
@@ -68,8 +68,8 @@ export default function AdminExamsPage() {
     return res.ok;
   };
 
-  const [copyFrom, setCopyFrom] = useState(EXAM_SERIES[0].id);
-  const [copyTo, setCopyTo] = useState(EXAM_SERIES[1]?.id || EXAM_SERIES[0].id);
+  const [copyFrom, setCopyFrom] = useState('nda-1-2027');
+  const [copyTo, setCopyTo] = useState('nda-2-2027');
   const copyCapsule = async () => {
     if (!confirm(`Copy every test of ${copyFrom} into ${copyTo}, remixed? Tests ${copyTo} already has are skipped.`)) return;
     setBusy(true);
