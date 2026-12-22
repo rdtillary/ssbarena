@@ -104,13 +104,23 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/55 to-slate-950/20" />
         <div className="absolute inset-0 bg-gradient-to-br from-amber-500/20 via-transparent to-transparent mix-blend-soft-light" />
         <div className="absolute top-3 left-3 right-3 flex items-start justify-between gap-2">
-          <span className="w-11 h-11 rounded-full bg-slate-950/70 backdrop-blur-md border border-amber-400/40 flex items-center justify-center shadow-lg shadow-black/40">
-            <GraduationCap className="w-5 h-5 text-amber-400" />
-          </span>
+          {/* The ribbon takes this corner when the capsule has one. */}
+          {s.ribbon ? (
+            <span />
+          ) : (
+            <span className="w-11 h-11 rounded-full bg-slate-950/70 backdrop-blur-md border border-amber-400/40 flex items-center justify-center shadow-lg shadow-black/40">
+              <GraduationCap className="w-5 h-5 text-amber-400" />
+            </span>
+          )}
           <span className="px-2.5 py-1 rounded-full bg-slate-950/70 backdrop-blur-md border border-emerald-400/30 text-[11px] font-bold text-emerald-400 flex items-center gap-1">
             <Zap className="w-3.5 h-3.5 fill-emerald-400" /> SSB Pack FREE
           </span>
         </div>
+        {s.ribbon && (
+          <span className="absolute top-7 -left-10 w-40 -rotate-45 py-1.5 text-center text-[11px] font-black uppercase tracking-wide text-white bg-gradient-to-r from-red-700 via-red-600 to-red-700 border-y border-red-300/40 shadow-lg shadow-black/50 pointer-events-none">
+            {s.ribbon}
+          </span>
+        )}
         <div className="absolute bottom-0 inset-x-0 p-4">
           <p className="text-[10px] font-black tracking-[0.2em] text-amber-400 uppercase">Written Exam • Capsule</p>
           <h3 className="mt-1 text-lg font-black text-white leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">{s.title}</h3>
@@ -291,7 +301,7 @@ export function ExamSection() {
       <div
         ref={track}
         onScroll={update}
-        className="-mx-4 px-4 flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="-mx-4 px-4 flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-px-4 scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {visible.map((s) => (
           <div key={s.id} className="snap-start shrink-0 w-[85%] sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)] flex">

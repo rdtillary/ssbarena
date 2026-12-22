@@ -1,9 +1,12 @@
 // Exam capsules (sold as one-time packs). Add a new object here to launch another capsule.
 // The id must start with "nda", "cds" or "afcat": that picks the chapter list (see lib/chapters.ts).
+// The array order is the order on the site: the two NDA capsules stay first.
+// `ribbon` (optional) is the red corner ribbon on the card.
 // NDA and CDS dates are from the UPSC calendar 2027; AFCAT dates are from the IAF notice.
 export const EXAM_SERIES = [
   {
     id: 'nda-1-2027',
+    ribbon: 'Most loved',
     title: 'UPSC NDA 1 2027 Capsule',
     short: 'NDA 1 2027',
     examDate: '2027-04-11',
@@ -20,6 +23,7 @@ export const EXAM_SERIES = [
   },
   {
     id: 'nda-2-2027',
+    ribbon: 'Best value',
     title: 'UPSC NDA 2 2027 Capsule',
     short: 'NDA 2 2027',
     examDate: '2027-09-19',
