@@ -30,6 +30,7 @@ import {
   type InterviewReport,
   type Piq,
 } from '@/lib/interview-shared';
+import { plainAnswer } from '@/lib/transcript-clean';
 
 type Phase = 'HOME' | 'PIQ' | 'PREP' | 'ASK' | 'ANALYSING' | 'RESULT';
 
@@ -106,6 +107,7 @@ export default function InterviewPage() {
   const [answers, setAnswers] = useState<string[]>([]);
   const [index, setIndex] = useState(0);
   const [draft, setDraft] = useState('');
+  const [confirmEnd, setConfirmEnd] = useState(false);
   const [followRounds, setFollowRounds] = useState(0);
   const [thinking, setThinking] = useState(false);
   const [report, setReport] = useState<InterviewReport | null>(null);
@@ -180,6 +182,9 @@ export default function InterviewPage() {
     if (recording && recSeconds >= MAX_RECORD_SECONDS) stopRecording();
   }, [recSeconds, recording]);
 
+  // Ending early always needs a second tap, asked afresh on every question.
+  useEffect(() => setConfirmEnd(false), [index, phase]);
+
   const unfinished = past.find((a) => a.status === 'started');
   const freeUsed = !isPro && past.length >= FREE_INTERVIEWS;
 
@@ -245,7 +250,7 @@ export default function InterviewPage() {
     if (live && Array.isArray(live.questions) && Array.isArray(live.answers)) {
       live.questions.forEach((q: any, i: number) => live.answers[i] && byText.set(String(q?.q), String(live.answers[i])));
     }
-    const padded = qs.map((q) => byText.get(q.q) || '');
+    const padded = qs.map((q) => plainAnswer(byText.get(q.q) || ''));
     const liveQ = live && Array.isArray(live.questions) ? live.questions[live.index]?.q : null;
     let first = liveQ ? qs.findIndex((q) => q.q === liveQ) : -1;
     if (first < 0) first = padded.findIndex((x) => !x.trim());
@@ -255,7 +260,7 @@ export default function InterviewPage() {
     setQuestions(qs);
     setAnswers(padded);
     setIndex(Math.max(0, first));
-    setDraft(live && liveQ === qs[first]?.q ? String(live.draft || padded[first] || '') : padded[first] || '');
+    setDraft(live && liveQ === qs[first]?.q ? plainAnswer(String(live.draft || padded[first] || '')) : padded[first] || '');
     setFollowRounds(live ? Number(live.followRounds) || 0 : MAX_FOLLOWUP_ROUNDS);
     setReport(null);
     setPhase('ASK');
@@ -659,9 +664,32 @@ export default function InterviewPage() {
           </div>
 
           {index >= 4 && index + 1 < questions.length && (
-            <button onClick={endEarly} disabled={busy} className="w-full text-xs text-slate-500 hover:text-slate-300 underline disabled:opacity-40">
-              End the interview here and get my report
-            </button>
+            confirmEnd ? (
+              <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800 text-center space-y-3">
+                <p className="text-sm font-bold text-white">
+                  End the interview now? {questions.length - index - 1} question{questions.length - index - 1 === 1 ? ' is' : 's are'} still left, and you cannot come back to this interview.
+                </p>
+                <div className="flex justify-center gap-2">
+                  <button
+                    onClick={() => setConfirmEnd(false)}
+                    className="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black"
+                  >
+                    Continue interview
+                  </button>
+                  <button
+                    onClick={endEarly}
+                    disabled={busy}
+                    className="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-bold disabled:opacity-40"
+                  >
+                    End and get report
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <button onClick={() => setConfirmEnd(true)} disabled={busy} className="w-full pt-4 text-xs text-slate-500 hover:text-slate-300 underline disabled:opacity-40">
+                End the interview here and get my report
+              </button>
+            )
           )}
         </div>
       )}

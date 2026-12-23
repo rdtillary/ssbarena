@@ -25,7 +25,7 @@ export async function POST(req: Request) {
   if (audio.size > MAX_BYTES) return NextResponse.json({ error: 'Recording too long. Keep each answer under 5 minutes.' }, { status: 400 });
 
   try {
-    const stt = await transcribe(audio, apiKey);
+    const stt = await transcribe(audio, apiKey, STT_PROMPT, { timed: false });
     const segments: any[] = Array.isArray(stt.segments) ? stt.segments : [];
     let text = segments.length
       ? segments.filter((s) => !(s.no_speech_prob > 0.6)).map((s) => String(s.text || '').trim()).join(' ')

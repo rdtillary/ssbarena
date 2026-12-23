@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { interviewUser } from '@/lib/interview-server';
+import { plainAnswer } from '@/lib/transcript-clean';
 import { cleanPiq, generateFollowups, MAX_QUESTIONS, type InterviewQuestion } from '@/lib/interview';
 
 export const runtime = 'nodejs';
@@ -18,7 +19,7 @@ export async function POST(req: Request) {
   }
   const id = typeof body?.id === 'string' ? body.id : null;
   const index = Number(body?.index);
-  const answer = String(body?.answer || '').slice(0, 4000);
+  const answer = plainAnswer(String(body?.answer || '')).slice(0, 4000);
   if (!id || !Number.isInteger(index) || answer.trim().split(/\s+/).length < 5) return NextResponse.json({ questions: [] });
 
   const { data: row } = await admin

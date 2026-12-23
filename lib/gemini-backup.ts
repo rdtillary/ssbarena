@@ -7,6 +7,8 @@
  * the models the key currently offers are looked up and used instead.
  */
 
+import { plainAnswer, salvageWords } from '@/lib/transcript-clean';
+
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
 // "-latest" aliases follow Google's current Flash models, so they survive retirements
 // (gemini-2.x was retired for new keys in Dec 2026). Named ones are what Google pointed to then.
@@ -130,34 +132,55 @@ Give each word its start and end time in seconds from the beginning of the recor
 If there is no speech, return an empty list.
 Return ONLY JSON: {"words":[{"word":"...","start":0.0,"end":0.0}]}`;
 
+const STT_TEXT_SYSTEM = `You transcribe English speech (Indian accent, sometimes mixed with Hindi words) for a speaking test.
+Write EXACTLY what is said, word for word, as plain sentences. Do not correct grammar, do not summarise, do not add words, notes, labels or timestamps.
+If there is no speech, reply with only: NO_SPEECH`;
+
+const spread = (list: string[]) => list.map((w, i) => ({ word: ` ${w}`, start: i * 0.4, end: i * 0.4 + 0.35 }));
+
 /**
  * Speech-to-text backup. Returns the same shape the Whisper code reads:
  * { text, words: [{ word, start, end }], segments: [] }. Word times are Gemini's estimate.
+ * With timed: false it asks for plain text only, which is faster and has no JSON to go wrong;
+ * word times are then spread evenly.
  */
-export async function geminiTranscribe(file: File) {
+export async function geminiTranscribe(file: File, { timed = true }: { timed?: boolean } = {}) {
   const mimeType = (file.type || 'audio/webm').split(';')[0];
   const data = Buffer.from(await file.arrayBuffer()).toString('base64');
   const raw = await generate(
-    STT_SYSTEM,
+    timed ? STT_SYSTEM : STT_TEXT_SYSTEM,
     [{ inlineData: { mimeType, data } }, { text: 'Transcribe this recording.' }],
-    { json: true, temperature: 0, timeoutMs: 90_000 }
+    { json: timed, temperature: 0, timeoutMs: 90_000 }
   );
-  const cleaned = raw.replace(/```json|```/g, '').trim();
-  let parsed: any = {};
-  try {
-    parsed = JSON.parse(cleaned.slice(cleaned.indexOf('{'), cleaned.lastIndexOf('}') + 1));
-  } catch {
-    parsed = { text: cleaned };
+  const result = (words: { word: string; start: number; end: number }[]) => ({
+    text: words.map((w) => w.word.trim()).join(' '),
+    words,
+    segments: [] as any[],
+    provider: 'gemini',
+  });
+
+  if (!timed) {
+    const text = plainAnswer(raw.replace(/```\w*/g, '')).trim();
+    return result(/^NO_SPEECH\W*$/i.test(text) ? [] : spread(text.split(/\s+/).filter(Boolean)));
   }
-  let words: { word: string; start: number; end: number }[] = (Array.isArray(parsed.words) ? parsed.words : [])
+
+  const cleaned = raw.replace(/```json|```/g, '').trim();
+  let list: any[] | null = null;
+  try {
+    const parsed = JSON.parse(cleaned.slice(cleaned.indexOf('{'), cleaned.lastIndexOf('}') + 1));
+    if (Array.isArray(parsed?.words)) list = parsed.words;
+  } catch {}
+  if (!list) {
+    // Broken JSON: read the words out of it. Never pass the raw reply on as if it were speech.
+    list = salvageWords(cleaned);
+    console.error('[gemini-backup] unreadable word JSON, words recovered:', list.length);
+    if (!list.length) return geminiTranscribe(file, { timed: false });
+  }
+  const words = list
     .map((w: any) => ({ word: ` ${String(w?.word ?? '').trim()}`, start: Number(w?.start), end: Number(w?.end) }))
-    .filter((w: any) => w.word.trim());
+    .filter((w) => w.word.trim());
 
   // No usable times: spread the words evenly (about 2.5 words a second) so counts still work.
-  const timed = words.length > 0 && words.every((w, i) => Number.isFinite(w.start) && Number.isFinite(w.end) && w.end >= w.start && (i === 0 || w.start >= words[i - 1].start));
-  if (!timed) {
-    const list = words.length ? words.map((w) => w.word.trim()) : String(parsed.text || '').split(/\s+/).filter(Boolean);
-    words = list.map((w, i) => ({ word: ` ${w}`, start: i * 0.4, end: i * 0.4 + 0.35 }));
-  }
-  return { text: words.map((w) => w.word.trim()).join(' '), words, segments: [] as any[], provider: 'gemini' };
+  const ok = words.every((w, i) => Number.isFinite(w.start) && Number.isFinite(w.end) && w.end >= w.start && (i === 0 || w.start >= words[i - 1].start));
+  return result(ok ? words : spread(words.map((w) => w.word.trim())));
 }

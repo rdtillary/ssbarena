@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { interviewUser } from '@/lib/interview-server';
+import { plainAnswer } from '@/lib/transcript-clean';
 import { analyseInterview, answered, cleanPiq, MAX_QUESTIONS, type InterviewQuestion } from '@/lib/interview';
 
 export const runtime = 'nodejs';
@@ -38,7 +39,7 @@ export async function POST(req: Request) {
   const byText = new Map<string, string>();
   sentQs.forEach((q, i) => byText.set(String(q), String(sentAs[i] ?? '')));
   const answers = questions.map((q, i) =>
-    (sentQs.length ? byText.get(q.q) ?? '' : String(sentAs[i] ?? '')).slice(0, 4000)
+    plainAnswer(sentQs.length ? byText.get(q.q) ?? '' : String(sentAs[i] ?? '')).slice(0, 4000)
   );
   if (answered(answers) < 3) {
     return NextResponse.json({ error: 'Answer at least 3 questions to get your assessment.' }, { status: 400 });

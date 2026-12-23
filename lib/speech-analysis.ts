@@ -29,8 +29,11 @@ function retryAfterMs(res: Response) {
 /** True when at least one speech-to-text service (Groq, or the Gemini backup) has a key. */
 export const sttConfigured = () => Boolean(process.env.GROQ_API_KEY) || hasGemini();
 
-/** Groq Whisper first; when it fails for any reason, the Gemini backup keys transcribe instead. */
-export async function transcribe(file: File, apiKey: string | undefined, prompt: string = STT_PROMPT) {
+/**
+ * Groq Whisper first; when it fails for any reason, the Gemini backup keys transcribe instead.
+ * Pass timed: false when only the text matters (no pause or pace marks).
+ */
+export async function transcribe(file: File, apiKey: string | undefined, prompt: string = STT_PROMPT, opts: { timed?: boolean } = {}) {
   let groqError: any = null;
   if (apiKey) {
     try {
@@ -41,7 +44,7 @@ export async function transcribe(file: File, apiKey: string | undefined, prompt:
   }
   if (hasGemini()) {
     try {
-      return await geminiTranscribe(file);
+      return await geminiTranscribe(file, opts);
     } catch (e) {
       console.error('Gemini STT backup failed', e);
     }
