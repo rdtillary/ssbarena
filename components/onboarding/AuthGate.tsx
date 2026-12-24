@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import { SignUpScreen } from './SignUpScreen';
 import { OnboardingQuiz } from './OnboardingQuiz';
+import { rememberAccount } from '@/lib/auth-form';
 import { SEO_PATHS } from '@/lib/seo-pages';
 import { NDA2_GUIDE_PATH } from '@/lib/nda2-guide-path';
 import './onboarding.css';
@@ -26,6 +27,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     const supabase = createClient();
     // Fires once with the stored session, then on every sign in / sign out.
     const { data } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (session?.user) rememberAccount();
       setUserId(session?.user?.id ?? null);
     });
     return () => data.subscription.unsubscribe();
