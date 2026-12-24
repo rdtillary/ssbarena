@@ -1,6 +1,7 @@
 -- Nightly backup in small pages (24 Dec 2026). Whole tables as one JSON hit the 8 s statement
 -- timeout (mock_tests, ~25 MB of JSON) or ran the 512 MB web server out of memory.
--- Returns {"rows": "<json objects joined by commas>", "n": 160, "last": ["key of the last row"]}.
+-- Returns {"n":160,"last":["key of the last row"],"rows":[...]}. The website reads it as a stream
+-- (lib/backup.ts), so the order and spacing of these keys must stay as they are.
 -- Pass "last" back as p_after for the next page; n = 0 means the table is finished.
 create or replace function public.backup_table_page(p_schema text, p_table text, p_after jsonb default null)
 returns json language plpgsql security definer set search_path = public as $$
@@ -27,7 +28,7 @@ begin
     into lim from pg_class c where c.oid = rel;
 
   execute format(
-    'select json_build_object(''rows'', coalesce(string_agg(j, '','' order by n), ''''), ''n'', count(*), ''last'', (array_agg(k order by n desc))[1])
+    'select (''{"n":'' || count(*) || '',"last":'' || coalesce((array_agg(k order by n desc))[1]::text, ''null'') || '',"rows":['' || coalesce(string_agg(j, '','' order by n), '''') || '']}'')::json
      from (select row_to_json(t)::text j, jsonb_build_array(%s) k, row_number() over (order by %s) n
            from %s t %s order by %s limit %s) s',
     keys, cols, rel, case when p_after is null then '' else format('where (%s) > (%s)', cols, vals) end, cols, lim)

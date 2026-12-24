@@ -1,3 +1,5 @@
+import http from 'http';
+import https from 'https';
 import zlib from 'zlib';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { putObject } from '@/lib/r2';
@@ -9,22 +11,78 @@ import { putObject } from '@/lib/r2';
  *   backups/monthly/db-<YYYY-MM>.json.gz       (made on the 1st, kept)
  * Runs are logged in public.backup_runs. Restore: see supabase/RESTORE-BACKUP.md.
  */
-/** Rows are copied as text, a page at a time, to keep memory low on the 512 MB server. */
-async function writeTable(admin: any, schema: string, table: string, write: (text: string) => Promise<void>): Promise<number> {
+const ROWS = ',"rows":[';
+
+/**
+ * Copies one page of rows from the database into the backup without ever holding it as a JS
+ * string: whole pages as strings ran the 512 MB server out of memory. Plain http(s) and not
+ * fetch(), because Next.js wraps fetch and keeps copies of answers.
+ */
+function copyPage(schema: string, table: string, after: unknown, write: (b: Buffer) => Promise<void>, separator: string) {
+  const url = new URL(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/rpc/backup_table_page`);
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY!;
+  const body = JSON.stringify({ p_schema: schema, p_table: table, p_after: after });
+  return new Promise<{ n: number; last: unknown }>((resolve, reject) => {
+    const req = (url.protocol === 'https:' ? https : http).request(
+      url,
+      { method: 'POST', headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) } },
+      async (res) => {
+        try {
+          let head = Buffer.alloc(0);
+          let info: { n: number; last: unknown } | null = null;
+          let tail = Buffer.alloc(0); // the last two bytes, "]}", are not part of the rows
+          for await (const chunk of res as AsyncIterable<Buffer>) {
+            let data = chunk;
+            if (!info) {
+              head = Buffer.concat([head, chunk]);
+              const at = head.indexOf(ROWS);
+              if (res.statusCode !== 200 || at < 0) {
+                if (head.length > 100_000) throw new Error('unexpected answer');
+                continue;
+              }
+              info = JSON.parse(head.subarray(0, at).toString() + '}');
+              data = head.subarray(at + ROWS.length);
+              if (info!.n && separator) await write(Buffer.from(separator));
+            }
+            const all = tail.length ? Buffer.concat([tail, data]) : data;
+            tail = Buffer.from(all.subarray(Math.max(0, all.length - 2)));
+            if (all.length > 2) await write(all.subarray(0, all.length - 2));
+          }
+          if (!info) throw new Error(`${res.statusCode} ${head.toString().slice(0, 200)}`);
+          if (tail.toString() !== ']}') throw new Error('answer was cut off');
+          resolve(info);
+        } catch (e) {
+          reject(e);
+        }
+      }
+    );
+    req.setTimeout(60_000, () => req.destroy(new Error('database did not answer')));
+    req.on('error', reject);
+    req.end(body);
+  });
+}
+
+async function writeTable(schema: string, table: string, write: (b: Buffer) => Promise<void>): Promise<number> {
   let after: unknown = null;
   let total = 0;
   for (;;) {
-    let page: { rows: string; n: number; last: unknown } | null = null;
-    let problem = '';
-    for (let attempt = 0; attempt < 3 && !page; attempt++) {
-      if (attempt) await new Promise((r) => setTimeout(r, 3000 * attempt));
-      const { data, error } = await admin.rpc('backup_table_page', { p_schema: schema, p_table: table, p_after: after });
-      if (error) problem = error.message;
-      else page = data;
+    let page: { n: number; last: unknown };
+    let started = false;
+    const put = (b: Buffer) => {
+      started = true;
+      return write(b);
+    };
+    for (let attempt = 1; ; attempt++) {
+      try {
+        page = await copyPage(schema, table, after, put, total ? ',' : '');
+        break;
+      } catch (e: any) {
+        // Rows already written can't be taken back, so only a page that wrote nothing is retried.
+        if (started || attempt === 3) throw new Error(`${schema}.${table}: ${String(e?.message || e).slice(0, 200)}`);
+        await new Promise((r) => setTimeout(r, 3000 * attempt));
+      }
     }
-    if (!page) throw new Error(`${schema}.${table}: ${problem.slice(0, 200)}`);
     if (!page.n) return total;
-    await write((total ? ',' : '') + page.rows);
     total += page.n;
     after = page.last;
   }
@@ -68,7 +126,7 @@ async function makeBackup(): Promise<{ file: string; bytes: number; tables: numb
     const gzip = zlib.createGzip({ level: 6 });
     // Waits until the text is compressed. The free server's CPU is slower than the database, so
     // without this the pages pile up in memory and the server is killed (512 MB limit).
-    const write = (text: string) => new Promise<void>((ok, fail) => gzip.write(text, (e) => (e ? fail(e) : ok())));
+    const write = (text: string | Buffer) => new Promise<void>((ok, fail) => gzip.write(text, (e) => (e ? fail(e) : ok())));
     const out: Buffer[] = [];
     gzip.on('data', (c: Buffer) => out.push(c));
     const done = new Promise<void>((resolve, reject) => {
@@ -80,7 +138,7 @@ async function makeBackup(): Promise<{ file: string; bytes: number; tables: numb
     for (let i = 0; i < tables.length; i++) {
       const t = tables[i];
       await write(`${i ? ',' : ''}${JSON.stringify(`${t.schema_name}.${t.table_name}`)}:[`);
-      rows += await writeTable(admin, t.schema_name, t.table_name, write);
+      rows += await writeTable(t.schema_name, t.table_name, write);
       await write(']');
     }
     gzip.end('}}');
