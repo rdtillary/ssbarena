@@ -3,14 +3,14 @@
 import React from 'react';
 import { Lock } from 'lucide-react';
 import { PPDTScenario } from '@/lib/types';
-import { mediaUrl } from '@/lib/media';
+import { ppdtDecoy } from '@/lib/ppdt-decoy';
 
 interface Props {
   locked: PPDTScenario[];
   onUnlock: () => void;
 }
 
-/** A row of Pro PPDT pictures, blurred past recognition so nobody sees a scene before its test. */
+/** A row of locked Pro PPDT cards. The blurred pictures are stand-ins, not the real scenes. */
 export function LockedPreview({ locked, onUnlock }: Props) {
   const withImages = locked.filter((s) => s.image_url).slice(0, 8);
   if (locked.length === 0 || withImages.length === 0) return null;
@@ -39,10 +39,10 @@ export function LockedPreview({ locked, onUnlock }: Props) {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={mediaUrl(s.image_url, { thumb: true })}
+              src={ppdtDecoy(s.id)}
               alt=""
               loading="lazy"
-              className="absolute inset-0 w-full h-full object-cover grayscale blur-[14px] scale-125"
+              className="absolute inset-0 w-full h-full object-cover"
             />
             <span className="absolute inset-0 bg-slate-950/45" />
             <span className="absolute inset-0 flex flex-col items-center justify-center gap-1.5 text-white">
