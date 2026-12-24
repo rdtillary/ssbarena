@@ -46,7 +46,7 @@ const hmac = (key: crypto.BinaryLike, data: string) => crypto.createHmac('sha256
 const encodeKey = (key: string) => key.split('/').map((p) => encodeURIComponent(p)).join('/');
 
 /** One signed S3-API request (AWS Signature V4, path-style). */
-async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, contentType?: string) {
+async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: Buffer, contentType?: string) {
   const e = env();
   const host = e.endpoint;
   const path = `/${e.bucket}/${encodeKey(key)}`;
@@ -199,3 +199,20 @@ export async function putObject(key: string, data: Buffer, contentType: string):
   const res = await r2Request('PUT', key, data, contentType);
   if (!res.ok) throw new Error(`Bucket upload failed (${res.status}): ${(await res.text().catch(() => '')).slice(0, 200)}`);
 }
+
+/** Size in bytes of a file in the bucket, or null when it is not there. */
+export async function bucketFileSize(key: string): Promise<number | null> {
+  const res = await r2Request('HEAD', key);
+  if (!res.ok) return null;
+  return Number(res.headers.get('content-length') ?? NaN);
+}
+
+/** Copies bytes into the bucket under key; true when the upload was accepted. */
+export async function putInBucket(key: string, data: Buffer, contentType: string): Promise<boolean> {
+  const res = await r2Request('PUT', key, data, contentType);
+  if (!res.ok) console.error('bucket upload failed', key, res.status, (await res.text().catch(() => '')).slice(0, 200));
+  return res.ok;
+}
+
+/** Link the app stores for a file in the bucket (public address or /api/rec/...). */
+export const bucketFileUrl = (key: string) => fileUrl(key);
