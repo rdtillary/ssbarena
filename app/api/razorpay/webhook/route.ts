@@ -7,6 +7,7 @@ import { grantExam } from '@/lib/exam-server';
 import { grantPack } from '@/lib/pack-server';
 import { applyBatchPayment } from '@/lib/institute-server';
 import { sendFailedPaymentSms } from '@/lib/failed-payment-sms';
+import { reportSoon } from '@/lib/telegram-reports';
 
 export const runtime = 'nodejs';
 
@@ -36,6 +37,7 @@ export async function POST(req: Request) {
   }
 
   const event = JSON.parse(rawBody);
+  reportSoon(); // Telegram channel; runs after this request
   const admin = createAdminSupabase();
 
   // Failed payment: text the buyer through Fast2SMS so they retry.

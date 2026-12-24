@@ -34,7 +34,8 @@ export async function runBackup(): Promise<{ file: string; bytes: number; tables
   try {
     const { data: list, error } = await admin.rpc('backup_table_list');
     if (error) throw new Error(`table list: ${error.message}`);
-    const tables = (list || []) as { schema_name: string; table_name: string }[];
+    // The Telegram bot token stays out of the backup files.
+    const tables = ((list || []) as { schema_name: string; table_name: string }[]).filter((t) => t.table_name !== 'telegram_config');
 
     const gzip = zlib.createGzip({ level: 9 });
     const out: Buffer[] = [];
