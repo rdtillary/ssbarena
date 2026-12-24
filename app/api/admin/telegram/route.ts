@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { esc, sendMessage, tg } from '@/lib/telegram';
-import { runReports } from '@/lib/telegram-reports';
+import { listenForKeywords, runReports } from '@/lib/telegram-reports';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -16,6 +16,8 @@ const HELLO = [
   '• Trial reel uploads and deletions, main profile posts',
   '• Website, reel factory and backup failures',
   '• The full daily report just after midnight',
+  '',
+  'Type <b>menu</b> here to see the keywords you can ask with.',
 ].join('\n');
 
 async function status(admin: any) {
@@ -58,6 +60,7 @@ export async function POST(req: Request) {
         break;
       }
       case 'find': {
+        await tg(need(), 'deleteWebhook'); // Telegram gives the list only while no webhook is set
         const updates: any[] = await tg(need(), 'getUpdates', { limit: 100, allowed_updates: ['message', 'channel_post', 'my_chat_member'] });
         const chats = new Map<string, string>();
         for (const u of updates) {
@@ -73,6 +76,7 @@ export async function POST(req: Request) {
         const chat = await tg(token, 'getChat', { chat_id: String(body.chat_id || '') });
         await sendMessage(token, String(chat.id), HELLO);
         await save({ chat_id: String(chat.id), chat_title: chat.title || null, connected_at: new Date().toISOString(), paused: false, last_error: null, down_since: null });
+        await listenForKeywords(token);
         void runReports();
         break;
       }

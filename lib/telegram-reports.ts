@@ -1,3 +1,4 @@
+import crypto from 'crypto';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { getRazorpay } from '@/lib/razorpay-sub';
 import { getSeries } from '@/lib/exams';
@@ -7,7 +8,7 @@ import { loadProBreakdown, defaultPersonalAmount } from '@/lib/pro-breakdown';
 import { backupRunning } from '@/lib/backup';
 import { healthReport } from '@/lib/ops-report';
 import { scrub } from '@/lib/ops';
-import { esc, sendMessage, TelegramError } from '@/lib/telegram';
+import { esc, sendMessage, tg, TelegramError } from '@/lib/telegram';
 
 /**
  * Telegram channel reports. Runs on this server only (started every 2 minutes by Supabase pg_cron
@@ -366,11 +367,15 @@ async function health(c: Ctx) {
 
 // ---------------------------------------------------------------- daily report (just after midnight IST)
 
-async function daily(c: Ctx, day = istDay(c.now - DAY)) {
+async function daily(c: Ctx) {
+  const day = istDay(c.now - DAY);
   const key = `daily:${day}`;
-  if (!c.dry) {
-    if (check(await c.admin.from('telegram_outbox').select('key').eq('key', key)).length) return;
-  }
+  if (!c.dry && check(await c.admin.from('telegram_outbox').select('key').eq('key', key)).length) return;
+  await add(c, 'daily', [{ key, kind: 'daily', body: await dayReport(c, day) }], false);
+}
+
+/** The full report of one IST day; for today, what has happened so far. */
+async function dayReport(c: Ctx, day: string): Promise<string> {
   const a = istStart(day);
   const b = a + DAY;
   const from = new Date(a).toISOString();
@@ -435,7 +440,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
   const line = (label: string, v: number | null) => (v === null || v === undefined ? null : `${label}: ${v.toLocaleString('en-IN')}`);
   const title = new Date(a).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'long', day: 'numeric', month: 'short' });
   const body = [
-    `📊 <b>Daily report, ${title}</b>`,
+    `📊 <b>${day === istDay(c.now) ? 'Today so far' : 'Daily report'}, ${title}</b>`,
     '',
     `💰 <b>Total earned: ${rs(online + hand)}</b>`,
     `Day before: ${rs(before)}`,
@@ -469,8 +474,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
     ...problems.map((p) => `• ${esc(p)}`),
     ...blind.map((s) => `• Could not check: ${esc(s)}`),
   ];
-  const text = body.filter((l) => l !== null).join('\n');
-  await add(c, 'daily', [{ key, kind: 'daily', body: text }], false);
+  return body.filter((l) => l !== null).join('\n');
 }
 
 // ---------------------------------------------------------------- sending
@@ -519,6 +523,212 @@ async function flush(admin: any, cfg: any) {
   }
   return { sent, error };
 }
+
+// ---------------------------------------------------------------- keywords typed in the channel
+
+const SHORT_MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const dayTitle = (day: string) => new Date(istStart(day)).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'short', day: 'numeric', month: 'short' });
+const byProduct = (sales: any[], info: Map<string, any>) => {
+  const m = new Map<string, { n: number; amt: number }>();
+  for (const p of sales) {
+    const e = m.get(info.get(p.id)!.product) || { n: 0, amt: 0 };
+    m.set(info.get(p.id)!.product, { n: e.n + 1, amt: e.amt + net(p) });
+  }
+  return Array.from(m.entries()).sort((x, y) => y[1].amt - x[1].amt).map(([k, v]) => `• ${esc(k)}: ${v.n} for ${rs(v.amt)}`);
+};
+
+async function earnings(c: Ctx, from: number, title: string, perDay: boolean) {
+  const sales = (await listPayments(from)).filter(paid);
+  const total = sales.reduce((n, p) => n + net(p), 0);
+  const days: string[] = [];
+  if (perDay) {
+    for (let t = c.now; t >= from; t -= DAY) {
+      const l = sales.filter((p) => istDay(p.created_at * 1000) === istDay(t));
+      days.push(`${dayTitle(istDay(t))}: ${rs(l.reduce((n, p) => n + net(p), 0))} (${l.length})`);
+    }
+  }
+  return [`💰 <b>${title}: ${rs(total)}</b>`, `${plural(sales.length, 'payment')} on the site`, '', ...byProduct(sales, await describe(c.admin, sales)), ...(days.length ? ['', ...days] : []), '', 'Money paid to you directly is only in "report".'].join('\n');
+}
+
+async function lastPayments(c: Ctx, want: (p: any) => boolean, icon: string, title: string, reason: boolean) {
+  const all = (await listPayments(c.now - 7 * DAY)).filter(want).sort((a, b) => b.created_at - a.created_at);
+  const list = all.slice(0, 12);
+  const info = await describe(c.admin, list);
+  const users = await people(c.admin, list.map((p) => info.get(p.id)!.userId));
+  const lines = list.map((p) => {
+    const d = info.get(p.id)!;
+    const person = who(c.details, d.userId ? users.get(d.userId) : null, d.guide?.email || p.email, p.contact, d.guide?.name || notesOf(p).name);
+    return `${icon} <b>${rs(p.amount / 100)}</b> ${esc(d.product)}\n${person}, ${istTime(p.created_at * 1000)}${reason ? `\n${esc(String(p.error_description || 'No reason given').slice(0, 120))}` : ''}`;
+  });
+  const todayCount = all.filter((p) => istDay(p.created_at * 1000) === istDay(c.now)).length;
+  return [`<b>${title}</b>`, `Today: ${todayCount}. Last 7 days: ${all.length}`, ...lines].join('\n\n');
+}
+
+async function proNow(c: Ctx) {
+  const pro = await loadProBreakdown(c.admin, c.now);
+  const labels: [string, string][] = [['paid_autopay', 'Autopay'], ['paid_capsule', 'Capsule'], ['paid_once', 'One-time'], ['paid_lifetime', 'Lifetime'], ['paid_personal', 'Paid you directly'], ['free_no_expiry', 'Free, no expiry'], ['free_admin', 'Free, given by you'], ['free_referral', 'Free, referral']];
+  const { data: fresh } = await c.admin.from('profiles').select('id, full_name, email, phone, pro_since').eq('is_pro', true).order('pro_since', { ascending: false, nullsFirst: false }).limit(8);
+  return [`⭐ <b>Pro users now: ${pro.total}</b>`, `${pro.paid} paid, ${pro.free} free`, '', ...labels.map(([k, l]) => `• ${l}: ${(pro.counts as any)[k]}`), '', '<b>Newest</b>', ...(fresh || []).map((p: any) => `• ${who(c.details, p)}, ${istTime(new Date(p.pro_since).getTime())}`)].join('\n');
+}
+
+async function autopayNow(c: Ctx) {
+  const q = (status: string[]) => c.admin.from('subscriptions').select('id', { count: 'exact', head: true }).in('status', status).then((r: any) => r.count ?? 0);
+  const [active, waiting, failing, cancelling, cancelled, due] = await Promise.all([
+    q(['active']), q(['authenticated']), q(['pending', 'halted']), q(['cancelling']), q(['cancelled', 'paused']),
+    c.admin.from('subscriptions').select('current_end').in('status', ['active', 'authenticated']).gte('current_end', new Date(c.now).toISOString()).lt('current_end', new Date(c.now + 7 * DAY).toISOString()).order('current_end').then(check),
+  ]);
+  const days = new Map<string, number>();
+  for (const d of due) days.set(istDay(new Date(d.current_end).getTime()), (days.get(istDay(new Date(d.current_end).getTime())) || 0) + 1);
+  return [`🔁 <b>Autopay</b>`, `Active: ${active}`, `Set up, not charged again yet: ${waiting}`, `Charge failing: ${failing}`, `Cancelled, Pro till month end: ${cancelling}`, `Cancelled or paused: ${cancelled}`, '', `<b>Due in the next 7 days: ${due.length} (about ${rs(due.length * PRO_PRICE_INR)})</b>`, ...Array.from(days, ([d, n]) => `• ${dayTitle(d)}: ${n}`)].join('\n');
+}
+
+async function usersNow(c: Ctx) {
+  const start = istStart(istDay(c.now));
+  const n = (table: string, col: string, from?: number, to?: number) => {
+    let q = c.admin.from(table).select('*', { count: 'exact', head: true });
+    if (from) q = q.gte(col, new Date(from).toISOString());
+    if (to) q = q.lt(col, new Date(to).toISOString());
+    return q.then((r: any) => (r.error ? 0 : r.count ?? 0));
+  };
+  const [total, today, yesterday, week, active, visits, practice] = await Promise.all([
+    n('profiles', 'created_at'), n('profiles', 'created_at', start), n('profiles', 'created_at', start - DAY, start), n('profiles', 'created_at', start - 6 * DAY),
+    c.admin.from('user_activity_days').select('*', { count: 'exact', head: true }).eq('day', istDay(c.now)).then((r: any) => r.count ?? 0),
+    n('site_visits', 'created_at', start), n('user_attempts', 'created_at', start),
+  ]);
+  const f = (x: number) => x.toLocaleString('en-IN');
+  return [`👥 <b>Users: ${f(total)}</b>`, `New today: ${f(today)}`, `New yesterday: ${f(yesterday)}`, `New in 7 days: ${f(week)}`, '', `Active today: ${f(active)}`, `Page visits today: ${f(visits)}`, `Practice attempts today: ${f(practice)}`].join('\n');
+}
+
+async function reelsNow(best: boolean) {
+  const j = await getJson(`${TRPILOT}/api/reels`);
+  const reels: any[] = j.reels || [];
+  const link = (r: any) => (r.trialPermalink ? `<a href="${esc(r.trialPermalink)}">${esc(r.title)}</a>` : esc(r.title));
+  const stats = (r: any) => `${Number(r.analytics?.views || 0).toLocaleString('en-IN')} views${r.analytics?.skipRate != null ? `, ${r.analytics.skipRate}% skip` : ''}`;
+  const live = reels.filter((r) => r.status === 'trial_live');
+  const views = (r: any) => Number(r.analytics?.views || 0);
+  if (best) return ['🏆 <b>Best reels by views</b>', '', ...reels.filter((r) => views(r)).sort((a, b) => views(b) - views(a)).slice(0, 10).map((r, i) => `${i + 1}. ${link(r)}\n${stats(r)}`)].join('\n');
+  const waiting = reels.filter((r) => r.status === 'queued');
+  const stuck = reels.filter((r) => /ing_|ing$/.test(r.status));
+  const last = new Date(j.cronStatus?.lastRunAt || 0).getTime();
+  return [`🎬 <b>Trial reels</b>`, `Live: ${live.length}`, `Waiting: ${waiting.length}`, `Uploaded in 24 hours: ${j.summary?.uploadedLast24h ?? '?'}`, stuck.length ? `Stuck on publishing: ${stuck.map((r) => esc(r.title)).join(', ')}` : null, last ? `Automatic run: ${istTime(last)}${c3h(last) ? ' ⚠️ stopped' : ''}` : null, '', '<b>Newest live trials</b>', ...live.sort((a, b) => String(b.trialUploadedAt).localeCompare(String(a.trialUploadedAt))).slice(0, 10).map((r) => `• ${link(r)}: ${stats(r)}`)].filter((l) => l !== null).join('\n');
+}
+const c3h = (t: number) => Date.now() - t > 3 * HOUR;
+
+async function healthNow() {
+  const h = await healthReport();
+  return [h.problems.length ? '🟠 <b>Needs a look</b>' : '✅ <b>Everything is fine</b>', ...h.problems.map((p) => `• ${esc(p)}`), '', `Site answered ${h.uptime.beats24h ?? '?'} of ${h.uptime.expected24h} checks in 24 hours`, `Storage: ${h.storageGB ?? '?'} GB of 1 GB`, `Database: ${h.databaseMB ?? '?'} MB of 500 MB`, `AI checks used today: ${h.ai.callsToday ?? '?'}`, `Last backup: ${h.lastBackup ? `${esc(h.lastBackup.status)}, ${istTime(new Date(h.lastBackup.finished_at || h.lastBackup.started_at).getTime())}` : 'none'}`].join('\n');
+}
+
+async function failuresNow(c: Ctx) {
+  const rows = check(await c.admin.from('telegram_outbox').select('body, created_at').eq('kind', 'failure').eq('skipped', false).order('created_at', { ascending: false }).limit(8));
+  return ['⚠️ <b>Latest failures</b>', ...(rows.length ? rows.map((r: any) => `${istTime(new Date(r.created_at).getTime())}\n${r.body}`) : ['None so far.'])].join('\n\n');
+}
+
+export const MENU = [
+  '📋 <b>Type one of these words in the channel</b>',
+  '',
+  '<b>Money</b>',
+  '<b>today</b> - earned so far today',
+  '<b>yesterday</b> - yesterday\'s full report',
+  '<b>week</b> - last 7 days, day by day',
+  '<b>month</b> - this month so far',
+  '<b>sales</b> - last 12 sales',
+  '<b>failed</b> - last failed payments and why',
+  '<b>autopay</b> - active, cancelled and coming charges',
+  '',
+  '<b>People</b>',
+  '<b>pro</b> - Pro users now and the newest ones',
+  '<b>users</b> - signups and active users',
+  '',
+  '<b>Reels</b>',
+  '<b>reels</b> - trial reels live and waiting',
+  '<b>top</b> - best reels by views',
+  '',
+  '<b>Website</b>',
+  '<b>health</b> - storage, backup, problems',
+  '<b>errors</b> - latest failures of everything',
+  '',
+  '<b>report</b> - full report of today so far',
+  '<b>23 dec</b> - full report of any day',
+  '<b>menu</b> - this list',
+].join('\n');
+
+const WORDS: Record<string, (c: Ctx) => Promise<string>> = {
+  menu: async () => MENU,
+  today: (c) => earnings(c, istStart(istDay(c.now)), 'Earned today', false),
+  yesterday: (c) => dayReport(c, istDay(c.now - DAY)),
+  week: (c) => earnings(c, istStart(istDay(c.now - 6 * DAY)), 'Last 7 days', true),
+  month: (c) => earnings(c, istStart(`${istDay(c.now).slice(0, 7)}-01`), 'This month', false),
+  sales: (c) => lastPayments(c, paid, '✅', 'Latest sales', false),
+  failed: (c) => lastPayments(c, (p) => p.status === 'failed', '❌', 'Failed payments', true),
+  autopay: autopayNow,
+  pro: proNow,
+  users: usersNow,
+  reels: () => reelsNow(false),
+  top: () => reelsNow(true),
+  health: healthNow,
+  errors: failuresNow,
+  report: (c) => dayReport(c, istDay(c.now)),
+};
+const SAME: Record<string, string> = {
+  help: 'menu', keywords: 'menu', start: 'menu', commands: 'menu', earning: 'today', earnings: 'today', revenue: 'today', money: 'today', sale: 'sales', purchases: 'sales',
+  fail: 'failed', failure: 'errors', failures: 'errors', error: 'errors', problems: 'health', status: 'health', backup: 'health', user: 'users', signups: 'users',
+  reel: 'reels', trial: 'reels', trials: 'reels', best: 'top', subscriptions: 'autopay',
+};
+
+/** The keyword in a message, or null when the message is just a normal post. */
+export function readKeyword(text: unknown, now = Date.now()): { word?: string; day?: string } | null {
+  const t = String(text || '').trim().toLowerCase().replace(/^\//, '').replace(/@\w+$/, '').replace(/[.!?]+$/, '').replace(/\s+/g, ' ');
+  const word = Object.prototype.hasOwnProperty.call(WORDS, t) ? t : Object.prototype.hasOwnProperty.call(SAME, t) ? SAME[t] : null;
+  if (word) return { word };
+  const m = t.match(/^(?:report )?(\d{1,2})(?:st|nd|rd|th)? ([a-z]{3})[a-z]*$/);
+  const month = m ? SHORT_MONTHS.indexOf(m[2]) : -1;
+  if (!m || month < 0) return null;
+  const make = (year: number) => `${year}-${String(month + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+  const year = Number(istDay(now).slice(0, 4));
+  const day = make(year) > istDay(now) ? make(year - 1) : make(year);
+  const t0 = istStart(day);
+  return Number.isNaN(t0) || istDay(t0) !== day ? null : { day };
+}
+
+/** The answer to one keyword as text, without sending it (for checking from /api/ops/telegram). */
+export async function previewKeyword(text: string) {
+  const ask = readKeyword(text);
+  if (!ask) return null;
+  const c: Ctx = { admin: createAdminSupabase(), now: Date.now(), state: {}, details: false, dry: true, found: [], errors: [] };
+  return ask.day ? dayReport(c, ask.day) : WORDS[ask.word!](c);
+}
+
+/** Answers a keyword in the connected channel or group. Messages from any other chat are ignored. */
+export async function answerKeyword(update: any) {
+  const post = update?.channel_post || update?.message;
+  const ask = readKeyword(post?.text);
+  if (!ask) return;
+  const admin = createAdminSupabase();
+  const cfg = check(await admin.from('telegram_config').select('bot_token, chat_id, show_details, state').eq('id', 1).maybeSingle());
+  if (!cfg?.bot_token || !cfg.chat_id || String(post.chat?.id) !== cfg.chat_id) return;
+  const c: Ctx = { admin, now: Date.now(), state: cfg.state || {}, details: cfg.show_details, dry: true, found: [], errors: [] };
+  let text: string;
+  try {
+    text = ask.day ? await dayReport(c, ask.day) : await WORDS[ask.word!](c);
+  } catch (e: any) {
+    console.error('telegram keyword', ask.word || ask.day, scrub(String(e?.error?.description || e?.message || e)));
+    text = '⚠️ I could not get that just now. Please try again in a minute.';
+  }
+  // Cut at a line end, so no formatting tag is left open.
+  if (text.length > 3900) text = `${text.slice(0, text.lastIndexOf('\n', 3850))}\n…`;
+  await sendMessage(cfg.bot_token, cfg.chat_id, text, true);
+}
+
+/** Telegram sends this with every message, so nobody else can post to the webhook address. */
+export const webhookSecret = (token: string) => crypto.createHash('sha256').update(`webhook:${token}`).digest('hex');
+
+export async function listenForKeywords(token: string) {
+  const site = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ssbarena.onrender.com').replace(/\/$/, '');
+  await tg(token, 'setWebhook', { url: `${site}/api/telegram`, secret_token: webhookSecret(token), allowed_updates: ['channel_post', 'message'], max_connections: 5 });
+}
+
+// ---------------------------------------------------------------- the run
 
 const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Promise<void> }[] = [
   { name: 'money', label: 'Razorpay', every: 0, run: money },
@@ -569,6 +779,15 @@ async function tick() {
       if (c.now - since > 3 * HOUR) {
         await add(c, 'blind', [{ key: `blind:${s.name}:${since}`, kind: 'failure', body: `⚠️ <b>Cannot check ${esc(s.label)}</b>\nNo answer since ${istTime(since)}, so its events are missing here.\n${esc(msg)}` }], false).catch(() => {});
       }
+    }
+  }
+  // Once a day, in case Telegram dropped the address the keywords are sent to.
+  if (c.now - (at.keywords || 0) > DAY) {
+    try {
+      await listenForKeywords(cfg.bot_token);
+      at.keywords = c.now;
+    } catch (e: any) {
+      c.errors.push(`keywords: ${String(e?.message || e)}`);
     }
   }
   const { sent, error } = await flush(admin, cfg);

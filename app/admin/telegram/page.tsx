@@ -56,6 +56,7 @@ export default function TelegramPage() {
             Last check: {s.last_tick_at ? new Date(s.last_tick_at).toLocaleString('en-IN') : 'not yet, wait 2 minutes'}
             {s.last_error ? `. Last problem: ${s.last_error}` : ''}
           </p>
+          <p>Type <b className="text-white">menu</b> in the channel to see the keywords (today, sales, failed, reels and more). Only channel admins can type there.</p>
           <label className="flex items-start gap-2">
             <input type="checkbox" className="mt-1" checked={Boolean(s.show_details)} disabled={busy} onChange={(e) => call({ action: 'settings', show_details: e.target.checked }, 'Saved')} />
             <span>Show buyers&apos; full name, email and phone. Everyone in the channel will see them. Off: first name and a hidden email.</span>
