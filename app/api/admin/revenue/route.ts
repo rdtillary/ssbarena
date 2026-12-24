@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
-import { getRazorpay } from '@/lib/razorpay-sub';
+import { countAutopay, liveAutopay, razorpayPayments } from '@/lib/autopay';
 import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
@@ -12,23 +12,6 @@ export const dynamic = 'force-dynamic';
 
 const DAY = 24 * 60 * 60 * 1000;
 const istDay = (t: number) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
-
-// Razorpay is the source of truth for money. Its list is cached for a few minutes so the
-// page stays quick; ?fresh=1 skips the cache.
-let cache: { at: number; payments: any[] } | null = null;
-async function razorpayPayments(fresh: boolean) {
-  if (!fresh && cache && Date.now() - cache.at < 5 * 60 * 1000) return cache.payments;
-  const rz = getRazorpay();
-  const out: any[] = [];
-  for (let skip = 0; skip < 20000; skip += 100) {
-    const page: any = await rz.payments.all({ count: 100, skip });
-    const items = page?.items || [];
-    out.push(...items);
-    if (items.length < 100) break;
-  }
-  cache = { at: Date.now(), payments: out };
-  return out;
-}
 
 type Pay = {
   id: string;
@@ -204,75 +187,7 @@ export async function GET(req: Request) {
     const { data } = await admin.from('profiles').select('id, email, full_name').in('id', ids.slice(i, i + 500));
     (data || []).forEach((p: any) => emailById.set(p.id, p.email || p.full_name || p.id));
   }
-  const paidCount = new Map<string, number>();
-  subPays.forEach((s) => paidCount.set(s.razorpay_subscription_id, (paidCount.get(s.razorpay_subscription_id) || 0) + 1));
-  const running = subs.filter(
-    (s) => ['active', 'authenticated', 'pending', 'halted', 'cancelling'].includes(s.status) || (s.current_end && new Date(s.current_end).getTime() > now - 2 * DAY)
-  );
-  // Token (mandate) used by each subscription, from its latest charge.
-  const tokenBySub = new Map<string, string>();
-  const rawById = new Map(raw.map((p) => [p.id, p]));
-  for (const sp of [...subPays].sort((a, b) => String(a.created_at).localeCompare(String(b.created_at)))) {
-    const t = rawById.get(sp.razorpay_payment_id)?.token_id;
-    if (t) tokenBySub.set(sp.razorpay_subscription_id, t);
-  }
-  const renewals = await Promise.all(
-    running.slice(0, 100).map(async (s) => {
-      let status = s.status;
-      let next: string | null = s.current_end || null;
-      let paid = paidCount.get(s.razorpay_subscription_id) || 0;
-      let checked = false;
-      let mandate: string | null = null; // confirmed / paused / cancelled / rejected, from the bank or UPI app
-      let method: string | null = null;
-      const rz = getRazorpay();
-      try {
-        const live: any = await rz.subscriptions.fetch(s.razorpay_subscription_id);
-        checked = true;
-        status = live.status;
-        next = live.charge_at ? new Date(live.charge_at * 1000).toISOString() : live.current_end ? new Date(live.current_end * 1000).toISOString() : next;
-        paid = live.paid_count ?? paid;
-        if (live.customer_id) {
-          const tokens: any = await rz.customers.fetchTokens(live.customer_id);
-          const list: any[] = (tokens?.items || []).filter((t: any) => t.recurring);
-          const want = tokenBySub.get(s.razorpay_subscription_id);
-          const tok = list.find((t) => t.id === want) || list.sort((a, b) => b.created_at - a.created_at)[0];
-          if (tok) {
-            mandate = tok.recurring_details?.status || null;
-            method = tok.method || null;
-          }
-        }
-      } catch {}
-      // Cancelled by the user on our Pro screen: Razorpay stops it at the end of the paid month.
-      const cancelledHere = s.status === 'cancelling';
-      const mandateDead = mandate === 'cancelled' || mandate === 'paused' || mandate === 'rejected';
-      let state: string;
-      if (status === 'cancelled' || status === 'completed' || status === 'expired') state = cancelledHere ? 'Cancelled on SSB Arena' : 'Cancelled (UPI app / bank / Razorpay)';
-      else if (cancelledHere) state = 'Cancelled on SSB Arena (ends this month)';
-      else if (mandate === 'cancelled') state = 'Mandate cancelled in UPI app / bank';
-      else if (mandate === 'paused') state = 'Mandate paused by user';
-      else if (status === 'halted') state = 'Halted (charges failed)';
-      else if (status === 'pending') state = 'Charge failing, Razorpay retrying';
-      else if (status === 'active' && mandate === 'confirmed') state = 'Active, mandate OK';
-      else state = status === 'active' ? 'Active' : status;
-      const renews = !cancelledHere && !mandateDead && ['active', 'authenticated', 'pending'].includes(status);
-      return {
-        email: emailById.get(s.user_id) || s.user_id,
-        status,
-        state,
-        checked,
-        mandate,
-        method,
-        renews,
-        next_charge: renews ? next : null,
-        access_until: s.current_end || null,
-        amount: PRO_PRICE_INR,
-        paid_count: paid,
-        since: s.created_at,
-      };
-    })
-  );
-  const keep = renewals.filter((r) => r.next_charge || (r.access_until && new Date(r.access_until).getTime() > now - 2 * DAY));
-  keep.sort((a, b) => (a.next_charge || 'z').localeCompare(b.next_charge || 'z'));
+  const keep = await liveAutopay(subs, subPays, raw, (id) => emailById.get(id) || id);
   const expectedNext30 = keep.filter((r) => r.next_charge && new Date(r.next_charge).getTime() < now + 30 * DAY).length * PRO_PRICE_INR;
 
   // ---- Pro users who are not on autopay, with their end dates ----
@@ -308,7 +223,7 @@ export async function GET(req: Request) {
     byMonth,
     byCampaign,
     renewals: keep,
-    activeAutopay: keep.filter((r) => r.renews).length,
+    activeAutopay: countAutopay(keep).renewing,
     expectedNext30,
     recent: pays.slice(0, 100).map(({ user_id, ...p }) => ({ ...p, at: new Date(p.at).toISOString() })),
   });

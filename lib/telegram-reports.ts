@@ -5,6 +5,7 @@ import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
 import { loadProBreakdown, defaultPersonalAmount } from '@/lib/pro-breakdown';
+import { countAutopay, loadAutopay } from '@/lib/autopay';
 import { backupRunning } from '@/lib/backup';
 import { healthReport } from '@/lib/ops-report';
 import { scrub } from '@/lib/ops';
@@ -566,20 +567,31 @@ async function lastPayments(c: Ctx, want: (p: any) => boolean, icon: string, tit
 
 async function proNow(c: Ctx) {
   const pro = await loadProBreakdown(c.admin, c.now);
-  const labels: [string, string][] = [['paid_autopay', 'Autopay'], ['paid_capsule', 'Capsule'], ['paid_once', 'One-time'], ['paid_lifetime', 'Lifetime'], ['paid_personal', 'Paid you directly'], ['free_no_expiry', 'Free, no expiry'], ['free_admin', 'Free, given by you'], ['free_referral', 'Free, referral']];
+  const labels: [string, string][] = [['paid_autopay', '₹99 autopay (also cancelled ones whose month is running)'], ['paid_capsule', 'Capsule'], ['paid_once', 'One-time'], ['paid_lifetime', 'Lifetime'], ['paid_personal', 'Paid you directly'], ['free_no_expiry', 'Free, no expiry'], ['free_admin', 'Free, given by you'], ['free_referral', 'Free, referral']];
   const { data: fresh } = await c.admin.from('profiles').select('id, full_name, email, phone, pro_since').eq('is_pro', true).order('pro_since', { ascending: false, nullsFirst: false }).limit(8);
   return [`⭐ <b>Pro users now: ${pro.total}</b>`, `${pro.paid} paid, ${pro.free} free`, '', ...labels.map(([k, l]) => `• ${l}: ${(pro.counts as any)[k]}`), '', '<b>Newest</b>', ...(fresh || []).map((p: any) => `• ${who(c.details, p)}, ${istTime(new Date(p.pro_since).getTime())}`)].join('\n');
 }
 
 async function autopayNow(c: Ctx) {
-  const q = (status: string[]) => c.admin.from('subscriptions').select('id', { count: 'exact', head: true }).in('status', status).then((r: any) => r.count ?? 0);
-  const [active, waiting, failing, cancelling, cancelled, due] = await Promise.all([
-    q(['active']), q(['authenticated']), q(['pending', 'halted']), q(['cancelling']), q(['cancelled', 'paused']),
-    c.admin.from('subscriptions').select('current_end').in('status', ['active', 'authenticated']).gte('current_end', new Date(c.now).toISOString()).lt('current_end', new Date(c.now + 7 * DAY).toISOString()).order('current_end').then(check),
-  ]);
+  const rows = await loadAutopay(c.admin);
+  const n = countAutopay(rows);
+  const due = rows.filter((r) => r.next_charge && new Date(r.next_charge).getTime() < c.now + 7 * DAY);
   const days = new Map<string, number>();
-  for (const d of due) days.set(istDay(new Date(d.current_end).getTime()), (days.get(istDay(new Date(d.current_end).getTime())) || 0) + 1);
-  return [`🔁 <b>Autopay</b>`, `Active: ${active}`, `Set up, not charged again yet: ${waiting}`, `Charge failing: ${failing}`, `Cancelled, Pro till month end: ${cancelling}`, `Cancelled or paused: ${cancelled}`, '', `<b>Due in the next 7 days: ${due.length} (about ${rs(due.length * PRO_PRICE_INR)})</b>`, ...Array.from(days, ([d, n]) => `• ${dayTitle(d)}: ${n}`)].join('\n');
+  for (const d of due) {
+    const day = istDay(new Date(d.next_charge!).getTime());
+    days.set(day, (days.get(day) || 0) + 1);
+  }
+  return [
+    `🔁 <b>Active autopay: ${n.renewing}</b>`,
+    'Checked live with Razorpay, same as the website',
+    n.failing ? `Of these, charge failing: ${n.failing}` : null,
+    n.unchecked ? `⚠️ Razorpay did not answer for ${n.unchecked}, so our last saved status is used for them` : null,
+    '',
+    `Cancelled or paused, Pro still running: ${n.stopped}`,
+    '',
+    `<b>Charges in the next 7 days: ${due.length} (about ${rs(due.length * PRO_PRICE_INR)})</b>`,
+    ...Array.from(days, ([d, x]) => `• ${dayTitle(d)}: ${x}`),
+  ].filter((l) => l !== null).join('\n');
 }
 
 async function usersNow(c: Ctx) {
