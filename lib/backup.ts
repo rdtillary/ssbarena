@@ -10,7 +10,7 @@ import { putObject } from '@/lib/r2';
  * Runs are logged in public.backup_runs. Restore: see supabase/RESTORE-BACKUP.md.
  */
 /** Rows are copied as text, a page at a time, to keep memory low on the 512 MB server. */
-async function writeTable(admin: any, schema: string, table: string, write: (text: string) => void): Promise<number> {
+async function writeTable(admin: any, schema: string, table: string, write: (text: string) => Promise<void>): Promise<number> {
   let after: unknown = null;
   let total = 0;
   for (;;) {
@@ -24,7 +24,7 @@ async function writeTable(admin: any, schema: string, table: string, write: (tex
     }
     if (!page) throw new Error(`${schema}.${table}: ${problem.slice(0, 200)}`);
     if (!page.n) return total;
-    write((total ? ',' : '') + page.rows);
+    await write((total ? ',' : '') + page.rows);
     total += page.n;
     after = page.last;
   }
@@ -37,7 +37,20 @@ export async function recentBackup(): Promise<boolean> {
   return Boolean(data?.length);
 }
 
-export async function runBackup(): Promise<{ file: string; bytes: number; tables: number }> {
+// On globalThis, because Next.js can load this file once per route.
+const flag = globalThis as { __backupRunning?: boolean };
+export const backupRunning = () => Boolean(flag.__backupRunning);
+
+export async function runBackup() {
+  flag.__backupRunning = true;
+  try {
+    return await makeBackup();
+  } finally {
+    flag.__backupRunning = false;
+  }
+}
+
+async function makeBackup(): Promise<{ file: string; bytes: number; tables: number }> {
   const admin = createAdminSupabase();
   // A run cut off by a restart or deploy stays "running": mark it.
   await admin
@@ -52,20 +65,23 @@ export async function runBackup(): Promise<{ file: string; bytes: number; tables
     // The Telegram bot token stays out of the backup files.
     const tables = ((list || []) as { schema_name: string; table_name: string }[]).filter((t) => t.table_name !== 'telegram_config');
 
-    const gzip = zlib.createGzip({ level: 9 });
+    const gzip = zlib.createGzip({ level: 6 });
+    // Waits until the text is compressed. The free server's CPU is slower than the database, so
+    // without this the pages pile up in memory and the server is killed (512 MB limit).
+    const write = (text: string) => new Promise<void>((ok, fail) => gzip.write(text, (e) => (e ? fail(e) : ok())));
     const out: Buffer[] = [];
     gzip.on('data', (c: Buffer) => out.push(c));
     const done = new Promise<void>((resolve, reject) => {
       gzip.on('end', resolve);
       gzip.on('error', reject);
     });
-    gzip.write(`{"created":"${new Date().toISOString()}","tables":{`);
+    await write(`{"created":"${new Date().toISOString()}","tables":{`);
     let rows = 0;
     for (let i = 0; i < tables.length; i++) {
       const t = tables[i];
-      gzip.write(`${i ? ',' : ''}${JSON.stringify(`${t.schema_name}.${t.table_name}`)}:[`);
-      rows += await writeTable(admin, t.schema_name, t.table_name, (text) => gzip.write(text));
-      gzip.write(']');
+      await write(`${i ? ',' : ''}${JSON.stringify(`${t.schema_name}.${t.table_name}`)}:[`);
+      rows += await writeTable(admin, t.schema_name, t.table_name, write);
+      await write(']');
     }
     gzip.end('}}');
     await done;

@@ -4,6 +4,7 @@ import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
 import { loadProBreakdown, defaultPersonalAmount } from '@/lib/pro-breakdown';
+import { backupRunning } from '@/lib/backup';
 import { healthReport } from '@/lib/ops-report';
 import { scrub } from '@/lib/ops';
 import { esc, sendMessage, TelegramError } from '@/lib/telegram';
@@ -545,6 +546,7 @@ export async function previewReports() {
 }
 
 async function tick() {
+  if (backupRunning()) return { status: 'waiting for the backup' }; // both at once is too much for 512 MB
   const admin = createAdminSupabase();
   const cfg = check(await admin.from('telegram_config').select('*').eq('id', 1).maybeSingle());
   if (!cfg?.bot_token || !cfg.chat_id) return { status: 'not connected' };
