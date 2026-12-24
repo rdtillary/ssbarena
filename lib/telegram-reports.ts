@@ -142,7 +142,7 @@ function who(details: boolean, person: any, email?: string, phone?: string, name
   const number = [full, mail.split('@')[0]].map((x) => x.replace(/\D/g, '')).find((x) => x.length >= 10);
   if (number && (/^\+?[\d\s-]+$/.test(full) || /@phone\./.test(mail))) return `${/\d/.test(full) ? 'Phone user' : esc(full.split(/\s+/)[0]) || 'Phone user'} (******${number.slice(-4)})`;
   const first = full.split(/\s+/)[0];
-  return esc([first, mail && !junk ? `(${maskEmail(mail)})` : ''].filter(Boolean).join(' ') || 'Unknown buyer');
+  return esc([first, mail && !junk ? (first ? `(${maskEmail(mail)})` : maskEmail(mail)) : ''].filter(Boolean).join(' ') || 'Unknown buyer');
 }
 
 async function money(c: Ctx) {
@@ -616,7 +616,10 @@ const c3h = (t: number) => Date.now() - t > 3 * HOUR;
 
 async function healthNow() {
   const h = await healthReport();
-  return [h.problems.length ? '🟠 <b>Needs a look</b>' : '✅ <b>Everything is fine</b>', ...h.problems.map((p) => `• ${esc(p)}`), '', `Site answered ${h.uptime.beats24h ?? '?'} of ${h.uptime.expected24h} checks in 24 hours`, `Storage: ${h.storageGB ?? '?'} GB of 1 GB`, `Database: ${h.databaseMB ?? '?'} MB of 500 MB`, `AI checks used today: ${h.ai.callsToday ?? '?'}`, `Last backup: ${h.lastBackup ? `${esc(h.lastBackup.status)}, ${istTime(new Date(h.lastBackup.finished_at || h.lastBackup.started_at).getTime())}` : 'none'}`].join('\n');
+  const b = h.lastBackup;
+  const stale = b?.status === 'running' && Date.now() - new Date(b.started_at).getTime() > 20 * 60_000;
+  const bState = stale ? 'did not finish' : b?.status === 'ok' ? 'done' : esc(b?.status);
+  return [h.problems.length ? '🟠 <b>Needs a look</b>' : '✅ <b>Everything is fine</b>', ...h.problems.map((p) => `• ${esc(p)}`), '', `Site answered ${h.uptime.beats24h ?? '?'} of ${h.uptime.expected24h} checks in 24 hours`, `Storage: ${h.storageGB ?? '?'} GB of 1 GB`, `Database: ${h.databaseMB ?? '?'} MB of 500 MB`, `AI checks used today: ${h.ai.callsToday ?? '?'}`, `Last backup: ${b ? `${bState}, ${istTime(new Date(b.finished_at || b.started_at).getTime())}` : 'none'}`].join('\n');
 }
 
 async function failuresNow(c: Ctx) {
