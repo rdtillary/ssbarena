@@ -14,7 +14,7 @@ import { useBrand } from '@/components/institute/BrandProvider';
 // Legal and contact pages stay public (payment providers need to be able to read them).
 // /start is the Instagram link-in-bio page: people see what they get before signing up.
 // The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
-const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', NDA2_GUIDE_PATH, ...SEO_PATHS];
+const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', '/collaborate', NDA2_GUIDE_PATH, ...SEO_PATHS];
 
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {

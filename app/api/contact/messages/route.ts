@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
+import { COLLAB_WORDS } from '@/lib/collab';
+import { reportSoon } from '@/lib/telegram-reports';
 import { replyToThread, retryIfUnanswered } from '@/lib/ask-server';
 
 export const runtime = 'nodejs';
@@ -83,6 +85,8 @@ export async function POST(req: Request) {
     .select('id, sender, body, created_at')
     .single();
   if (error) return NextResponse.json({ error: error.message }, { status: 400 });
+
+  if (COLLAB_WORDS.test(body)) reportSoon();
 
   // Instant answer (AI with links, or the link list if the AI is unavailable).
   const reply = await replyToThread(admin, auth.user.id, { seen: true }).catch(() => null);

@@ -33,6 +33,7 @@ export function Footer() {
           <Link href="/terms" className="hover:text-amber-400">Terms</Link>
           <Link href="/privacy" className="hover:text-amber-400">Privacy</Link>
           <Link href="/refund-policy" className="hover:text-amber-400">Refund Policy</Link>
+          <Link href="/collaborate" className="hover:text-amber-400">Collaborate</Link>
           <Link href="/contact" className="hover:text-amber-400">Contact</Link>
         </div>
       </div>

@@ -21,6 +21,7 @@ export const ADMIN_SECTIONS = [
   { group: 'Growth & Tools', items: [
     { href: '/admin/institutes', label: 'Coaching Institutes', hint: 'White-label portals and batches' },
     { href: '/admin/creators', label: 'Creators', hint: 'Creator partnerships' },
+    { href: '/admin/collabs', label: 'Collaborations', hint: 'Brands and creators who filled in the form' },
     { href: '/admin/telegram', label: 'Telegram Reports', hint: 'Sales, failures and daily totals in a channel' },
     { href: '/admin/optimize', label: 'Shrink Pictures', hint: 'Make large images smaller' },
   ] },

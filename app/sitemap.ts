@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: (p.daily ? 'daily' : 'weekly') as 'daily' | 'weekly',
     priority: p.path === '/free-ssb-practice' ? 0.9 : 0.8,
   }));
-  const plain = ['/pricing', '/contact', '/privacy', '/terms', '/refund-policy'].map((path) => ({
+  const plain = ['/pricing', '/contact', '/collaborate', '/privacy', '/terms', '/refund-policy'].map((path) => ({
     url: `${SITE_URL}${path}`,
     changeFrequency: 'monthly' as const,
     priority: 0.3,

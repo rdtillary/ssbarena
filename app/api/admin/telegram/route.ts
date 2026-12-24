@@ -15,6 +15,7 @@ const HELLO = [
   '• Failed payments, refunds, cancelled autopay',
   '• Trial reel uploads and deletions, main profile posts',
   '• Website, reel factory and backup failures',
+  '• Collaboration requests',
   '• Reels that take off, and reels that did not post on time',
   '• The full daily report just after midnight',
   '• The weekly report every Monday at 8 AM',

@@ -6,6 +6,7 @@ import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
 import { loadProBreakdown, defaultPersonalAmount, readAll } from '@/lib/pro-breakdown';
 import { countAutopay, loadAutopay } from '@/lib/autopay';
+import { COLLAB_PATH, COLLAB_WORDS } from '@/lib/collab';
 import { backupRunning } from '@/lib/backup';
 import { healthReport } from '@/lib/ops-report';
 import { scrub } from '@/lib/ops';
@@ -22,6 +23,7 @@ const MIN = 60_000;
 const HOUR = 60 * MIN;
 const DAY = 24 * HOUR;
 const IST = 5.5 * HOUR;
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ssbarena.onrender.com').replace(/\/$/, '');
 const TRPILOT = 'https://trpilot.vercel.app';
 
 const istDay = (t: number) => new Date(t + IST).toISOString().slice(0, 10);
@@ -367,6 +369,48 @@ export function missedSlots(j: any, now: number): Ev[] {
       ? []
       : [{ key: `slot:${day}:${i}`, kind: 'failure', body: `⏰ <b>The ${clock(t)} reel did not post</b>\nTR Pilot has put ${done} of ${slots.length} reels on your main profile today.${last ? `\nTR Pilot last ran: ${istTime(last)}` : ''}` }]
   );
+}
+
+// ---------------------------------------------------------------- collaborations
+
+/** Hides phone numbers and emails that someone typed inside a message. */
+export const hideContacts = (s: string) =>
+  s.replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, (e) => maskEmail(e)).replace(/\+?\d[\d\s-]{8,}\d/g, (n) => (n.replace(/\D/g, '').length >= 10 ? `******${n.replace(/\D/g, '').slice(-4)}` : n));
+
+function collabText(c: Ctx, r: any) {
+  const show = (v: string) => esc(c.details ? v : hideContacts(v));
+  return [
+    `<b>${show(r.brand)}</b> (${esc(r.kind)})`,
+    `${show(r.name)}, ${show(r.contact)}`,
+    r.link ? show(r.link) : null,
+    r.budget ? `Budget: ${show(r.budget)}` : null,
+    '',
+    show(String(r.message).slice(0, 700)),
+  ].filter((l) => l !== null).join('\n');
+}
+
+/** New requests from the /collaborate form, and Ask Anything messages that sound like one. */
+async function collabs(c: Ctx) {
+  const since = new Date(c.now - 2 * DAY).toISOString();
+  const [forms, chats] = await Promise.all([
+    c.admin.from('collab_requests').select('*').gt('created_at', since).order('id').then(check),
+    c.admin.from('candidate_messages').select('id, user_id, body, created_at').eq('sender', 'user').gt('created_at', since).order('created_at', { ascending: false }).limit(1000).then(check),
+  ]);
+  await add(c, 'collab_forms', forms.map((r: any) => ({
+    key: `collab:${r.id}`, kind: 'collab', body: `🤝 <b>New collaboration request</b>\n${collabText(c, r)}\n\n<a href="${SITE}/admin/collabs">Open full details</a>`,
+  })), false);
+  const asks = chats.filter((m: any) => COLLAB_WORDS.test(m.body)).reverse();
+  const users = await people(c.admin, asks.map((m: any) => m.user_id));
+  // One alert per person per day, however long the chat gets.
+  await add(c, 'collab_chats', asks.map((m: any) => ({
+    key: `collabchat:${m.user_id}:${istDay(new Date(m.created_at).getTime())}`, kind: 'collab',
+    body: `🤝 <b>Collaboration mentioned in Ask Anything</b>\n${who(c.details, users.get(m.user_id))}\n\n${esc(c.details ? m.body.slice(0, 700) : hideContacts(m.body.slice(0, 700)))}\n\n<a href="${SITE}/admin/chats">Open the chat</a>`,
+  })));
+}
+
+async function collabsNow(c: Ctx) {
+  const rows = check(await c.admin.from('collab_requests').select('*').order('id', { ascending: false }).limit(8));
+  return ['🤝 <b>Latest collaboration requests</b>', ...(rows.length ? rows.map((r: any) => `${istTime(new Date(r.created_at).getTime())}\n${collabText(c, { ...r, message: r.message.slice(0, 200) })}`) : [`None yet. The form is at ${SITE}${COLLAB_PATH}`])].join('\n\n');
 }
 
 const STORIES = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/claude/project-thread-3g8wwc/blender/army/factory.json';
@@ -880,6 +924,7 @@ export const MENU = [
   '<b>People</b>',
   '<b>pro</b> - Pro users now and the newest ones',
   '<b>users</b> - signups and active users',
+  '<b>collabs</b> - latest collaboration requests',
   '',
   '<b>Reels</b>',
   '<b>reels</b> - trial reels live and waiting',
@@ -913,9 +958,10 @@ const WORDS: Record<string, (c: Ctx) => Promise<string>> = {
   report: (c) => dayReport(c, istDay(c.now)),
   weekly: (c) => weekReport(c, weekStartOf(c.now), c.now),
   source: salesBySource,
+  collabs: collabsNow,
 };
 const SAME: Record<string, string> = {
-  sources: 'source', 'sales by source': 'source', 'weekly report': 'weekly', 'this week': 'weekly',
+  collab: 'collabs', collaboration: 'collabs', collaborations: 'collabs', sources: 'source', 'sales by source': 'source', 'weekly report': 'weekly', 'this week': 'weekly',
   help: 'menu', keywords: 'menu', start: 'menu', commands: 'menu', earning: 'today', earnings: 'today', revenue: 'today', money: 'today', sale: 'sales', purchases: 'sales',
   fail: 'failed', failure: 'errors', failures: 'errors', error: 'errors', problems: 'health', status: 'health', backup: 'health', user: 'users', signups: 'users',
   reel: 'reels', trial: 'reels', trials: 'reels', best: 'top', subscriptions: 'autopay',
@@ -971,14 +1017,14 @@ export async function answerKeyword(update: any) {
 export const webhookSecret = (token: string) => crypto.createHash('sha256').update(`webhook:${token}`).digest('hex');
 
 export async function listenForKeywords(token: string) {
-  const site = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ssbarena.onrender.com').replace(/\/$/, '');
-  await tg(token, 'setWebhook', { url: `${site}/api/telegram`, secret_token: webhookSecret(token), allowed_updates: ['channel_post', 'message'], max_connections: 5 });
+  await tg(token, 'setWebhook', { url: `${SITE}/api/telegram`, secret_token: webhookSecret(token), allowed_updates: ['channel_post', 'message'], max_connections: 5 });
 }
 
 // ---------------------------------------------------------------- the run
 
 const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Promise<void> }[] = [
   { name: 'money', label: 'Razorpay', every: 0, run: money },
+  { name: 'collabs', label: 'collaboration requests', every: 0, run: collabs },
   { name: 'database', label: 'subscriptions and Pro grants', every: 10 * MIN, run: database },
   { name: 'trpilot', label: 'TR Pilot', every: 6 * MIN, run: trpilot },
   { name: 'stories', label: '3D story reels', every: 15 * MIN, run: stories },
