@@ -20,7 +20,6 @@ const HOUR = 60 * MIN;
 const DAY = 24 * HOUR;
 const IST = 5.5 * HOUR;
 const TRPILOT = 'https://trpilot.vercel.app';
-const REPOS = ['rdtillary/ssbarena', 'rdtillary/voxtoon-factory-'];
 
 const istDay = (t: number) => new Date(t + IST).toISOString().slice(0, 10);
 const istStart = (day: string) => new Date(`${day}T00:00:00+05:30`).getTime();
@@ -48,12 +47,13 @@ function check(res: { data: any; error: any }) {
 
 /** Saves events not seen before. The first run of a source only remembers what already exists. */
 async function add(c: Ctx, source: string, events: Ev[], baseline = true) {
+  const base = c.now + c.found.length;
   c.found.push(...events);
   if (c.dry) return;
   const first = baseline && !c.state.baselined?.[source];
   const nowIso = new Date(c.now).toISOString();
   const rows = Array.from(new Map(events.map((e) => [e.key, e])).values()).map((e, i) => ({
-    created_at: new Date(c.now + i).toISOString(), // keeps their order
+    created_at: new Date(base + i).toISOString(), // keeps their order
     key: e.key, kind: e.kind, body: first ? null : e.body, silent: Boolean(e.silent), skipped: first, sent_at: first ? nowIso : null,
   }));
   for (let i = 0; i < rows.length; i += 200) {
@@ -136,6 +136,9 @@ function who(details: boolean, person: any, email?: string, phone?: string, name
   const mail = String(person?.email || email || '').trim();
   const junk = /^void@razorpay/i.test(mail);
   if (details) return esc([full, junk ? '' : mail, person?.phone || phone].filter(Boolean).join(', ') || 'Unknown buyer');
+  // Phone sign-ups have the number as name and email; show only its last digits.
+  const number = [full, mail.split('@')[0]].map((x) => x.replace(/\D/g, '')).find((x) => x.length >= 10);
+  if (number && (/^\+?[\d\s-]+$/.test(full) || /@phone\./.test(mail))) return `${/\d/.test(full) ? 'Phone user' : esc(full.split(/\s+/)[0]) || 'Phone user'} (******${number.slice(-4)})`;
   const first = full.split(/\s+/)[0];
   return esc([first, mail && !junk ? `(${maskEmail(mail)})` : ''].filter(Boolean).join(' ') || 'Unknown buyer');
 }
@@ -260,8 +263,8 @@ async function database(c: Ctx) {
 
 // ---------------------------------------------------------------- TR Pilot (trial reels)
 
-async function getJson(url: string, headers: Record<string, string> = {}) {
-  const r = await fetch(url, { headers, cache: 'no-store', signal: AbortSignal.timeout(30_000) });
+async function getJson(url: string) {
+  const r = await fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(30_000) });
   if (!r.ok) throw new Error(`${new URL(url).host} answered ${r.status}`);
   return r.json();
 }
@@ -318,34 +321,30 @@ async function trpilot(c: Ctx) {
 // ---------------------------------------------------------------- GitHub (reel factory, website deploys)
 
 async function github(c: Ctx) {
-  const headers: Record<string, string> = { Accept: 'application/vnd.github+json', 'User-Agent': 'site-reports' };
-  if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const gh = (p: string) => getJson(`https://api.github.com/repos/${p}`, headers);
-  const evs: Ev[] = [];
-  for (const repo of REPOS) {
-    const j = await gh(`${repo}/actions/runs?status=completed&per_page=30`);
-    for (const r of j.workflow_runs || []) {
-      if (!['failure', 'timed_out', 'startup_failure'].includes(r.conclusion)) continue;
-      evs.push({ key: `run:${r.id}:${r.run_attempt}`, kind: 'failure', body: `⚠️ <b>GitHub job failed: ${esc(r.name)}</b>\n${esc(String(r.display_title || '').slice(0, 150))}\n<a href="${esc(r.html_url)}">Open the run</a>` });
-    }
+  // Asked by the database, not from here: see supabase/migrations/20261224_telegram_github.sql.
+  const j = check(await c.admin.rpc('telegram_github'));
+  if (j.first) return;
+  if (j.errors?.length) c.errors.push(`github: ${j.errors.join(', ')}`);
+  if (j.errors?.length >= 4) throw new Error(`GitHub: ${j.errors.join(', ')}`);
+  const failed: Ev[] = (j.runs || []).map((r: any) => ({
+    key: `run:${r.id}:${r.attempt}`, kind: 'failure', body: `⚠️ <b>GitHub job failed: ${esc(r.name)}</b>\n${esc(r.title)}\n<a href="${esc(r.url)}">Open the run</a>`,
+  }));
+  await add(c, 'github_runs', failed);
+  if (j.releases) {
+    await add(c, 'github_reels', j.releases.map((r: any) => ({ key: `rel:${r.id}`, kind: 'reel_made', silent: true, body: `🎞 <b>Reel ready from the factory</b>\n<a href="${esc(r.url)}">${esc(r.name)}</a>` })));
   }
-  for (const r of await gh(`${REPOS[1]}/releases?per_page=20`)) {
-    evs.push({ key: `rel:${r.id}`, kind: 'reel_made', silent: true, body: `🎞 <b>Reel ready from the factory</b>\n<a href="${esc(r.html_url)}">${esc(r.name || r.tag_name)}</a>` });
-  }
-  await add(c, 'github', evs);
 
   const mine = process.env.RENDER_GIT_COMMIT;
-  if (!mine) return;
-  const head = await gh(`${REPOS[0]}/commits/main`);
-  const title = (x: any) => esc(String(x?.commit?.message || '').split('\n')[0].slice(0, 200));
+  const head = j.commits?.[0];
+  if (!mine || !head) return;
   if (c.state.commit && c.state.commit !== mine) {
-    const commit = head.sha === mine ? head : await gh(`${REPOS[0]}/commits/${mine}`);
-    await add(c, 'deploy', [{ key: `deploy:${mine}`, kind: 'deploy', silent: true, body: `🚀 <b>Website updated</b>\n${title(commit)}` }], false);
+    const title = j.commits.find((x: any) => x.sha === mine)?.title || `Version ${mine.slice(0, 7)}`;
+    await add(c, 'deploy', [{ key: `deploy:${mine}`, kind: 'deploy', silent: true, body: `🚀 <b>Website updated</b>\n${esc(title)}` }], false);
   }
   c.state.commit = mine;
-  const pushed = new Date(head.commit?.committer?.date || c.now).getTime();
+  const pushed = new Date(head.at).getTime();
   if (head.sha !== mine && c.now - pushed > 40 * MIN) {
-    await add(c, 'deploy', [{ key: `nodeploy:${head.sha}`, kind: 'failure', body: `⚠️ <b>Website update did not go live</b>\n${title(head)}\nIt was pushed ${istTime(pushed)}. The site still runs the older version. Check Render, Events.` }], false);
+    await add(c, 'deploy', [{ key: `nodeploy:${head.sha}`, kind: 'failure', body: `⚠️ <b>Website update did not go live</b>\n${esc(head.title)}\nIt was pushed ${istTime(pushed)}. The site still runs the older version. Check Render, Events.` }], false);
   }
 }
 
@@ -413,7 +412,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
     count('site_visits', 'created_at'),
     count('user_attempts', 'created_at'),
     count('candidate_messages', 'created_at', (q) => q.eq('sender', 'user')),
-    c.admin.from('subscriptions').select('id', { count: 'exact', head: true }).eq('status', 'active').gte('current_end', to).lt('current_end', new Date(b + DAY).toISOString()).then((r: any) => r.count),
+    c.admin.from('subscriptions').select('id', { count: 'exact', head: true }).in('status', ['active', 'authenticated']).gte('current_end', to).lt('current_end', new Date(b + DAY).toISOString()).then((r: any) => r.count),
     c.admin.from('user_activity_days').select('*', { count: 'exact', head: true }).eq('day', day).then((r: any) => r.count),
     c.admin.from('telegram_outbox').select('kind').eq('skipped', false).gte('created_at', from).lt('created_at', to).limit(1000).then(check),
   ]);
@@ -432,7 +431,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
   }
   const problems = Object.values(c.state.problems || {});
   const blind = Object.keys(c.state.sourceErrors || {});
-  const line = (label: string, v: number | null) => (v === null || v === undefined ? '' : `${label}: ${v.toLocaleString('en-IN')}`);
+  const line = (label: string, v: number | null) => (v === null || v === undefined ? null : `${label}: ${v.toLocaleString('en-IN')}`);
   const title = new Date(a).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'long', day: 'numeric', month: 'short' });
   const body = [
     `📊 <b>Daily report, ${title}</b>`,
@@ -442,9 +441,9 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
     `This month: ${rs(month)}`,
     '',
     ...Array.from(products.entries()).sort((x, y) => y[1].amt - x[1].amt).map(([k, v]) => `• ${esc(k)}: ${v.n} for ${rs(v.amt)}`),
-    hand ? `• Paid you directly: ${rs(hand)}` : '',
-    !sales.length && !hand ? '• No sales' : '',
-    `Razorpay fees: ${rs(fees)}`,
+    hand ? `• Paid you directly: ${rs(hand)}` : null,
+    !sales.length && !hand ? '• No sales' : null,
+    fees ? `Razorpay fees: ${rs(fees)}` : null,
     `Failed payments: ${failed.length}`,
     line('Autopay cancelled or paused', ev('cancel')),
     line('Autopay charges due next day', renewals),
@@ -458,7 +457,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
     `Pro users now: ${pro.total} (${pro.paid} paid, ${pro.free} free)`,
     '',
     '🎬 <b>Reels</b>',
-    (c.state.started || 0) > a ? '(counted from when this channel was connected)' : '',
+    (c.state.started || 0) > a ? '(counted from when this channel was connected)' : null,
     `Trials uploaded: ${ev('trial_uploaded')}`,
     `Trials deleted: ${ev('trial_deleted')}`,
     `Main profile posts: ${ev('main_post')}`,
@@ -469,8 +468,7 @@ async function daily(c: Ctx, day = istDay(c.now - DAY)) {
     ...problems.map((p) => `• ${esc(p)}`),
     ...blind.map((s) => `• Could not check: ${esc(s)}`),
   ];
-  // Drop empty lines made by skipped rows, keep the spacing between sections.
-  const text = body.filter((l, i) => l !== '' || (body[i + 1] && body[i + 1] !== '')).join('\n');
+  const text = body.filter((l) => l !== null).join('\n');
   await add(c, 'daily', [{ key, kind: 'daily', body: text }], false);
 }
 
@@ -525,7 +523,7 @@ const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Pr
   { name: 'money', label: 'Razorpay', every: 0, run: money },
   { name: 'database', label: 'subscriptions and Pro grants', every: 10 * MIN, run: database },
   { name: 'trpilot', label: 'TR Pilot', every: 6 * MIN, run: trpilot },
-  { name: 'github', label: 'GitHub', every: 20 * MIN, run: github },
+  { name: 'github', label: 'GitHub', every: 10 * MIN, run: github },
   { name: 'health', label: 'website health', every: HOUR, run: health },
   { name: 'daily', label: 'daily report', every: 10 * MIN, run: daily },
 ];

@@ -66,7 +66,9 @@ export async function healthReport() {
     if (Number(stats.cron_failures_24h) > 0) problems.push(`${stats.cron_failures_24h} scheduled database jobs failed in the last 24 hours.`);
     const b = stats.last_backup;
     const backupAgeH = b?.finished_at ? (Date.now() - new Date(b.finished_at).getTime()) / 3600_000 : Infinity;
-    if (!b || b.status !== 'ok' || backupAgeH > 30) problems.push(`Last backup: ${b ? `${b.status}${b.error ? ` (${scrub(b.error).slice(0, 120)})` : ''}` : 'none yet'}.`);
+    const backupRunning = b?.status === 'running' && Date.now() - new Date(b.started_at).getTime() < 20 * 60_000;
+    const backupStatus = b?.status === 'running' ? 'did not finish (the server restarted during it)' : b?.status;
+    if (!backupRunning && (!b || b.status !== 'ok' || backupAgeH > 30)) problems.push(`Last backup: ${b ? `${backupStatus}${b.error ? ` (${scrub(b.error).slice(0, 120)})` : ''}` : 'none yet'}.`);
     const istNow = new Date(Date.now() + 5.5 * 3600_000);
     const today = istNow.toISOString().slice(0, 10);
     if (istNow.getUTCHours() >= 7 && (stats.ca_today?.day !== today || stats.ca_today?.status !== 'ready')) {
