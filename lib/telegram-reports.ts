@@ -281,6 +281,8 @@ async function getJson(url: string) {
 export function trLine(log: { type?: string; message?: string }): { icon: string; kind: string } | null {
   const m = String(log.message || '');
   if (/^Auto Cron|^Updated settings|^Submitted |^Rewrote|^Synced/i.test(m) || log.type === 'ai' || log.type === 'analytics') return null;
+  // missedSlots() already said so, on the same day.
+  if (/^Alert \(slot_missed\)/i.test(m)) return null;
   if (/could not delete/i.test(m)) return { icon: '⚠️', kind: 'failure' };
   if (/delet|removed|pruned/i.test(m)) return { icon: '🗑', kind: 'trial_deleted' };
   if (log.type === 'error' || /fail/i.test(m)) return { icon: '⚠️', kind: 'failure' };
@@ -323,7 +325,65 @@ async function trpilot(c: Ctx) {
   if (last && c.now - last > 3 * HOUR && !j.automationPaused) {
     alerts.push({ key: `trcron:${j.cronStatus.lastRunAt}`, kind: 'failure', body: `⚠️ <b>TR Pilot's automatic run has stopped</b>\nLast run: ${istTime(last)}. Until it runs again, reels are not posted or cleaned up by themselves.` });
   }
-  await add(c, 'trpilot_alerts', alerts, false);
+  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now)], false);
+  await add(c, 'reel_hits', risingReels(reels));
+}
+
+const clock = (t: number) => new Date(t).toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit' });
+
+/** Reels that pass 3 times the usual first-day views while they are still in their first 24 hours. */
+export function risingReels(reels: any[]): Ev[] {
+  const points = (r: any): { views: number; age: number }[] => {
+    const start = new Date(r.trialUploadedAt || 0).getTime();
+    if (!start) return [];
+    return [...(r.analytics?.viewsHistory || []), { views: r.analytics?.views, timestamp: r.analytics?.syncedAt }]
+      .map((x: any) => ({ views: Number(x.views || 0), age: new Date(x.timestamp || 0).getTime() - start }))
+      .filter((x) => x.age > 0 && x.age <= DAY);
+  };
+  // The usual number comes from reels that were checked at least once late in their first day.
+  const usual = reels.map(points).filter((l) => l.some((x) => x.age > 8 * HOUR)).map((l) => Math.max(...l.map((x) => x.views))).sort((a, b) => a - b);
+  if (usual.length < 5) return [];
+  const typical = usual[Math.floor(usual.length / 2)];
+  const bar = Math.max(3000, typical * 3);
+  return reels.flatMap((r) => {
+    const hit = points(r).filter((x) => x.views >= bar).sort((a, b) => a.age - b.age)[0];
+    if (!hit) return [];
+    const title = r.trialPermalink ? `<a href="${esc(r.trialPermalink)}">${esc(r.title)}</a>` : esc(r.title);
+    const skip = r.analytics?.skipRate != null ? `\nSkip rate: ${r.analytics.skipRate}%` : '';
+    return [{ key: `rising:${r.id}`, kind: 'reel_rising', body: `🚀 <b>This reel is taking off</b>\n${title}\n${hit.views.toLocaleString('en-IN')} views in ${plural(Math.max(1, Math.round(hit.age / HOUR)), 'hour')}. A usual reel gets about ${typical.toLocaleString('en-IN')} on its first day.${skip}` }];
+  });
+}
+
+/** TR Pilot's main profile times today (such as 7 AM and 5 PM) that passed an hour ago without a post. */
+export function missedSlots(j: any, now: number): Ev[] {
+  const plan = j.autoPublishConfig;
+  if (!plan?.enabled || j.automationPaused || !(j.reels || []).length) return [];
+  const day = istDay(now);
+  const slots = (plan.times || []).map((t: string) => new Date(`${day}T${t}:00+05:30`).getTime()).filter((t: number) => t).sort((a: number, b: number) => a - b);
+  const done = j.reels.filter((r: any) => r.publishedAt && new Date(r.publishedAt).getTime() <= now && istDay(new Date(r.publishedAt).getTime()) === day).length;
+  const last = new Date(j.cronStatus?.lastRunAt || 0).getTime();
+  return slots.flatMap((t: number, i: number) =>
+    now < t + HOUR || done > i
+      ? []
+      : [{ key: `slot:${day}:${i}`, kind: 'failure', body: `⏰ <b>The ${clock(t)} reel did not post</b>\nTR Pilot has put ${done} of ${slots.length} reels on your main profile today.${last ? `\nTR Pilot last ran: ${istTime(last)}` : ''}` }]
+  );
+}
+
+const STORIES = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/claude/project-thread-3g8wwc/blender/army/factory.json';
+
+/** The daily 3D story reel, posted to the main profile at 6 AM. The factory notes each post in this file. */
+async function stories(c: Ctx) {
+  const { made = {}, posted = {} } = await getJson(STORIES);
+  await add(c, 'stories', Object.entries<any>(posted).map(([name, p]) => ({ key: `story:${name}`, kind: 'main_post', silent: true, body: `📢 <b>3D story reel posted</b>\n<a href="${esc(p.url)}">${esc(name.replace(/-/g, ' '))}</a>` })), false);
+  await add(c, 'stories_alerts', missedStory(made, posted, c.now), false);
+}
+
+export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number): Ev[] {
+  const day = istDay(now);
+  // The first one is due on 25 December 2026.
+  if (day < '2026-12-25' || now < istStart(day) + 7 * HOUR || Object.values(posted).some((p) => p.date === day)) return [];
+  const ready = Object.keys(made).filter((n) => !posted[n]).length;
+  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 6 AM 3D story reel did not post</b>\n${ready ? `${plural(ready, 'finished reel')} ${ready === 1 ? 'is' : 'are'} ready, so the posting step failed.` : 'No finished reel was ready to post.'}` }];
 }
 
 // ---------------------------------------------------------------- GitHub (reel factory, website deploys)
@@ -921,6 +981,7 @@ const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Pr
   { name: 'money', label: 'Razorpay', every: 0, run: money },
   { name: 'database', label: 'subscriptions and Pro grants', every: 10 * MIN, run: database },
   { name: 'trpilot', label: 'TR Pilot', every: 6 * MIN, run: trpilot },
+  { name: 'stories', label: '3D story reels', every: 15 * MIN, run: stories },
   { name: 'github', label: 'GitHub', every: 10 * MIN, run: github },
   { name: 'health', label: 'website health', every: HOUR, run: health },
   { name: 'daily', label: 'daily report', every: 10 * MIN, run: daily },
