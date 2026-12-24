@@ -1,6 +1,7 @@
 import http from 'http';
 import https from 'https';
 import zlib from 'zlib';
+import { pipeline } from 'stream';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { putObject } from '@/lib/r2';
 
@@ -25,8 +26,20 @@ function copyPage(schema: string, table: string, after: unknown, write: (b: Buff
   return new Promise<{ n: number; last: unknown }>((resolve, reject) => {
     const req = (url.protocol === 'https:' ? https : http).request(
       url,
-      { method: 'POST', headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(body) } },
-      async (res) => {
+      { method: 'POST', headers: {
+          apikey: key,
+          Authorization: `Bearer ${key}`,
+          'Content-Type': 'application/json',
+          'Content-Length': Buffer.byteLength(body),
+          // Ask for a compressed answer: every byte the database sends counts as Supabase egress
+          // (5 GB a month on the free plan), and the whole database comes down every night.
+          'Accept-Encoding': 'gzip',
+        } },
+      async (raw) => {
+        // Unzip on the fly; the rows are copied piece by piece as before.
+        const zipped = /gzip/i.test(String(raw.headers['content-encoding'] || ''));
+        // pipeline (not pipe) so a dropped connection also ends the unzip with an error.
+        const res = Object.assign(zipped ? pipeline(raw, zlib.createGunzip(), () => {}) : raw, { statusCode: raw.statusCode });
         try {
           let head = Buffer.alloc(0);
           let info: { n: number; last: unknown } | null = null;

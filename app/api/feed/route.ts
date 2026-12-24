@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 
-// Real recent activity for the home page ticker (masked names only). Refreshed every 20 seconds.
-export const revalidate = 20;
+// Real recent activity for the home page ticker (masked names only). Refreshed every 2 minutes (each refresh is a database read).
+export const revalidate = 120;
 
 export async function GET() {
   try {

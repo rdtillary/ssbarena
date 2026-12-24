@@ -4,6 +4,7 @@ import path from 'path';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { buildSeriesSets, copyCapsule, loadSeries } from '@/lib/capsule-ops';
+import { forgetExamTests } from '@/lib/exam-server';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -46,6 +47,7 @@ export async function GET() {
 }
 
 export async function POST(req: Request) {
+  forgetExamTests();
   if (!(await verifyAdmin())) return bad('Unauthorized', 403);
   const exam = ((await req.json().catch(() => ({}))).exam || 'cds') as Group;
   if (!GROUPS[exam]) return bad('Unknown exam.');

@@ -3,6 +3,11 @@ import { setProUntil } from '@/lib/pro';
 import { hasInstituteAccess } from '@/lib/institute-server';
 import { getSeries } from '@/lib/exams';
 
+/** Makes /api/exams read the published test list again (after the admin changes tests). */
+export const forgetExamTests = () => {
+  (globalThis as { __examTests?: unknown }).__examTests = undefined;
+};
+
 export async function currentUser() {
   const { data } = await createServerSupabase().auth.getUser();
   return data?.user || null;
@@ -37,6 +42,25 @@ export async function hasProSubscription(admin: any, userId: string) {
     .limit(1);
   if (error) return false;
   return Boolean(data?.length);
+}
+
+/**
+ * Every capsule the user can open, read in one go (4 small reads instead of 4 per capsule).
+ * Same rules as ownsSeries below.
+ */
+export async function ownedSeries(admin: any, userId: string): Promise<{ all: boolean; series: Set<string> }> {
+  const [life, sub, inst, buys] = await Promise.all([
+    hasLifetime(admin, userId),
+    hasProSubscription(admin, userId),
+    hasInstituteAccess(admin, userId),
+    admin.from('exam_purchases').select('series_id, expires_at').eq('user_id', userId),
+  ]);
+  if (buys.error) throw new Error(buys.error.message);
+  const now = new Date();
+  const series = new Set<string>(
+    (buys.data || []).filter((b: any) => new Date(b.expires_at) > now).map((b: any) => String(b.series_id))
+  );
+  return { all: life || sub || inst, series };
 }
 
 export async function ownsSeries(admin: any, userId: string, seriesId: string) {

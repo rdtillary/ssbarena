@@ -19,8 +19,15 @@ export function ContactCadetButton({ signedIn, onRequireAuth }: { signedIn: bool
   useEffect(() => {
     if (!signedIn || open) return;
     checkUnread();
-    const id = setInterval(checkUnread, 30000);
-    return () => clearInterval(id);
+    // Every 2 minutes, and only while the tab is on screen: each check is a sign-in check
+    // plus a database read, and a tab left open used to make 2,880 of them a day.
+    const id = setInterval(() => document.visibilityState === 'visible' && checkUnread(), 120000);
+    const onShow = () => document.visibilityState === 'visible' && checkUnread();
+    document.addEventListener('visibilitychange', onShow);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener('visibilitychange', onShow);
+    };
   }, [signedIn, open, checkUnread]);
 
   const markRead = useCallback(() => setUnread(0), []);

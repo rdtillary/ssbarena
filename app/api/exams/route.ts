@@ -1,9 +1,26 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { EXAM_SERIES } from '@/lib/exams';
-import { currentUser, isAdminUser, ownsSeries } from '@/lib/exam-server';
+import { currentUser, isAdminUser, ownedSeries } from '@/lib/exam-server';
 
 export const dynamic = 'force-dynamic';
+
+// The published test list changes only when the admin publishes, so it is kept for 5 minutes
+// instead of being read from the database on every visit.
+const TESTS_MS = 5 * 60_000;
+const memo = globalThis as { __examTests?: { at: number; rows: any[] } };
+async function publishedTests(admin: any) {
+  if (memo.__examTests && Date.now() - memo.__examTests.at < TESTS_MS) return memo.__examTests.rows;
+  const { data, error } = await admin
+    .from('mock_tests')
+    .select('id, series_id, title, paper, duration_minutes, question_count, is_free')
+    .eq('is_published', true)
+    .order('sort_order', { ascending: true })
+    .order('id', { ascending: true });
+  if (error) throw new Error(error.message);
+  memo.__examTests = { at: Date.now(), rows: data || [] };
+  return memo.__examTests.rows;
+}
 
 // All series with their published tests (no questions or answers).
 export async function GET() {
@@ -11,13 +28,7 @@ export async function GET() {
     const user = await currentUser();
     const admin = createAdminSupabase();
 
-    const { data: tests, error } = await admin
-      .from('mock_tests')
-      .select('id, series_id, title, paper, duration_minutes, question_count, is_free')
-      .eq('is_published', true)
-      .order('sort_order', { ascending: true })
-      .order('id', { ascending: true });
-    if (error) throw new Error(error.message);
+    const tests = await publishedTests(admin);
 
     const latest = new Map<number, any>();
     if (user) {
@@ -31,9 +42,10 @@ export async function GET() {
       });
     }
 
+    const access = user && !isAdminUser(user.email) ? await ownedSeries(admin, user.id) : null;
     const series = [];
     for (const s of EXAM_SERIES) {
-      const owned = user ? isAdminUser(user.email) || (await ownsSeries(admin, user.id, s.id)) : false;
+      const owned = user ? !access || access.all || access.series.has(s.id) : false;
       series.push({
         ...s,
         owned,

@@ -5,6 +5,7 @@ import { CHAPTERS, PAPERS, chapterLabel, examOf, geminiPrompt, getChapter, isCha
 import { applyCode, planSets } from '@/lib/chapter-build';
 import { saveChapterSets as save } from '@/lib/chapter-save';
 import { askAI } from '@/lib/olq-ai';
+import { forgetExamTests } from '@/lib/exam-server';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -96,6 +97,7 @@ export async function GET() {
 
 // { code, apply }: without `apply` it only reports what would happen.
 export async function POST(req: Request) {
+  forgetExamTests();
   if (!(await verifyAdmin())) return denied();
   const { code, apply, auto, build, ids, skip } = await req.json().catch(() => ({}));
   try {

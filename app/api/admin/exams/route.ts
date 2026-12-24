@@ -3,6 +3,7 @@ import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getSeries } from '@/lib/exams';
 import { examOf, getChapter, PAPERS } from '@/lib/chapters';
+import { forgetExamTests } from '@/lib/exam-server';
 
 export const dynamic = 'force-dynamic';
 
@@ -29,6 +30,7 @@ export async function GET() {
 
 // Imports one test from JSON. Imported tests are published immediately.
 export async function POST(req: Request) {
+  forgetExamTests();
   if (!(await verifyAdmin())) return denied();
   const t = await req.json().catch(() => null);
   if (!t) return bad('The file is not valid JSON.');
@@ -106,6 +108,7 @@ export async function POST(req: Request) {
 }
 
 export async function PATCH(req: Request) {
+  forgetExamTests();
   if (!(await verifyAdmin())) return denied();
   const { id, is_free, is_published, images } = await req.json().catch(() => ({}));
 
@@ -135,6 +138,7 @@ export async function PATCH(req: Request) {
 }
 
 export async function DELETE(req: Request) {
+  forgetExamTests();
   if (!(await verifyAdmin())) return denied();
   const { id } = await req.json().catch(() => ({}));
   const { error } = await createAdminSupabase().from('mock_tests').delete().eq('id', Number(id) || 0);

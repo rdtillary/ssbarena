@@ -253,11 +253,20 @@ async function database(c: Ctx) {
       evs.push({ key: `given:${p.id}:${p.pro_since}`, kind: 'pro_given', body: `🎁 <b>Pro given without a site payment</b>\n${who(c.details, p)}\n${p.pro_expires_at ? `Till ${istTime(new Date(p.pro_expires_at).getTime())}` : 'No expiry'}` });
     }
   }
-  const users = await people(c.admin, [...marks, ...(c.state.baselined?.database ? subs.slice(0, 300) : [])].map((r: any) => r.user_id));
+  // Names are looked up only for autopay changes not reported yet: the list holds every
+  // cancelled subscription ever, and reading all their profiles every run wasted egress.
+  const subKey = (x: any) => `sub:${x.razorpay_subscription_id}:${x.status}`;
+  const seenSubs = new Set<string>();
+  const subKeys = subs.map(subKey);
+  for (let i = 0; i < subKeys.length; i += 100) {
+    for (const r of check(await c.admin.from('telegram_outbox').select('key').in('key', subKeys.slice(i, i + 100)))) seenSubs.add(r.key);
+  }
+  const newSubs = subs.filter((x: any) => !seenSubs.has(subKey(x)));
+  const users = await people(c.admin, [...marks, ...(c.state.baselined?.database ? newSubs.slice(0, 300) : [])].map((r: any) => r.user_id));
   for (const m of marks) {
     evs.push({ key: `mark:${m.user_id}:${m.updated_at}`, kind: 'direct', body: `💵 <b>Paid you directly: ${rs(Number(m.amount_inr))}</b>\n${who(c.details, users.get(m.user_id))}` });
   }
-  for (const s of subs) {
+  for (const s of c.state.baselined?.database ? newSubs : subs) {
     evs.push({ key: `sub:${s.razorpay_subscription_id}:${s.status}`, kind: s.status === 'pending' || s.status === 'halted' ? 'failure' : 'cancel', silent: true, body: `${SUB_TEXT[s.status]}\n${who(c.details, users.get(s.user_id))}` });
   }
   for (const i of institutes) evs.push({ key: `inst:${i.id}`, kind: 'institute', body: `🏫 <b>New coaching institute</b>\n${esc(i.name)}` });

@@ -100,10 +100,11 @@ export default function HomePage() {
   const fetchData = async () => {
     const { data: dbScenarios } = await supabase
       .from('ppdt_scenarios')
-      .select('*')
+      // Only what the cards show: the stories and cues are big and loaded on the PPDT page itself.
+      .select('id, title, difficulty, is_free, image_url')
       .order('id', { ascending: true });
     if (dbScenarios && dbScenarios.length > 0) {
-      setScenarios(dbScenarios);
+      setScenarios(dbScenarios as PPDTScenario[]);
     }
 
     const { data: oirRows } = await supabase
@@ -152,10 +153,11 @@ export default function HomePage() {
 
       const { data: userAttempts } = await supabase
         .from('user_attempts')
-        .select('*')
+        // Not the full AI result (payload): it is large and the home page needs only the SRT mode.
+        .select('id, attempt_type, scenario_id, scenario_title, story_score, narration_score, total_score, max_score, transcript, audio_url, created_at, payload_mode:payload->>mode')
         .eq('user_id', currentUser.id)
         .order('created_at', { ascending: false });
-      if (userAttempts) setAttempts(userAttempts);
+      if (userAttempts) setAttempts(userAttempts as UserAttempt[]);
     } else {
       const localVault = JSON.parse(localStorage.getItem('ssb_arena_guest_vault') || '[]');
       setAttempts(localVault);
@@ -681,7 +683,7 @@ export default function HomePage() {
                       </Link>
                     )}
 
-                    {user && att.id && att.attempt_type === 'SRT' && (att as any).payload?.mode === 'type' && (
+                    {user && att.id && att.attempt_type === 'SRT' && ((att as any).payload_mode ?? (att as any).payload?.mode) === 'type' && (
                       <Link
                         href={`/srt/report/${att.id}`}
                         className="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black"
