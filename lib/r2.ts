@@ -46,10 +46,21 @@ const hmac = (key: crypto.BinaryLike, data: string) => crypto.createHmac('sha256
 const encodeKey = (key: string) => key.split('/').map((p) => encodeURIComponent(p)).join('/');
 
 /** One signed S3-API request (AWS Signature V4, path-style). */
-async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: Buffer, contentType?: string) {
+async function r2Request(
+  method: 'PUT' | 'DELETE' | 'HEAD' | 'GET',
+  key: string,
+  body?: Buffer,
+  contentType?: string,
+  query: Record<string, string> = {}
+) {
   const e = env();
   const host = e.endpoint;
-  const path = `/${e.bucket}/${encodeKey(key)}`;
+  const path = key ? `/${e.bucket}/${encodeKey(key)}` : `/${e.bucket}`;
+  const rfc = (v: string) => encodeURIComponent(v).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+  const qs = Object.keys(query)
+    .sort()
+    .map((k) => `${rfc(k)}=${rfc(query[k])}`)
+    .join('&');
   const now = new Date();
   const amzDate = now.toISOString().replace(/[:-]|\.\d{3}/g, ''); // 20261221T071000Z
   const day = amzDate.slice(0, 8);
@@ -65,7 +76,7 @@ async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: 
   const canonical = [
     method,
     path,
-    '',
+    qs,
     names.map((n) => `${n}:${headers[n]}\n`).join(''),
     names.join(';'),
     payloadHash,
@@ -80,7 +91,7 @@ async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: 
   // (9 MB became 700 MB), which killed the 512 MB server on every nightly backup.
   return new Promise<{ ok: boolean; status: number; text: () => Promise<string>; header: (name: string) => string | null }>((resolve, reject) => {
     const req = https.request(
-      `https://${host}${path}`,
+      `https://${host}${path}${qs ? `?${qs}` : ''}`,
       {
         method,
         headers: {
@@ -213,6 +224,35 @@ export async function bucketFileSize(key: string): Promise<number | null> {
   const res = await r2Request('HEAD', key);
   if (!res.ok) return null;
   return Number(res.header('content-length') ?? NaN);
+}
+
+/**
+ * Every file under prefix with its size, from the bucket listing (ListObjectsV2: one request per
+ * 1,000 files, a "Class C" call on Backblaze, so it does not use the daily download/HEAD cap).
+ */
+export async function listBucket(prefix: string): Promise<Map<string, number>> {
+  const out = new Map<string, number>();
+  let token = '';
+  const unxml = (v: string) => v.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
+  for (let page = 0; page < 1000; page++) {
+    const res = await r2Request('GET', '', undefined, undefined, {
+      'list-type': '2',
+      prefix,
+      'max-keys': '1000',
+      ...(token ? { 'continuation-token': token } : {}),
+    });
+    const xml = await res.text();
+    if (!res.ok) throw new Error(`bucket list ${res.status}: ${xml.slice(0, 200)}`);
+    for (const m of Array.from(xml.matchAll(/<Contents>([\s\S]*?)<\/Contents>/g))) {
+      const k = /<Key>([\s\S]*?)<\/Key>/.exec(m[1])?.[1];
+      const sz = /<Size>(\d+)<\/Size>/.exec(m[1])?.[1];
+      if (k && sz) out.set(unxml(k), Number(sz));
+    }
+    const next = /<NextContinuationToken>([\s\S]*?)<\/NextContinuationToken>/.exec(xml)?.[1];
+    if (!/<IsTruncated>true<\/IsTruncated>/.test(xml) || !next) break;
+    token = unxml(next);
+  }
+  return out;
 }
 
 /** Copies bytes into the bucket under key; true when the upload was accepted. */

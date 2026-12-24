@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { opsKeyOk } from '@/lib/ops-key';
 import { verifyAdmin } from '@/lib/admin-auth';
-import { bucketFileSize, putInBucket, r2Configured } from '@/lib/r2';
+import { bucketFileSize, listBucket, putInBucket, r2Configured } from '@/lib/r2';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -63,13 +63,16 @@ async function run(del: boolean) {
   };
   const files = await listAll(admin);
   r.total = files.length;
+  // One listing instead of a HEAD per file: HEADs count against Backblaze's free daily cap of
+  // 2,500 download calls, which the first run used up.
+  const inBucket = await listBucket(`${BUCKET}/`);
   let i = 0;
   const worker = async () => {
     while (i < files.length) {
       const f = files[i++];
       const key = `${BUCKET}/${f.path}`;
       try {
-        const have = await bucketFileSize(key);
+        const have = inBucket.has(key) ? inBucket.get(key)! : null;
         if (have !== null && (f.size < 0 || have === f.size)) {
           r.alreadyThere++;
           if (del && have === f.size) {
