@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import {
   Play,
+  EyeOff,
   Lock,
   Mic,
   Timer,
@@ -502,18 +503,20 @@ export default function HomePage() {
                     className="p-4 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      {sc.image_url ? (
+                      {/* The picture stays hidden until it has been attempted: the first look must happen under the timer. */}
+                      {sc.image_url && !locked && attemptedPpdtIds.has(sc.id) ? (
                         <img
                           src={mediaUrl(sc.image_url, { thumb: true })}
                           alt={sc.title}
                           loading="lazy"
-                          className={`w-16 h-12 rounded-lg object-cover grayscale shrink-0 ring-1 ring-white/10 ${
-                            locked ? 'blur-[3px] opacity-80' : ''
-                          }`}
+                          className="w-16 h-12 rounded-lg object-cover grayscale shrink-0 ring-1 ring-white/10"
                         />
                       ) : (
-                        <div className="w-16 h-12 rounded-lg bg-slate-800 flex items-center justify-center text-[10px] text-slate-400 shrink-0 ring-1 ring-white/10">
-                          Preset
+                        <div
+                          title="Picture is shown when the test starts"
+                          className="w-16 h-12 rounded-lg bg-slate-800 flex items-center justify-center text-slate-500 shrink-0 ring-1 ring-white/10"
+                        >
+                          <EyeOff className="w-5 h-5" aria-label="Picture hidden until the test starts" />
                         </div>
                       )}
                       <div className="min-w-0">

@@ -10,7 +10,7 @@ interface Props {
   onUnlock: () => void;
 }
 
-/** A row of blurred Pro PPDT pictures: a peek at what Pro unlocks. */
+/** A row of Pro PPDT pictures, blurred past recognition so nobody sees a scene before its test. */
 export function LockedPreview({ locked, onUnlock }: Props) {
   const withImages = locked.filter((s) => s.image_url).slice(0, 8);
   if (locked.length === 0 || withImages.length === 0) return null;
@@ -42,7 +42,7 @@ export function LockedPreview({ locked, onUnlock }: Props) {
               src={mediaUrl(s.image_url, { thumb: true })}
               alt=""
               loading="lazy"
-              className="absolute inset-0 w-full h-full object-cover grayscale blur-[6px] scale-110 group-hover:blur-[3px] transition-[filter] duration-500"
+              className="absolute inset-0 w-full h-full object-cover grayscale blur-[14px] scale-125"
             />
             <span className="absolute inset-0 bg-slate-950/45" />
             <span className="absolute inset-0 flex flex-col items-center justify-center gap-1.5 text-white">
