@@ -3,16 +3,17 @@
 import React from 'react';
 import { Lock } from 'lucide-react';
 import { PPDTScenario } from '@/lib/types';
-import { ppdtDecoy } from '@/lib/ppdt-decoy';
 
 interface Props {
   locked: PPDTScenario[];
+  /** Blurred picture to show for each scenario id. */
+  previews: Record<number, string>;
   onUnlock: () => void;
 }
 
-/** A row of locked Pro PPDT cards. The blurred pictures are stand-ins, not the real scenes. */
-export function LockedPreview({ locked, onUnlock }: Props) {
-  const withImages = locked.filter((s) => s.image_url).slice(0, 8);
+/** A row of locked Pro PPDT cards. Each blurred picture belongs to another test, not the card's own. */
+export function LockedPreview({ locked, previews, onUnlock }: Props) {
+  const withImages = locked.filter((s) => previews[s.id]).slice(0, 8);
   if (locked.length === 0 || withImages.length === 0) return null;
 
   return (
@@ -39,7 +40,7 @@ export function LockedPreview({ locked, onUnlock }: Props) {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={ppdtDecoy(s.id)}
+              src={previews[s.id]}
               alt=""
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover"

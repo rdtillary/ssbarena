@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   Play,
@@ -17,7 +17,7 @@ import {
   Package,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { ppdtDecoy } from '@/lib/ppdt-decoy';
+import { shufflePreviews } from '@/lib/ppdt-preview';
 import { DEFAULT_PPDT_SCENARIOS, DEFAULT_OIR_SETS } from '@/lib/seed-data';
 import { OIR_MOCK_TESTS } from '@/lib/oir-mock';
 import { PRO_PRICE_INR } from '@/lib/pricing';
@@ -70,6 +70,7 @@ export default function HomePage() {
   // Which drill list is open inside the SSB tab (null = the drill tiles).
   const [drill, setDrill] = useState<Drill | null>(null);
   const [scenarios, setScenarios] = useState<PPDTScenario[]>(DEFAULT_PPDT_SCENARIOS);
+  const previews = useMemo(() => shufflePreviews(scenarios), [scenarios]);
   const [attempts, setAttempts] = useState<UserAttempt[]>([]);
   const [user, setUser] = useState<any>(null);
   const [isPro, setIsPro] = useState(false);
@@ -434,7 +435,7 @@ export default function HomePage() {
             </section>
             <ExamSection />
             {loaded && direct && <ReferFriendCard signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
-            {showUpsell && <LockedPreview locked={lockedPpdt} onUnlock={() => openCheckout('monthly')} />}
+            {showUpsell && <LockedPreview locked={lockedPpdt} previews={previews} onUnlock={() => openCheckout('monthly')} />}
             <Carousel slides={slides} />
             {showUpsell && (
               <PlansSection
@@ -503,7 +504,7 @@ export default function HomePage() {
                     className="p-4 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      {/* Until it is attempted, a card shows a blurred stand-in, never its own picture: the first look must happen under the timer. */}
+                      {/* Until it is attempted, a card shows a blurred picture from another test, never its own: the first look must happen under the timer. */}
                       {!locked && sc.image_url && attemptedPpdtIds.has(sc.id) ? (
                         <img
                           src={mediaUrl(sc.image_url, { thumb: true })}
@@ -511,13 +512,15 @@ export default function HomePage() {
                           loading="lazy"
                           className="w-16 h-12 rounded-lg object-cover grayscale shrink-0 ring-1 ring-white/10"
                         />
-                      ) : (
+                      ) : previews[sc.id] ? (
                         <img
-                          src={ppdtDecoy(sc.id)}
+                          src={previews[sc.id]}
                           alt=""
                           loading="lazy"
                           className="w-16 h-12 rounded-lg object-cover shrink-0 ring-1 ring-white/10"
                         />
+                      ) : (
+                        <div className="w-16 h-12 rounded-lg bg-slate-800 shrink-0 ring-1 ring-white/10" />
                       )}
                       <div className="min-w-0">
                         <div className="flex items-center gap-2">

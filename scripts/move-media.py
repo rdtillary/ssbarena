@@ -9,7 +9,7 @@ then commit public/media and lib/media-manifest.json. Needs Pillow (pip install 
 The database keeps the Supabase links; lib/media.ts maps them to the local copies.
 """
 import json, os, sys, urllib.request, io
-from PIL import Image
+from PIL import Image, ImageFilter
 
 URL = os.environ['NEXT_PUBLIC_SUPABASE_URL'].rstrip('/')
 KEY = os.environ['NEXT_PUBLIC_SUPABASE_ANON_KEY']
@@ -24,6 +24,13 @@ def get(u, headers=None):
     req = urllib.request.Request(u, headers=headers or {})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
+
+def save_blurred(thumb, bucket, base):
+    """Small grey copy, blurred past recognition: the preview on PPDT cards (lib/ppdt-preview.ts)."""
+    b = thumb.convert('L')
+    b.thumbnail((160, 160))
+    os.makedirs(os.path.join(OUT, bucket, 'b'), exist_ok=True)
+    b.filter(ImageFilter.GaussianBlur(4.5)).save(os.path.join(OUT, bucket, 'b', base), 'WEBP', quality=70, method=6)
 
 man = json.load(open(MANIFEST))
 files, thumbs = set(man['files']), set(man['thumbs'])
@@ -49,6 +56,7 @@ for table, col in SOURCES:
             os.makedirs(os.path.join(OUT, bucket, 't'), exist_ok=True)
             t = im.copy(); t.thumbnail((400, 400))
             t.save(os.path.join(OUT, bucket, 't', base), 'WEBP', quality=55, method=6)
+            save_blurred(t, bucket, base)
             thumbs.add(key)
         added += 1
         print('moved', key)

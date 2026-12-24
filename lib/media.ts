@@ -24,3 +24,9 @@ export function mediaUrl(url: string | null | undefined, opts?: { thumb?: boolea
   }
   return `/media/${webp}`;
 }
+
+/** Local path of the heavily blurred copy of a picture, or null if it has none yet. */
+export function blurredUrl(url: string | null | undefined): string | null {
+  const local = mediaUrl(url, { thumb: true });
+  return local.startsWith('/media/') && local.includes('/t/') ? local.replace('/t/', '/b/') : null;
+}
