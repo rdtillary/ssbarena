@@ -9,17 +9,32 @@ import { putObject } from '@/lib/r2';
  *   backups/monthly/db-<YYYY-MM>.json.gz       (made on the 1st, kept)
  * Runs are logged in public.backup_runs. Restore: see supabase/RESTORE-BACKUP.md.
  */
-/** One table as raw JSON text (not parsed, to keep memory low on the 512 MB server). */
-async function tableJson(schema: string, table: string): Promise<string> {
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY!;
-  const res = await fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/rest/v1/rpc/backup_table_json`, {
-    method: 'POST',
-    headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ p_schema: schema, p_table: table }),
-    signal: AbortSignal.timeout(120_000),
-  });
-  if (!res.ok) throw new Error(`${schema}.${table}: ${res.status} ${(await res.text().catch(() => '')).slice(0, 200)}`);
-  return res.text();
+/** Rows are copied as text, a page at a time, to keep memory low on the 512 MB server. */
+async function writeTable(admin: any, schema: string, table: string, write: (text: string) => void): Promise<number> {
+  let after: unknown = null;
+  let total = 0;
+  for (;;) {
+    let page: { rows: string; n: number; last: unknown } | null = null;
+    let problem = '';
+    for (let attempt = 0; attempt < 3 && !page; attempt++) {
+      if (attempt) await new Promise((r) => setTimeout(r, 3000 * attempt));
+      const { data, error } = await admin.rpc('backup_table_page', { p_schema: schema, p_table: table, p_after: after });
+      if (error) problem = error.message;
+      else page = data;
+    }
+    if (!page) throw new Error(`${schema}.${table}: ${problem.slice(0, 200)}`);
+    if (!page.n) return total;
+    write((total ? ',' : '') + page.rows);
+    total += page.n;
+    after = page.last;
+  }
+}
+
+/** True when a good backup was made in the last 20 hours. */
+export async function recentBackup(): Promise<boolean> {
+  const { data } = await createAdminSupabase()
+    .from('backup_runs').select('id').eq('status', 'ok').gt('finished_at', new Date(Date.now() - 20 * 3600_000).toISOString()).limit(1);
+  return Boolean(data?.length);
 }
 
 export async function runBackup(): Promise<{ file: string; bytes: number; tables: number }> {
@@ -45,10 +60,12 @@ export async function runBackup(): Promise<{ file: string; bytes: number; tables
       gzip.on('error', reject);
     });
     gzip.write(`{"created":"${new Date().toISOString()}","tables":{`);
+    let rows = 0;
     for (let i = 0; i < tables.length; i++) {
       const t = tables[i];
-      const text = await tableJson(t.schema_name, t.table_name);
-      gzip.write(`${i ? ',' : ''}${JSON.stringify(`${t.schema_name}.${t.table_name}`)}:${text || '[]'}`);
+      gzip.write(`${i ? ',' : ''}${JSON.stringify(`${t.schema_name}.${t.table_name}`)}:[`);
+      rows += await writeTable(admin, t.schema_name, t.table_name, (text) => gzip.write(text));
+      gzip.write(']');
     }
     gzip.end('}}');
     await done;
@@ -60,7 +77,7 @@ export async function runBackup(): Promise<{ file: string; bytes: number; tables
     await putObject(file, gz, 'application/gzip');
     if (dd === '01') await putObject(`backups/monthly/db-${ist.toISOString().slice(0, 7)}.json.gz`, gz, 'application/gzip');
 
-    const result = { file, bytes: gz.length, tables: tables.length };
+    const result = { file, bytes: gz.length, tables: tables.length, rows };
     if (run) await admin.from('backup_runs').update({ status: 'ok', finished_at: new Date().toISOString(), ...result }).eq('id', run.id);
     return result;
   } catch (e: any) {
