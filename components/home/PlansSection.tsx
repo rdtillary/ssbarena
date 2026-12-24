@@ -1,8 +1,7 @@
 'use client';
 
 import React from 'react';
-import { useSiteStats } from '@/lib/use-site-stats';
-import { Check, Crown, Mic, GraduationCap, Sparkles, Users } from 'lucide-react';
+import { Check, Crown, Mic, GraduationCap, Sparkles } from 'lucide-react';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR, CAPSULE_FROM_PRICE_INR } from '@/lib/pricing';
 
 interface Props {
@@ -25,9 +24,6 @@ type Plan = {
 
 /** Three plans side by side. Shown on the home page to users without Pro. */
 export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
-  // Real number of active Pro users (cached on the server for an hour). Null hides the line.
-  const proCount = useSiteStats()?.pro ?? null;
-
   const plans: Plan[] = [
     {
       key: 'ssb',
@@ -88,12 +84,6 @@ export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
         <p className="mt-2 text-sm text-slate-400">
           Every drill has free sets. Try them first and upgrade only when you want more.
         </p>
-        {proCount !== null && (
-          <p className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-bold text-emerald-300">
-            <Users className="w-3.5 h-3.5" />
-            {proCount.toLocaleString('en-IN')} aspirants are using SSB Arena Pro
-          </p>
-        )}
       </div>
 
       <div className="grid md:grid-cols-3 gap-5 md:gap-4 items-stretch pt-3">
