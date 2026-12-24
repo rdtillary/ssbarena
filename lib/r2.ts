@@ -1,4 +1,5 @@
 import crypto from 'crypto';
+import https from 'https';
 import type { SupabaseClient } from '@supabase/supabase-js';
 
 /**
@@ -75,14 +76,32 @@ async function r2Request(method: 'PUT' | 'DELETE', key: string, body?: Buffer, c
   const signature = crypto.createHmac('sha256', kSigning).update(toSign).digest('hex');
 
   const { host: _host, ...sendHeaders } = headers;
-  return fetch(`https://${host}${path}`, {
-    method,
-    headers: {
-      ...sendHeaders,
-      authorization: `AWS4-HMAC-SHA256 Credential=${e.keyId}/${scope}, SignedHeaders=${names.join(';')}, Signature=${signature}`,
-    },
-    body: body ? new Uint8Array(body) : undefined,
-    signal: AbortSignal.timeout(body && body.length > 2_000_000 ? 180_000 : 30_000),
+  // Not fetch(): Next.js wraps it, and for a file body it builds a list with one entry per byte
+  // (9 MB became 700 MB), which killed the 512 MB server on every nightly backup.
+  return new Promise<{ ok: boolean; status: number; text: () => Promise<string> }>((resolve, reject) => {
+    const req = https.request(
+      `https://${host}${path}`,
+      {
+        method,
+        headers: {
+          ...sendHeaders,
+          'content-length': body?.length || 0,
+          authorization: `AWS4-HMAC-SHA256 Credential=${e.keyId}/${scope}, SignedHeaders=${names.join(';')}, Signature=${signature}`,
+        },
+        signal: AbortSignal.timeout(body && body.length > 2_000_000 ? 180_000 : 30_000),
+      },
+      (res) => {
+        const parts: Buffer[] = [];
+        res.on('data', (d: Buffer) => parts.push(d));
+        res.on('error', reject);
+        res.on('end', () => {
+          const status = res.statusCode || 0;
+          resolve({ ok: status >= 200 && status < 300, status, text: async () => Buffer.concat(parts).toString() });
+        });
+      }
+    );
+    req.on('error', reject);
+    req.end(body);
   });
 }
 
