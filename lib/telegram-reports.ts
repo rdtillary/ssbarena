@@ -4,7 +4,7 @@ import { getRazorpay } from '@/lib/razorpay-sub';
 import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
-import { loadProBreakdown, defaultPersonalAmount } from '@/lib/pro-breakdown';
+import { loadProBreakdown, defaultPersonalAmount, readAll } from '@/lib/pro-breakdown';
 import { countAutopay, loadAutopay } from '@/lib/autopay';
 import { backupRunning } from '@/lib/backup';
 import { healthReport } from '@/lib/ops-report';
@@ -177,11 +177,7 @@ async function money(c: Ctx) {
             .eq('razorpay_subscription_id', d.subPay.razorpay_subscription_id).lt('created_at', d.subPay.created_at);
           renewal = Boolean(count);
         }
-        let from = [notes.utm_source, notes.utm_campaign].filter(Boolean).join(' / ');
-        if (!from && d.userId) {
-          const { data: s } = await c.admin.from('signup_sources').select('utm_source, utm_campaign').eq('user_id', d.userId).maybeSingle();
-          from = [s?.utm_source, s?.utm_campaign].filter(Boolean).join(' / ');
-        }
+        const from = (await paymentSources(c.admin, [p], info)).get(p.id);
         const day = istDay(p.created_at * 1000);
         const upTo = pays.filter((q) => paid(q) && istDay(q.created_at * 1000) === day && q.created_at <= p.created_at);
         const isPro = /^(Pro|Lifetime|Capsule)/.test(d.product);
@@ -191,7 +187,7 @@ async function money(c: Ctx) {
             `${renewal ? '🔁' : isPro ? '⭐' : '🛒'} <b>${renewal ? 'Autopay renewed' : isPro ? 'New Pro' : 'New purchase'}: ${rs(p.amount / 100)}</b>`,
             esc(d.product),
             person,
-            from ? `From: ${esc(from)}` : '',
+            from && from !== 'Not tracked' ? `From: ${esc(from)}` : '',
             `${p.method ? `${esc(p.method.toUpperCase())}, ` : ''}${istTime(p.created_at * 1000)}`,
             `${day === today ? 'Today' : 'That day'} so far: <b>${rs(upTo.reduce((n, q) => n + net(q), 0))}</b> from ${plural(upTo.length, 'payment')}`,
           ].filter(Boolean).join('\n'),
@@ -384,6 +380,17 @@ async function daily(c: Ctx) {
   await add(c, 'daily', [{ key, kind: 'daily', body: await dayReport(c, day) }], false);
 }
 
+/** Money paid to rd directly (UPI or cash) between two times, counted the same way as the Revenue page. */
+function directMoney(pro: Awaited<ReturnType<typeof loadProBreakdown>>, start: number, end: number) {
+  let n = 0;
+  const within = (t: number) => t >= start && t < end;
+  for (const m of pro.marks as any[]) if (m.paid && within(new Date(m.paid_on ? `${m.paid_on}T12:00:00+05:30` : m.updated_at).getTime())) n += Number(m.amount_inr);
+  pro.byUser.forEach((i) => {
+    if (i.type === 'paid_personal' && !i.mark && i.since && within(new Date(i.since).getTime())) n += defaultPersonalAmount(i);
+  });
+  return n;
+}
+
 /** The full report of one IST day; for today, what has happened so far. */
 async function dayReport(c: Ctx, day: string): Promise<string> {
   const a = istStart(day);
@@ -406,17 +413,8 @@ async function dayReport(c: Ctx, day: string): Promise<string> {
     products.set(k, r);
   }
 
-  // Money paid to rd directly, counted the same way as the Revenue page.
   const pro = await loadProBreakdown(c.admin, c.now);
-  const direct = (start: number, end: number) => {
-    let n = 0;
-    const within = (t: number) => t >= start && t < end;
-    for (const m of pro.marks as any[]) if (m.paid && within(new Date(m.paid_on ? `${m.paid_on}T12:00:00+05:30` : m.updated_at).getTime())) n += Number(m.amount_inr);
-    pro.byUser.forEach((i) => {
-      if (i.type === 'paid_personal' && !i.mark && i.since && within(new Date(i.since).getTime())) n += defaultPersonalAmount(i);
-    });
-    return n;
-  };
+  const direct = (start: number, end: number) => directMoney(pro, start, end);
   const count = async (table: string, col: string, f?: (q: any) => any) => {
     let q = c.admin.from(table).select('*', { count: 'exact', head: true }).gte(col, from).lt(col, to);
     if (f) q = f(q);
@@ -487,11 +485,169 @@ async function dayReport(c: Ctx, day: string): Promise<string> {
   return body.filter((l) => l !== null).join('\n');
 }
 
+// ---------------------------------------------------------------- where buyers came from
+
+/** A campaign link in plain words. Links are tagged by us (ReplyKaro DMs) or by Instagram (the bio link). */
+function sourceName(s: { utm_source?: string | null; utm_medium?: string | null; utm_campaign?: string | null; utm_content?: string | null } | null | undefined) {
+  const [source, medium, campaign] = [s?.utm_source, s?.utm_medium, s?.utm_campaign].map((x) => String(x || '').trim());
+  if (!source && !campaign) return 'Not tracked';
+  if (source === 'ig' && !campaign) return 'Instagram bio link';
+  const place = /^(ig|instagram)$/.test(source) ? (medium === 'dm' ? 'Instagram DM' : 'Instagram') : source || 'Link';
+  const content = String(s?.utm_content || '').trim();
+  return campaign ? `${place}: ${campaign}${content ? ` (${content})` : ''}` : place;
+}
+
+/** The source of each payment: the link used at checkout, otherwise the link the buyer signed up from. */
+async function paymentSources(admin: any, sales: any[], info: Map<string, any>) {
+  const ids = Array.from(new Set(sales.map((p) => info.get(p.id)!.userId).filter(Boolean))) as string[];
+  const byUser = new Map<string, any>();
+  for (let i = 0; i < ids.length; i += 150) {
+    for (const r of check(await admin.from('signup_sources').select('user_id, utm_source, utm_medium, utm_campaign, utm_content').in('user_id', ids.slice(i, i + 150)))) byUser.set(r.user_id, r);
+  }
+  return new Map(
+    sales.map((p) => {
+      const notes = notesOf(p);
+      const signup = byUser.get(info.get(p.id)!.userId);
+      if (!notes.utm_source && !notes.utm_campaign) return [p.id, sourceName(signup)];
+      const same = signup && (signup.utm_source || '') === (notes.utm_source || '') && (signup.utm_campaign || '') === (notes.utm_campaign || '');
+      return [p.id, sourceName(same ? signup : notes)];
+    })
+  );
+}
+
+async function salesBySource(c: Ctx) {
+  const from = istStart(istDay(c.now - 29 * DAY));
+  const weekStart = istStart(istDay(c.now - 6 * DAY));
+  const sales = (await listPayments(from)).filter(paid);
+  const names = await paymentSources(c.admin, sales, await describe(c.admin, sales));
+  const signups = await readAll(c.admin, 'signup_sources', 'utm_source, utm_medium, utm_campaign, utm_content', (q) => q.gte('created_at', new Date(from).toISOString()).order('user_id'));
+  const m = new Map<string, { n: number; amt: number; week: number; signups: number }>();
+  const row = (k: string) => m.get(k) || m.set(k, { n: 0, amt: 0, week: 0, signups: 0 }).get(k)!;
+  for (const p of sales) {
+    const e = row(names.get(p.id)!);
+    e.n++;
+    e.amt += net(p);
+    if (p.created_at * 1000 >= weekStart) e.week += net(p);
+  }
+  for (const s of signups) row(sourceName(s)).signups++;
+  const list = Array.from(m.entries()).sort((a, b) => b[1].amt - a[1].amt || b[1].signups - a[1].signups);
+  return [
+    '🧭 <b>Sales by source, last 30 days</b>',
+    `${plural(sales.length, 'payment')}, ${rs(sales.reduce((n, p) => n + net(p), 0))}`,
+    ...list.slice(0, 20).map(([k, v]) => `<b>${esc(k)}</b>\n${rs(v.amt)} from ${plural(v.n, 'payment')}${v.signups ? `, ${plural(v.signups, 'signup')}` : ''}\nLast 7 days: ${rs(v.week)}`),
+    'A DM link shows its keyword. The bio link cannot show which reel sent the person. "Not tracked" means they opened the site without a tagged link.',
+  ].join('\n\n');
+}
+
+// ---------------------------------------------------------------- weekly report
+
+const WEEK = 7 * DAY;
+/** Monday 12 AM (IST) of the week that holds this time. */
+const weekStartOf = (t: number) => {
+  const day = istStart(istDay(t));
+  return day - ((new Date(day + IST).getUTCDay() + 6) % 7) * DAY;
+};
+
+/** Last week's report, every Monday at 8 AM IST. */
+async function weekly(c: Ctx) {
+  const monday = weekStartOf(c.now - 8 * HOUR);
+  const key = `weekly:${istDay(monday - WEEK)}`;
+  if (!c.dry && check(await c.admin.from('telegram_outbox').select('key').eq('key', key)).length) return;
+  await add(c, 'weekly', [{ key, kind: 'weekly', body: await weekReport(c, monday - WEEK, monday) }], false);
+}
+
+/** One week (or its first days) against the same days of the week before. */
+async function weekReport(c: Ctx, a: number, b: number): Promise<string> {
+  const soFar = b - a < WEEK;
+  const spans = [[a, b], [a - WEEK, b - WEEK]];
+  const pays = await listPayments(a - WEEK, b - 1000);
+  const pro = await loadProBreakdown(c.admin, c.now);
+  const within = (p: any, [x, y]: number[]) => p.created_at * 1000 >= x && p.created_at * 1000 < y;
+  const [now, old] = await Promise.all(
+    spans.map(async (span) => {
+      const [x, y] = span.map((t) => new Date(t).toISOString());
+      const count = (table: string) =>
+        c.admin.from(table).select('*', { count: 'exact', head: true }).gte('created_at', x).lt('created_at', y).then((r: any) => (r.error ? null : (r.count as number)));
+      const [signups, visits, practice, cancels, days] = await Promise.all([
+        count('profiles'),
+        count('site_visits'),
+        count('user_attempts'),
+        c.admin.from('telegram_outbox').select('key', { count: 'exact', head: true }).eq('kind', 'cancel').eq('skipped', false).gte('created_at', x).lt('created_at', y).then((r: any) => (r.error ? null : (r.count as number))),
+        readAll(c.admin, 'user_activity_days', 'user_id', (q) => q.gte('day', istDay(span[0])).lte('day', istDay(span[1] - 1)).order('day').order('user_id')),
+      ]);
+      const sales = pays.filter((p) => paid(p) && within(p, span));
+      const hand = directMoney(pro, span[0], span[1]);
+      return {
+        sales, hand, signups, visits, practice, cancels,
+        earned: sales.reduce((n, p) => n + net(p), 0) + hand,
+        failed: pays.filter((p) => p.status === 'failed' && within(p, span)).length,
+        active: new Set(days.map((d) => d.user_id)).size,
+      };
+    })
+  );
+  const line = (label: string, x: number | null, y: number | null, f = (v: number) => v.toLocaleString('en-IN')) => {
+    if (x === null) return null;
+    if (y === null) return `${label}: ${f(x)}`;
+    const change = !y ? '' : x === y ? ', same' : `, ${x > y ? '▲' : '▼'} ${Math.round((Math.abs(x - y) / y) * 100)}%`;
+    return `${label}: ${f(x)} (was ${f(y)}${change})`;
+  };
+  const info = await describe(c.admin, now.sales);
+  const names = await paymentSources(c.admin, now.sales, info);
+  const sources = new Map<string, number>();
+  for (const p of now.sales) sources.set(names.get(p.id)!, (sources.get(names.get(p.id)!) || 0) + net(p));
+
+  // Cancellations are only known from the day this channel was connected.
+  const started = c.state.started || 0;
+  let reels: string[];
+  try {
+    const all: any[] = (await getJson(`${TRPILOT}/api/reels`)).reels || [];
+    const views = (r: any) => Number(r.analytics?.views || 0);
+    const posted = all.filter((r) => {
+      const t = new Date(r.trialUploadedAt || 0).getTime();
+      return t >= a && t < b;
+    });
+    const best = posted.sort((x, y) => views(y) - views(x))[0];
+    reels = [
+      `Trials posted, still on TR Pilot: ${posted.length}`,
+      best && views(best)
+        ? `Best: ${best.trialPermalink ? `<a href="${esc(best.trialPermalink)}">${esc(best.title)}</a>` : esc(best.title)}, ${views(best).toLocaleString('en-IN')} views${best.analytics?.skipRate != null ? `, ${best.analytics.skipRate}% skip` : ''}`
+        : 'Best: no views yet',
+    ];
+  } catch {
+    reels = ['TR Pilot did not answer'];
+  }
+  return [
+    `🗓 <b>${soFar ? 'This week so far' : 'Weekly report'}, ${dayTitle(istDay(a))} to ${dayTitle(istDay(b - 1))}</b>`,
+    soFar ? 'Compared with the same days last week, up to this time' : 'Compared with the week before',
+    '',
+    '💰 <b>Money</b>',
+    line('Earned', now.earned, old.earned, rs),
+    line('Payments on the site', now.sales.length, old.sales.length),
+    line('Failed payments', now.failed, old.failed),
+    started >= b || now.cancels === null ? null : `${line('Autopay cancelled or paused', now.cancels, started > a - WEEK ? null : old.cancels)}${started > a ? ` (counted from ${dayTitle(istDay(started))})` : ''}`,
+    '',
+    ...byProduct(now.sales, info),
+    now.hand ? `• Paid you directly: ${rs(now.hand)}` : null,
+    '',
+    '🧭 <b>Where buyers came from</b>',
+    ...(sources.size ? Array.from(sources.entries()).sort((x, y) => y[1] - x[1]).slice(0, 6).map(([k, v]) => `• ${esc(k)}: ${rs(v)}`) : ['• No sales']),
+    '',
+    '👥 <b>People</b>',
+    line('New signups', now.signups, old.signups),
+    line('Active users', now.active, old.active),
+    line('Page visits', now.visits, old.visits),
+    line('Practice attempts', now.practice, old.practice),
+    '',
+    '🎬 <b>Reels</b>',
+    ...reels,
+  ].filter((l) => l !== null).join('\n');
+}
+
 // ---------------------------------------------------------------- sending
 
 async function flush(admin: any, cfg: any) {
   // Too old to be useful (Telegram was unreachable or the bot was removed for days).
-  await admin.from('telegram_outbox').update({ skipped: true, sent_at: new Date().toISOString() }).is('sent_at', null).neq('kind', 'daily').lt('created_at', new Date(Date.now() - 2 * DAY).toISOString());
+  await admin.from('telegram_outbox').update({ skipped: true, sent_at: new Date().toISOString() }).is('sent_at', null).not('kind', 'in', '(daily,weekly)').lt('created_at', new Date(Date.now() - 2 * DAY).toISOString());
   // Telegram allows 20 messages a minute in one channel.
   const rows = check(await admin.from('telegram_outbox').select('key, body, silent').is('sent_at', null).order('created_at').limit(60));
   let chatId = cfg.chat_id;
@@ -657,6 +813,7 @@ export const MENU = [
   '<b>week</b> - last 7 days, day by day',
   '<b>month</b> - this month so far',
   '<b>sales</b> - last 12 sales',
+  '<b>source</b> - which link or DM keyword brought buyers',
   '<b>failed</b> - last failed payments and why',
   '<b>autopay</b> - active, cancelled and coming charges',
   '',
@@ -673,6 +830,7 @@ export const MENU = [
   '<b>errors</b> - latest failures of everything',
   '',
   '<b>report</b> - full report of today so far',
+  '<b>weekly</b> - this week against last week',
   '<b>23 dec</b> - full report of any day',
   '<b>menu</b> - this list',
 ].join('\n');
@@ -693,8 +851,11 @@ const WORDS: Record<string, (c: Ctx) => Promise<string>> = {
   health: healthNow,
   errors: failuresNow,
   report: (c) => dayReport(c, istDay(c.now)),
+  weekly: (c) => weekReport(c, weekStartOf(c.now), c.now),
+  source: salesBySource,
 };
 const SAME: Record<string, string> = {
+  sources: 'source', 'sales by source': 'source', 'weekly report': 'weekly', 'this week': 'weekly',
   help: 'menu', keywords: 'menu', start: 'menu', commands: 'menu', earning: 'today', earnings: 'today', revenue: 'today', money: 'today', sale: 'sales', purchases: 'sales',
   fail: 'failed', failure: 'errors', failures: 'errors', error: 'errors', problems: 'health', status: 'health', backup: 'health', user: 'users', signups: 'users',
   reel: 'reels', trial: 'reels', trials: 'reels', best: 'top', subscriptions: 'autopay',
@@ -719,7 +880,9 @@ export function readKeyword(text: unknown, now = Date.now()): { word?: string; d
 export async function previewKeyword(text: string) {
   const ask = readKeyword(text);
   if (!ask) return null;
-  const c: Ctx = { admin: createAdminSupabase(), now: Date.now(), state: {}, details: false, dry: true, found: [], errors: [] };
+  const admin = createAdminSupabase();
+  const cfg = check(await admin.from('telegram_config').select('state').eq('id', 1).maybeSingle());
+  const c: Ctx = { admin, now: Date.now(), state: cfg?.state || {}, details: false, dry: true, found: [], errors: [] };
   return ask.day ? dayReport(c, ask.day) : WORDS[ask.word!](c);
 }
 
@@ -761,6 +924,7 @@ const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Pr
   { name: 'github', label: 'GitHub', every: 10 * MIN, run: github },
   { name: 'health', label: 'website health', every: HOUR, run: health },
   { name: 'daily', label: 'daily report', every: 10 * MIN, run: daily },
+  { name: 'weekly', label: 'weekly report', every: 10 * MIN, run: weekly },
 ];
 
 /** Shows what a run would report right now, without saving or sending anything. */

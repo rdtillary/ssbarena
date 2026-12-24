@@ -16,6 +16,7 @@ const HELLO = [
   '• Trial reel uploads and deletions, main profile posts',
   '• Website, reel factory and backup failures',
   '• The full daily report just after midnight',
+  '• The weekly report every Monday at 8 AM',
   '',
   'Type <b>menu</b> here to see the keywords you can ask with.',
 ].join('\n');
