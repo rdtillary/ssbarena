@@ -78,7 +78,7 @@ async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: 
   const { host: _host, ...sendHeaders } = headers;
   // Not fetch(): Next.js wraps it, and for a file body it builds a list with one entry per byte
   // (9 MB became 700 MB), which killed the 512 MB server on every nightly backup.
-  return new Promise<{ ok: boolean; status: number; text: () => Promise<string> }>((resolve, reject) => {
+  return new Promise<{ ok: boolean; status: number; text: () => Promise<string>; header: (name: string) => string | null }>((resolve, reject) => {
     const req = https.request(
       `https://${host}${path}`,
       {
@@ -96,7 +96,15 @@ async function r2Request(method: 'PUT' | 'DELETE' | 'HEAD', key: string, body?: 
         res.on('error', reject);
         res.on('end', () => {
           const status = res.statusCode || 0;
-          resolve({ ok: status >= 200 && status < 300, status, text: async () => Buffer.concat(parts).toString() });
+          resolve({
+            ok: status >= 200 && status < 300,
+            status,
+            text: async () => Buffer.concat(parts).toString(),
+            header: (name: string) => {
+              const v = res.headers[name.toLowerCase()];
+              return v === undefined ? null : String(v);
+            },
+          });
         });
       }
     );
@@ -204,7 +212,7 @@ export async function putObject(key: string, data: Buffer, contentType: string):
 export async function bucketFileSize(key: string): Promise<number | null> {
   const res = await r2Request('HEAD', key);
   if (!res.ok) return null;
-  return Number(res.headers.get('content-length') ?? NaN);
+  return Number(res.header('content-length') ?? NaN);
 }
 
 /** Copies bytes into the bucket under key; true when the upload was accepted. */
