@@ -14,6 +14,8 @@ export const dynamic = 'force-dynamic';
  * already in Backblaze with the same size are skipped.
  *   ?key=OPS_SECRET          start (answers at once, runs in the background)
  *   ?key=OPS_SECRET&status=1 progress and failures
+ *   ?key=OPS_SECRET&delete=1 afterwards: deletes the Supabase originals, but only those whose
+ *                            Backblaze copy exists with the same size (rd approved, 24 Dec 2026)
  */
 const BUCKET = 'narration-audio';
 
@@ -25,6 +27,7 @@ type Report = {
   alreadyThere: number;
   bytes: number;
   failed: { path: string; why: string }[];
+  deleted?: number;
   error?: string;
 };
 let report: Report | null = null;
@@ -45,9 +48,19 @@ async function listAll(admin: ReturnType<typeof createAdminSupabase>, prefix = '
   return out;
 }
 
-async function run() {
+async function run(del: boolean) {
   const admin = createAdminSupabase();
   const r = report!;
+  if (del) r.deleted = 0;
+  const toDelete: string[] = [];
+  const flush = async (all = false) => {
+    while (toDelete.length >= (all ? 1 : 100)) {
+      const batch = toDelete.splice(0, 100);
+      const { error } = await admin.storage.from(BUCKET).remove(batch);
+      if (error) r.failed.push({ path: `${batch.length} files`, why: `delete: ${error.message}` });
+      else r.deleted! += batch.length;
+    }
+  };
   const files = await listAll(admin);
   r.total = files.length;
   let i = 0;
@@ -59,8 +72,13 @@ async function run() {
         const have = await bucketFileSize(key);
         if (have !== null && (f.size < 0 || have === f.size)) {
           r.alreadyThere++;
+          if (del && have === f.size) {
+            toDelete.push(f.path);
+            await flush();
+          }
           continue;
         }
+        if (del) continue; // delete mode never copies: anything not safely in Backblaze stays
         const { data, error } = await admin.storage.from(BUCKET).download(f.path);
         if (error || !data) throw new Error(`download: ${error?.message || 'empty'}`);
         const buf = Buffer.from(await data.arrayBuffer());
@@ -75,6 +93,7 @@ async function run() {
     }
   };
   await Promise.all([worker(), worker(), worker(), worker()]);
+  if (del) await flush(true);
 }
 
 export async function GET(req: Request) {
@@ -86,7 +105,7 @@ export async function GET(req: Request) {
   if (url.searchParams.get('status')) return NextResponse.json({ running: Boolean(running), report });
   if (!running) {
     report = { startedAt: new Date().toISOString(), total: 0, copied: 0, alreadyThere: 0, bytes: 0, failed: [] };
-    running = run()
+    running = run(url.searchParams.get('delete') === '1')
       .catch((e) => {
         report!.error = String(e?.message || e);
       })
