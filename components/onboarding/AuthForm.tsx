@@ -36,10 +36,10 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
     setShowForgot(false);
   };
 
-  const authenticate = async (email: string) => {
+  const authenticate = async (email: string, signUp: boolean) => {
     const auth = createClient().auth;
     // Institute IDs are made by the institute, so they can only sign in.
-    if (isSignUp && !isInstituteLoginId(loginId)) {
+    if (signUp && !isInstituteLoginId(loginId)) {
       const { data, error } = await auth.signUp({ email, password });
       // Existing account: Supabase returns an error, or a fake user with no identities.
       const exists = error ? /already registered/i.test(error.message) : data.user?.identities?.length === 0;
@@ -54,7 +54,7 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
     if (!error) return Boolean(data.session);
     if (!/invalid login credentials/i.test(error.message)) {
       setMessage(authErrorText(error.message));
-    } else if (isSignUp) {
+    } else if (signUp) {
       switchTo(false);
       setMessage('You already have an account, but this password does not match. Enter your old password.');
     } else {
@@ -63,11 +63,10 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
     return false;
   };
 
-  const submit = async (e: React.FormEvent) => {
-    e.preventDefault();
+  const run = async (signUp: boolean) => {
     setMessage('');
     const email = toLoginEmail(loginId);
-    if (isSignUp && isBadNewMobile(loginId)) {
+    if (signUp && isBadNewMobile(loginId)) {
       setMessage('Enter your 10-digit mobile number.');
       return;
     }
@@ -76,7 +75,7 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
       return;
     }
     // Ask once about a mistyped Gmail address: it could never sign in with Google later.
-    const fixed = isSignUp ? gmailTypoFix(loginId) : null;
+    const fixed = signUp ? gmailTypoFix(loginId) : null;
     if (fixed && emailFix?.typed !== loginId) {
       setEmailFix({ typed: loginId, fixed });
       return;
@@ -85,12 +84,19 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
     setBusy('form');
     let ok = false;
     try {
-      ok = await authenticate(email);
+      ok = await authenticate(email, signUp);
     } catch (err) {
       setMessage(authErrorText(err instanceof Error ? err.message : ''));
     }
     setBusy(null);
     if (ok) onAuthenticated?.();
+  };
+
+  /** The smaller button. Someone who already typed their details and taps "Sign in" is signed in straight away. */
+  const secondButton = () => {
+    const typed = Boolean(loginId.trim()) && password.length >= 6;
+    switchTo(!isSignUp);
+    if (isSignUp && typed) run(false);
   };
 
   const google = async () => {
@@ -109,11 +115,6 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
 
   return (
     <>
-      <div className="ob-tabs" role="group" aria-label="New or returning student">
-        <button type="button" aria-pressed={isSignUp} onClick={() => switchTo(true)}>Create account</button>
-        <button type="button" aria-pressed={!isSignUp} onClick={() => switchTo(false)}>Sign in</button>
-      </div>
-
       <h1 className="ob-title small">{isSignUp ? 'Start your SSB practice' : 'Welcome back'}</h1>
       {isSignUp && signUpNote}
 
@@ -126,7 +127,7 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
         </>
       )}
 
-      <form onSubmit={submit}>
+      <form onSubmit={(e) => { e.preventDefault(); run(isSignUp); }}>
         <label className="ob-field">
           <span className="ob-label">{isSignUp ? 'Mobile number or email' : 'Mobile, email or institute ID'}</span>
           <input
@@ -177,6 +178,9 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
           {busy === 'form' ? 'Please wait…' : isSignUp ? 'Create free account' : 'Sign in'}
         </button>
       </form>
+      <button className="ob-second" type="button" onClick={secondButton} disabled={busy !== null}>
+        {isSignUp ? 'Already have an account? Sign in' : 'New here? Create free account'}
+      </button>
 
       {!isSignUp && (
         <>
@@ -199,10 +203,6 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
           )}
         </>
       )}
-      <button className="ob-link" type="button" onClick={() => switchTo(!isSignUp)}>
-        {isSignUp ? 'Already have an account? ' : 'New here? '}
-        <b>{isSignUp ? 'Sign in' : 'Create account'}</b>
-      </button>
       {inApp && (
         <p className="ob-sub">Want to use Google? It does not work inside Instagram. Open this page in Chrome.</p>
       )}

@@ -72,15 +72,14 @@
 .ob-auth { justify-content:flex-start; padding-top:24px; }
 .ob-auth .ob-brand { margin-bottom:16px; }
 .ob-auth .ob-card, .ob-theme.ob-card { padding-top:20px; padding-bottom:22px; }
-.ob-tabs { display:grid; grid-template-columns:1fr 1fr; gap:4px; padding:4px; border-radius:16px; border:1px solid rgba(233,196,106,.35); background:rgba(4,8,17,.7); }
-.ob-tabs button { min-height:46px; border:0; border-radius:12px; background:none; color:#f4f1ea; cursor:pointer; font:800 15px Manrope,ui-sans-serif,system-ui,sans-serif; }
-.ob-tabs button[aria-pressed="true"] { background:rgba(233,196,106,.2); color:var(--gold-2); box-shadow:inset 0 0 0 1px var(--gold); }
-.ob-title.small { margin-top:18px; font-size:24px; }
+.ob-second { display:block; width:100%; min-height:44px; margin-top:10px; padding:0 12px; border-radius:12px; border:1.5px solid var(--gold); background:rgba(233,196,106,.08); color:var(--gold-2); cursor:pointer; font:700 13.5px Manrope,ui-sans-serif,system-ui,sans-serif; }
+.ob-second:hover { background:rgba(233,196,106,.16); }
+.ob-second:disabled { opacity:.55; cursor:default; }
+.ob-title.small { margin-top:4px; font-size:24px; }
 .ob-auth .ob-button.plain, .ob-theme .ob-button.plain { display:flex; align-items:center; justify-content:center; gap:10px; margin-top:16px; }
 .ob-password { position:relative; }
 .ob-password .ob-input { padding-right:54px; }
 .ob-password button { position:absolute; top:0; right:0; width:52px; height:52px; display:grid; place-items:center; border:0; background:none; color:var(--muted); cursor:pointer; }
-.ob-link b { color:var(--gold); text-decoration:underline; text-underline-offset:3px; }
 .ob-auth .ob-link, .ob-theme .ob-link { margin-top:8px; min-height:40px; font-size:14px; display:flex; align-items:center; gap:5px; }
 .ob-fix, .ob-help { margin-top:10px; padding:12px 14px; border-radius:14px; border:1px solid rgba(233,196,106,.4); background:rgba(233,196,106,.08); font-size:13.5px; line-height:1.55; overflow-wrap:anywhere; }
 .ob-fix button { display:block; min-height:40px; margin-top:8px; padding:0 14px; border:0; border-radius:10px; background:var(--gold); color:#171204; font:800 13px Manrope,ui-sans-serif,system-ui,sans-serif; cursor:pointer; }
