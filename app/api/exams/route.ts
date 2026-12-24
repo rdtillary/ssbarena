@@ -11,14 +11,21 @@ const TESTS_MS = 5 * 60_000;
 const memo = globalThis as { __examTests?: { at: number; rows: any[] } };
 async function publishedTests(admin: any) {
   if (memo.__examTests && Date.now() - memo.__examTests.at < TESTS_MS) return memo.__examTests.rows;
-  const { data, error } = await admin
-    .from('mock_tests')
-    .select('id, series_id, title, paper, duration_minutes, question_count, is_free')
-    .eq('is_published', true)
-    .order('sort_order', { ascending: true })
-    .order('id', { ascending: true });
-  if (error) throw new Error(error.message);
-  memo.__examTests = { at: Date.now(), rows: data || [] };
+  // Supabase returns at most 1,000 rows per read, and there are more tests than that: read in pages.
+  const rows: any[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await admin
+      .from('mock_tests')
+      .select('id, series_id, title, paper, duration_minutes, question_count, is_free')
+      .eq('is_published', true)
+      .order('sort_order', { ascending: true })
+      .order('id', { ascending: true })
+      .range(from, from + 999);
+    if (error) throw new Error(error.message);
+    rows.push(...(data || []));
+    if (!data || data.length < 1000) break;
+  }
+  memo.__examTests = { at: Date.now(), rows };
   return memo.__examTests.rows;
 }
 
