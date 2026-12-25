@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { attemptViewWithStats, currentUser, finishAttempt } from '@/lib/exam-server';
+import { syncPrep } from '@/lib/prep-server';
 
 // Network delay allowed after the timer ends.
 const GRACE_MS = 60_000;
@@ -36,7 +37,17 @@ export async function POST(req: Request, { params }: { params: { id: string } })
       attempt.answers = clean;
     }
 
-    if (body.submit || late) return NextResponse.json(await attemptViewWithStats(admin, await finishAttempt(admin, attempt, test), test));
+    if (body.submit || late) {
+      const view = await attemptViewWithStats(admin, await finishAttempt(admin, attempt, test), test);
+      try {
+        const { prep, before } = await syncPrep(admin, user.id, test.series_id);
+        view.prep = { before, percent: prep.percent, marks: prep.marks, max: prep.max };
+      } catch (e: any) {
+        // The result matters more; the capsule page counts this test on the next visit.
+        console.error('Preparation bar failed', e?.message);
+      }
+      return NextResponse.json(view);
+    }
     return NextResponse.json({ saved: true });
   } catch (e: any) {
     console.error('Saving mock attempt failed', e?.message);

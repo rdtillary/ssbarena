@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { GraduationCap, Languages, Zap, ShieldCheck, ChevronLeft, ChevronRight } from 'lucide-react';
 import { FALLBACK_EXAM_IMAGE, SeriesInfo, seriesOpen } from '@/lib/exams';
 import { NDA2_GUIDE_PATH, NDA2_GUIDE_PRICE_INR } from '@/lib/nda2-guide-path';
+import { PrepMeter } from '@/components/PrepBar';
 import { isChapterTest } from '@/lib/chapters';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
@@ -135,6 +136,12 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         <p className="py-2.5 border-y border-slate-800 text-xs font-semibold text-sky-400 flex items-center gap-2">
           <Languages className="w-4 h-4" /> {s.language}
         </p>
+        {detail && Boolean(s.prep) && (
+          <div className="pt-3 space-y-1">
+            <p className="flex justify-between text-xs font-bold text-slate-300"><span>Your preparation</span><span className="text-amber-400">{s.prep}%</span></p>
+            <PrepMeter percent={s.prep!} />
+          </div>
+        )}
         <ul className="py-3 space-y-1.5 text-xs text-slate-300 list-disc pl-4">
           {papers.map((p) => (
             <li key={p}>

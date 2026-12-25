@@ -1,7 +1,8 @@
 import React from 'react';
 import { PAPERS, PaperKind, Chapter, subjectsOf } from '@/lib/chapters';
+import type { ChapterStats } from '@/lib/prep';
 
-export interface ChapterStats { bank: Record<string, number>; pyqAvg: Record<string, number>; papers: Record<PaperKind, number> }
+export type { ChapterStats };
 
 const TONES: Record<string, string> = {
   Mathematics: '#fbbf24', English: '#fbbf24', Physics: '#38bdf8', Chemistry: '#34d399', Biology: '#a3e635',

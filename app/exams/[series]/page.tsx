@@ -6,6 +6,7 @@ import { useParams } from 'next/navigation';
 import { ArrowLeft, Lock } from 'lucide-react';
 import { SeriesCard, useSeries } from '@/components/ExamCards';
 import { MockTestInfo, isPyqTest } from '@/lib/exams';
+import { PrepBar } from '@/components/PrepBar';
 import { ChapterTests } from '@/components/ChapterTests';
 import { isChapterTest } from '@/lib/chapters';
 
@@ -60,6 +61,7 @@ export default function SeriesPage() {
         <>
           <SeriesCard s={s} detail={false} onBought={reload} />
           {s.owned && <p className="text-xs font-bold text-emerald-400">Unlocked till your exam day.</p>}
+          <PrepBar s={s} />
           {(() => {
             const chapter = s.tests.filter(isChapterTest);
             const full = s.tests.filter((t) => !isChapterTest(t));

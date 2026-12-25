@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
+import { PrepMeter } from '@/components/PrepBar';
 import { RichText } from '@/components/RichText';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -200,6 +201,22 @@ export default function MockTestPage() {
                 </button>
                 {error && <p className="text-xs text-red-300">{error}</p>}
               </section>
+
+              {view.prep && (
+                <section className="p-4 rounded-2xl bg-slate-900 border border-amber-500/40 space-y-2">
+                  <div className="flex items-end justify-between gap-3">
+                    <h2 className="text-sm font-black text-white">Your preparation</h2>
+                    <p className="text-xl font-black text-amber-400 tabular-nums leading-none">{view.prep.percent}%</p>
+                  </div>
+                  <PrepMeter percent={view.prep.percent} from={view.prep.before} />
+                  <p className="text-xs text-slate-300">
+                    {view.prep.percent > view.prep.before
+                      ? `Up from ${view.prep.before}% with this test. About ${view.prep.marks} of ${view.prep.max} marks secured (estimate).`
+                      : 'No rise this time. New questions answered right move the bar up; it never goes down.'}
+                  </p>
+                  <Link href={`/exams/${test.series_id}`} className="inline-block text-xs font-bold text-amber-400 underline">See your weak and strong chapters</Link>
+                </section>
+              )}
 
               <section className="p-4 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
                 <h2 className="text-sm font-black text-white">Your performance</h2>

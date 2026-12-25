@@ -49,6 +49,13 @@ export async function GET() {
       });
     }
 
+    // The preparation bar on each capsule card. Left out if it cannot be read.
+    const prep = new Map<string, number>();
+    if (user) {
+      const { data: rows } = await admin.from('exam_prep').select('series_id, percent').eq('user_id', user.id);
+      (rows || []).forEach((r: any) => prep.set(r.series_id, Number(r.percent)));
+    }
+
     const access = user && !isAdminUser(user.email) ? await ownedSeries(admin, user.id) : null;
     const series = [];
     for (const s of EXAM_SERIES) {
@@ -56,6 +63,7 @@ export async function GET() {
       series.push({
         ...s,
         owned,
+        prep: prep.get(s.id) || 0,
         tests: (tests || [])
           .filter((t: any) => t.series_id === s.id)
           .map(({ series_id, ...t }: any) => {

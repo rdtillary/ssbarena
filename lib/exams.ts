@@ -108,4 +108,4 @@ export interface MockTestInfo {
 export const isPyqTest = (t: { title: string; paper: string }) =>
   /pyq|previous[\s-]*year|past[\s-]*paper|\b(19|20)\d{2}\b/i.test(`${t.title} ${t.paper}`) && !/mini/i.test(t.title);
 
-export type SeriesInfo = ExamSeries & { owned: boolean; tests: MockTestInfo[] };
+export type SeriesInfo = ExamSeries & { owned: boolean; prep?: number; tests: MockTestInfo[] };

@@ -3,9 +3,11 @@ import { setProUntil } from '@/lib/pro';
 import { hasInstituteAccess } from '@/lib/institute-server';
 import { getSeries } from '@/lib/exams';
 
-/** Makes /api/exams read the published test list again (after the admin changes tests). */
+/** Makes the site read the published test list and chapter counts again (after the admin changes tests). */
 export const forgetExamTests = () => {
-  (globalThis as { __examTests?: unknown }).__examTests = undefined;
+  const memo = globalThis as { __examTests?: unknown; __capsuleStats?: unknown };
+  memo.__examTests = undefined;
+  memo.__capsuleStats = undefined;
 };
 
 export async function currentUser() {
