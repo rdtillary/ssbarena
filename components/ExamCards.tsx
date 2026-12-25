@@ -40,6 +40,11 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ seriesId: s.id }),
       });
+      if (res.status === 401) {
+        // Signed out (public capsule pages): the capsule's own page asks for sign-up, then shows this button again.
+        window.location.assign(`/exams/${s.id}`);
+        return;
+      }
       const order = await res.json();
       if (!res.ok) throw new Error(order.error || 'Could not start the payment');
       const email = (await createClient().auth.getUser()).data.user?.email;
