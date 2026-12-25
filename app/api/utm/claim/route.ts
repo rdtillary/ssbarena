@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { createServerSupabase } from '@/lib/supabase/server';
+import { createServerSupabase, getFullUser } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 
 export const runtime = 'nodejs';
@@ -19,7 +19,7 @@ export async function POST(req: Request) {
   };
   if (!row.utm_source && !row.utm_campaign) return no;
 
-  const { data: auth } = await createServerSupabase().auth.getUser();
+  const { data: auth } = await getFullUser(createServerSupabase()); // needs created_at
   const user = auth?.user;
   if (!user) return no;
   const created = user.created_at ? new Date(user.created_at).getTime() : 0;

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { createServerSupabase } from '@/lib/supabase/server';
+import { createServerSupabase, getFullUser } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { batchStatus } from '@/lib/institute';
 import { branding, syncBatch } from '@/lib/institute-server';
@@ -9,8 +9,9 @@ export const dynamic = 'force-dynamic';
 
 // Which institute (if any) the signed-in user belongs to, plus its study material.
 export async function GET() {
-  const { data: auth } = await createServerSupabase().auth.getUser();
-  const user = auth?.user;
+  const supabase = createServerSupabase();
+  const { data: auth } = await supabase.auth.getUser();
+  const user: any = auth?.user;
   if (!user) return NextResponse.json({ institute: null });
   const admin = createAdminSupabase();
 
@@ -18,7 +19,9 @@ export async function GET() {
   let { data: seat } = await admin.from('institute_enrollments').select(fields).eq('user_id', user.id).maybeSingle();
 
   // Pre-approved list: link a seat that lists this user's own email or mobile number.
-  if (!seat && user.email && user.email_confirmed_at && !isIdLogin(user.email)) {
+  // email_confirmed_at is not in the sign-in token: ask the auth server only in this case.
+  const confirmed = async () => Boolean((await getFullUser(supabase)).data?.user?.email_confirmed_at);
+  if (!seat && user.email && !isIdLogin(user.email) && (await confirmed())) {
     const phone = isPhoneLogin(user.email);
     const value = phone ? user.email.split('@')[0] : user.email.toLowerCase();
     const { data: open } = await admin

@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { cookies, headers } from 'next/headers';
 import crypto from 'crypto';
-import { createServerSupabase } from '@/lib/supabase/server';
+import { createServerSupabase, getFullUser } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { INVITE_COOKIE, isInviteCode, normalizeInviteCode } from '@/lib/friend-referral';
 
@@ -51,7 +51,7 @@ export async function POST(req: Request) {
   if (!creatorCode && !inviteCode) return empty;
 
   const supabase = createServerSupabase();
-  const { data: auth } = await supabase.auth.getUser();
+  const { data: auth } = await getFullUser(supabase); // needs created_at
   const user = auth?.user;
   if (!user) return typed ? NextResponse.json({ friend: 'no_account' }, { status: 401 }) : empty;
 

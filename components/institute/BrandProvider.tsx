@@ -16,6 +16,8 @@ export interface Membership {
 }
 
 const CACHE = 'ssb_brand';
+const NONE = 'ssb_brand_none'; // { id, at }: this user has no institute, checked at `at`
+const NONE_MS = 6 * 3600_000;
 
 const Ctx = createContext<{
   ready: boolean;
@@ -42,7 +44,7 @@ export function BrandProvider({ children }: { children: React.ReactNode }) {
       if (cached) setMembership({ institute: cached });
     } catch {}
 
-    const load = async () => {
+    const load = async (userId?: string) => {
       try {
         const res = await fetch('/api/institute/me', { cache: 'no-store' });
         if (!res.ok) return;
@@ -51,6 +53,8 @@ export function BrandProvider({ children }: { children: React.ReactNode }) {
         try {
           if (data.institute) localStorage.setItem(CACHE, JSON.stringify(data.institute));
           else localStorage.removeItem(CACHE);
+          if (!data.institute && userId) localStorage.setItem(NONE, JSON.stringify({ id: userId, at: Date.now() }));
+          else localStorage.removeItem(NONE);
         } catch {}
       } catch {
       } finally {
@@ -60,11 +64,22 @@ export function BrandProvider({ children }: { children: React.ReactNode }) {
 
     const { data } = createClient().auth.onAuthStateChange((event, session) => {
       if (event === 'TOKEN_REFRESHED') return;
-      if (session?.user) load();
+      // Most users belong to no institute: once the server has said so, skip asking again on
+      // every page load for 6 hours (each ask costs Supabase reads). A fresh sign-in always asks.
+      if (session?.user && event === 'INITIAL_SESSION') {
+        try {
+          const none = JSON.parse(localStorage.getItem(NONE) || 'null');
+          if (none && none.id === session.user.id && Date.now() - none.at < NONE_MS) {
+            setReady(true);
+            return;
+          }
+        } catch {}
+      }
+      if (session?.user) load(session.user.id);
       else {
         setMembership({ institute: null });
         setReady(true);
-        try { localStorage.removeItem(CACHE); } catch {}
+        try { localStorage.removeItem(CACHE); localStorage.removeItem(NONE); } catch {}
       }
     });
     return () => data.subscription.unsubscribe();
