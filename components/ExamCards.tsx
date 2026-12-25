@@ -42,7 +42,7 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
       });
       if (res.status === 401) {
         // Signed out (public capsule pages): the capsule's own page asks for sign-up, then shows this button again.
-        window.location.assign(`/exams/${s.id}`);
+        window.location.assign(`/exams/${s.id}/unlock`);
         return;
       }
       const order = await res.json();
@@ -85,7 +85,10 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
   return { buy, busy, message };
 }
 
-export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; detail?: boolean; onBought?: () => void | Promise<void> }) {
+export const canBuySeries = (s: SeriesInfo) => !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
+
+/** `openOnly`: the card only opens the capsule; buying happens inside it. */
+export function SeriesCard({ s, detail = true, openOnly = false, onBought }: { s: SeriesInfo; detail?: boolean; openOnly?: boolean; onBought?: () => void | Promise<void> }) {
   const [more, setMore] = useState(false);
   const { buy, busy, message } = useBuySeries(s, onBought || (() => {}));
   // Chapter-wise sets are counted on their own line, not as full mock tests.
@@ -93,7 +96,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
   const chapterSets = s.tests.length - full.length;
   const papers = Array.from(new Set(full.map((t) => t.paper)));
   const free = full.filter((t) => t.is_free).length;
-  const canBuy = !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
+  const canBuy = canBuySeries(s);
 
   return (
     <article className="w-full flex flex-col rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-xl shadow-black/30 hover:border-amber-500/40 transition-colors">
@@ -195,7 +198,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
         )}
 
         <div className="mt-3 space-y-2">
-          {canBuy && (
+          {canBuy && !openOnly && (
             <button
               type="button"
               onClick={buy}
@@ -215,10 +218,10 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
               <Link
                 href={`/exams/${s.id}`}
                 className={`flex-1 text-center py-2.5 rounded-xl text-sm font-black ${
-                  s.owned ? 'bg-amber-500 hover:bg-amber-400 text-slate-950' : 'bg-slate-800 hover:bg-slate-700 text-white'
+                  s.owned || openOnly ? 'bg-amber-500 hover:bg-amber-400 text-slate-950' : 'bg-slate-800 hover:bg-slate-700 text-white'
                 }`}
               >
-                {s.owned ? 'Open Capsule' : 'View Capsule'}
+                {s.owned || openOnly ? 'Open Capsule' : 'View Capsule'}
               </Link>
               <button
                 type="button"
@@ -231,7 +234,7 @@ export function SeriesCard({ s, detail = true, onBought }: { s: SeriesInfo; deta
               </button>
             </div>
           )}
-          {canBuy && (
+          {canBuy && !openOnly && (
             <p className="text-[11px] text-slate-500 text-center flex items-center justify-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5" /> Secured by Razorpay • One-time payment, no auto-renewal
             </p>

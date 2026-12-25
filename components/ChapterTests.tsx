@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { ChevronDown } from 'lucide-react';
+import { BarChart3, ChevronDown } from 'lucide-react';
 import { PAPERS, PaperKind, examOf, papersOf, parseSetTitle, subjectsOf } from '@/lib/chapters';
 import { MockTestInfo } from '@/lib/exams';
 import { ChapterStats, WeightageChart } from '@/components/WeightageChart';
@@ -12,13 +12,15 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
   const [paper, setPaper] = useState<PaperKind>(kinds[0]);
   const [stats, setStats] = useState<ChapterStats | null>(null);
   const [open, setOpen] = useState('');
+  const [weightage, setWeightage] = useState(false);
 
   useEffect(() => {
+    if (!weightage || stats) return;
     fetch(`/api/exams/chapters?series=${encodeURIComponent(seriesId)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then(setStats)
       .catch(() => {});
-  }, [seriesId]);
+  }, [seriesId, weightage, stats]);
 
   const sets = tests.map((t) => ({ t, p: parseSetTitle(t.title, exam) })).filter((x) => x.p);
 
@@ -39,7 +41,22 @@ export function ChapterTests({ seriesId, tests, row }: { seriesId: string; tests
         ))}
       </div>
 
-      <WeightageChart paper={paper} stats={stats} />
+      <button
+        type="button"
+        aria-expanded={weightage}
+        onClick={() => setWeightage(!weightage)}
+        className="w-full p-4 rounded-xl bg-slate-900 border border-amber-500/50 flex items-center justify-between gap-3 text-left"
+      >
+        <span className="flex items-center gap-3">
+          <BarChart3 className="w-5 h-5 shrink-0 text-amber-400" />
+          <span>
+            <span className="block text-sm font-black text-white">Chapter-wise weightage</span>
+            <span className="block text-[11px] text-slate-400">How many questions each chapter gets in the paper</span>
+          </span>
+        </span>
+        <ChevronDown className={`w-4 h-4 shrink-0 text-slate-400 transition-transform ${weightage ? 'rotate-180' : ''}`} />
+      </button>
+      {weightage && <WeightageChart paper={paper} stats={stats} />}
 
       <h2 className="pt-2 text-sm font-black text-white">Practise by chapter</h2>
       {!sets.some((x) => x.p!.chapter.paper === paper) && (

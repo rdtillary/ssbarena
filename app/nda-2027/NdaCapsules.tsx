@@ -23,7 +23,7 @@ export function NdaCapsules() {
   return (
     <div className="grid gap-5 sm:grid-cols-2">
       {nda.map((s) => (
-        <SeriesCard key={s.id} s={s} onBought={reload} />
+        <SeriesCard key={s.id} s={s} openOnly />
       ))}
     </div>
   );

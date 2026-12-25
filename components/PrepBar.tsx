@@ -2,9 +2,10 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { ChevronDown, Target } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import { SeriesInfo } from '@/lib/exams';
 import { PAPERS, examOf, parseSetTitle } from '@/lib/chapters';
+import { ChapterColumn, PrepGauge } from '@/components/PrepGauge';
 import type { PrepChapter, PrepView } from '@/lib/prep';
 
 /** The filled bar itself, also used on the capsule card and the result page. `from` shows the part gained just now. */
@@ -25,14 +26,14 @@ const LEVEL = {
 };
 
 export function PrepBar({ s }: { s: SeriesInfo }) {
-  const [prep, setPrep] = useState<PrepView | null>(null);
+  const [prep, setPrep] = useState<(PrepView & { signedOut?: boolean }) | null>(null);
+  const [picked, setPicked] = useState('');
   const [open, setOpen] = useState(false);
   const [error, setError] = useState(false);
 
   useEffect(() => {
     fetch(`/api/exams/prep?series=${encodeURIComponent(s.id)}`, { cache: 'no-store' })
       .then(async (r) => {
-        if (r.status === 401) return; // signed out: nothing to show
         if (!r.ok) throw new Error();
         setPrep(await r.json());
       })
@@ -40,7 +41,8 @@ export function PrepBar({ s }: { s: SeriesInfo }) {
   }, [s.id]);
 
   if (error) return <p className="text-xs text-slate-400">Your preparation bar could not load. Your answers are safe; refresh to try again.</p>;
-  if (!prep) return null;
+  // Keeps the dial's space while it loads, so the page does not jump.
+  if (!prep) return <div role="status" className="h-[480px] rounded-3xl bg-slate-900 border border-slate-800 flex items-center justify-center text-xs text-slate-400">Reading your preparation…</div>;
 
   // The next chapter set to open: a new one first, otherwise the first one again.
   const exam = examOf(s.id);
@@ -52,18 +54,22 @@ export function PrepBar({ s }: { s: SeriesInfo }) {
     return (sets.find((x) => !x.t.attempt?.submitted) || sets[0])?.t.id;
   };
 
+  const free = s.tests.find((t) => t.is_free);
   const title = (c: PrepChapter) => (PAPERS[c.paper].bySubject && c.subject !== c.name ? `${c.subject}: ${c.name}` : c.name);
   const weak = prep.chapters.filter((c) => c.level === 'Weak').sort((a, b) => b.expected - a.expected);
   const strong = prep.chapters.filter((c) => c.level === 'Strong').sort((a, b) => b.expected - a.expected);
-  const next = [...prep.chapters].sort((a, b) => b.max - b.marks - (a.max - a.marks)).slice(0, 3);
+  const top = [...prep.chapters].sort((a, b) => b.max - b.marks - (a.max - a.marks))[0];
   const list = [...prep.chapters].sort((a, b) => b.max - a.max);
 
-  const box = (label: string, value: React.ReactNode, tone = 'text-white') => (
-    <div className="p-2.5 rounded-xl bg-slate-950 border border-slate-800 text-center">
-      <p className={`text-lg font-black tabular-nums ${tone}`}>{value}</p>
-      <p className="text-[10px] font-bold text-slate-400">{label}</p>
+  const readout = (label: string, value: React.ReactNode) => (
+    <div className="px-1 py-2.5 text-center">
+      <p className="text-lg font-black tabular-nums text-white leading-none">{value}</p>
+      <p className="mt-1 text-[10px] font-bold leading-tight text-slate-400">{label}</p>
     </div>
   );
+  const fill = (c: PrepChapter) => (c.max ? Math.round((c.marks / c.max) * 100) : 0);
+  const shown = prep.chapters.find((c) => c.code === picked) || top;
+  const shownSet = setFor(shown.code);
   const names = (head: string, tone: string, rows: PrepChapter[], empty: string) => (
     <div className="p-3 rounded-xl bg-slate-950 border border-slate-800">
       <h3 className={`text-xs font-black ${tone}`}>{head}</h3>
@@ -81,36 +87,64 @@ export function PrepBar({ s }: { s: SeriesInfo }) {
   );
 
   return (
-    <section aria-label="Your preparation" className="p-4 rounded-2xl bg-slate-900 border border-amber-500/40 space-y-4">
-      <div className="space-y-2">
-        <div className="flex items-end justify-between gap-3">
-          <h2 className="text-sm font-black text-white flex items-center gap-1.5"><Target className="w-4 h-4 text-amber-400" /> Your preparation</h2>
-          <p className="text-2xl font-black text-amber-400 tabular-nums leading-none">{prep.percent}%</p>
-        </div>
-        <PrepMeter percent={prep.percent} />
-        <p className="text-xs text-slate-300">
-          {prep.attempted
-            ? <>About <b className="text-white">{prep.marks} of {prep.max} marks</b> secured so far (estimate).</>
-            : 'Attempt any test here and your bar starts to rise.'}
+    <section aria-label="Your preparation" className="p-4 sm:p-5 rounded-3xl bg-slate-900 border border-amber-500/40 space-y-5">
+      <div className="text-center">
+        <h2 className="text-lg font-black text-white">Your {s.short} preparation</h2>
+        <p className="mt-0.5 text-xs text-slate-400">
+          {prep.signedOut || !prep.attempted ? 'Take a test and watch the needle move.' : 'Estimated marks you have secured so far.'}
         </p>
       </div>
 
-      <div className="grid grid-cols-3 gap-2">
-        {box('Questions attempted', prep.attempted)}
-        {box('Right', prep.correct, 'text-emerald-400')}
-        {box('Accuracy', prep.accuracy === null ? '–' : `${prep.accuracy}%`)}
+      <PrepGauge percent={prep.percent} marks={prep.marks} max={prep.max} />
+
+      {!prep.attempted && free && (
+        <Link href={`/exams/test/${free.id}`} className="block w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-center text-slate-950 text-sm font-black">
+          Start with a free test
+        </Link>
+      )}
+
+      <div className="grid grid-cols-4 divide-x divide-white/10 rounded-2xl bg-slate-950 border border-slate-800">
+        {readout('Questions attempted', prep.attempted)}
+        {readout('Right answers', prep.correct)}
+        {readout('Accuracy', prep.accuracy === null ? '–' : `${prep.accuracy}%`)}
+        {readout('Chapters started', `${prep.chapters.filter((c) => c.attempted).length}/${prep.chapters.length}`)}
       </div>
 
-      {prep.papers.length > 1 && (
-        <div className="space-y-2">
-          {prep.papers.map((p) => (
-            <div key={p.kind} className="space-y-1">
-              <p className="flex justify-between text-[11px] font-bold text-slate-300"><span>{p.label}</span><span className="tabular-nums">{p.marks} / {p.max} marks</span></p>
-              <PrepMeter percent={p.percent} label={`${p.label} preparation`} />
+      {/* Every chapter has its own meter. Tap one to read it. */}
+      <div className="space-y-3">
+        {prep.papers.map((p) => (
+          <div key={p.kind} className="p-3 rounded-2xl bg-slate-950 border border-slate-800">
+            <p className="flex justify-between gap-2 text-xs font-black text-white">
+              <span>{p.label}</span><span className="tabular-nums">{p.marks} <span className="text-slate-400">/ {p.max} marks</span></span>
+            </p>
+            <div className="mt-2.5 grid grid-flow-col auto-cols-fr">
+              {prep.chapters.filter((c) => c.paper === p.kind).map((c) => (
+                <button
+                  key={c.code}
+                  type="button"
+                  aria-pressed={shown.code === c.code}
+                  aria-label={`${title(c)}: ${fill(c)}% prepared`}
+                  title={`${title(c)}: ${fill(c)}%`}
+                  onClick={() => setPicked(c.code)}
+                  className={`min-w-0 px-[1.5px] sm:px-0.5 pt-1.5 pb-1.5 rounded-md ${shown.code === c.code ? 'bg-white/15' : 'hover:bg-white/5'}`}
+                >
+                  <ChapterColumn percent={fill(c)} tried={c.attempted > 0} />
+                </button>
+              ))}
             </div>
-          ))}
+          </div>
+        ))}
+        <div aria-live="polite" className="flex items-center justify-between gap-3 p-3 rounded-2xl bg-slate-950 border border-amber-500/40">
+          <span className="min-w-0">
+            <span className="block text-sm font-black text-white">{title(shown)} · {fill(shown)}%</span>
+            <span className="block text-[11px] text-slate-400">
+              {shown.chance} chance: about {Math.round(shown.expected)} questions per paper. {shown.attempted} of {shown.target} practised{shown.accuracy !== null && `, ${shown.accuracy}% right`}.
+            </span>
+          </span>
+          {shownSet && <Link href={`/exams/test/${shownSet}`} className="shrink-0 px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black">Practise</Link>}
         </div>
-      )}
+        <p className="text-center text-[11px] text-slate-500">Each column is one chapter. Tap a column to read it.</p>
+      </div>
 
       {prep.attempted > 0 && (
         <div className="grid sm:grid-cols-2 gap-2">
@@ -118,24 +152,6 @@ export function PrepBar({ s }: { s: SeriesInfo }) {
           {names('Weak chapters', 'text-red-300', weak, 'No weak chapter found yet.')}
         </div>
       )}
-
-      <div>
-        <h3 className="text-xs font-black text-white">Most marks still to gain</h3>
-        <ul className="mt-1.5 space-y-1.5">
-          {next.map((c) => {
-            const id = setFor(c.code);
-            return (
-              <li key={c.code} className="flex items-center justify-between gap-3 p-2.5 rounded-xl bg-slate-950 border border-slate-800">
-                <span className="min-w-0">
-                  <span className="block text-xs font-bold text-white">{title(c)}</span>
-                  <span className="block text-[11px] text-slate-400">About {Math.round(c.expected)} questions per paper · up to {Math.round(c.max - c.marks)} marks</span>
-                </span>
-                {id && <Link href={`/exams/test/${id}`} className="shrink-0 px-3 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black">Practise</Link>}
-              </li>
-            );
-          })}
-        </ul>
-      </div>
 
       <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-black text-white flex items-center justify-center gap-1.5">
         {open ? 'Hide' : 'See'} every chapter <ChevronDown className={`w-4 h-4 transition-transform ${open ? 'rotate-180' : ''}`} />
@@ -158,7 +174,9 @@ export function PrepBar({ s }: { s: SeriesInfo }) {
       )}
 
       <p className="text-[11px] leading-relaxed text-slate-500">
-        Chapters that get more questions in previous year papers raise the bar more. It rises when you practise many questions and get them right, and it never goes down. A question you get right only after seeing its answer counts half. This is an estimate, not a promise of marks.
+        {open
+          ? 'Chapters that get more questions in previous year papers raise the needle more. It rises when you practise many questions and get them right, and it never goes down. A question you get right only after seeing its answer counts half. This is an estimate, not a promise of marks.'
+          : 'An estimate based on previous year papers. It never goes down.'}
       </p>
     </section>
   );

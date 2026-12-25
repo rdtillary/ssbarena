@@ -17,6 +17,9 @@ import { useBrand } from '@/components/institute/BrandProvider';
 // The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
 const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', '/collaborate', '/nda-2027', NDA2_GUIDE_PATH, ...SEO_PATHS];
 
+// A capsule can be looked at before sign-up. Its tests (/exams/test/…) and paying need an account.
+const CAPSULE_PATH = /^\/exams\/(nda|cds|afcat)-[^/]+$/;
+
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -55,7 +58,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     };
   }, [userId]);
 
-  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/')) return <>{children}</>;
+  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/') || CAPSULE_PATH.test(pathname)) return <>{children}</>;
 
   if (userId === null) return <SignUpScreen />;
   if (!userId || quizFor?.userId !== userId) {
