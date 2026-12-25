@@ -1,6 +1,6 @@
 import crypto from 'crypto';
 import { NextResponse } from 'next/server';
-import { createAdminSupabase } from '@/lib/supabase/admin';
+import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { answerKeyword, readKeyword, webhookSecret } from '@/lib/telegram-reports';
 
 export const runtime = 'nodejs';
@@ -11,7 +11,7 @@ const seen = new Set<number>();
 /** Telegram calls this for every new post in the channel. Keywords get an answer, the rest is ignored. */
 export async function POST(req: Request) {
   const given = req.headers.get('x-telegram-bot-api-secret-token') || '';
-  const { data } = await createAdminSupabase().from('telegram_config').select('bot_token').eq('id', 1).maybeSingle();
+  const { data } = await createLiveAdminSupabase().from('telegram_config').select('bot_token').eq('id', 1).maybeSingle();
   const want = data?.bot_token ? webhookSecret(data.bot_token) : '';
   if (!want || given.length !== want.length || !crypto.timingSafeEqual(Buffer.from(given), Buffer.from(want))) {
     return NextResponse.json({ error: 'Not allowed' }, { status: 403 });

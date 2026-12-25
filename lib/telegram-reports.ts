@@ -1,5 +1,5 @@
 import crypto from 'crypto';
-import { createAdminSupabase } from '@/lib/supabase/admin';
+import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { getRazorpay } from '@/lib/razorpay-sub';
 import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
@@ -1012,7 +1012,7 @@ export function readKeyword(text: unknown, now = Date.now()): { word?: string; d
 export async function previewKeyword(text: string) {
   const ask = readKeyword(text);
   if (!ask) return null;
-  const admin = createAdminSupabase();
+  const admin = createLiveAdminSupabase();
   const cfg = check(await admin.from('telegram_config').select('state').eq('id', 1).maybeSingle());
   const c: Ctx = { admin, now: Date.now(), state: cfg?.state || {}, details: false, dry: true, found: [], errors: [] };
   return ask.day ? dayReport(c, ask.day) : WORDS[ask.word!](c);
@@ -1023,7 +1023,7 @@ export async function answerKeyword(update: any) {
   const post = update?.channel_post || update?.message;
   const ask = readKeyword(post?.text);
   if (!ask) return;
-  const admin = createAdminSupabase();
+  const admin = createLiveAdminSupabase();
   const cfg = check(await admin.from('telegram_config').select('bot_token, chat_id, show_details, state').eq('id', 1).maybeSingle());
   if (!cfg?.bot_token || !cfg.chat_id || String(post.chat?.id) !== cfg.chat_id) return;
   const c: Ctx = { admin, now: Date.now(), state: cfg.state || {}, details: cfg.show_details, dry: true, found: [], errors: [] };
@@ -1063,7 +1063,7 @@ const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Pr
 
 /** Shows what a run would report right now, without saving or sending anything. */
 export async function previewReports() {
-  const admin = createAdminSupabase();
+  const admin = createLiveAdminSupabase();
   const c: Ctx = { admin, now: Date.now(), state: {}, details: false, dry: true, found: [], errors: [] };
   for (const s of SOURCES) {
     try {
@@ -1079,7 +1079,7 @@ export async function previewReports() {
 
 async function tick() {
   if (backupRunning()) return { status: 'waiting for the backup' }; // both at once is too much for 512 MB
-  const admin = createAdminSupabase();
+  const admin = createLiveAdminSupabase();
   const cfg = check(await admin.from('telegram_config').select('*').eq('id', 1).maybeSingle());
   if (!cfg?.bot_token || !cfg.chat_id) return { status: 'not connected' };
   if (cfg.paused) return { status: 'paused' };
