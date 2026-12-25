@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Logo } from '@/components/Logo';
-import { NdaCapsules } from './NdaCapsules';
+import { ExamCapsules } from '@/components/ExamCapsules';
 
 // The link sent in the DM of the "NDA 2027" reel (comment NDA). Public: both NDA capsules are
 // visible before sign-up. Share it with UTM tags:
@@ -27,7 +27,7 @@ export default function Nda2027CapsulesPage() {
         <h1 className="text-2xl font-black text-white leading-tight">NDA 2027 Capsules</h1>
         <p className="text-sm text-slate-300">Choose your exam. The SSB Pack comes free with both.</p>
       </header>
-      <NdaCapsules />
+      <ExamCapsules exam="nda" />
     </main>
   );
 }

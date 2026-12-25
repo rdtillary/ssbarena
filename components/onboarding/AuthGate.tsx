@@ -13,9 +13,9 @@ import { useBrand } from '@/components/institute/BrandProvider';
 
 // Legal and contact pages stay public (payment providers need to be able to read them).
 // /start is the Instagram link-in-bio page: people see what they get before signing up.
-// /nda-2027 is the page the NDA reel's DM opens: both NDA capsules, visible before sign-up.
+// /nda-2027 and /cds-2027 are the pages the reels' DMs open: that exam's capsules, visible before sign-up.
 // The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
-const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', '/collaborate', '/nda-2027', NDA2_GUIDE_PATH, ...SEO_PATHS];
+const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', '/collaborate', '/nda-2027', '/cds-2027', NDA2_GUIDE_PATH, ...SEO_PATHS];
 
 // A capsule can be looked at before sign-up. Its tests (/exams/test/…) and paying need an account.
 const CAPSULE_PATH = /^\/exams\/(nda|cds|afcat)-[^/]+$/;
