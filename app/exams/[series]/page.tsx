@@ -6,8 +6,7 @@ import { useParams } from 'next/navigation';
 import { ArrowLeft, Lock, LockOpen } from 'lucide-react';
 import { SeriesCard, canBuySeries, useBuySeries, useSeries } from '@/components/ExamCards';
 import { MockTestInfo, SeriesInfo, isPyqTest } from '@/lib/exams';
-import { PrepBar } from '@/components/PrepBar';
-import { ChapterTests } from '@/components/ChapterTests';
+import { PrepTiles, SubjectTiles, WeightageTile, usePrep } from '@/components/CapsuleTiles';
 import { isChapterTest } from '@/lib/chapters';
 
 // Natural order inside a tab: "Mock 2" before "Mock 10"; the newest year first for PYQs.
@@ -39,6 +38,7 @@ export default function SeriesPage() {
   const id = String(useParams().series);
   const { series, error, reload } = useSeries();
   const s = series?.find((x) => x.id === id);
+  const prep = usePrep(s?.id);
   const [tab, setTab] = useState<'chapter' | 'pyq' | 'mini'>('chapter');
 
   const row = (t: MockTestInfo) => {
@@ -82,7 +82,7 @@ export default function SeriesPage() {
       {s && (
         <>
           <TopBar s={s} reload={reload} />
-          <PrepBar s={s} />
+          <PrepTiles s={s} prep={prep} />
           {(() => {
             const chapter = s.tests.filter(isChapterTest);
             const full = s.tests.filter((t) => !isChapterTest(t));
@@ -96,7 +96,7 @@ export default function SeriesPage() {
             const cur = tabs.find((x) => x.key === tab)!;
             return (
               <section className="space-y-3 pt-2">
-                <div role="tablist" className="grid grid-cols-3 gap-1 p-1 rounded-xl bg-slate-900 border border-slate-800">
+                <div role="tablist" className="grid grid-cols-3 gap-1 p-1.5 rounded-2xl bg-slate-900 border border-slate-800">
                   {tabs.map((x) => (
                     <button
                       key={x.key}
@@ -104,14 +104,14 @@ export default function SeriesPage() {
                       role="tab"
                       aria-selected={tab === x.key}
                       onClick={() => setTab(x.key)}
-                      className={`py-3 text-xs px-1 rounded-lg leading-tight font-black ${tab === x.key ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:bg-slate-800'}`}
+                      className={`py-3 text-sm px-1 rounded-xl leading-tight font-black ${tab === x.key ? 'bg-amber-500 text-slate-950' : 'text-slate-300 hover:bg-slate-800'}`}
                     >
                       {x.label}
                     </button>
                   ))}
                 </div>
                 {tab === 'chapter' ? (
-                  <ChapterTests seriesId={s.id} tests={chapter} row={row} />
+                  <><SubjectTiles s={s} prep={prep} row={row} /><WeightageTile seriesId={s.id} /></>
                 ) : cur.list.length === 0 ? (
                   <p className="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">Coming soon.</p>
                 ) : (
