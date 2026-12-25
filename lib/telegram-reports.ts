@@ -327,8 +327,29 @@ async function trpilot(c: Ctx) {
   if (last && c.now - last > 3 * HOUR && !j.automationPaused) {
     alerts.push({ key: `trcron:${j.cronStatus.lastRunAt}`, kind: 'failure', body: `⚠️ <b>TR Pilot's automatic run has stopped</b>\nLast run: ${istTime(last)}. Until it runs again, reels are not posted or cleaned up by themselves.` });
   }
-  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now)], false);
+  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now), ...deleteToday(j, c.now)], false);
   await add(c, 'reel_hits', risingReels(reels));
+}
+
+/**
+ * Once a day, from 8 PM: the trial reels to delete by hand, because no app may delete on Instagram.
+ * TR Pilot picks them (its lib/trial-limit.ts) and lets new trials wait while 20 are up.
+ */
+export function deleteToday(j: any, now: number): Ev[] {
+  const list: { title: string; link: string; why: string }[] = j.toDelete || [];
+  const day = istDay(now);
+  if (!list.length || now < istStart(day) + 20 * HOUR) return [];
+  return [{
+    key: `trdelete:${day}`, kind: 'trial_to_delete',
+    body: [
+      `🧹 <b>Delete ${list.length === 1 ? 'this trial reel' : `these ${list.length} trial reels`} today</b>`,
+      `${j.trialsUp} of 20 places are taken. New trials need free places.`,
+      '',
+      ...list.map((r, i) => `${i + 1}. <a href="${esc(r.link)}">${esc(r.title)}</a>\n     ${esc(r.why)}`),
+      '',
+      'Open each one from its link here. If its reel is on the main page, that post must stay.',
+    ].join('\n'),
+  }];
 }
 
 const clock = (t: number) => new Date(t).toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit' });
