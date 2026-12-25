@@ -1031,7 +1031,8 @@ const SOURCES: { name: string; label: string; every: number; run: (c: Ctx) => Pr
   { name: 'money', label: 'Razorpay', every: 0, run: money },
   { name: 'collabs', label: 'collaboration requests', every: 0, run: collabs },
   { name: 'database', label: 'subscriptions and Pro grants', every: 10 * MIN, run: database },
-  { name: 'trpilot', label: 'TR Pilot', every: 6 * MIN, run: trpilot },
+  // Each look wakes TR Pilot's free database for 5 minutes, and that has 400 hours a month.
+  { name: 'trpilot', label: 'TR Pilot', every: 30 * MIN, run: trpilot },
   { name: 'stories', label: '3D story reels', every: 15 * MIN, run: stories },
   { name: 'github', label: 'GitHub', every: 10 * MIN, run: github },
   { name: 'health', label: 'website health', every: HOUR, run: health },
