@@ -38,7 +38,7 @@ type State = {
   baselined?: Record<string, boolean>;
   at?: Record<string, number>;
   problems?: Record<string, string>;
-  commit?: string;
+  commit?: string; commitAt?: number;
   started?: number;
   reels?: Record<string, string>; // TR Pilot reel id -> title, to notice removed ones
   sourceErrors?: Record<string, number>;
@@ -453,9 +453,14 @@ async function github(c: Ctx) {
     const title = j.commits.find((x: any) => x.sha === mine)?.title || `Version ${mine.slice(0, 7)}`;
     await add(c, 'deploy', [{ key: `deploy:${mine}`, kind: 'deploy', silent: true, body: `🚀 <b>Website updated</b>\n${esc(title)}` }], false);
   }
+  if (c.state.commit !== mine) c.state.commitAt = c.now;
   c.state.commit = mine;
   const pushed = new Date(head.at).getTime();
-  if (head.sha !== mine && c.now - pushed > 40 * MIN) {
+  // GitHub's list was asked for on the last run, so just after an update it can be older than the site.
+  // A version missing from the list is behind only if the newest push came after that version went live.
+  const at = j.commits.findIndex((x: any) => x.sha === mine);
+  const behind = at > 0 || (at < 0 && !!c.state.commitAt && pushed > c.state.commitAt);
+  if (behind && c.now - pushed > 40 * MIN) {
     await add(c, 'deploy', [{ key: `nodeploy:${head.sha}`, kind: 'failure', body: `⚠️ <b>Website update did not go live</b>\n${esc(head.title)}\nIt was pushed ${istTime(pushed)}. The site still runs the older version. Check Render, Events.` }], false);
   }
 }
