@@ -187,7 +187,7 @@ function orderBody(o: Pick<ShopOrder, 'order_no' | 'items' | 'total_inr' | 'name
             height_inches: String(tee.print.heightIn),
             placement_sku: 'fr',
             design_link: absolute(`/media/shop/print/${tee.slug}-v1.png`),
-            mockup_link: absolute(`/media/shop/print/${tee.slug}-mockup-v1.jpg`),
+            mockup_link: absolute(`/media/shop/print/${tee.slug}-mockup-v2.jpg`),
           },
         ],
       };

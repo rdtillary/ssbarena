@@ -69,14 +69,14 @@ export const TEES: TeeProduct[] = [
 
 export const getTee = (slug: string) => TEES.find((t) => t.slug === slug);
 
-export const TEE_VIEWS = ['model', 'front', 'close', 'folded', 'art'] as const;
+export const TEE_VIEWS = ['model', 'close', 'worn', 'front', 'art'] as const;
 export const teeImage = (slug: string, view: (typeof TEE_VIEWS)[number], small = false) =>
-  `/media/shop/${slug}-${view}${small ? '-s' : ''}-v1.webp`;
+  `/media/shop/${slug}-${view}${small ? '-s' : ''}-v2.webp`;
 export const VIEW_ALT: Record<(typeof TEE_VIEWS)[number], string> = {
   model: 'worn by a model',
-  front: 'front of the black T-shirt',
+  front: 'on a hanger',
   close: 'close-up of the print',
-  folded: 'folded T-shirt',
+  worn: 'on a person, from the front',
   art: 'the artwork',
 };
 

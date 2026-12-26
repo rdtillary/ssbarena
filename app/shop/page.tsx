@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: 'S.A.S, the SSB Arena Store: defence T-shirts',
   description: `Black cotton T-shirts for defence aspirants, printed to order. ${inr(TEE_PRICE_INR)} each, delivered across India in 5 to 7 days.`,
   alternates: { canonical: '/shop' },
-  openGraph: { title: 'S.A.S, the SSB Arena Store', description: `Black defence T-shirts, ${inr(TEE_PRICE_INR)} each.`, images: [{ url: teeImage(TEES[0].slug, 'folded'), width: 1200, height: 1200 }] },
+  openGraph: { title: 'S.A.S, the SSB Arena Store', description: `Black defence T-shirts, ${inr(TEE_PRICE_INR)} each.`, images: [{ url: teeImage(TEES[0].slug, 'worn'), width: 1200, height: 1200 }] },
 };
 
 export default function ShopPage() {
