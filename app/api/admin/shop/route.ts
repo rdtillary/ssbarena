@@ -16,7 +16,8 @@ export async function GET() {
   if (!settings) return NextResponse.json({ keys: keysSet(), settings: null, orders: [] });
   const { data, error } = await admin.from('shop_orders').select('*').neq('status', 'created').order('created_at', { ascending: false }).limit(200);
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-  return NextResponse.json({ keys: keysSet(), settings, ready: isReady(settings), canSell: canSell(settings), orders: data });
+  const { data: reviews } = await admin.from('shop_reviews').select('id, order_no, tee, name, stars, body, hidden').order('created_at', { ascending: false }).limit(200);
+  return NextResponse.json({ reviews, keys: keysSet(), settings, ready: isReady(settings), canSell: canSell(settings), orders: data });
 }
 
 export async function POST(req: Request) {
@@ -51,6 +52,10 @@ export async function POST(req: Request) {
       if (b.open && isReady(settings)) await testQikink(settings); // the keys must work right now
       await saveSettings({ open: Boolean(b.open) });
       return NextResponse.json({ message: b.open ? (isReady(settings) ? 'The shop is open.' : 'The shop is open. Orders wait here until Qikink is live.') : 'The shop is closed.' });
+    }
+    if (b.action === 'review') {
+      const { data } = await admin.from('shop_reviews').update({ hidden: Boolean(b.hidden) }).eq('id', String(b.id)).select('id');
+      return data?.length ? NextResponse.json({ message: b.hidden ? 'The review is hidden.' : 'The review shows again.' }) : NextResponse.json({ error: 'Review not found.' }, { status: 404 });
     }
     const orderNo = String(b.orderNo || '');
     if (b.action === 'resend') {

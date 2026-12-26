@@ -18,11 +18,14 @@ export async function GET(req: Request) {
     const { data } = await admin.from('shop_orders').select('*').eq('order_no', no).maybeSingle();
     if (!data) return NextResponse.json({ error: 'Order not found.' }, { status: 404 });
     const o = data as ShopOrder;
+    // Undefined when the reviews table is missing: the page then leaves the review box out.
+    const rev = stageOf(o) === 'delivered' ? await admin.from('shop_reviews').select('stars, body, tee').eq('order_no', no).maybeSingle() : null;
     return NextResponse.json({
       order: {
         ...brief(o), subtotal: o.subtotal_inr, delivery: o.delivery_inr, paymentId: o.razorpay_payment_id,
         name: o.name, address: o.address, city: o.city, state: o.state, pincode: o.pincode,
         courier: o.courier, awb: o.awb, trackingLink: o.tracking_link, helpAsked: Boolean(o.help_message),
+        review: rev && !rev.error ? rev.data : undefined,
       },
     });
   }

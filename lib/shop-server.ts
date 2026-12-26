@@ -119,6 +119,9 @@ async function alert(admin: any, key: string, title: string, lines: string[]) {
 export const alertGift = (admin: any, o: ShopOrder) =>
   alert(admin, `gift:${o.order_no}`, 'Free Lifetime T-shirt claimed', [`Order ${o.order_no.toUpperCase()}`, itemsText(o.items), `Printing and delivery come from your Qikink credits. See ${SITE_URL}/admin/shop`]);
 
+export const alertReview = (admin: any, o: ShopOrder, stars: number, body: string) =>
+  alert(admin, `review:${o.order_no}`, `New T-shirt review: ${stars} out of 5`, [`Order ${o.order_no.toUpperCase()}`, ...(body ? [body] : []), `See it on ${SITE_URL}/shop`]);
+
 export const alertHelp = (admin: any, o: ShopOrder, message: string) =>
   alert(admin, `help:${o.order_no}:${Date.now()}`, 'T-shirt buyer needs help', [`Order ${o.order_no.toUpperCase()}`, message.slice(0, 500), `Reply from ${SITE_URL}/admin/shop`]);
 

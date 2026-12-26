@@ -5,7 +5,8 @@ import { SIZES, inr, stageOf } from '@/lib/shop';
 import type { ShopOrder, ShopSettings } from '@/lib/shop-server';
 import { getTee } from '@/lib/shop';
 
-type Data = { keys: { qikink: boolean; razorpay: boolean; webhook: boolean }; settings: ShopSettings | null; ready?: boolean; canSell?: boolean; orders: ShopOrder[] };
+type AdminReview = { id: string; order_no: string; tee: string; name: string; stars: number; body: string; hidden: boolean };
+type Data = { keys: { qikink: boolean; razorpay: boolean; webhook: boolean }; settings: ShopSettings | null; ready?: boolean; canSell?: boolean; orders: ShopOrder[]; reviews?: AdminReview[] | null };
 
 const box = 'rounded-xl border border-slate-800 bg-slate-900 p-4 space-y-3';
 const btn = 'rounded-lg bg-amber-500 px-4 py-2 text-xs font-black text-slate-950 disabled:opacity-40';
@@ -91,6 +92,17 @@ export default function AdminShopPage() {
           </div>
         </section>
       )}
+
+      <section className={box}>
+        <h2 className="font-black text-white">Reviews{d.reviews ? ` (${d.reviews.length})` : ''}</h2>
+        {!d.reviews ? <p>Run the reviews SQL in Supabase to turn on reviews.</p> : <p className="text-xs text-slate-400">Buyers write these on their order page after delivery. Hide only spam or abuse, not low stars.</p>}
+        {d.reviews?.map((r) => (
+          <div key={r.id} className="flex items-start justify-between gap-3 border-t border-slate-800 pt-3">
+            <p className={`min-w-0 break-words ${r.hidden ? 'text-slate-500 line-through' : ''}`}><b className="text-white">{r.stars}/5 {r.name}</b>, {getTee(r.tee)?.name || r.tee}, {r.order_no.toUpperCase()}<br />{r.body}</p>
+            <button type="button" disabled={busy} onClick={() => act({ action: 'review', id: r.id, hidden: !r.hidden })} className={plain}>{r.hidden ? 'Show' : 'Hide'}</button>
+          </div>
+        ))}
+      </section>
 
       <section className="space-y-3">
         <h2 className="font-black text-white">Orders ({d.orders.length})</h2>

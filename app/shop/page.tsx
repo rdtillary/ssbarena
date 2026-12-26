@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { HeroSlides } from '@/components/shop/HeroSlides';
+import { Reviews } from '@/components/shop/Reviews';
 import { Promises, TeeCard } from '@/components/shop/ui';
 import { TEES, TEE_PRICE_INR, inr, teeImage } from '@/lib/shop';
 
@@ -29,6 +30,7 @@ export default function ShopPage() {
           {TEES.map((t, i) => <li key={t.slug}><TeeCard tee={t} eager={i < 2} /></li>)}
         </ul>
       </section>
+      <div className="mx-auto max-w-6xl px-4"><Reviews /></div>
       <section aria-label="Why buy here" className="mx-auto max-w-6xl px-4 py-12 sm:py-16">
         <div className="border-t border-neutral-200 pt-10"><Promises /></div>
       </section>

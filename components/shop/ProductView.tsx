@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { Check, ChevronDown, Minus, Plus, RefreshCw, ShieldCheck, Truck } from 'lucide-react';
 import { DELIVERY_TEXT, MAX_PER_ORDER, SIZES, SIZE_CHART, TEES, TEE_PRICE_INR, TEE_VIEWS, VIEW_ALT, inr, teeImage, type Size, type TeeProduct } from '@/lib/shop';
 import { useBag } from './cart';
+import { Reviews } from './Reviews';
 import { TeeCard, primary, secondary, useDeliveryDates } from './ui';
 
 export function ProductView({ tee }: { tee: TeeProduct }) {
@@ -148,6 +149,8 @@ export function ProductView({ tee }: { tee: TeeProduct }) {
           </div>
         </div>
       </div>
+
+      <Reviews />
 
       <section className="py-12 sm:py-16">
         <h2 className="text-xl font-black">You may also like</h2>

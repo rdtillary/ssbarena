@@ -3,6 +3,7 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { getTee, inr, teeImage, TEE_PRICE_INR, type CartLine, type Stage } from '@/lib/shop';
+import { ReviewBox, type MyReview } from './ReviewBox';
 
 export const STAGE_TEXT: Record<Stage, { title: string; body: string }> = {
   unpaid: { title: 'Payment not confirmed yet', body: 'If you have paid, this updates by itself within a few minutes. You do not need to pay again.' },
@@ -18,7 +19,7 @@ const STEPS: Stage[] = ['confirmed', 'printing', 'shipped', 'delivered'];
 
 type Order = {
   orderNo: string; items: CartLine[]; total: number; stage: Stage; at: string; subtotal: number; delivery: number; paymentId: string | null;
-  name: string; address: string; city: string; state: string; pincode: string; courier: string | null; awb: string | null; trackingLink: string | null; helpAsked: boolean;
+  name: string; address: string; city: string; state: string; pincode: string; courier: string | null; awb: string | null; trackingLink: string | null; helpAsked: boolean; review?: MyReview;
 };
 
 export function OrderView({ orderNo }: { orderNo: string }) {
@@ -77,6 +78,8 @@ export function OrderView({ orderNo }: { orderNo: string }) {
           ))}
         </ol>
       )}
+
+      {o.stage === 'delivered' && o.review !== undefined && <ReviewBox orderNo={o.orderNo} orderKey={key} items={o.items} mine={o.review} />}
 
       {o.awb && (
         <p className="mt-5">
