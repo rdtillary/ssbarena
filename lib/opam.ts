@@ -1,6 +1,8 @@
 // OPAM practice (Objective Personality Assessment Measure).
 // Original practice statements, not the official test. A leading "-" marks a reverse-keyed statement.
 
+import { OPAM_EXTRA, OPAM_EXTRA_IDEAL } from './opam-sets';
+
 export const OPAM_QUALITIES: { name: string; items: string[] }[] = [
   { name: 'Effective Intelligence', items: [
     'I can find a workable solution with whatever resources are at hand.',
@@ -241,6 +243,7 @@ export interface OpamTest {
   perQuality: number;
   ideal: number;
   minutes: number;
+  set?: number; // index into OPAM_EXTRA: a test with its own statements
 }
 
 export const OPAM_TESTS: OpamTest[] = [
@@ -248,13 +251,17 @@ export const OPAM_TESTS: OpamTest[] = [
   { id: 2, title: 'OPAM Full Test A', is_free: false, perQuality: 7, ideal: 15, minutes: 40 },
   { id: 3, title: 'OPAM Full Test B', is_free: false, perQuality: 7, ideal: 15, minutes: 40 },
   { id: 4, title: 'OPAM Full Test C', is_free: false, perQuality: 7, ideal: 15, minutes: 40 },
+  // Tests D to I each have their own statements in opam-sets.ts.
+  ...['D', 'E', 'F', 'G', 'H', 'I'].map((letter, set) => ({
+    id: 5 + set, title: `OPAM Full Test ${letter}`, is_free: false, perQuality: 7, ideal: 15, minutes: 40, set,
+  })),
 ];
 
 export const getOpamTest = (id: number) => OPAM_TESTS.find((t) => t.id === id);
 export const opamCount = (t: OpamTest) => t.perQuality * OPAM_QUALITIES.length + t.ideal;
 
 export function buildOpam(t: OpamTest): OpamItem[] {
-  // Each test takes a different mix of the 8 direct and 4 reverse statements per quality.
+  // Tests 1 to 4 each take a different mix of the 8 direct and 4 reverse statements per quality.
   const reverseCount = t.perQuality === 3 ? 1 : 3;
   const directCount = t.perQuality - reverseCount;
   const shift = t.id - 1;
@@ -262,7 +269,8 @@ export function buildOpam(t: OpamTest): OpamItem[] {
   OPAM_QUALITIES.forEach((q, qi) => {
     const direct = q.items.slice(0, 8);
     const reverse = q.items.slice(8);
-    const picked = [
+    const own = t.set === undefined ? null : OPAM_EXTRA[qi][t.set];
+    const picked = own ? own.map((s) => ({ s, reverse: s.startsWith('-') })) : [
       ...Array.from({ length: directCount }, (_, k) => ({ s: direct[(shift * 3 + k) % 8], reverse: false })),
       ...Array.from({ length: reverseCount }, (_, k) => ({ s: reverse[(shift + k) % 4], reverse: true })),
     ];
@@ -272,8 +280,10 @@ export function buildOpam(t: OpamTest): OpamItem[] {
   });
   const items = rounds.flat();
   const gap = Math.floor(items.length / t.ideal);
+  const ideal = t.set === undefined ? IDEAL : OPAM_EXTRA_IDEAL[t.set % OPAM_EXTRA_IDEAL.length];
+  const idealShift = t.set === undefined ? shift * 5 : 0;
   for (let i = t.ideal - 1; i >= 0; i--) {
-    items.splice(i * gap + 3, 0, { text: IDEAL[(i + shift * 5) % IDEAL.length], quality: null, reverse: false });
+    items.splice(i * gap + 3, 0, { text: ideal[(i + idealShift) % ideal.length], quality: null, reverse: false });
   }
   return items;
 }
