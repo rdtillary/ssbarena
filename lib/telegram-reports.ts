@@ -377,13 +377,14 @@ export function risingReels(reels: any[]): Ev[] {
   });
 }
 
-/** TR Pilot's main profile times today (such as 7 AM and 5 PM) that passed an hour ago without a post. */
+/** TR Pilot's main profile times today (6 AM and 7 PM) that passed an hour ago without a post. */
 export function missedSlots(j: any, now: number): Ev[] {
   const plan = j.autoPublishConfig;
   if (!plan?.enabled || j.automationPaused || !(j.reels || []).length) return [];
   const day = istDay(now);
   const slots = (plan.times || []).map((t: string) => new Date(`${day}T${t}:00+05:30`).getTime()).filter((t: number) => t).sort((a: number, b: number) => a - b);
-  const done = j.reels.filter((r: any) => r.publishedAt && new Date(r.publishedAt).getTime() <= now && istDay(new Date(r.publishedAt).getTime()) === day).length;
+  // The 3D story has its own alert, missedStory(). Until 26 December 2026 it was counted here.
+  const done = j.reels.filter((r: any) => r.publishedAt && (r.destination !== 'main' || day < '2026-12-27') && new Date(r.publishedAt).getTime() <= now && istDay(new Date(r.publishedAt).getTime()) === day).length;
   const last = new Date(j.cronStatus?.lastRunAt || 0).getTime();
   return slots.flatMap((t: number, i: number) =>
     now < t + HOUR || done > i
@@ -436,7 +437,7 @@ async function collabsNow(c: Ctx) {
 
 const STORIES = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/claude/project-thread-3g8wwc/blender/army/factory.json';
 
-/** The daily 3D story reel, posted to the main profile at 6 AM. The factory notes each post in this file. */
+/** The daily 3D story reel, posted to the main profile at 1 PM. The factory notes each post in this file. */
 async function stories(c: Ctx) {
   const { made = {}, posted = {} } = await getJson(STORIES);
   await add(c, 'stories', Object.entries<any>(posted).map(([name, p]) => ({ key: `story:${name}`, kind: 'main_post', silent: true, body: `📢 <b>3D story reel posted</b>\n<a href="${esc(p.url)}">${esc(name.replace(/-/g, ' '))}</a>` })), false);
@@ -445,10 +446,10 @@ async function stories(c: Ctx) {
 
 export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number): Ev[] {
   const day = istDay(now);
-  // The first one is due on 25 December 2026.
-  if (day < '2026-12-25' || now < istStart(day) + 7 * HOUR || Object.values(posted).some((p) => p.date === day)) return [];
+  // Due at 1 PM. The factory looks once more at 2:20 PM, so say it only after that.
+  if (now < istStart(day) + 14.75 * HOUR || Object.values(posted).some((p) => p.date === day)) return [];
   const ready = Object.keys(made).filter((n) => !posted[n]).length;
-  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 6 AM 3D story reel did not post</b>\n${ready ? `${plural(ready, 'finished reel')} ${ready === 1 ? 'is' : 'are'} ready, so the posting step failed.` : 'No finished reel was ready to post.'}` }];
+  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 1 PM 3D story reel did not post</b>\n${ready ? `${plural(ready, 'finished reel')} ${ready === 1 ? 'is' : 'are'} ready, so the posting step failed.` : 'No finished reel was ready to post.'}` }];
 }
 
 // ---------------------------------------------------------------- GitHub (reel factory, website deploys)
