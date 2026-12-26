@@ -26,8 +26,7 @@ export default function RefundPolicyPage() {
       <section id="tshirts" className="scroll-mt-20 space-y-4 border-t border-slate-800 pt-6">
         <h2 className="text-lg font-black text-white">T-shirts from the shop</h2>
         <p>
-          Every T-shirt is printed after you order it. Printing takes about 2 to 3 days and delivery 2 to 5 days after
-          that. Some remote areas served by India Post can take up to 15 working days.
+          Every T-shirt is printed after you order it, and usually reaches you 5 to 7 days after the order. Some remote areas served by India Post can take up to 15 working days.
         </p>
         <p>
           If your T-shirt arrives damaged, misprinted, or is not the design or size you ordered, tell us within 5 days of

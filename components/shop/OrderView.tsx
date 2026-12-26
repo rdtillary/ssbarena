@@ -53,25 +53,25 @@ export function OrderView({ orderNo }: { orderNo: string }) {
 
   if (error || !o) {
     return (
-      <main className="mx-auto max-w-md space-y-4 px-4 py-24 text-center text-slate-400">
+      <main className="mx-auto max-w-md space-y-4 px-4 py-24 text-center text-neutral-600">
         <p>{error || 'Loading your order…'}</p>
-        {error && <Link href="/shop/orders" className="font-bold text-amber-400">Find an order</Link>}
+        {error && <Link href="/shop/orders" className="font-bold text-neutral-950 underline underline-offset-2">Find an order</Link>}
       </main>
     );
   }
 
   const at = STEPS.indexOf(o.stage);
   return (
-    <main className="mx-auto max-w-xl px-4 pb-16 pt-8 text-sm text-slate-300">
-      <p className="text-slate-400">Order <b className="select-all text-white">{o.orderNo.toUpperCase()}</b></p>
-      <h1 className="mt-1 text-2xl font-black text-white">{fresh && o.stage === 'confirmed' ? 'Thank you. Order confirmed' : STAGE_TEXT[o.stage].title}</h1>
+    <main className="mx-auto max-w-xl px-4 pb-16 pt-8 text-sm text-neutral-700">
+      <p className="text-neutral-600">Order <b className="select-all text-neutral-950">{o.orderNo.toUpperCase()}</b></p>
+      <h1 className="mt-1 text-2xl font-black text-neutral-950">{fresh && o.stage === 'confirmed' ? 'Thank you. Order confirmed' : STAGE_TEXT[o.stage].title}</h1>
       <p className="mt-1">{STAGE_TEXT[o.stage].body}</p>
-      {fresh && <p className="mt-3 rounded-md border border-slate-700 p-3">Save this page, or note the order number. With it and your mobile number you can track the order any time under <Link href="/shop/orders" className="font-bold text-amber-400">Orders</Link>.</p>}
+      {fresh && <p className="mt-3 rounded-md border border-neutral-300 p-3">Save this page, or note the order number. With it and your mobile number you can track the order any time under <Link href="/shop/orders" className="font-bold text-neutral-950 underline underline-offset-2">Orders</Link>.</p>}
 
       {at >= 0 && (
         <ol className="mt-6 grid grid-cols-4 gap-1.5">
           {STEPS.map((s, i) => (
-            <li key={s} aria-current={i === at ? 'step' : undefined} className={`border-t-4 pt-2 text-xs font-semibold ${i <= at ? 'border-amber-400 text-white' : 'border-slate-700 text-slate-500'}`}>
+            <li key={s} aria-current={i === at ? 'step' : undefined} className={`border-t-4 pt-2 text-xs font-semibold ${i <= at ? 'border-emerald-600 text-neutral-950' : 'border-neutral-300 text-neutral-500'}`}>
               {{ confirmed: 'Confirmed', printing: 'Printing', shipped: 'On the way', delivered: 'Delivered' }[s as 'confirmed']}
             </li>
           ))}
@@ -80,35 +80,35 @@ export function OrderView({ orderNo }: { orderNo: string }) {
 
       {o.awb && (
         <p className="mt-5">
-          {o.courier || 'Courier'}, tracking number <b className="select-all text-white">{o.awb}</b>
-          {o.trackingLink && <> · <a href={o.trackingLink} target="_blank" rel="noopener noreferrer" className="font-bold text-amber-400">Track parcel</a></>}
+          {o.courier || 'Courier'}, tracking number <b className="select-all text-neutral-950">{o.awb}</b>
+          {o.trackingLink && <> · <a href={o.trackingLink} target="_blank" rel="noopener noreferrer" className="font-bold text-neutral-950 underline underline-offset-2">Track parcel</a></>}
         </p>
       )}
 
-      <ul className="mt-6 divide-y divide-slate-800 border-y border-slate-800">
+      <ul className="mt-6 divide-y divide-neutral-200 border-y border-neutral-200">
         {o.items.map((l) => (
           <li key={`${l.slug}${l.size}`} className="flex items-center gap-4 py-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={teeImage(l.slug, 'front', true)} alt="" width={600} height={600} className="h-16 w-16 rounded-md object-cover" />
-            <div className="flex-1"><p className="font-bold text-white">{getTee(l.slug)?.name || l.slug}</p><p className="text-slate-400">Size {l.size}, quantity {l.qty}</p></div>
+            <div className="flex-1"><p className="font-bold text-neutral-950">{getTee(l.slug)?.name || l.slug}</p><p className="text-neutral-600">Size {l.size}, quantity {l.qty}</p></div>
             <p>{inr(l.qty * TEE_PRICE_INR)}</p>
           </li>
         ))}
       </ul>
       <dl className="mt-4 space-y-1.5">
         <div className="flex justify-between"><dt>Delivery</dt><dd>{inr(o.delivery)}</dd></div>
-        <div className="flex justify-between text-base font-black text-white"><dt>Total</dt><dd>{inr(o.total)}</dd></div>
+        <div className="flex justify-between text-base font-black text-neutral-950"><dt>Total</dt><dd>{inr(o.total)}</dd></div>
       </dl>
-      <h2 className="mt-6 font-bold text-white">Delivering to</h2>
+      <h2 className="mt-6 font-bold text-neutral-950">Delivering to</h2>
       <p className="mt-1">{o.name}<br />{o.address}<br />{o.city}, {o.state} {o.pincode}</p>
-      {o.paymentId && <p className="mt-3 text-xs text-slate-500">Payment {o.paymentId}</p>}
+      {o.paymentId && <p className="mt-3 text-xs text-neutral-500">Payment {o.paymentId}</p>}
 
-      <form onSubmit={sendHelp} className="mt-8 border-t border-slate-800 pt-6">
-        <label className="block font-bold text-white">
+      <form onSubmit={sendHelp} className="mt-8 border-t border-neutral-200 pt-6">
+        <label className="block font-bold text-neutral-950">
           Need help with this order?
-          <textarea value={help} onChange={(e) => setHelp(e.target.value)} rows={3} maxLength={1000} placeholder="Wrong address, damaged shirt, late parcel…" className="mt-2 w-full rounded-md border border-slate-600 bg-slate-950 p-3 text-base font-normal text-white placeholder:text-slate-500 focus:border-amber-400 focus:outline-none" />
+          <textarea value={help} onChange={(e) => setHelp(e.target.value)} rows={3} maxLength={1000} placeholder="Wrong address, damaged shirt, late parcel…" className="mt-2 w-full rounded-md border border-neutral-300 bg-white p-3 text-base font-normal text-neutral-950 placeholder:text-neutral-500 focus:border-neutral-950 focus:outline-none" />
         </label>
-        <button disabled={help.trim().length < 5} className="mt-2 h-11 rounded-md border border-slate-600 px-5 font-bold text-white hover:border-white disabled:opacity-40">Send</button>
+        <button disabled={help.trim().length < 5} className="mt-2 h-11 rounded-md border border-neutral-300 px-5 font-bold text-neutral-950 hover:border-neutral-950 disabled:opacity-40">Send</button>
         {(helpNote || o.helpAsked) && <p role="status" className="mt-2">{helpNote || 'We have your earlier message.'}</p>}
       </form>
     </main>

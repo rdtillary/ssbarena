@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import { Checkout } from '@/components/shop/Checkout';
+import { AddressStep } from '@/components/shop/AddressStep';
 
-export const metadata: Metadata = { title: 'Your bag | SSB Arena', robots: { index: false } };
+export const metadata: Metadata = { title: 'Delivery address | SSB Arena Store', robots: { index: false } };
 
-export default function CheckoutPage() {
-  return <Checkout />;
+export default function AddressPage() {
+  return <AddressStep />;
 }

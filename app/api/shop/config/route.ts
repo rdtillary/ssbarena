@@ -10,6 +10,8 @@ export async function GET() {
   const s = await loadSettings();
   const ready = isReady(s);
   const open = ready && s.open;
-  const canBuy = open || (ready && (await verifyAdmin()));
-  return NextResponse.json({ canBuy, preview: canBuy && !open, deliveryInr: s?.delivery_inr ?? DEFAULT_DELIVERY_INR });
+  const admin = !open && Boolean(await verifyAdmin());
+  const canBuy = open || (ready && admin);
+  // The admin can walk through the whole checkout before the shop is connected; only paying is off.
+  return NextResponse.json({ canBuy, preview: admin, canLook: canBuy || admin, deliveryInr: s?.delivery_inr ?? DEFAULT_DELIVERY_INR });
 }

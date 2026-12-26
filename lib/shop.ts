@@ -19,6 +19,7 @@ export const SIZE_CHART: Record<Size, { chest: number; length: number }> = {
 export interface TeeProduct {
   slug: string;
   name: string;
+  kind: 'Army' | 'Air Force' | 'Navy';
   line: string;
   story: string;
   /** Print file: /media/shop/print/<slug>-v1.png. Raise the version when the art changes. */
@@ -31,6 +32,7 @@ export const TEES: TeeProduct[] = [
   {
     slug: 'tiger-hill-5062',
     name: 'Tiger Hill 5062',
+    kind: 'Army',
     line: 'The hill, drawn from real height data',
     story:
       'Every line is a real contour of Tiger Hill, Dras, traced from satellite height data. The orange dot marks the summit at 5,062 metres, with its coordinates below.',
@@ -39,6 +41,7 @@ export const TEES: TeeProduct[] = [
   {
     slug: 'arjun-tank',
     name: 'Arjun',
+    kind: 'Army',
     line: 'Main battle tank, side view',
     story:
       'The Arjun, side on: seven road wheels, every track link, riveted side armour, smoke launchers and the roof machine gun. Below it, the words Seva Parmo Dharma: service is the highest duty.',
@@ -47,6 +50,7 @@ export const TEES: TeeProduct[] = [
   {
     slug: 'touch-the-sky',
     name: 'Touch the Sky',
+    kind: 'Air Force',
     line: 'Twin-engine fighter, top view',
     story:
       'A twin-engine fighter seen from above, with canards, panel lines, missiles on the wings and both afterburners lit in orange.',
@@ -55,6 +59,7 @@ export const TEES: TeeProduct[] = [
   {
     slug: 'vikrant',
     name: 'Vikrant',
+    kind: 'Navy',
     line: 'Aircraft carrier, side view',
     story:
       'The aircraft carrier Vikrant from the side, ski-jump and island included, with one jet leaving the deck in orange. Below it, the words Sham No Varunah: may the lord of the ocean be kind to us.',
@@ -106,6 +111,17 @@ export function deliveryInr(lines: CartLine[], per500g: number) {
 
 export const subtotalInr = (lines: CartLine[]) => countLines(lines) * TEE_PRICE_INR;
 
+/** What we promise buyers, in days from the order: printing and courier together. */
+export const DELIVERY_DAYS = { min: 5, max: 7 };
+export const DELIVERY_TEXT = `Delivery in ${DELIVERY_DAYS.min}-${DELIVERY_DAYS.max} days`;
+
+/** The dates an order placed at `from` should arrive between, e.g. "31 Dec - 2 Jan". */
+export function deliveryDates(from: Date) {
+  const day = (n: number) =>
+    new Date(from.getTime() + n * 86_400_000).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+  return `${day(DELIVERY_DAYS.min)} - ${day(DELIVERY_DAYS.max)}`;
+}
+
 export const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
 export const STATES = [
@@ -115,6 +131,8 @@ export const STATES = [
   'Mizoram', 'Nagaland', 'Odisha', 'Puducherry', 'Punjab', 'Rajasthan', 'Sikkim', 'Tamil Nadu', 'Telangana', 'Tripura',
   'Uttar Pradesh', 'Uttarakhand', 'West Bengal',
 ];
+
+export const EMPTY_ADDRESS = { name: '', phone: '', email: '', address: '', city: '', state: '', pincode: '' };
 
 export interface Address {
   name: string;

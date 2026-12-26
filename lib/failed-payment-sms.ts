@@ -68,7 +68,7 @@ export async function sendFailedPaymentSms(admin: SupabaseClient, payment: any) 
     name: name || 'there',
     amount: String(Math.round(Number(payment.amount || 0) / 100)),
     product: productOf(payment.notes),
-    link: payment.notes?.product === 'shop' ? `${site}/shop/checkout` : process.env.FAILED_PAYMENT_LINK || `${site}/pricing`,
+    link: payment.notes?.product === 'shop' ? `${site}/shop/bag` : process.env.FAILED_PAYMENT_LINK || `${site}/pricing`,
   };
   const fill = (s: string) => s.replace(/\{(\w+)\}/g, (_, k) => vals[k] ?? '');
 

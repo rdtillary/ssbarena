@@ -51,6 +51,7 @@ import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
 import { MiniPacksSection } from '@/components/MiniPacks';
 import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
+import { StoreBanner } from '@/components/home/StoreBanner';
 import { mediaUrl } from '@/lib/media';
 
 type Tab = 'home' | 'exam' | 'ssb' | 'packs';
@@ -409,7 +410,7 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
-            <CurrentAffairsButton />
+            {!institute && <StoreBanner />}
             {institute && (
               <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">
                 <span className="text-sm font-black text-amber-400">Institute Study Material</span>
@@ -435,6 +436,7 @@ export default function HomePage() {
               />
             )}
             {loaded && <MyGuideCard signedIn={Boolean(user)} />}
+            <CurrentAffairsButton />
             <section className="space-y-3">
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}

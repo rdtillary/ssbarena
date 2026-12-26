@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ChevronRight, Newspaper } from 'lucide-react';
 
-/** Big "NEW" entry to the daily Current Affairs swipe cards, at the top of home. */
+/** Big "NEW" entry to the daily Current Affairs swipe cards, above the SSB drills on home. */
 export function CurrentAffairsButton() {
   return (
     <Link
