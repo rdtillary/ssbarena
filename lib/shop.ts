@@ -69,10 +69,11 @@ export const TEES: TeeProduct[] = [
 
 export const getTee = (slug: string) => TEES.find((t) => t.slug === slug);
 
-export const TEE_VIEWS = ['front', 'close', 'folded', 'art'] as const;
+export const TEE_VIEWS = ['model', 'front', 'close', 'folded', 'art'] as const;
 export const teeImage = (slug: string, view: (typeof TEE_VIEWS)[number], small = false) =>
   `/media/shop/${slug}-${view}${small ? '-s' : ''}-v1.webp`;
 export const VIEW_ALT: Record<(typeof TEE_VIEWS)[number], string> = {
+  model: 'worn by a model',
   front: 'front of the black T-shirt',
   close: 'close-up of the print',
   folded: 'folded T-shirt',
@@ -114,6 +115,11 @@ export const subtotalInr = (lines: CartLine[]) => countLines(lines) * TEE_PRICE_
 /** What we promise buyers, in days from the order: printing and courier together. */
 export const DELIVERY_DAYS = { min: 5, max: 7 };
 export const DELIVERY_TEXT = `Delivery in ${DELIVERY_DAYS.min}-${DELIVERY_DAYS.max} days`;
+
+/** Orders taken before Qikink is live are printed from this day on. */
+const FIRST_PRINT_DAY = new Date('2026-12-31T12:00:00+05:30');
+export const printStart = (now: Date, printing: boolean) =>
+  printing ? now : new Date(Math.max(FIRST_PRINT_DAY.getTime(), now.getTime() + 2 * 86_400_000));
 
 /** The dates an order placed at `from` should arrive between, e.g. "31 Dec - 2 Jan". */
 export function deliveryDates(from: Date) {

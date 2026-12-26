@@ -56,7 +56,7 @@ export function ProductView({ tee }: { tee: TeeProduct }) {
               <img key={v} src={teeImage(tee.slug, v)} alt={`${tee.name}, ${VIEW_ALT[v]}`} width={1200} height={1200} loading={i ? 'lazy' : 'eager'} className="aspect-square w-full shrink-0 snap-center object-cover" />
             ))}
           </div>
-          <div className="mt-2 grid grid-cols-4 gap-2">
+          <div className="mt-2 grid grid-cols-5 gap-2">
             {TEE_VIEWS.map((v, i) => (
               <button key={v} type="button" onClick={() => show(i)} aria-label={`Show ${VIEW_ALT[v]}`} aria-current={view === i} className={`overflow-hidden rounded border-2 ${view === i ? 'border-neutral-950' : 'border-transparent hover:border-neutral-300'}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -115,7 +115,7 @@ export function ProductView({ tee }: { tee: TeeProduct }) {
           </div>
 
           <ul className="mt-6 divide-y divide-neutral-200 rounded-lg border border-neutral-200 text-sm">
-            <li className="flex gap-3 p-4"><Truck className="h-5 w-5 shrink-0" /><span><b>{DELIVERY_TEXT}</b><span className="block text-neutral-600">{dates ? `Order today, expected ${dates}` : 'Printed for you after you order'}</span></span></li>
+            <li className="flex gap-3 p-4"><Truck className="h-5 w-5 shrink-0" /><span><b>{DELIVERY_TEXT}</b><span className="block text-neutral-600">{dates || 'Printed for you after you order'}</span></span></li>
             <li className="flex gap-3 p-4"><ShieldCheck className="h-5 w-5 shrink-0" /><span><b>Secure online payment</b><span className="block text-neutral-600">UPI, cards and net banking. No cash on delivery.</span></span></li>
             <li className="flex gap-3 p-4"><RefreshCw className="h-5 w-5 shrink-0" /><span><b>Faulty shirts replaced</b><span className="block text-neutral-600">Tell us within 5 days. We do not take back a wrong size. <Link href="/refund-policy#tshirts" className="underline">Returns policy</Link></span></span></li>
           </ul>
@@ -142,7 +142,7 @@ export function ProductView({ tee }: { tee: TeeProduct }) {
                 <li>100% cotton, 180 GSM, pre-shrunk</li>
                 <li>Regular fit, unisex, crew neck</li>
                 <li>Wash cold and inside out. Do not iron on the print</li>
-                <li>The pictures are digital previews, so the printed colour and position can differ a little</li>
+                <li>The pictures, including the model, are digital previews, so the printed colour and position can differ a little</li>
               </ul>
             </Fold>
           </div>

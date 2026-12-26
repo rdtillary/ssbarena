@@ -78,6 +78,9 @@ export const keysSet = () => ({
 
 export const skusSet = (s: ShopSettings) => SIZES.every((z) => s.skus[z]?.trim());
 
+/** Enough to take orders. Until isReady they wait here as paid, and the background job sends them once Qikink is live. */
+export const canSell = (s: ShopSettings | null): s is ShopSettings => Boolean(s && keysSet().razorpay && skusSet(s));
+
 /** Everything a paid order needs to really reach the printer. */
 export function isReady(s: ShopSettings | null): s is ShopSettings {
   const k = keysSet();

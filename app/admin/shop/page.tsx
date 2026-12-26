@@ -5,7 +5,7 @@ import { SIZES, inr, stageOf } from '@/lib/shop';
 import type { ShopOrder, ShopSettings } from '@/lib/shop-server';
 import { getTee } from '@/lib/shop';
 
-type Data = { keys: { qikink: boolean; razorpay: boolean; webhook: boolean }; settings: ShopSettings | null; ready?: boolean; orders: ShopOrder[] };
+type Data = { keys: { qikink: boolean; razorpay: boolean; webhook: boolean }; settings: ShopSettings | null; ready?: boolean; canSell?: boolean; orders: ShopOrder[] };
 
 const box = 'rounded-xl border border-slate-800 bg-slate-900 p-4 space-y-3';
 const btn = 'rounded-lg bg-amber-500 px-4 py-2 text-xs font-black text-slate-950 disabled:opacity-40';
@@ -53,8 +53,8 @@ export default function AdminShopPage() {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-xl font-black text-white">T-shirt shop</h1>
         <div className="flex items-center gap-3">
-          <span className={`font-bold ${d.settings?.open && d.ready ? 'text-emerald-400' : 'text-slate-400'}`}>{d.settings?.open && d.ready ? 'Open' : 'Closed'}</span>
-          {d.settings && <button type="button" disabled={busy || changed || (!d.settings.open && !d.ready)} onClick={() => act({ action: 'open', open: !d.settings!.open })} className={d.settings.open ? plain : btn}>{d.settings.open ? 'Close the shop' : 'Open the shop'}</button>}
+          <span className={`font-bold ${d.settings?.open && d.canSell ? 'text-emerald-400' : 'text-slate-400'}`}>{d.settings?.open && d.canSell ? 'Open' : 'Closed'}</span>
+          {d.settings && <button type="button" disabled={busy || changed || (!d.settings.open && !d.canSell)} onClick={() => act({ action: 'open', open: !d.settings!.open })} className={d.settings.open ? plain : btn}>{d.settings.open ? 'Close the shop' : 'Open the shop'}</button>}
         </div>
       </div>
       {note && <p role="status" className={`font-bold ${note.ok ? 'text-emerald-400' : 'text-red-400'}`}>{note.text}</p>}
@@ -64,6 +64,7 @@ export default function AdminShopPage() {
         <ul className="space-y-1.5">
           {steps.map(([ok, text]) => <li key={text} className={ok ? 'text-slate-400' : 'font-semibold text-white'}>{ok ? '✓' : '○'} {text}</li>)}
         </ul>
+        {d.settings?.open && !d.ready && <p className="font-semibold text-amber-300">Buyers can order and pay now. Paid orders wait below and go to Qikink by themselves once the Live secret is in Render and Live is saved here.</p>}
         {d.ready && !d.settings?.open && <p>Everything is connected. Only you can buy until you open the shop, so order a sample for yourself first.</p>}
       </section>
 

@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Check, Headphones, RefreshCw, ShieldCheck, Truck } from 'lucide-react';
-import { DELIVERY_TEXT, TEE_PRICE_INR, VIEW_ALT, deliveryDates, deliveryInr, inr, subtotalInr, teeImage, type TeeProduct } from '@/lib/shop';
+import { DELIVERY_TEXT, TEE_PRICE_INR, VIEW_ALT, deliveryDates, deliveryInr, inr, printStart, subtotalInr, teeImage, type TeeProduct } from '@/lib/shop';
 import { useBag } from './cart';
 
 export const primary = 'flex h-14 w-full items-center justify-center rounded-md bg-neutral-950 px-5 text-base font-bold text-white hover:bg-neutral-800 disabled:bg-neutral-300 disabled:text-neutral-600';
@@ -11,9 +11,15 @@ export const secondary = 'flex h-14 w-full items-center justify-center rounded-m
 
 /** Today's delivery dates. Worked out in the browser, because the pages themselves are built ahead of time. */
 export function useDeliveryDates() {
-  const [dates, setDates] = useState('');
-  useEffect(() => setDates(deliveryDates(new Date())), []);
-  return dates;
+  const { config } = useBag();
+  const [text, setText] = useState('');
+  useEffect(() => {
+    if (!config) return;
+    const start = printStart(new Date(), config.printing);
+    const day = start.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' });
+    setText(config.printing ? `Expected ${deliveryDates(start)}` : `First orders go to print on ${day}. Expected ${deliveryDates(start)}`);
+  }, [config]);
+  return text;
 }
 
 export function TeeCard({ tee, eager = false }: { tee: TeeProduct; eager?: boolean }) {
@@ -21,9 +27,9 @@ export function TeeCard({ tee, eager = false }: { tee: TeeProduct; eager?: boole
     <Link href={`/shop/${tee.slug}`} className="group block">
       <div className="relative aspect-square overflow-hidden rounded-md bg-neutral-100">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={teeImage(tee.slug, 'front', true)} srcSet={`${teeImage(tee.slug, 'front', true)} 600w, ${teeImage(tee.slug, 'front')} 1200w`} sizes="(min-width: 1024px) 270px, 48vw" alt={`${tee.name}, ${VIEW_ALT.front}`} width={600} height={600} loading={eager ? 'eager' : 'lazy'} className="h-full w-full object-cover" />
+        <img src={teeImage(tee.slug, 'model', true)} srcSet={`${teeImage(tee.slug, 'model', true)} 600w, ${teeImage(tee.slug, 'model')} 1200w`} sizes="(min-width: 1024px) 270px, 48vw" alt={`${tee.name}, ${VIEW_ALT.model}`} width={600} height={600} loading={eager ? 'eager' : 'lazy'} className="h-full w-full object-cover" />
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={teeImage(tee.slug, 'close', true)} alt="" aria-hidden width={600} height={600} loading="lazy" className="absolute inset-0 hidden h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 sm:block" />
+        <img src={teeImage(tee.slug, 'front', true)} alt="" aria-hidden width={600} height={600} loading="lazy" className="absolute inset-0 hidden h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 sm:block" />
       </div>
       <p className="mt-3 text-xs text-neutral-600">{tee.kind}</p>
       <h3 className="text-sm font-bold group-hover:underline sm:text-base">{tee.name} T-shirt</h3>
@@ -92,7 +98,7 @@ export function PriceDetails({ children }: { children?: React.ReactNode }) {
       </dl>
       <p className="mt-1 text-xs text-neutral-600">All taxes included</p>
       {children}
-      <p className="mt-4 flex items-start gap-2 text-sm"><Truck className="mt-0.5 h-4 w-4 shrink-0" /><span>{DELIVERY_TEXT}{dates && <span className="block text-xs text-neutral-600">Expected {dates}</span>}</span></p>
+      <p className="mt-4 flex items-start gap-2 text-sm"><Truck className="mt-0.5 h-4 w-4 shrink-0" /><span>{DELIVERY_TEXT}{dates && <span className="block text-xs text-neutral-600">{dates}</span>}</span></p>
     </aside>
   );
 }

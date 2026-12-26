@@ -4,7 +4,7 @@ import { createServerSupabase } from '@/lib/supabase/server';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getRazorpay } from '@/lib/razorpay-sub';
 import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, subtotalInr } from '@/lib/shop';
-import { SHOP_PRODUCT, isReady, itemsText, loadSettings, newOrderNo } from '@/lib/shop-server';
+import { SHOP_PRODUCT, canSell, itemsText, loadSettings, newOrderNo } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
 
@@ -23,7 +23,7 @@ export async function POST(req: Request) {
 
   const admin = createLiveAdminSupabase();
   const settings = await loadSettings(admin);
-  if (!isReady(settings) || (!settings.open && !(await verifyAdmin()))) {
+  if (!canSell(settings) || (!settings.open && !(await verifyAdmin()))) {
     return NextResponse.json({ error: 'Orders are not open yet. Please check back soon.' }, { status: 503 });
   }
 

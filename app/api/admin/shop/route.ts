@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { SIZES } from '@/lib/shop';
-import { isReady, keysSet, loadSettings, sendToQikink, skusSet, testQikink } from '@/lib/shop-server';
+import { canSell, isReady, keysSet, loadSettings, sendToQikink, skusSet, testQikink } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -16,7 +16,7 @@ export async function GET() {
   if (!settings) return NextResponse.json({ keys: keysSet(), settings: null, orders: [] });
   const { data, error } = await admin.from('shop_orders').select('*').neq('status', 'created').order('created_at', { ascending: false }).limit(200);
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-  return NextResponse.json({ keys: keysSet(), settings, ready: isReady(settings), orders: data });
+  return NextResponse.json({ keys: keysSet(), settings, ready: isReady(settings), canSell: canSell(settings), orders: data });
 }
 
 export async function POST(req: Request) {
@@ -37,9 +37,9 @@ export async function POST(req: Request) {
       const delivery = Math.round(Number(b.delivery_inr));
       if (!(delivery >= 0 && delivery <= 500)) return NextResponse.json({ error: 'Delivery must be between ₹0 and ₹500.' }, { status: 400 });
       const next = { ...settings, skus, delivery_inr: delivery, mode: b.mode === 'live' ? ('live' as const) : ('sandbox' as const) };
-      // A shop that can no longer print must not keep taking money.
-      await saveSettings({ skus, delivery_inr: delivery, mode: next.mode, open: settings.open && isReady(next) });
-      return NextResponse.json({ message: settings.open && !isReady(next) ? 'Saved. The shop is closed until it is fully connected.' : 'Saved.' });
+      // Orders wait here until Qikink is live, but without SKUs they could never be printed.
+      await saveSettings({ skus, delivery_inr: delivery, mode: next.mode, open: settings.open && canSell(next) });
+      return NextResponse.json({ message: settings.open && !canSell(next) ? 'Saved. The shop is closed until all five SKUs are filled in.' : 'Saved.' });
     }
     if (b.action === 'test') {
       if (!keysSet().qikink) return NextResponse.json({ error: 'Add the two Qikink keys in Render first.' }, { status: 400 });
@@ -47,10 +47,10 @@ export async function POST(req: Request) {
       return NextResponse.json({ message: await testQikink(settings) });
     }
     if (b.action === 'open') {
-      if (b.open && !isReady(settings)) return NextResponse.json({ error: 'Finish the steps above first.' }, { status: 400 });
-      if (b.open) await testQikink(settings); // the keys must work right now
+      if (b.open && !canSell(settings)) return NextResponse.json({ error: 'Finish the steps above first.' }, { status: 400 });
+      if (b.open && isReady(settings)) await testQikink(settings); // the keys must work right now
       await saveSettings({ open: Boolean(b.open) });
-      return NextResponse.json({ message: b.open ? 'The shop is open.' : 'The shop is closed.' });
+      return NextResponse.json({ message: b.open ? (isReady(settings) ? 'The shop is open.' : 'The shop is open. Orders wait here until Qikink is live.') : 'The shop is closed.' });
     }
     const orderNo = String(b.orderNo || '');
     if (b.action === 'resend') {

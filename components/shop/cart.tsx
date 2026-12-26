@@ -12,6 +12,8 @@ interface ShopConfig {
   preview: boolean;
   /** Can fill the bag and go through checkout (buyers once it is open, the admin always). */
   canLook: boolean;
+  /** Qikink is live. Before that, paid orders wait for the first print day. */
+  printing: boolean;
   deliveryInr: number;
 }
 
@@ -67,7 +69,7 @@ export function BagProvider({ children }: { children: React.ReactNode }) {
     fetch('/api/shop/config', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setConfig)
-      .catch(() => setConfig({ canBuy: false, preview: false, canLook: false, deliveryInr: DEFAULT_DELIVERY_INR }));
+      .catch(() => setConfig({ canBuy: false, preview: false, canLook: false, printing: true, deliveryInr: DEFAULT_DELIVERY_INR }));
     return () => window.removeEventListener('storage', sync);
   }, []);
 
