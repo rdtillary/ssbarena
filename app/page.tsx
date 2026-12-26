@@ -15,6 +15,7 @@ import {
   RotateCcw,
   UserRound,
   Package,
+  Shirt,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { shufflePreviews } from '@/lib/ppdt-preview';
@@ -321,7 +322,7 @@ export default function HomePage() {
   const direct = brandReady && !institute;
   const showUpsell = loaded && !isPro && direct;
 
-  // Coaching students never see prices, so they get no Mini Packs tab.
+  // Coaching students never see prices, so they get no Mini Packs or Shop tab.
   const tabs = TABS.filter((t) => t.id !== 'packs' || !institute);
 
   // Coaching students keep the hero slide; everyone else sees the recommended candidates.
@@ -349,6 +350,11 @@ export default function HomePage() {
                 {tab.label}
               </button>
             ))}
+            {!institute && (
+              <Link href="/shop" className="px-5 py-1.5 whitespace-nowrap rounded-lg text-xs font-bold uppercase tracking-wider transition text-slate-400 hover:text-white">
+                Shop
+              </Link>
+            )}
           </nav>
 
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
@@ -716,7 +722,7 @@ export default function HomePage() {
       />
       {activeTab === 'home' && direct && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid h-14" style={{ gridTemplateColumns: `repeat(${tabs.length}, minmax(0, 1fr))` }}>
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid h-14" style={{ gridTemplateColumns: `repeat(${tabs.length + (institute ? 0 : 1)}, minmax(0, 1fr))` }}>
         {tabs.map((item) => {
           const Icon = item.icon;
           return (
@@ -732,6 +738,12 @@ export default function HomePage() {
             </button>
           );
         })}
+        {!institute && (
+          <Link href="/shop" className="flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold text-slate-400">
+            <Shirt className="w-5 h-5" />
+            Shop
+          </Link>
+        )}
       </nav>
 
       <AuthModal open={authOpen} onClose={() => setAuthOpen(false)} onAuthenticated={loadData} />

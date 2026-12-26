@@ -76,6 +76,8 @@ export async function GET(req: Request) {
       if (notes.product === NDA2_GUIDE_PRODUCT || guide || (!order && !subPay && !p.invoice_id && p.amount === NDA2_GUIDE_PRICE_INR * 100)) {
         product = 'NDA 2 guide ₹19';
         userId = guide?.user_id || null;
+      } else if (notes.product === 'shop') {
+        product = 'T-shirts';
       } else if (order) {
         product = productOf(order.plan);
         userId = order.user_id;

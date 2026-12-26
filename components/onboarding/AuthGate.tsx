@@ -14,6 +14,7 @@ import { useBrand } from '@/components/institute/BrandProvider';
 // Legal and contact pages stay public (payment providers need to be able to read them).
 // /start is the Instagram link-in-bio page: people see what they get before signing up.
 // /nda-2027 and /cds-2027 are the pages the reels' DMs open: that exam's capsules, visible before sign-up.
+// /shop (T-shirts) is open to everyone, including paying and order tracking.
 // The free SEO pages (daily WAT/SRT/OIR, NDA/CDS info) are public so search engines can index them.
 const PUBLIC_PATHS = ['/privacy', '/terms', '/refund-policy', '/contact', '/start', '/pricing', '/apply', '/collaborate', '/nda-2027', '/cds-2027', NDA2_GUIDE_PATH, ...SEO_PATHS];
 
@@ -58,7 +59,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     };
   }, [userId]);
 
-  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/') || CAPSULE_PATH.test(pathname)) return <>{children}</>;
+  if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/') || pathname === '/shop' || pathname.startsWith('/shop/') || CAPSULE_PATH.test(pathname)) return <>{children}</>;
 
   if (userId === null) return <SignUpScreen />;
   if (!userId || quizFor?.userId !== userId) {

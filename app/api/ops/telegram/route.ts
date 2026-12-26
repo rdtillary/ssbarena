@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { opsKeyOk } from '@/lib/ops-key';
+import { shopTick } from '@/lib/shop-server';
 import { previewKeyword, previewReports, runReports } from '@/lib/telegram-reports';
 
 export const runtime = 'nodejs';
@@ -20,6 +21,7 @@ export async function GET(req: Request) {
       return NextResponse.json({ ask, error: String(e?.error?.description || e?.message || e) }, { status: 500 });
     }
   }
+  void shopTick(); // T-shirt orders: sends waiting ones to Qikink and reads delivery status
   const job = runReports();
   return q.get('wait') ? NextResponse.json(await job) : NextResponse.json({ status: 'started' }, { status: 202 });
 }

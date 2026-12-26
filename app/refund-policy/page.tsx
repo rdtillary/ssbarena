@@ -23,6 +23,27 @@ export default function RefundPolicyPage() {
         activate within 24 hours, email us with your Razorpay Payment ID within 48 hours for a
         full refund to your original payment method within 5–7 business days.
       </p>
+      <section id="tshirts" className="scroll-mt-20 space-y-4 border-t border-slate-800 pt-6">
+        <h2 className="text-lg font-black text-white">T-shirts from the shop</h2>
+        <p>
+          Every T-shirt is printed after you order it. Printing takes about 2 to 3 days and delivery 2 to 5 days after
+          that. Some remote areas served by India Post can take up to 15 working days.
+        </p>
+        <p>
+          If your T-shirt arrives damaged, misprinted, or is not the design or size you ordered, tell us within 5 days of
+          delivery from your order page in the shop. Keep the packaging and send photos; a video of opening the parcel
+          helps us settle it faster. We will send a free replacement, or refund you in full if we cannot replace it.
+        </p>
+        <p>
+          Because each shirt is made for you, we cannot take back a shirt because the size you chose does not fit or you
+          changed your mind. Please check the size chart before you pay.
+        </p>
+        <p>
+          To cancel, write to us from your order page before printing starts and we will refund you in full. If a parcel is
+          lost by the courier, we will send another or refund you in full. Refunds go to your original payment method
+          within 5 to 7 working days.
+        </p>
+      </section>
           <GovDisclaimer className="pt-4 border-t border-slate-800" />
 </main>
   );

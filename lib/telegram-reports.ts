@@ -111,6 +111,7 @@ async function describe(admin: any, pays: any[]) {
       const plan = String(order?.plan || '');
       let product = 'Product not known';
       if (notes.product === NDA2_GUIDE_PRODUCT || guide) product = 'NDA 2 guide';
+      else if (notes.product === 'shop') product = 'T-shirt order';
       else if (plan === 'lifetime') product = 'Lifetime Pass';
       else if (plan.startsWith('exam:')) product = `Capsule: ${getSeries(plan.slice(5))?.short || plan.slice(5)}`;
       else if (plan.startsWith('pack:')) product = `Mini pack: ${plan.slice(5)}`;
@@ -171,7 +172,7 @@ async function money(c: Ctx) {
     const notes = notesOf(p);
     const person = who(c.details, d.userId ? users.get(d.userId) : null, d.guide?.email || p.email, p.contact, d.guide?.name || notes.name);
     if (paid(p)) {
-      const known = d.order || d.subPay || d.guide || d.batch;
+      const known = notes.product === 'shop' || d.order || d.subPay || d.guide || d.batch;
       if (!seen.has(`pay:${p.id}`) && (known || age(p) > 4 * MIN)) {
         let renewal = false;
         if (d.subPay) {
@@ -188,6 +189,7 @@ async function money(c: Ctx) {
           body: [
             `${renewal ? '🔁' : isPro ? '⭐' : '🛒'} <b>${renewal ? 'Autopay renewed' : isPro ? 'New Pro' : 'New purchase'}: ${rs(p.amount / 100)}</b>`,
             esc(d.product),
+            notes.product === 'shop' ? esc(notes.items) : '',
             person,
             from && from !== 'Not tracked' ? `From: ${esc(from)}` : '',
             `${p.method ? `${esc(p.method.toUpperCase())}, ` : ''}${istTime(p.created_at * 1000)}`,

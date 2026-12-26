@@ -19,6 +19,7 @@ export const ADMIN_SECTIONS = [
     { href: '/admin/homepage', label: 'Home Page', hint: 'Candidates and centre images' },
   ] },
   { group: 'Growth & Tools', items: [
+    { href: '/admin/shop', label: 'T-shirt Shop', hint: 'Orders, Qikink connection, open or close' },
     { href: '/admin/institutes', label: 'Coaching Institutes', hint: 'White-label portals and batches' },
     { href: '/admin/creators', label: 'Creators', hint: 'Creator partnerships' },
     { href: '/admin/collabs', label: 'Collaborations', hint: 'Brands and creators who filled in the form' },

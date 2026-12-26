@@ -8,6 +8,7 @@ import { grantPack } from '@/lib/pack-server';
 import { applyBatchPayment } from '@/lib/institute-server';
 import { sendFailedPaymentSms } from '@/lib/failed-payment-sms';
 import { reportSoon } from '@/lib/telegram-reports';
+import { SHOP_PRODUCT, markPaid, sendToQikink } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
 
@@ -53,6 +54,18 @@ export async function POST(req: Request) {
   // One-time orders (kept for any older checkout).
   if (event.event === 'payment.captured') {
     const payment = event.payload.payment.entity;
+
+    // T-shirt orders live in their own table.
+    if (payment.notes?.product === SHOP_PRODUCT) {
+      try {
+        const order = await markPaid(admin, payment.order_id, payment.id);
+        if (order) void sendToQikink(admin, order.order_no).catch((e) => console.error('Shop send failed', e?.message));
+      } catch (e: any) {
+        return NextResponse.json({ error: e.message }, { status: 500 }); // Razorpay tries again
+      }
+      return NextResponse.json({ received: true });
+    }
+
     const { data: claimed } = await admin
       .from('payment_orders')
       .update({ status: 'paid', razorpay_payment_id: payment.id })
