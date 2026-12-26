@@ -53,6 +53,7 @@ import { MiniPacksSection } from '@/components/MiniPacks';
 import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
 import { GiftCard } from '@/components/home/GiftCard';
 import { StoreBanner } from '@/components/home/StoreBanner';
+import { FreeTeeBanner } from '@/components/home/FreeTeeBanner';
 import { mediaUrl } from '@/lib/media';
 
 type Tab = 'home' | 'exam' | 'ssb' | 'packs';
@@ -180,7 +181,11 @@ export default function HomePage() {
     const wanted = new URLSearchParams(window.location.search).get('tab');
     if (wanted === 'exam' || wanted === 'ssb' || wanted === 'packs') setActiveTab(wanted);
     // ?buy=pro (or ?buy=lifetime) opens Pro checkout straight away, for reel DM links.
-    const buy = new URLSearchParams(window.location.search).get('buy');
+    let buy = new URLSearchParams(window.location.search).get('buy');
+    try {
+      buy ||= sessionStorage.getItem('ssb_buy');
+      sessionStorage.removeItem('ssb_buy');
+    } catch {}
     if (buy === 'pro' || buy === 'lifetime') {
       setProPlan(buy === 'lifetime' ? 'lifetime' : 'monthly');
       setProOpen(true);
@@ -413,6 +418,7 @@ export default function HomePage() {
           <>
             {user && !institute && <GiftCard />}
             {!institute && <StoreBanner />}
+            {loaded && direct && !(isPro && !proUntil) && <FreeTeeBanner onGetLifetime={() => openCheckout('lifetime')} />}
             {institute && (
               <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">
                 <span className="text-sm font-black text-amber-400">Institute Study Material</span>

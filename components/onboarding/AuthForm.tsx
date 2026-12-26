@@ -102,6 +102,9 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
   const google = async () => {
     setMessage('');
     setBusy('google');
+    // Google brings people back without ?buy=…, so home opens that checkout from here.
+    const buy = new URLSearchParams(window.location.search).get('buy');
+    if (buy) try { sessionStorage.setItem('ssb_buy', buy); } catch {}
     const { error } = await createClient().auth.signInWithOAuth({
       provider: 'google',
       // Come back to the page that asked for sign-in, such as the free PPDT from an Instagram link.

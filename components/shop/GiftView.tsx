@@ -5,9 +5,33 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { SIZES, SIZE_CHART, TEES, checkAddress, teeImage, type Address, type Size } from '@/lib/shop';
 import { AddressForm } from './AddressStep';
+import { LIFETIME_PRICE_INR } from '@/lib/pricing';
 import { useBag } from './cart';
-import { Centre, primary, useDeliveryDates } from './ui';
-import type { GiftInfo } from './useGift';
+import { Centre, primary, secondary, useDeliveryDates } from './ui';
+import { giftOffer, type GiftInfo } from './useGift';
+
+/** What people see from the Instagram story: the offer, open to everyone, before they buy. */
+function GiftOffer({ left, signedIn }: { left: number; signedIn: boolean }) {
+  return (
+    <main className="mx-auto max-w-2xl px-4 pb-16 pt-6">
+      <h1 className="text-4xl font-black tracking-tight">Free T-shirt</h1>
+      <p className="mt-2 text-lg font-bold">{giftOffer(left).replace('Free T-shirt for', 'For')} of the Lifetime Pass</p>
+      <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {TEES.map((t) => (
+          <div key={t.slug}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={teeImage(t.slug, 'model', true)} alt={`${t.name} T-shirt`} width={600} height={600} className="aspect-square w-full rounded-md object-cover" />
+            <p className="mt-1.5 text-sm font-bold">{t.name}</p>
+          </div>
+        ))}
+      </div>
+      <Link href="/?buy=lifetime" className={`${primary} mt-6`}>Get Lifetime Pass, ₹{LIFETIME_PRICE_INR}</Link>
+      <p className="mt-3 text-sm text-neutral-700">Pay once and every SSB drill, exam capsule and mock test on SSB Arena stays open for you. After paying, pick your design and size. Delivery is free.</p>
+      {!signedIn && <p className="mt-3 text-sm text-neutral-700">You will make a free account first, or sign in. Already bought it? Sign in and your T-shirt will be waiting on the home page.</p>}
+      <Link href="/shop" className={`${secondary} mt-6`}>Buy only a T-shirt</Link>
+    </main>
+  );
+}
 
 export function GiftView() {
   const { ready, saveAddress } = useBag();
@@ -27,6 +51,7 @@ export function GiftView() {
   }, []);
 
   if (!info || !ready) return <Centre title="Your free T-shirt"><p>{error || 'Loading…'}</p></Centre>;
+  if (!info.gift && info.left > 0) return <GiftOffer left={info.left} signedIn={info.signedIn} />;
   if (!info.gift) {
     return (
       <Centre title={info.signedIn ? 'No free T-shirt on this account' : 'Please sign in'}>
