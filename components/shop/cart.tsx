@@ -1,10 +1,11 @@
 'use client';
 
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { EMPTY_ADDRESS, cleanLines, countLines, type Address, type CartLine, type Size } from '@/lib/shop';
+import { DEFAULT_DELIVERY_INR, EMPTY_ADDRESS, cleanLines, countLines, isDeliveryRate, pickDeliveryRate, type Address, type CartLine, type Size } from '@/lib/shop';
 
 const KEY = 'ssb_shop_bag';
 const ADDRESS_KEY = 'ssb_shop_address';
+const RATE_KEY = 'ssb_shop_delivery';
 
 interface ShopConfig {
   canBuy: boolean;
@@ -26,6 +27,7 @@ interface Bag {
   clear: () => void;
   address: Address; // kept on this device for the next order
   saveAddress: (a: Address) => void;
+  deliveryRate: number; // this buyer's delivery price per 500 g, ready once `ready` is true
 }
 
 const Ctx = createContext<Bag | null>(null);
@@ -53,15 +55,30 @@ const readAddress = (): Address => {
   }
 };
 
+/** This device's delivery rate, picked on the first visit and kept. */
+const readRate = (): number => {
+  try {
+    const saved = Number(localStorage.getItem(RATE_KEY));
+    if (isDeliveryRate(saved)) return saved;
+    const rate = pickDeliveryRate();
+    localStorage.setItem(RATE_KEY, String(rate));
+    return rate;
+  } catch {
+    return pickDeliveryRate();
+  }
+};
+
 export function BagProvider({ children }: { children: React.ReactNode }) {
   const [lines, setLines] = useState<CartLine[]>([]);
   const [address, setAddress] = useState<Address>(EMPTY_ADDRESS);
+  const [deliveryRate, setDeliveryRate] = useState(DEFAULT_DELIVERY_INR);
   const [ready, setReady] = useState(false);
   const [config, setConfig] = useState<ShopConfig | null>(null);
 
   useEffect(() => {
     setLines(read());
     setAddress(readAddress());
+    setDeliveryRate(readRate());
     setReady(true);
     const sync = (e: StorageEvent) => e.key === KEY && setLines(read()); // another tab changed it
     window.addEventListener('storage', sync);
@@ -99,8 +116,9 @@ export function BagProvider({ children }: { children: React.ReactNode }) {
       clear: () => change(() => []),
       address,
       saveAddress,
+      deliveryRate,
     }),
-    [lines, ready, config, change, address, saveAddress]
+    [lines, ready, config, change, address, saveAddress, deliveryRate]
   );
   return <Ctx.Provider value={bag}>{children}</Ctx.Provider>;
 }

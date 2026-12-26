@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Check, Headphones, RefreshCw, ShieldCheck, Truck } from 'lucide-react';
-import { DELIVERY_TEXT, TEE_PRICE_INR, VIEW_ALT, DELIVERY_RANGE, deliveryDates, deliveryInr, deliveryRate, inr, printStart, subtotalInr, teeImage, type TeeProduct } from '@/lib/shop';
+import { DELIVERY_TEXT, TEE_PRICE_INR, VIEW_ALT, deliveryDates, deliveryInr, inr, printStart, subtotalInr, teeImage, type TeeProduct } from '@/lib/shop';
 import { useBag } from './cart';
 
 export const primary = 'flex h-14 w-full items-center justify-center rounded-md bg-neutral-950 px-5 text-base font-bold text-white hover:bg-neutral-800 disabled:bg-neutral-300 disabled:text-neutral-600';
@@ -83,23 +83,21 @@ export function Steps({ at }: { at: 0 | 1 | 2 }) {
   );
 }
 
-/** Item total, delivery and what to pay. Before the PIN code is confirmed, delivery is a range. */
-export function PriceDetails({ pincode, children }: { pincode?: string; children?: React.ReactNode }) {
-  const { lines, count } = useBag();
+/** Item total, delivery and what to pay. */
+export function PriceDetails({ children }: { children?: React.ReactNode }) {
+  const { lines, count, deliveryRate } = useBag();
   const dates = useDeliveryDates();
   const subtotal = subtotalInr(lines);
-  const low = deliveryInr(lines, pincode ? deliveryRate(pincode) : DELIVERY_RANGE.min);
-  const high = deliveryInr(lines, pincode ? deliveryRate(pincode) : DELIVERY_RANGE.max);
-  const range = (add: number) => (low === high ? inr(add + low) : `${inr(add + low)} to ${inr(add + high)}`);
+  const delivery = deliveryInr(lines, deliveryRate);
   return (
     <aside className="rounded-lg border border-neutral-200 p-5 md:sticky md:top-24">
       <h2 className="text-base font-bold">Price details</h2>
       <dl className="mt-4 space-y-2.5 text-sm">
         <div className="flex justify-between"><dt className="text-neutral-600">{count} T-shirt{count === 1 ? '' : 's'}</dt><dd>{inr(subtotal)}</dd></div>
-        <div className="flex justify-between"><dt className="text-neutral-600">Delivery</dt><dd>{range(0)}</dd></div>
-        <div className="flex justify-between border-t border-neutral-200 pt-3 text-lg font-black"><dt>Total</dt><dd>{range(subtotal)}</dd></div>
+        <div className="flex justify-between"><dt className="text-neutral-600">Delivery</dt><dd>{inr(delivery)}</dd></div>
+        <div className="flex justify-between border-t border-neutral-200 pt-3 text-lg font-black"><dt>Total</dt><dd>{inr(subtotal + delivery)}</dd></div>
       </dl>
-      <p className="mt-1 text-xs text-neutral-600">All taxes included.{!pincode && ' You see the exact delivery charge before you pay.'}</p>
+      <p className="mt-1 text-xs text-neutral-600">All taxes included</p>
       {children}
       <p className="mt-4 flex items-start gap-2 text-sm"><Truck className="mt-0.5 h-4 w-4 shrink-0" /><span>{DELIVERY_TEXT}{dates && <span className="block text-xs text-neutral-600">{dates}</span>}</span></p>
     </aside>

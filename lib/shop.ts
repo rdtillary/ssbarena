@@ -105,13 +105,13 @@ export const countLines = (lines: CartLine[]) => lines.reduce((n, l) => n + l.qt
 export const DEFAULT_DELIVERY_INR = 50;
 const grams = (size: Size) => (size === '2XL' ? 260 : 240);
 
-/** The charge varies from ₹47 to ₹55 per 500 g. It hangs on the PIN code, so a buyer sees and pays the same amount every time. */
-export const DELIVERY_RANGE = { min: 47, max: 55 };
-export function deliveryRate(pincode: string) {
-  let h = 7;
-  for (const c of pincode) h = (h * 31 + c.charCodeAt(0)) % 1_000_003;
-  return DELIVERY_RANGE.min + (h % (DELIVERY_RANGE.max - DELIVERY_RANGE.min + 1));
-}
+/**
+ * The charge per 500 g varies a little between buyers. Each device gets one rate and keeps it,
+ * so a buyer sees one fixed price from the bag to the payment.
+ */
+export const DELIVERY_RATE = { min: 47, max: 55 };
+export const isDeliveryRate = (n: unknown): n is number => Number.isInteger(n) && (n as number) >= DELIVERY_RATE.min && (n as number) <= DELIVERY_RATE.max;
+export const pickDeliveryRate = () => DELIVERY_RATE.min + Math.floor(Math.random() * (DELIVERY_RATE.max - DELIVERY_RATE.min + 1));
 
 export function deliveryInr(lines: CartLine[], per500g: number) {
   const weight = lines.reduce((n, l) => n + grams(l.size) * l.qty, 0);

@@ -3,14 +3,14 @@ import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getRazorpay } from '@/lib/razorpay-sub';
-import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, deliveryRate, subtotalInr } from '@/lib/shop';
+import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, isDeliveryRate, subtotalInr } from '@/lib/shop';
 import { SHOP_PRODUCT, canSell, itemsText, loadSettings, newOrderNo } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
 
 const UTM = ['utm_source', 'utm_medium', 'utm_campaign'];
 
-/** Starts a T-shirt order. The price and delivery are always worked out here, never taken from the browser. */
+/** Starts a T-shirt order. The price is worked out here. The browser only says which delivery rate this buyer was shown, and it must be a real one. */
 export async function POST(req: Request) {
   const body = await req.json().catch(() => ({}));
   const lines = cleanLines(body?.lines);
@@ -28,10 +28,11 @@ export async function POST(req: Request) {
   }
 
   const subtotal = subtotalInr(lines);
-  const delivery = deliveryInr(lines, deliveryRate(checked.ok.pincode));
+  const rate = body?.deliveryRate;
+  const delivery = isDeliveryRate(rate) ? deliveryInr(lines, rate) : NaN;
   const total = subtotal + delivery;
   // The total the buyer saw must be the total they pay.
-  if (Number(body?.total) !== total) {
+  if (!isDeliveryRate(rate) || Number(body?.total) !== total) {
     return NextResponse.json({ error: 'The total has changed. Please refresh the page and check it again.' }, { status: 409 });
   }
 

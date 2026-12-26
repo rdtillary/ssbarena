@@ -79,7 +79,7 @@ export default function AdminShopPage() {
               </label>
             ))}
           </div>
-          <p className="text-xs text-slate-400">Buyers pay ₹47 to ₹55 delivery per 500 g (up to two T-shirts), set by their PIN code. Qikink charges ₹50 by surface and about ₹64 by air, GST included.</p>
+          <p className="text-xs text-slate-400">Buyers pay ₹47 to ₹55 delivery per 500 g (up to two T-shirts), picked once for each buyer. Qikink charges ₹50 by surface and about ₹64 by air, GST included.</p>
           <div className="flex flex-wrap items-center gap-2">
             {(['sandbox', 'live'] as const).map((m) => (
               <button key={m} type="button" aria-pressed={form.mode === m} onClick={() => setForm({ ...form, mode: m })} className={form.mode === m ? 'rounded-lg bg-white px-3 py-2 text-xs font-black text-slate-950' : plain}>{m === 'live' ? 'Live (real orders)' : 'Sandbox (practice)'}</button>

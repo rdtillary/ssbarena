@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { utmNotes } from '@/lib/utm';
-import { MAX_PER_ORDER, TEE_PRICE_INR, checkAddress, deliveryInr, deliveryRate, getTee, inr, subtotalInr, teeImage } from '@/lib/shop';
+import { MAX_PER_ORDER, TEE_PRICE_INR, checkAddress, deliveryInr, getTee, inr, subtotalInr, teeImage } from '@/lib/shop';
 import { useBag } from './cart';
 import { Centre, PriceDetails, Steps, primary, useBagGate } from './ui';
 
@@ -21,7 +21,7 @@ const loadRazorpay = () =>
 
 /** The last page before paying: items, address, delivery and the full price. */
 export function PayStep() {
-  const { lines, count, ready, config, address, clear } = useBag();
+  const { lines, count, ready, config, address, clear, deliveryRate } = useBag();
   const router = useRouter();
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -39,7 +39,7 @@ export function PayStep() {
   if (gate) return gate;
   if (!to) return <Centre title="Delivery address"><p>Opening the address page…</p></Centre>;
 
-  const total = subtotalInr(lines) + deliveryInr(lines, deliveryRate(to.pincode));
+  const total = subtotalInr(lines) + deliveryInr(lines, deliveryRate);
   const tooMany = count > MAX_PER_ORDER;
 
   const pay = async () => {
@@ -51,7 +51,7 @@ export function PayStep() {
       const res = await fetch('/api/shop/order', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ lines, address: to, total, utm: utmNotes() }),
+        body: JSON.stringify({ lines, address: to, deliveryRate, total, utm: utmNotes() }),
       });
       const order = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(order.error || 'Could not start the payment. Please try again.');
@@ -107,7 +107,7 @@ export function PayStep() {
           </section>
         </div>
         <div className="mt-4 md:mt-0">
-          <PriceDetails pincode={to.pincode}>
+          <PriceDetails>
             <button type="button" onClick={pay} disabled={busy || tooMany || !config!.canBuy} className={`mt-5 ${primary}`}>
               {!config!.canBuy ? 'Orders open soon' : busy ? 'Opening payment…' : `Pay ${inr(total)}`}
             </button>
