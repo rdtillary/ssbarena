@@ -1,6 +1,7 @@
 // Server only. Builds one day's 15 Current Affairs cards + quiz with no human step:
-// read news feeds -> AI picks and writes the cards -> free-licence image per card -> save.
+// read news feeds -> AI picks and writes the cards -> hand-checked photo per card (lib/ca-photos.ts) -> save.
 import { askAI, extractJson } from '@/lib/olq-ai';
+import { pickCaPhotos } from '@/lib/ca-photos';
 import {
   CA_CARDS_PER_DAY,
   CA_CATEGORIES,
@@ -127,7 +128,7 @@ From the numbered news list, pick the ${CA_CARDS_PER_DAY} stories most useful fo
 - points: exactly 3 short lines (max 95 characters each): what happened, the key fact, and why it matters for India.
 - ssb_angle: ONE line (max 100 characters) on how to use it at SSB: a GD/lecturette point or a likely interview question. Start with "GD:", "Lecturette:" or "IO may ask:".
 - category: one of ${CA_CATEGORIES.join(', ')}.
-- image_query: 2-4 words naming a concrete, photographable subject for an encyclopedia image search (e.g. "INS Vikrant", "Agni-V missile", "ISRO PSLV", "Parliament of India"). No dates.
+- image_query: 2-4 words naming the main subject of the story, for choosing its photo (e.g. "Indian Navy submarine", "Agni-V missile", "ISRO satellite", "Parliament of India"). No dates, no names of people.
 - ref: the number of the story you used.
 
 Respond with ONLY JSON: {"cards":[{"ref":1,"category":"Defence","headline":"...","points":["...","...","..."],"ssb_angle":"...","image_query":"..."}]}`;
@@ -158,68 +159,6 @@ async function askJson(system: string, user: string, tries = 3, onFail?: (note: 
     }
   }
   throw last;
-}
-
-type Img = { url: string; credit: string; link: string };
-
-async function wikiImage(query: string, used: Set<string>): Promise<Img | null> {
-  if (!query) return null;
-  try {
-    // Lead images of matching Wikipedia articles; pilicense=free keeps only freely licensed files.
-    const api =
-      'https://en.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=5&prop=pageimages&piprop=thumbnail|name&pithumbsize=900&pilicense=free&gsrsearch=' +
-      encodeURIComponent(query);
-    const data = JSON.parse(await fetchText(api, 8000));
-    const pages = Object.values<any>(data?.query?.pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
-    for (const p of pages) {
-      const url = p?.thumbnail?.source;
-      if (!url || used.has(url) || /\.svg/i.test(p.pageimage || '') || /logo|flag|emblem|seal/i.test(p.pageimage || '')) continue;
-      used.add(url);
-      return { url, credit: 'Wikimedia Commons', link: `https://en.wikipedia.org/wiki/File:${encodeURIComponent(p.pageimage)}` };
-    }
-  } catch (err) {
-    console.error('CA wiki image failed', query, String(err));
-  }
-  return null;
-}
-
-async function commonsImage(query: string, used: Set<string>): Promise<Img | null> {
-  if (!query) return null;
-  try {
-    const api =
-      'https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=6&prop=imageinfo&iiprop=url|mime&iiurlwidth=900&gsrsearch=' +
-      encodeURIComponent(`${query} filetype:bitmap`);
-    const data = JSON.parse(await fetchText(api, 8000));
-    const pages = Object.values<any>(data?.query?.pages || {}).sort((a, b) => (a.index || 0) - (b.index || 0));
-    for (const p of pages) {
-      const info = p?.imageinfo?.[0];
-      const url = info?.thumburl;
-      if (!url || used.has(url) || !/jpe?g|png|webp/i.test(info?.mime || '')) continue;
-      used.add(url);
-      return { url, credit: 'Wikimedia Commons', link: info.descriptionurl };
-    }
-  } catch (err) {
-    console.error('CA commons image failed', query, String(err));
-  }
-  return null;
-}
-
-const CATEGORY_IMAGE_QUERY: Record<string, string> = {
-  Defence: 'Indian Army soldiers',
-  National: 'Parliament of India',
-  International: 'Ministry of External Affairs India',
-  'Sci-Tech': 'ISRO rocket launch',
-  Economy: 'Reserve Bank of India',
-  'Sports & Awards': 'India national sports',
-};
-
-async function findImage(query: string, category: string, used: Set<string>): Promise<Img | null> {
-  return (
-    (await wikiImage(query, used)) ||
-    (await commonsImage(query, used)) ||
-    (await wikiImage(query.split(' ').slice(0, 2).join(' '), used)) ||
-    (await commonsImage(CATEGORY_IMAGE_QUERY[category] || '', used))
-  );
 }
 
 export type GenerateResult = { day: string; status: string; cards?: number; message?: string };
@@ -286,16 +225,11 @@ export async function generateCaDay(admin: any, day = istDay(), force = false): 
     // Defence first, then the rest in the AI's order.
     picked.sort((a, b) => Number(b.category === 'Defence') - Number(a.category === 'Defence'));
 
-    await step(`finding images for ${picked.length} cards`);
-    const usedImages = new Set<string>();
-    const imgs: (Img | null)[] = new Array(picked.length).fill(null);
-    // 3 at a time: quick, and gentle on Wikimedia.
-    for (let i = 0; i < picked.length; i += 3) {
-      const part = await Promise.all(
-        picked.slice(i, i + 3).map((p) => findImage(p.image_query || p.headline, p.category, usedImages).catch(() => null))
-      );
-      part.forEach((img, k) => (imgs[i + k] = img));
-    }
+    await step(`choosing photos for ${picked.length} cards`);
+    // Only hand-checked photos (lib/ca-photos.ts), never a live image search.
+    const weekAgo = istDay(istTime(day, 12).getTime() - 6 * 24 * 3600_000);
+    const { data: shown } = await admin.from('ca_items').select('image_url').gte('day', weekAgo).lt('day', day);
+    const imgs = pickCaPhotos(picked, (shown || []).map((r: any) => r.image_url).filter(Boolean));
     const rows: any[] = [];
     for (let i = 0; i < picked.length; i++) {
       const p = picked[i];
