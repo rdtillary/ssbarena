@@ -78,11 +78,8 @@ export default function AdminShopPage() {
                 <input value={form.skus[z] || ''} onChange={(e) => setForm({ ...form, skus: { ...form.skus, [z]: e.target.value } })} autoCapitalize="off" autoCorrect="off" spellCheck={false} className={input} />
               </label>
             ))}
-            <label className="text-xs font-bold text-slate-400">Delivery per 500 g (₹)
-              <input inputMode="numeric" value={form.delivery_inr} onChange={(e) => setForm({ ...form, delivery_inr: Number(e.target.value.replace(/\D/g, '')) })} className={input} />
-            </label>
           </div>
-          <p className="text-xs text-slate-400">500 g is up to two T-shirts. Qikink charges ₹50 by surface and about ₹64 by air, GST included.</p>
+          <p className="text-xs text-slate-400">Buyers pay ₹47 to ₹55 delivery per 500 g (up to two T-shirts), set by their PIN code. Qikink charges ₹50 by surface and about ₹64 by air, GST included.</p>
           <div className="flex flex-wrap items-center gap-2">
             {(['sandbox', 'live'] as const).map((m) => (
               <button key={m} type="button" aria-pressed={form.mode === m} onClick={() => setForm({ ...form, mode: m })} className={form.mode === m ? 'rounded-lg bg-white px-3 py-2 text-xs font-black text-slate-950' : plain}>{m === 'live' ? 'Live (real orders)' : 'Sandbox (practice)'}</button>

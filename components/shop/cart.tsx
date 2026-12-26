@@ -1,7 +1,7 @@
 'use client';
 
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
-import { DEFAULT_DELIVERY_INR, EMPTY_ADDRESS, cleanLines, countLines, type Address, type CartLine, type Size } from '@/lib/shop';
+import { EMPTY_ADDRESS, cleanLines, countLines, type Address, type CartLine, type Size } from '@/lib/shop';
 
 const KEY = 'ssb_shop_bag';
 const ADDRESS_KEY = 'ssb_shop_address';
@@ -14,7 +14,6 @@ interface ShopConfig {
   canLook: boolean;
   /** Qikink is live. Before that, paid orders wait for the first print day. */
   printing: boolean;
-  deliveryInr: number;
 }
 
 interface Bag {
@@ -69,7 +68,7 @@ export function BagProvider({ children }: { children: React.ReactNode }) {
     fetch('/api/shop/config', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setConfig)
-      .catch(() => setConfig({ canBuy: false, preview: false, canLook: false, printing: true, deliveryInr: DEFAULT_DELIVERY_INR }));
+      .catch(() => setConfig({ canBuy: false, preview: false, canLook: false, printing: true }));
     return () => window.removeEventListener('storage', sync);
   }, []);
 

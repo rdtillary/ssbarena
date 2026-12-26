@@ -3,7 +3,7 @@ import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getRazorpay } from '@/lib/razorpay-sub';
-import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, subtotalInr } from '@/lib/shop';
+import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, deliveryRate, subtotalInr } from '@/lib/shop';
 import { SHOP_PRODUCT, canSell, itemsText, loadSettings, newOrderNo } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
@@ -28,7 +28,7 @@ export async function POST(req: Request) {
   }
 
   const subtotal = subtotalInr(lines);
-  const delivery = deliveryInr(lines, settings.delivery_inr);
+  const delivery = deliveryInr(lines, deliveryRate(checked.ok.pincode));
   const total = subtotal + delivery;
   // The total the buyer saw must be the total they pay.
   if (Number(body?.total) !== total) {

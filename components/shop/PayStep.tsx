@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { utmNotes } from '@/lib/utm';
-import { MAX_PER_ORDER, TEE_PRICE_INR, checkAddress, deliveryInr, getTee, inr, subtotalInr, teeImage } from '@/lib/shop';
+import { MAX_PER_ORDER, TEE_PRICE_INR, checkAddress, deliveryInr, deliveryRate, getTee, inr, subtotalInr, teeImage } from '@/lib/shop';
 import { useBag } from './cart';
 import { Centre, PriceDetails, Steps, primary, useBagGate } from './ui';
 
@@ -39,7 +39,7 @@ export function PayStep() {
   if (gate) return gate;
   if (!to) return <Centre title="Delivery address"><p>Opening the address page…</p></Centre>;
 
-  const total = subtotalInr(lines) + deliveryInr(lines, config!.deliveryInr);
+  const total = subtotalInr(lines) + deliveryInr(lines, deliveryRate(to.pincode));
   const tooMany = count > MAX_PER_ORDER;
 
   const pay = async () => {
@@ -107,7 +107,7 @@ export function PayStep() {
           </section>
         </div>
         <div className="mt-4 md:mt-0">
-          <PriceDetails>
+          <PriceDetails pincode={to.pincode}>
             <button type="button" onClick={pay} disabled={busy || tooMany || !config!.canBuy} className={`mt-5 ${primary}`}>
               {!config!.canBuy ? 'Orders open soon' : busy ? 'Opening payment…' : `Pay ${inr(total)}`}
             </button>
