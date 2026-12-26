@@ -2,12 +2,13 @@
 
 import { isPhoneLogin } from '@/lib/login-id';
 import React, { useEffect, useState } from 'react';
-import { X, CheckCircle2, ShieldCheck, Sparkles } from 'lucide-react';
+import { X, CheckCircle2, Gift, ShieldCheck, Sparkles } from 'lucide-react';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { useBrand } from '@/components/institute/BrandProvider';
 import { expiredMessage } from '@/lib/institute';
+import { giftOffer, useGift } from '@/components/shop/useGift';
 import { utmNotes } from '@/lib/utm';
 import { AUTOPAY_CLOSED, clearAutopayTry, markAutopayTry } from '@/lib/autopay-try';
 
@@ -45,6 +46,7 @@ export function ProCheckoutModal({
   initialPlan = 'monthly',
 }: Props) {
   const { membership } = useBrand();
+  const giftLeft = useGift()?.left || 0;
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
@@ -243,6 +245,11 @@ export function ProCheckoutModal({
               body: JSON.stringify(response),
             });
             if (verifyRes.ok) {
+              const done = await verifyRes.json().catch(() => null);
+              if (done?.freeShirt) {
+                window.location.href = '/shop/gift';
+                return;
+              }
               onSuccess();
               onClose();
             } else {
@@ -346,6 +353,7 @@ export function ProCheckoutModal({
               >
                 <span className="block text-2xl font-black text-amber-400">₹{o.price}</span>
                 <span className="block text-slate-400 text-xs mt-1">{o.note}</span>
+                {o.id === 'lifetime' && giftLeft > 0 && <span className="block text-emerald-400 text-xs font-bold mt-1">+ free T-shirt</span>}
               </button>
             ))}
           </div>
@@ -374,6 +382,12 @@ export function ProCheckoutModal({
           </li>
           {!isLifetime && (showManage || lifetimeSelected) && (
             <>
+              {giftLeft > 0 && (
+                <li className="flex items-center gap-2 font-bold text-emerald-400">
+                  <Gift className="w-4 h-4 shrink-0" />
+                  {giftOffer(giftLeft)}, delivery included
+                </li>
+              )}
               <li className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
                 Lifetime: recommended-candidate mentor till you become an officer

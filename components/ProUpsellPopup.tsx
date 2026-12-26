@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { X, Sparkles } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
+import { useGift } from '@/components/shop/useGift';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { AuthModal } from '@/components/AuthModal';
 
@@ -31,6 +32,7 @@ function UpsellPopup({ show }: { show: boolean }) {
   const [supabase] = useState(() => createClient());
   const [user, setUser] = useState<any>(null);
   const { membership: { institute } } = useBrand();
+  const giftLeft = useGift()?.left || 0;
   const [isPro, setIsPro] = useState<boolean | null>(null);
   const [proUntil, setProUntil] = useState<string | null>(null);
   const [dismissed, setDismissed] = useState(false);
@@ -103,7 +105,7 @@ function UpsellPopup({ show }: { show: boolean }) {
               className="mt-2 w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm transition"
             >
               Everything, forever: ₹{LIFETIME_PRICE_INR} once
-              <span className="block text-xs font-medium text-slate-400">Includes every exam capsule</span>
+              <span className="block text-xs font-medium text-slate-400">Includes every exam capsule{giftLeft > 0 ? ' + a free T-shirt' : ''}</span>
             </button>
             <button
               onClick={() => setDismissed(true)}

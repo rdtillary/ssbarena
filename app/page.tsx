@@ -51,6 +51,7 @@ import { MyGuideCard } from '@/components/nda2-guide/MyGuideCard';
 import { ChestHero } from '@/components/chest/ChestHero';
 import { MiniPacksSection } from '@/components/MiniPacks';
 import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
+import { GiftCard } from '@/components/home/GiftCard';
 import { StoreBanner } from '@/components/home/StoreBanner';
 import { mediaUrl } from '@/lib/media';
 
@@ -410,6 +411,7 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
+            {user && !institute && <GiftCard />}
             {!institute && <StoreBanner />}
             {institute && (
               <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">

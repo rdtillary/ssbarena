@@ -1,7 +1,8 @@
 'use client';
 
 import React from 'react';
-import { Check, Crown, Mic, GraduationCap, Sparkles } from 'lucide-react';
+import { Check, Crown, Gift, Mic, GraduationCap, Sparkles } from 'lucide-react';
+import { giftOffer, useGift } from '@/components/shop/useGift';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR, CAPSULE_FROM_PRICE_INR } from '@/lib/pricing';
 
 interface Props {
@@ -24,6 +25,7 @@ type Plan = {
 
 /** Three plans side by side. Shown on the home page to users without Pro. */
 export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
+  const giftLeft = useGift()?.left || 0;
   const plans: Plan[] = [
     {
       key: 'ssb',
@@ -109,6 +111,11 @@ export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
               <span className="text-3xl font-black text-white">{p.price}</span>
               <span className="text-sm text-slate-400">{p.per}</span>
             </p>
+            {p.key === 'lifetime' && giftLeft > 0 && (
+              <p className="mt-3 flex items-center gap-2 rounded-lg bg-emerald-500/10 px-3 py-2 text-sm font-bold text-emerald-300">
+                <Gift className="w-4 h-4 shrink-0" /> {giftOffer(giftLeft)}
+              </p>
+            )}
             <ul className="mt-4 space-y-2 flex-1">
               {p.points.map((pt) => (
                 <li key={pt} className="flex gap-2 text-sm text-slate-300">

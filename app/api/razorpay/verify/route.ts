@@ -5,6 +5,7 @@ import { createAdminSupabase } from '@/lib/supabase/admin';
 import { grantLifetime, grantProPeriod } from '@/lib/pro';
 import { grantExam } from '@/lib/exam-server';
 import { grantPack } from '@/lib/pack-server';
+import { giftOf } from '@/lib/shop-gift';
 import { recordCommission } from '@/lib/referral';
 
 export async function POST(req: Request) {
@@ -72,6 +73,8 @@ export async function POST(req: Request) {
   if (order.plan === 'lifetime') {
     await grantLifetime(admin, auth.user.id, razorpay_order_id);
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);
+    const gift = await giftOf(admin, auth.user.id).catch(() => null);
+    return NextResponse.json({ success: true, freeShirt: gift?.status === 'created' });
   } else if (order.plan?.startsWith('exam:')) {
     await grantExam(admin, auth.user.id, razorpay_order_id, order.plan.slice(5));
     await recordCommission(admin, auth.user.id, razorpay_payment_id, order.amount_paise);

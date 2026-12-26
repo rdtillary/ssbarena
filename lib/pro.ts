@@ -1,5 +1,6 @@
 import { PRO_PERIOD_DAYS } from '@/lib/pricing';
 import { getRazorpay } from '@/lib/razorpay-sub';
+import { reserveGift } from '@/lib/shop-gift';
 
 const DAY = 24 * 60 * 60 * 1000;
 // Small cushion so access never lapses a day before the next monthly charge lands.
@@ -57,6 +58,9 @@ export async function grantLifetime(admin: any, userId: string, orderId: string)
     .update({ is_pro: true, pro_expires_at: null, lifetime_pass_at: new Date().toISOString() })
     .eq('id', userId);
   if (error) throw new Error(error.message);
+
+  // The free T-shirt must never hold up the pass itself; the claim page tries again.
+  await reserveGift(admin, userId, orderId).catch((e) => console.error('Could not keep the free T-shirt', orderId, e?.message));
 
   const { data: subs } = await admin
     .from('subscriptions')

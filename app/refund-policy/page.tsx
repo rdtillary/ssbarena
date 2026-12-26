@@ -38,6 +38,10 @@ export default function RefundPolicyPage() {
           changed your mind. Please check the size chart before you pay.
         </p>
         <p>
+          The free T-shirt offer is for the next 10 people who buy the ₹{LIFETIME_PRICE_INR} Lifetime Pass from 26 December
+          2026, one per person, with free delivery. It cannot be exchanged for money.
+        </p>
+        <p>
           To cancel, write to us from your order page before printing starts and we will refund you in full. If a parcel is
           lost by the courier, we will send another or refund you in full. Refunds go to your original payment method
           within 5 to 7 working days.

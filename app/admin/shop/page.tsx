@@ -101,7 +101,7 @@ export default function AdminShopPage() {
         {d.orders.map((o) => (
           <article key={o.order_no} className={box}>
             <div className="flex flex-wrap justify-between gap-2">
-              <p className="font-black text-white"><span className="select-all">{o.order_no.toUpperCase()}</span> · {inr(o.total_inr)}</p>
+              <p className="font-black text-white"><span className="select-all">{o.order_no.toUpperCase()}</span> · {o.total_inr ? inr(o.total_inr) : 'Free with Lifetime'}</p>
               <p className="font-bold text-amber-400">{stageOf(o)}{o.qikink_status ? ` · Qikink: ${o.qikink_status}` : ''}</p>
             </div>
             <p>{o.items.map((i) => `${i.qty} × ${getTee(i.slug)?.name || i.slug} (${i.size})`).join(', ')}</p>

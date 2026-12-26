@@ -6,7 +6,7 @@ import { getTee, inr, teeImage, TEE_PRICE_INR, type CartLine, type Stage } from 
 
 export const STAGE_TEXT: Record<Stage, { title: string; body: string }> = {
   unpaid: { title: 'Payment not confirmed yet', body: 'If you have paid, this updates by itself within a few minutes. You do not need to pay again.' },
-  confirmed: { title: 'Order confirmed', body: 'We have your payment. Your order goes to the printer next.' },
+  confirmed: { title: 'Order confirmed', body: 'We have your order. It goes to the printer next.' },
   printing: { title: 'Being printed', body: 'Your order is at the printer. This usually takes 2 to 3 days.' },
   shipped: { title: 'On the way', body: 'The courier has your parcel.' },
   delivered: { title: 'Delivered', body: 'Something wrong with it? Tell us within 5 days, and keep the packaging and an opening video if you made one.' },
@@ -91,12 +91,12 @@ export function OrderView({ orderNo }: { orderNo: string }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={teeImage(l.slug, 'front', true)} alt="" width={600} height={600} className="h-16 w-16 rounded-md object-cover" />
             <div className="flex-1"><p className="font-bold text-neutral-950">{getTee(l.slug)?.name || l.slug}</p><p className="text-neutral-600">Size {l.size}, quantity {l.qty}</p></div>
-            <p>{inr(l.qty * TEE_PRICE_INR)}</p>
+            <p>{o.total ? inr(l.qty * TEE_PRICE_INR) : 'Free'}</p>
           </li>
         ))}
       </ul>
       <dl className="mt-4 space-y-1.5">
-        <div className="flex justify-between"><dt>Delivery</dt><dd>{inr(o.delivery)}</dd></div>
+        <div className="flex justify-between"><dt>Delivery</dt><dd>{o.total ? inr(o.delivery) : 'Free'}</dd></div>
         <div className="flex justify-between text-base font-black text-neutral-950"><dt>Total</dt><dd>{inr(o.total)}</dd></div>
       </dl>
       <h2 className="mt-6 font-bold text-neutral-950">Delivering to</h2>

@@ -116,6 +116,9 @@ async function alert(admin: any, key: string, title: string, lines: string[]) {
   await admin.from('telegram_outbox').upsert({ key: `shop:${key}`, kind: 'failure', body }, { onConflict: 'key', ignoreDuplicates: true });
 }
 
+export const alertGift = (admin: any, o: ShopOrder) =>
+  alert(admin, `gift:${o.order_no}`, 'Free Lifetime T-shirt claimed', [`Order ${o.order_no.toUpperCase()}`, itemsText(o.items), `Printing and delivery come from your Qikink credits. See ${SITE_URL}/admin/shop`]);
+
 export const alertHelp = (admin: any, o: ShopOrder, message: string) =>
   alert(admin, `help:${o.order_no}:${Date.now()}`, 'T-shirt buyer needs help', [`Order ${o.order_no.toUpperCase()}`, message.slice(0, 500), `Reply from ${SITE_URL}/admin/shop`]);
 
@@ -325,6 +328,7 @@ async function findMissedPayments(admin: any) {
     .from('shop_orders')
     .select('order_no, razorpay_order_id')
     .eq('status', 'created')
+    .gt('total_inr', 0) // free shirts have no payment to look for
     .gt('created_at', new Date(Date.now() - 120 * MIN).toISOString())
     .lt('created_at', new Date(Date.now() - 5 * MIN).toISOString())
     .limit(20);
@@ -356,7 +360,7 @@ export async function shopTick() {
     for (const w of waiting || []) await sendToQikink(admin, w.order_no);
     await readStatuses(admin, settings.mode);
     // Addresses from checkouts that were never paid are not kept.
-    await admin.from('shop_orders').delete().eq('status', 'created').lt('created_at', new Date(Date.now() - 30 * 24 * 60 * MIN).toISOString());
+    await admin.from('shop_orders').delete().eq('status', 'created').gt('total_inr', 0).lt('created_at', new Date(Date.now() - 30 * 24 * 60 * MIN).toISOString());
   } catch (e: any) {
     console.error('Shop job failed', e?.message || e);
   } finally {
