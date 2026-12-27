@@ -329,7 +329,7 @@ async function trpilot(c: Ctx) {
   if (last && c.now - last > 3 * HOUR && !j.automationPaused) {
     alerts.push({ key: `trcron:${j.cronStatus.lastRunAt}`, kind: 'failure', body: `⚠️ <b>TR Pilot's automatic run has stopped</b>\nLast run: ${istTime(last)}. Until it runs again, reels are not posted or cleaned up by themselves.` });
   }
-  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now), ...deleteToday(j, c.now)], false);
+  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now), ...(await missedLalit(j, c.now)), ...deleteToday(j, c.now)], false);
   await add(c, 'reel_hits', risingReels(reels));
 }
 
@@ -393,6 +393,17 @@ export function missedSlots(j: any, now: number): Ev[] {
       ? []
       : [{ key: `slot:${day}:${i}`, kind: 'failure', body: `⏰ <b>The ${clock(t)} reel did not post</b>\nTR Pilot has put ${done} of ${slots.length} reels on your main profile today.${last ? `\nTR Pilot last ran: ${istTime(last)}` : ''}` }]
   );
+}
+
+const LALIT = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/claude/project-thread-lnb5nw/lalit/schedule.json';
+
+/** "Lalit ki SSB" is due at 11 AM on the days in its own plan. TR Pilot tries once more in the afternoon, so say it only after that. */
+export async function missedLalit(j: any, now: number, plan: () => Promise<any> = () => getJson(LALIT)): Promise<Ev[]> {
+  const day = istDay(now);
+  if (now < istStart(day) + 18.5 * HOUR || !(j.reels || []).length) return [];
+  if (j.reels.some((r: any) => r.destination === 'main' && /\blalit\b/i.test(r.title) && r.publishedAt && istDay(new Date(r.publishedAt).getTime()) === day)) return [];
+  const today = (await plan().catch(() => null))?.[day];
+  return today ? [{ key: `nolalit:${day}`, kind: 'failure', body: `⏰ <b>The 11 AM Lalit reel did not post</b>\n${esc(today.title)}` }] : [];
 }
 
 // ---------------------------------------------------------------- collaborations
