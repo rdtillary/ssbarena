@@ -708,9 +708,9 @@ export default function HomePage() {
                       </Link>
                     )}
 
-                    {user && att.id && att.attempt_type === 'SRT' && ((att as any).payload_mode ?? (att as any).payload?.mode) === 'type' && (
+                    {user && att.id && (att.attempt_type === 'SRT' || att.attempt_type === 'WAT') && ((att as any).payload_mode ?? (att as any).payload?.mode) === 'type' && (
                       <Link
-                        href={`/srt/report/${att.id}`}
+                        href={`/${att.attempt_type.toLowerCase()}/report/${att.id}`}
                         className="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black"
                       >
                         <Sparkles className="w-3.5 h-3.5" /> View AI Psychologist Feedback

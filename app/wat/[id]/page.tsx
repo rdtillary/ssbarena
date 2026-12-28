@@ -8,6 +8,8 @@ import { ProUpsellMarker } from '@/components/ProUpsellPopup';
 import { createClient } from '@/lib/supabase/client';
 import { getWatSet, WAT_SECONDS, WAT_SETS } from '@/lib/wat-words';
 import { GATE_CSS } from '@/components/gate-styles';
+import { SRT_CSS } from '@/components/srt-styles';
+import WatAiReport from '@/components/WatAiReport';
 
 type Mode = 'type' | 'write';
 type Phase = 'mode' | 'ready' | 'run' | 'done';
@@ -50,6 +52,7 @@ export default function WatPage() {
   const [text, setText] = useState('');
   const [answers, setAnswers] = useState<string[]>([]);
   const [saved, setSaved] = useState('');
+  const [attemptId, setAttemptId] = useState<string | null>(null);
   const taRef = useRef<HTMLTextAreaElement | null>(null);
 
   useEffect(() => {
@@ -105,8 +108,12 @@ export default function WatPage() {
     const answered = mode === 'type' ? responses.filter((r) => r.sentence).length : total;
     try {
       const { data: auth } = await supabase.auth.getUser();
-      if (!auth?.user || !set) return;
-      const { error } = await supabase.from('user_attempts').insert({
+      if (!set) return;
+      if (!auth?.user) {
+        if (mode === 'type') setSaved('Sign in to save this attempt and get AI psychologist feedback.');
+        return;
+      }
+      const { data: row, error } = await supabase.from('user_attempts').insert({
         user_id: auth.user.id,
         attempt_type: 'WAT',
         scenario_id: set.id,
@@ -116,7 +123,8 @@ export default function WatPage() {
         total_score: answered,
         max_score: total,
         payload: { mode, responses },
-      });
+      }).select('id').single();
+      if (!error && row?.id && mode === 'type' && answered > 0) setAttemptId(row.id);
       setSaved(error ? 'Could not save this attempt.' : 'Saved to your Vault.');
     } catch {
       setSaved('Could not save this attempt.');
@@ -150,11 +158,12 @@ export default function WatPage() {
     setAnswers([]);
     setText('');
     setSaved('');
+    setAttemptId(null);
   };
 
   const shell = (children: React.ReactNode) => (
     <div className="gt-root">
-      <style>{GATE_CSS + WAT_CSS}</style>
+      <style>{GATE_CSS + WAT_CSS + SRT_CSS}</style>
       <div className="gt-grain" />
       <div className="gt-orb" style={{ width: 380, height: 380, left: '-10%', top: '2%', background: '#f59e0b' }} />
       <div className="gt-orb" style={{ width: 340, height: 340, right: '-8%', bottom: '0%', background: '#6366f1', animationDelay: '-7s' }} />
@@ -218,7 +227,7 @@ export default function WatPage() {
             <button type="button" className="wt-mode" style={{ animationDelay: '160ms' }} onClick={() => { setMode('type'); setPhase('ready'); }}>
               <div className="wt-ico"><Keyboard className="h-6 w-6" /></div>
               <h3>Type</h3>
-              <p>Type each sentence inside the app and press Next. No timer — take the time you need.</p>
+              <p>Type each sentence inside the app and press Next. No timer. You get AI psychologist feedback on every sentence.</p>
             </button>
             <button type="button" className="wt-mode" style={{ animationDelay: '240ms' }} onClick={() => { setMode('write'); setPhase('ready'); }}>
               <div className="wt-ico"><PenTool className="h-6 w-6" /></div>
@@ -334,6 +343,9 @@ export default function WatPage() {
         </h1>
         {saved && <p className="mt-2 text-xs text-slate-400">{saved}</p>}
 
+        {attemptId ? (
+          <div className="sr"><WatAiReport attemptId={attemptId} /></div>
+        ) : (
         <div className="mt-6 space-y-2.5">
           {words.map((w, i) => (
             <div key={i} className="wt-row">
@@ -349,6 +361,7 @@ export default function WatPage() {
             </div>
           ))}
         </div>
+        )}
 
         <div className="mt-8 flex flex-wrap gap-3">
           <button className="gt-ghost !w-auto px-6 inline-flex items-center gap-2" onClick={restart}>
