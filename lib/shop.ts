@@ -1,6 +1,13 @@
 // The T-shirt shop: products, sizes and delivery maths. Safe to import in the browser.
 // The server (lib/shop-server.ts) always works the price out again from this file.
 
+/**
+ * The whole store in one switch. Off since 28 Dec 2026: no tab, banners, free T-shirt offer or policy text,
+ * /shop goes to home and nothing can be ordered. Orders and /admin/shop stay. Set to true to bring it all back
+ * (first move GIFT_START in lib/shop-gift.ts, or Lifetime buyers from the time in between get a free shirt too).
+ */
+export const SHOP_LIVE: boolean = false;
+
 export const TEE_PRICE_INR = 499;
 export const MAX_PER_ORDER = 10;
 

@@ -1,3 +1,4 @@
+import { SHOP_LIVE } from '@/lib/shop';
 import type { ShopOrder } from '@/lib/shop-server';
 
 /**
@@ -12,6 +13,7 @@ const GIFT_START = '2026-12-26T08:50:00Z';
 const slot = (n: number) => `ssbfreetee${String(n).padStart(2, '0')}`;
 
 export async function giftsLeft(admin: any): Promise<number> {
+  if (!SHOP_LIVE) return 0;
   const { data, error } = await admin.from('shop_orders').select('order_no').eq('total_inr', 0).limit(GIFT_COUNT);
   return error ? 0 : GIFT_COUNT - data.length;
 }
@@ -23,6 +25,7 @@ export async function giftOf(admin: any, userId: string): Promise<ShopOrder | nu
 
 /** Keeps a free shirt for this Lifetime purchase if one is left. Safe to call again. */
 export async function reserveGift(admin: any, userId: string, passOrderId: string): Promise<boolean> {
+  if (!SHOP_LIVE) return false;
   const { data: pass } = await admin.from('payment_orders').select('plan, status, created_at, user_id').eq('razorpay_order_id', passOrderId).maybeSingle();
   if (!pass || pass.plan !== 'lifetime' || pass.status !== 'paid' || pass.user_id !== userId || new Date(pass.created_at) < new Date(GIFT_START)) return false;
   for (let n = 1; n <= GIFT_COUNT; n++) {

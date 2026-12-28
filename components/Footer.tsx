@@ -1,5 +1,6 @@
 'use client';
 
+import { SHOP_LIVE } from '@/lib/shop';
 import Link from 'next/link';
 import { GovDisclaimer } from '@/components/GovDisclaimer';
 import { useBrand } from '@/components/institute/BrandProvider';
@@ -29,7 +30,7 @@ export function Footer() {
           <Link href="/nda-exam-2027" className="hover:text-amber-400">NDA 2027</Link>
           <Link href="/cds-exam-2027" className="hover:text-amber-400">CDS 2027</Link>
           <Link href="/ssb-centres" className="hover:text-amber-400">SSB centres</Link>
-          <Link href="/shop" className="hover:text-amber-400">Shop</Link>
+          {SHOP_LIVE && <Link href="/shop" className="hover:text-amber-400">Shop</Link>}
           <Link href="/pricing" className="hover:text-amber-400">Pricing</Link>
           <Link href="/terms" className="hover:text-amber-400">Terms</Link>
           <Link href="/privacy" className="hover:text-amber-400">Privacy</Link>

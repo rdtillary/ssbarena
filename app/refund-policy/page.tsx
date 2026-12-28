@@ -1,4 +1,5 @@
 import { GovDisclaimer } from '@/components/GovDisclaimer';
+import { SHOP_LIVE } from '@/lib/shop';
 import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
 
 export default function RefundPolicyPage() {
@@ -23,7 +24,7 @@ export default function RefundPolicyPage() {
         activate within 24 hours, email us with your Razorpay Payment ID within 48 hours for a
         full refund to your original payment method within 5–7 business days.
       </p>
-      <section id="tshirts" className="scroll-mt-20 space-y-4 border-t border-slate-800 pt-6">
+      {SHOP_LIVE && <section id="tshirts" className="scroll-mt-20 space-y-4 border-t border-slate-800 pt-6">
         <h2 className="text-lg font-black text-white">T-shirts from the shop</h2>
         <p>
           Every T-shirt is printed after you order it, and usually reaches you 5 to 7 days after the order. Some remote areas served by India Post can take up to 15 working days.
@@ -46,7 +47,7 @@ export default function RefundPolicyPage() {
           lost by the courier, we will send another or refund you in full. Refunds go to your original payment method
           within 5 to 7 working days.
         </p>
-      </section>
+      </section>}
           <GovDisclaimer className="pt-4 border-t border-slate-800" />
 </main>
   );

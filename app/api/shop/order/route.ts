@@ -3,7 +3,7 @@ import { createLiveAdminSupabase } from '@/lib/supabase/admin';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { verifyAdmin } from '@/lib/admin-auth';
 import { getRazorpay } from '@/lib/razorpay-sub';
-import { MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, isDeliveryRate, subtotalInr } from '@/lib/shop';
+import { SHOP_LIVE, MAX_PER_ORDER, checkAddress, cleanLines, countLines, deliveryInr, isDeliveryRate, subtotalInr } from '@/lib/shop';
 import { SHOP_PRODUCT, canSell, itemsText, loadSettings, newOrderNo } from '@/lib/shop-server';
 
 export const runtime = 'nodejs';
@@ -12,6 +12,7 @@ const UTM = ['utm_source', 'utm_medium', 'utm_campaign'];
 
 /** Starts a T-shirt order. The price is worked out here. The browser only says which delivery rate this buyer was shown, and it must be a real one. */
 export async function POST(req: Request) {
+  if (!SHOP_LIVE) return NextResponse.json({ error: 'The store is closed right now.' }, { status: 503 });
   const body = await req.json().catch(() => ({}));
   const lines = cleanLines(body?.lines);
   if (!lines.length) return NextResponse.json({ error: 'Your bag is empty.' }, { status: 400 });

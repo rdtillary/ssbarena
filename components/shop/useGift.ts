@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { SHOP_LIVE } from '@/lib/shop';
 
 export type GiftInfo = { left: number; signedIn: boolean; gift: { claimed: boolean; orderNo?: string; key?: string } | null };
 
@@ -10,6 +11,7 @@ let shared: Promise<GiftInfo | null> | null = null;
 export function useGift() {
   const [info, setInfo] = useState<GiftInfo | null>(null);
   useEffect(() => {
+    if (!SHOP_LIVE) return;
     shared ||= fetch('/api/shop/gift', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     shared.then(setInfo);
   }, []);

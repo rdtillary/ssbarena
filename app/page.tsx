@@ -54,6 +54,7 @@ import { CurrentAffairsButton } from '@/components/home/CurrentAffairsButton';
 import { GiftCard } from '@/components/home/GiftCard';
 import { StoreBanner } from '@/components/home/StoreBanner';
 import { FreeTeeBanner } from '@/components/home/FreeTeeBanner';
+import { SHOP_LIVE } from '@/lib/shop';
 import { mediaUrl } from '@/lib/media';
 
 type Tab = 'home' | 'exam' | 'ssb' | 'packs';
@@ -331,6 +332,7 @@ export default function HomePage() {
 
   // Coaching students never see prices, so they get no Mini Packs or Shop tab.
   const tabs = TABS.filter((t) => t.id !== 'packs' || !institute);
+  const showShop = SHOP_LIVE && !institute;
 
   // Coaching students keep the hero slide; everyone else sees the recommended candidates.
   const slides = institute
@@ -357,7 +359,7 @@ export default function HomePage() {
                 {tab.label}
               </button>
             ))}
-            {!institute && (
+            {showShop && (
               <Link href="/shop" className="px-5 py-1.5 whitespace-nowrap rounded-lg text-xs font-bold uppercase tracking-wider transition text-slate-400 hover:text-white">
                 Shop
               </Link>
@@ -416,9 +418,10 @@ export default function HomePage() {
       <main className="max-w-5xl mx-auto px-4 pt-6 space-y-6">
         {activeTab === 'home' && (
           <>
-            {user && !institute && <GiftCard />}
-            {!institute && <StoreBanner />}
-            {loaded && direct && !(isPro && !proUntil) && <FreeTeeBanner onGetLifetime={() => openCheckout('lifetime')} />}
+            {!SHOP_LIVE && <CurrentAffairsButton />}
+            {SHOP_LIVE && user && !institute && <GiftCard />}
+            {SHOP_LIVE && !institute && <StoreBanner />}
+            {SHOP_LIVE && loaded && direct && !(isPro && !proUntil) && <FreeTeeBanner onGetLifetime={() => openCheckout('lifetime')} />}
             {institute && (
               <Link href="/institute" className="flex items-center justify-between gap-3 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-4">
                 <span className="text-sm font-black text-amber-400">Institute Study Material</span>
@@ -444,7 +447,7 @@ export default function HomePage() {
               />
             )}
             {loaded && <MyGuideCard signedIn={Boolean(user)} />}
-            <CurrentAffairsButton />
+            {SHOP_LIVE && <CurrentAffairsButton />}
             <section className="space-y-3">
               <h2 className="text-lg font-black text-white">SSB Drills</h2>
               {drillGrid}
@@ -732,7 +735,7 @@ export default function HomePage() {
       />
       {activeTab === 'home' && direct && <ContactCadetButton signedIn={Boolean(user)} onRequireAuth={() => setAuthOpen(true)} />}
 
-      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid h-14" style={{ gridTemplateColumns: `repeat(${tabs.length + (institute ? 0 : 1)}, minmax(0, 1fr))` }}>
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-slate-950/95 backdrop-blur border-t border-slate-800 grid h-14" style={{ gridTemplateColumns: `repeat(${tabs.length + (showShop ? 1 : 0)}, minmax(0, 1fr))` }}>
         {tabs.map((item) => {
           const Icon = item.icon;
           return (
@@ -748,7 +751,7 @@ export default function HomePage() {
             </button>
           );
         })}
-        {!institute && (
+        {showShop && (
           <Link href="/shop" className="flex flex-col items-center justify-center gap-0.5 text-[11px] font-bold text-slate-400">
             <Shirt className="w-5 h-5" />
             Shop
