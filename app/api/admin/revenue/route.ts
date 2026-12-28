@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { verifyAdmin } from '@/lib/admin-auth';
-import { countAutopay, liveAutopay, razorpayPayments } from '@/lib/autopay';
+import { autopayMonths, countAutopay, liveAutopay, razorpayPayments } from '@/lib/autopay';
 import { getSeries } from '@/lib/exams';
 import { NDA2_GUIDE_PRICE_INR, NDA2_GUIDE_PRODUCT } from '@/lib/nda2-guide';
 import { PRO_PRICE_INR } from '@/lib/pricing';
@@ -226,6 +226,7 @@ export async function GET(req: Request) {
     byCampaign,
     renewals: keep,
     activeAutopay: countAutopay(keep).renewing,
+    autopayMonths: autopayMonths(subs, subPays, keep),
     expectedNext30,
     recent: pays.slice(0, 100).map(({ user_id, ...p }) => ({ ...p, at: new Date(p.at).toISOString() })),
   });

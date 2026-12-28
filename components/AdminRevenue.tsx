@@ -21,6 +21,7 @@ type Data = {
   byCampaign: Row[];
   renewals: { email: string; status: string; state: string; checked: boolean; mandate: string | null; method: string | null; renews: boolean; next_charge: string | null; access_until: string | null; amount: number; paid_count: number; since: string }[];
   expectedNext30: number;
+  autopayMonths: { month: number; count: number }[];
   recent: { id: string; at: string; amount: number; product: string; email: string; source: string; medium: string; campaign: string }[];
 };
 
@@ -194,6 +195,8 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
         </Card>
       </div>
 
+      {d.autopayMonths?.length > 0 && <AutopayMonths months={d.autopayMonths} />}
+
       <Card
         title="Next autopay charges"
         hint={`₹${d.renewals[0]?.amount ?? 99}/month. Status and mandate are read live from Razorpay each time, so a mandate cancelled or paused in a UPI app shows here. Expected in the next 30 days: ${inr(d.expectedNext30)}.`}
@@ -240,19 +243,45 @@ export function AdminRevenue({ compact = false }: { compact?: boolean }) {
 
 /** One number: ₹99 autopay subscriptions that will really renew (live status + UPI/bank mandate). */
 export function ActiveAutopayTile() {
-  const [n, setN] = useState<number | null>(null);
+  const [d, setD] = useState<{ active: number; months: { month: number; count: number }[] } | null>(null);
   const [err, setErr] = useState(false);
   useEffect(() => {
     fetch('/api/admin/revenue', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((d) => setN(d.activeAutopay ?? 0))
+      .then((j) => setD({ active: j.activeAutopay ?? 0, months: j.autopayMonths || [] }))
       .catch(() => setErr(true));
   }, []);
   return (
-    <a href="/admin/revenue" className="block p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500">
-      <p className="text-[10px] font-bold uppercase text-slate-400">Active autopay</p>
-      <p className="text-3xl font-black text-emerald-400">{err ? '—' : n ?? '…'}</p>
-      <p className="text-[10px] text-slate-500">₹99/month, checked live with Razorpay (cancelled or paused mandates not counted)</p>
-    </a>
+    <div className="space-y-3">
+      <a href="/admin/revenue" className="block p-4 rounded-xl bg-slate-900 border border-slate-800 hover:border-amber-500">
+        <p className="text-[10px] font-bold uppercase text-slate-400">Active autopay</p>
+        <p className="text-3xl font-black text-emerald-400">{err ? '—' : d ? d.active : '…'}</p>
+        <p className="text-[10px] text-slate-500">₹99/month, checked live with Razorpay (cancelled or paused mandates not counted)</p>
+      </a>
+      {d && d.months.length > 0 && <AutopayMonths months={d.months} />}
+    </div>
+  );
+}
+
+const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'}`;
+
+/** People autopay has charged for their 1st, 2nd, 3rd… month. */
+export function AutopayMonths({ months }: { months: { month: number; count: number }[] }) {
+  return (
+    <div className="p-4 rounded-xl bg-slate-900 border border-slate-800">
+      <p className="text-xs font-bold text-white">Autopay charged, month by month</p>
+      <p className="text-[10px] text-slate-500 mb-3">How many people Razorpay has actually charged ₹99 for each month. Someone on their 3rd month counts in 1st, 2nd and 3rd.</p>
+      <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
+        {months.map((m) => (
+          <div key={m.month} className="p-3 rounded-lg bg-slate-950 border border-slate-800">
+            <p className="text-[10px] font-bold uppercase text-slate-400">{ordinal(m.month)} month</p>
+            <p className={`text-2xl font-black ${m.month === 1 ? 'text-white' : 'text-emerald-400'}`}>{m.count}</p>
+            {m.month > 1 && months[0].count > 0 && (
+              <p className="text-[10px] text-slate-500">{Math.round((m.count / months[0].count) * 100)}% of starters</p>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }

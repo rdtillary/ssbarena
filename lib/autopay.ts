@@ -42,7 +42,7 @@ async function inBatches<T, R>(items: T[], size: number, work: (item: T) => Prom
 }
 
 export type AutopayRow = {
-  email: string; status: string; state: string; checked: boolean; mandate: string | null; method: string | null; renews: boolean;
+  subscription_id: string; email: string; status: string; state: string; checked: boolean; mandate: string | null; method: string | null; renews: boolean;
   next_charge: string | null; access_until: string | null; amount: number; paid_count: number; since: string;
 };
 
@@ -91,6 +91,7 @@ export async function liveAutopay(subs: any[], subPays: any[], payments: any[], 
     else state = status === 'active' ? 'Active' : status;
     const renews = !cancelledHere && !mandateDead && ['active', 'authenticated', 'pending'].includes(status);
     return {
+      subscription_id: s.razorpay_subscription_id,
       email: label(s.user_id),
       status,
       state,
@@ -117,6 +118,20 @@ export function countAutopay(rows: AutopayRow[]) {
     stopped: rows.filter((r) => !r.renews).length,
     unchecked: rows.filter((r) => !r.checked).length,
   };
+}
+
+/**
+ * How many subscribers autopay has charged for month 1, month 2, month 3… (a person charged 3 times
+ * counts in months 1, 2 and 3). Counts every subscription ever, cancelled ones too, using the higher of
+ * our own charge records and Razorpay's live paid_count. A new month shows by itself once someone reaches it.
+ */
+export function autopayMonths(subs: any[], subPays: any[], rows: AutopayRow[]) {
+  const charges = new Map<string, number>();
+  subPays.forEach((p) => charges.set(p.razorpay_subscription_id, (charges.get(p.razorpay_subscription_id) || 0) + 1));
+  rows.forEach((r) => charges.set(r.subscription_id, Math.max(charges.get(r.subscription_id) || 0, r.paid_count || 0)));
+  const counts = subs.map((s) => charges.get(s.razorpay_subscription_id) || 0).filter((n) => n > 0);
+  const top = Math.max(2, ...counts);
+  return Array.from({ length: top }, (_, i) => ({ month: i + 1, count: counts.filter((n) => n >= i + 1).length }));
 }
 
 export async function loadAutopay(admin: any): Promise<AutopayRow[]> {
