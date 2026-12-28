@@ -452,17 +452,18 @@ const STORIES = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/cl
 
 /** The daily 3D story reel, posted to the main profile at 1 PM. The factory notes each post in this file. */
 async function stories(c: Ctx) {
-  const { made = {}, posted = {} } = await getJson(STORIES);
+  const { made = {}, posted = {}, other = {} } = await getJson(STORIES);
   await add(c, 'stories', Object.entries<any>(posted).map(([name, p]) => ({ key: `story:${name}`, kind: 'main_post', silent: true, body: `📢 <b>3D story reel posted</b>\n<a href="${esc(p.url)}">${esc(name.replace(/-/g, ' '))}</a>` })), false);
-  await add(c, 'stories_alerts', missedStory(made, posted, c.now), false);
+  await add(c, 'stories_alerts', missedStory(made, posted, c.now, other), false);
 }
 
-export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number): Ev[] {
+/** `other` holds the days on which a different kind of reel ("5 galtiyan") took the 1 PM place: { "2026-12-29": "galti" }. */
+export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number, other: Record<string, unknown> = {}): Ev[] {
   const day = istDay(now);
   // Due at 1 PM. The factory looks once more at 2:20 PM, so say it only after that.
-  if (now < istStart(day) + 14.75 * HOUR || Object.values(posted).some((p) => p.date === day)) return [];
+  if (now < istStart(day) + 14.75 * HOUR || other[day] || Object.values(posted).some((p) => p.date === day)) return [];
   const ready = Object.keys(made).filter((n) => !posted[n]).length;
-  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 1 PM 3D story reel did not post</b>\n${ready ? `${plural(ready, 'finished reel')} ${ready === 1 ? 'is' : 'are'} ready, so the posting step failed.` : 'No finished reel was ready to post.'}` }];
+  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 1 PM reel did not post</b>\nFinished 3D stories waiting: ${ready}.` }];
 }
 
 // ---------------------------------------------------------------- GitHub (reel factory, website deploys)
