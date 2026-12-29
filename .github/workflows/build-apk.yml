@@ -83,10 +83,20 @@ jobs:
           printf '<?xml version="1.0" encoding="utf-8"?>\n<resources>\n    <color name="ic_launcher_background">#1C2235</color>\n</resources>\n' > "$RES"/values/ic_launcher_background.xml
           grep -r "ic_launcher" "$RES"/mipmap-anydpi-v26
 
+      # Named in Gradle itself: a key copied to ~/.android was ignored on the build machine, so builds
+      # 1-5 were each signed with a new random key and could not update one another.
       - name: Use fixed signing key (so every build can update the previous one)
+        working-directory: mobile
         run: |
-          mkdir -p ~/.android
-          cp mobile/signing/debug.keystore ~/.android/debug.keystore
+          cat >> android/app/build.gradle <<'EOF'
+
+          android.signingConfigs.debug {
+              storeFile file('../../signing/debug.keystore')
+              storePassword 'android'
+              keyAlias 'androiddebugkey'
+              keyPassword 'android'
+          }
+          EOF
 
       - name: Sync web config into Android project
         working-directory: mobile
@@ -97,6 +107,14 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
+
+      - name: Check the signing key
+        run: |
+          APK=mobile/android/app/build/outputs/apk/debug/app-debug.apk
+          WANT=$(keytool -list -v -keystore mobile/signing/debug.keystore -storepass android | grep 'SHA256:' | head -1 | sed 's/.*SHA256: //; s/://g' | tr 'A-F' 'a-f')
+          GOT=$("$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs "$APK" | grep -m1 'SHA-256 digest' | awk '{print $NF}')
+          echo "want $WANT got $GOT"
+          test -n "$WANT" && test "$WANT" = "$GOT"
 
       - name: Collect APK
         run: |

@@ -61,6 +61,10 @@ export default function DownloadPage() {
           <li>Tap <b>Install</b>, then open <b>SSB Arena</b>.</li>
           <li>Allow the <b>microphone</b> when asked, which is needed for voice narration.</li>
         </ol>
+        <p className="text-xs text-slate-300">
+          <b>Already have the app?</b> If Android says &quot;App not installed&quot;, delete the old SSB
+          Arena app first, then install this one and sign in again. Your account and progress stay safe.
+        </p>
         <p className="text-[11px] text-slate-500">
           This app is installed directly from our website, not from the Play Store, so Android shows
           the standard warning for apps from outside the Play Store.
