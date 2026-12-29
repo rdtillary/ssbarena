@@ -6,8 +6,21 @@ import { createClient } from '@/lib/supabase/client';
 import { isInstituteLoginId, toLoginEmail } from '@/lib/login-id';
 import { authErrorText, gmailTypoFix, hasAccountHere, isBadNewMobile } from '@/lib/auth-form';
 import { isMetaInAppBrowser } from '@/lib/utm';
+import { isOldApkApp } from '@/lib/play-app';
+import { APP_RETURN_MARK, SIGNIN_TTL_MS } from '@/lib/app-signin';
 
 const SUPPORT_EMAIL = 'support@ssbarena.in';
+const WAIT_KEY = 'ssb_google_wait';
+
+/** The downloaded app sent this person to Chrome for Google in the last few minutes. Saved, because
+ *  Android can close the app while Chrome is open. */
+function isWaitingForGoogle(): boolean {
+  try {
+    return isOldApkApp() && Date.now() - Number(localStorage.getItem(WAIT_KEY)) < SIGNIN_TTL_MS;
+  } catch {
+    return false;
+  }
+}
 
 interface Props {
   /** Shown above the form while creating an account, such as the friend-invite reward. */
@@ -24,16 +37,19 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
   const [loginId, setLoginId] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [busy, setBusy] = useState<'form' | 'google' | null>(null);
+  const [busy, setBusy] = useState<'form' | 'google' | 'number' | null>(null);
   const [message, setMessage] = useState('');
   const [emailFix, setEmailFix] = useState<{ typed: string; fixed: string } | null>(null);
   const [showForgot, setShowForgot] = useState(false);
+  const [googleWait, setGoogleWait] = useState(isWaitingForGoogle);
+  const [googleNumber, setGoogleNumber] = useState('');
 
   const switchTo = (signUp: boolean) => {
     setIsSignUp(signUp);
     setMessage('');
     setEmailFix(null);
     setShowForgot(false);
+    setGoogleWait(false);
   };
 
   const authenticate = async (email: string, signUp: boolean) => {
@@ -65,6 +81,7 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
 
   const run = async (signUp: boolean) => {
     setMessage('');
+    setGoogleWait(false);
     const email = toLoginEmail(loginId);
     if (signUp && isBadNewMobile(loginId)) {
       setMessage('Enter your 10-digit mobile number.');
@@ -105,14 +122,54 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
     // Google brings people back without ?buy=…, so home opens that checkout from here.
     const buy = new URLSearchParams(window.location.search).get('buy');
     if (buy) try { sessionStorage.setItem('ssb_buy', buy); } catch {}
+    // Come back to the page that asked for sign-in, such as the free PPDT from an Instagram link.
+    const { origin, pathname } = window.location;
+    // The downloaded app opens Google in Chrome, so Chrome needs its own page that leads back here.
+    const app = isOldApkApp();
+    const v = navigator.userAgent.includes(APP_RETURN_MARK) ? 2 : 1;
     const { error } = await createClient().auth.signInWithOAuth({
       provider: 'google',
-      // Come back to the page that asked for sign-in, such as the free PPDT from an Instagram link.
-      options: { redirectTo: `${window.location.origin}${window.location.pathname}` },
+      options: {
+        redirectTo: app ? `${origin}/app-signin?v=${v}&next=${encodeURIComponent(pathname)}` : `${origin}${pathname}`,
+      },
     });
     if (error) {
       setMessage(authErrorText(error.message));
       setBusy(null);
+    } else if (app) {
+      // This page stays open behind Chrome.
+      try { localStorage.setItem(WAIT_KEY, String(Date.now())); } catch {}
+      setGoogleNumber('');
+      setGoogleWait(true);
+      setBusy(null);
+    }
+  };
+
+  /** In the downloaded app: finish Google sign-in with the 6-digit number Chrome shows. */
+  const finishGoogle = async () => {
+    setMessage('');
+    setBusy('number');
+    let ok = false;
+    try {
+      const res = await fetch('/api/app-signin', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ number: googleNumber }),
+      });
+      if (res.status === 429) setMessage('Too many tries. Wait 5 minutes, then try again.');
+      else if (!res.ok) setMessage('That number is wrong or too old. Check it, or tap Continue with Google again.');
+      else {
+        const { error } = await createClient().auth.exchangeCodeForSession((await res.json()).code);
+        if (error) setMessage('Google sign-in did not finish. Tap Continue with Google again.');
+        ok = !error;
+      }
+    } catch (err) {
+      setMessage(authErrorText(err instanceof Error ? err.message : ''));
+    }
+    setBusy(null);
+    if (ok) {
+      try { localStorage.removeItem(WAIT_KEY); } catch {}
+      onAuthenticated?.();
     }
   };
 
@@ -126,6 +183,28 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
           <button className="ob-button plain" type="button" onClick={google} disabled={busy !== null}>
             <GoogleMark /> {busy === 'google' ? 'Opening Google…' : 'Continue with Google'}
           </button>
+          {googleWait && (
+            <form className="ob-fix" onSubmit={(e) => { e.preventDefault(); finishGoogle(); }}>
+              <label htmlFor="google-number">
+                {navigator.userAgent.includes(APP_RETURN_MARK)
+                  ? 'Choose your Gmail in Chrome and this app opens again by itself. If it does not, come back here and type the 6-digit number Chrome shows.'
+                  : 'Choose your Gmail in Chrome, then come back here and type the 6-digit number it shows.'}
+              </label>
+              <input
+                id="google-number"
+                className="ob-input"
+                inputMode="numeric"
+                autoComplete="off"
+                placeholder="123 456"
+                value={googleNumber}
+                onChange={(e) => setGoogleNumber(e.target.value.replace(/\D/g, '').slice(0, 6))}
+              />
+              {message && <p className="ob-error" role="alert">{message}</p>}
+              <button type="submit" disabled={busy !== null || googleNumber.length !== 6}>
+                {busy === 'number' ? 'Signing in…' : 'Finish sign in'}
+              </button>
+            </form>
+          )}
           <div className="ob-or">or use mobile / email</div>
         </>
       )}
@@ -176,7 +255,7 @@ export function AuthForm({ signUpNote, onAuthenticated }: Props) {
             </button>
           </div>
         </div>
-        {message && <p className="ob-error" role="alert">{message}</p>}
+        {message && !googleWait && <p className="ob-error" role="alert">{message}</p>}
         <button className="ob-button" type="submit" disabled={busy !== null}>
           {busy === 'form' ? 'Please wait…' : isSignUp ? 'Create free account' : 'Sign in'}
         </button>

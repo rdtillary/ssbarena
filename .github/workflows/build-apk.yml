@@ -48,6 +48,26 @@ jobs:
           sed -i 's#<uses-permission android:name="android.permission.INTERNET" />#<uses-permission android:name="android.permission.INTERNET" />\n    <uses-permission android:name="android.permission.RECORD_AUDIO" />\n    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />#' "$MANIFEST"
           grep -n "uses-permission" "$MANIFEST"
 
+      - name: Let Chrome return to the app after Google sign-in
+        working-directory: mobile
+        run: |
+          cp native/MainActivity.java android/app/src/main/java/com/ssbarena/app/MainActivity.java
+          python3 - <<'EOF'
+          path = 'android/app/src/main/AndroidManifest.xml'
+          text = open(path).read()
+          link = """
+                      <intent-filter>
+                          <action android:name="android.intent.action.VIEW" />
+                          <category android:name="android.intent.category.DEFAULT" />
+                          <category android:name="android.intent.category.BROWSABLE" />
+                          <data android:scheme="com.ssbarena.app" android:host="signin" />
+                      </intent-filter>
+          """
+          assert text.count('</intent-filter>') == 1
+          open(path, 'w').write(text.replace('</intent-filter>', '</intent-filter>' + link))
+          EOF
+          cat android/app/src/main/AndroidManifest.xml
+
       - name: Set version (increases every build so updates install)
         working-directory: mobile
         run: |
