@@ -783,6 +783,18 @@ async function weekReport(c: Ctx, a: number, b: number): Promise<string> {
         ? `Best: ${best.trialPermalink ? `<a href="${esc(best.trialPermalink)}">${esc(best.title)}</a>` : esc(best.title)}, ${views(best).toLocaleString('en-IN')} views${best.analytics?.skipRate != null ? `, ${best.analytics.skipRate}% skip` : ''}`
         : 'Best: no views yet',
     ];
+    // Reels from the self-learning system (repo voxtoon-factory-, folder brain/), against every other trial of the week.
+    const isBrain = (r: any) => r.source === 'brain' || String(r.fileName || '').startsWith('brain-');
+    const brain = all.filter(isBrain);
+    if (brain.length) {
+      const avg = (l: any[]) => (l.length ? Math.round(l.reduce((n, r) => n + views(r), 0) / l.length).toLocaleString('en-IN') : '0');
+      const mine = posted.filter(isBrain);
+      const made = brain.filter((r) => new Date(r.createdAt || 0).getTime() >= a && new Date(r.createdAt || 0).getTime() < b).length;
+      reels.push(
+        made ? `🧠 Self-learning system: ${made} new reels made` : '🧠 Self-learning system: made no reel, it may have stopped',
+        ...(mine.length ? [`Its trials: ${mine.length}, average ${avg(mine)} views (other trials: ${avg(posted.filter((r) => !isBrain(r)))})`] : [])
+      );
+    }
   } catch {
     reels = ['TR Pilot did not answer'];
   }
