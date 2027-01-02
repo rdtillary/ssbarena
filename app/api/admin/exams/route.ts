@@ -35,6 +35,7 @@ export async function POST(req: Request) {
   const t = await req.json().catch(() => null);
   if (!t) return bad('The file is not valid JSON.');
   if (!getSeries(t.series_id)) return bad('Unknown series_id.');
+  if (getSeries(t.series_id)!.testsFrom) return bad(`Add the test to ${getSeries(t.series_id)!.testsFrom}; the OTA capsule shows it too.`);
   if (!String(t.title || '').trim()) return bad('title is missing.');
   const duration = Number(t.duration_minutes);
   if (!Number.isInteger(duration) || duration < 1) return bad('duration_minutes must be a whole number.');

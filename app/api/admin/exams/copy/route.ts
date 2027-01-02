@@ -17,6 +17,7 @@ export async function POST(req: Request) {
   if (!(await verifyAdmin())) return bad('Unauthorized', 403);
   const { from, to } = await req.json().catch(() => ({}));
   if (!getSeries(from) || !getSeries(to) || from === to) return bad('Pick two different capsules.');
+  if (getSeries(to)!.testsFrom) return bad('This capsule shows another capsule\'s tests. Copy into that one.');
   if (examOf(from) !== examOf(to)) return bad('Both capsules must be for the same exam (NDA to NDA, CDS to CDS).');
 
   try {

@@ -1,14 +1,15 @@
 // Chapter counts of one capsule (server only). The database counts and sends only the chapter
 // codes, not the questions, and the answer is kept for an hour: this runs on every capsule visit.
 import { PAPERS, PaperKind, examOf, getChapter, isChapterTest } from '@/lib/chapters';
-import { isPyqTest } from '@/lib/exams';
+import { isPyqTest, testsSource } from '@/lib/exams';
 import type { ChapterStats } from '@/lib/prep';
 
 const HOUR = 60 * 60_000;
 const memo = globalThis as { __capsuleStats?: Map<string, { at: number; stats: ChapterStats }> };
 
 /** Questions per chapter in the chapter bank, and the average per previous year paper. */
-export async function capsuleStats(admin: any, series: string): Promise<ChapterStats> {
+export async function capsuleStats(admin: any, seriesId: string): Promise<ChapterStats> {
+  const series = testsSource(seriesId); // an OTA capsule shows the English and GK part of the IMA one
   const cache = (memo.__capsuleStats ||= new Map());
   const hit = cache.get(series);
   if (hit && Date.now() - hit.at < HOUR) return hit.stats;

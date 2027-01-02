@@ -41,7 +41,7 @@ export const ASK_LINKS: AskLink[] = [
   ...EXAM_SERIES.map((s) => ({
     title: s.title,
     path: `/exams/${s.id}`,
-    about: `${s.title}: written-exam mocks and PYQs, ₹${s.priceInr}`,
+    about: `${s.title}: written-exam mocks and PYQs, ₹${s.priceInr}${s.note ? `. ${s.note}` : ''}`,
     keywords: new RegExp(
       `${s.id.split('-')[0]}\\s*-?\\s*${s.id.split('-')[1]}(?!\\d)|${s.id.split('-')[0]}.*(mock|test|series|capsule|pyq|paper)`,
       'i'

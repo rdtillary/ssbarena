@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { EXAM_SERIES } from '@/lib/exams';
+import { EXAM_SERIES, capsuleHasTest } from '@/lib/exams';
 import { currentUser, isAdminUser, ownedSeries } from '@/lib/exam-server';
 
 export const dynamic = 'force-dynamic';
@@ -65,7 +65,7 @@ export async function GET() {
         owned,
         prep: prep.get(s.id) || 0,
         tests: (tests || [])
-          .filter((t: any) => t.series_id === s.id)
+          .filter((t: any) => capsuleHasTest(s.id, t))
           .map(({ series_id, ...t }: any) => {
             const a = latest.get(t.id);
             return {

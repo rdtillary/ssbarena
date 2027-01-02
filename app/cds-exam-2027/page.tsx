@@ -157,7 +157,7 @@ export default function Cds2027Page() {
       {cds1 && (
         <SignUpCta
           title={`CDS 1 2027 capsule: ₹${cds1.priceInr}`}
-          text="Timed CDS English, GK and Maths mock tests made from past CDS papers, plus the SSB Pack (PPDT, OIR, WAT, SRT, TAT and more) until the end of exam day. Sign up free to see what is inside."
+          text="Timed CDS English, GK and Maths mock tests made from past CDS papers, plus the SSB Pack (PPDT, OIR, WAT, SRT, TAT and more) until the end of exam day. Going only for OTA? There is an OTA capsule with English and GK, at the same price. Sign up free to see what is inside."
         />
       )}
 

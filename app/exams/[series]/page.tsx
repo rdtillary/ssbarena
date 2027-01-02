@@ -57,7 +57,7 @@ export default function SeriesPage() {
           </p>
         </div>
         {open ? (
-          <Link href={`/exams/test/${t.id}`} className="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black shrink-0">
+          <Link href={`/exams/test/${t.id}?capsule=${s!.id}`} className="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black shrink-0">
             {!a ? 'Start' : a.submitted ? 'Result' : 'Resume'}
           </Link>
         ) : (

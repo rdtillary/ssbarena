@@ -1,7 +1,7 @@
 import { createServerSupabase } from '@/lib/supabase/server';
 import { setProUntil } from '@/lib/pro';
 import { hasInstituteAccess } from '@/lib/institute-server';
-import { getSeries } from '@/lib/exams';
+import { capsuleHasTest, capsulesOpenedBy, getSeries, testsSource } from '@/lib/exams';
 
 /** Makes the site read the published test list and chapter counts again (after the admin changes tests). */
 export const forgetExamTests = () => {
@@ -60,7 +60,7 @@ export async function ownedSeries(admin: any, userId: string): Promise<{ all: bo
   if (buys.error) throw new Error(buys.error.message);
   const now = new Date();
   const series = new Set<string>(
-    (buys.data || []).filter((b: any) => new Date(b.expires_at) > now).map((b: any) => String(b.series_id))
+    (buys.data || []).filter((b: any) => new Date(b.expires_at) > now).flatMap((b: any) => capsulesOpenedBy(String(b.series_id)))
   );
   return { all: life || sub || inst, series };
 }
@@ -74,11 +74,20 @@ export async function ownsSeries(admin: any, userId: string, seriesId: string) {
     .from('exam_purchases')
     .select('expires_at')
     .eq('user_id', userId)
-    .eq('series_id', seriesId)
-    .maybeSingle();
+    .in('series_id', [seriesId, testsSource(seriesId)]); // the IMA capsule also opens the OTA one
   if (error) throw new Error(error.message);
-  return Boolean(data && new Date(data.expires_at) > new Date());
+  return Boolean((data || []).some((b: any) => new Date(b.expires_at) > new Date()));
 }
+
+/** Whether the user owns any capsule that contains this test (IMA and OTA share the English and GK tests). */
+export async function canOpenTest(admin: any, userId: string, test: any) {
+  const { all, series } = await ownedSeries(admin, userId);
+  return all || Array.from(series).some((id) => capsuleHasTest(id, test));
+}
+
+/** The capsule a test was opened from, sent by the browser; the test's own capsule if that is missing or wrong. */
+export const viewedCapsule = (capsule: unknown, test: any) =>
+  typeof capsule === 'string' && getSeries(capsule) && capsuleHasTest(capsule, test) ? capsule : String(test.series_id);
 
 /**
  * Unlocks a paid capsule and the free SSB Pack (Pro) until the exam.
@@ -160,7 +169,7 @@ export async function finishAttempt(admin: any, attempt: any, test: any) {
 }
 
 /** What the browser is allowed to see. Answers are included only after submission. */
-export function attemptView(attempt: any, test: any) {
+export function attemptView(attempt: any, test: any, capsule: string = test.series_id) {
   const done = Boolean(attempt.submitted_at);
   return {
     attemptId: attempt.id,
@@ -170,7 +179,7 @@ export function attemptView(attempt: any, test: any) {
     answers: attempt.answers || {},
     test: {
       id: test.id,
-      series_id: test.series_id,
+      series_id: capsule,
       title: test.title,
       paper: test.paper,
       marks_correct: Number(test.marks_correct),
@@ -222,8 +231,8 @@ export async function testStats(admin: any, testId: number, myScore: number | nu
 }
 
 /** attemptView plus, for a submitted attempt, how the rest of the candidates did. */
-export async function attemptViewWithStats(admin: any, attempt: any, test: any) {
-  const view: any = attemptView(attempt, test);
+export async function attemptViewWithStats(admin: any, attempt: any, test: any, capsule?: string) {
+  const view: any = attemptView(attempt, test, capsule);
   if (view.submitted) {
     try {
       view.stats = await testStats(admin, test.id, Number(attempt.score));

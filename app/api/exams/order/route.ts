@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import Razorpay from 'razorpay';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { getSeries, seriesOpen } from '@/lib/exams';
+import { capsuleHasTest, getSeries, seriesOpen, testsSource } from '@/lib/exams';
 import { currentUser, ownsSeries } from '@/lib/exam-server';
 
 // The price is always taken from the server, never from the browser.
@@ -26,13 +26,14 @@ export async function POST(req: Request) {
     if (await ownsSeries(admin, user.id, series.id)) {
       return NextResponse.json({ error: 'You already own this capsule.' }, { status: 409 });
     }
-    const { count } = await admin
+    const { data: paid, error: paidErr } = await admin
       .from('mock_tests')
-      .select('id', { count: 'exact', head: true })
-      .eq('series_id', series.id)
+      .select('series_id, title, paper')
+      .eq('series_id', testsSource(series.id))
       .eq('is_published', true)
       .eq('is_free', false);
-    if (!count) return NextResponse.json({ error: 'Full tests are coming soon.' }, { status: 400 });
+    if (paidErr) throw new Error(paidErr.message);
+    if (!paid?.some((t: any) => capsuleHasTest(series.id, t))) return NextResponse.json({ error: 'Full tests are coming soon.' }, { status: 400 });
 
     const amount = series.priceInr * 100;
     const razorpay = new Razorpay({ key_id: keyId, key_secret: keySecret });

@@ -14,6 +14,9 @@ const clock = (sec: number) => {
   return `${h}:${String(m).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
 };
 
+// The capsule page the student came from (?capsule=…): IMA and OTA capsules share tests.
+const fromCapsule = () => new URLSearchParams(window.location.search).get('capsule') || undefined;
+
 export default function MockTestPage() {
   const testId = Number(useParams().id);
   const [view, setView] = useState<any>(null);
@@ -45,7 +48,7 @@ export default function MockTestPage() {
       const res = await fetch('/api/exams/start', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ testId, retake }),
+        body: JSON.stringify({ testId, retake, capsule: fromCapsule() }),
       });
       const d = await res.json();
       if (!res.ok) throw new Error(d.error);
@@ -65,7 +68,7 @@ export default function MockTestPage() {
       const res = await fetch(`/api/exams/attempt/${attemptId}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ answers: answersRef.current, submit }),
+        body: JSON.stringify({ answers: answersRef.current, submit, capsule: fromCapsule() }),
       });
       const d = await res.json();
       if (!res.ok) throw new Error(d.error);

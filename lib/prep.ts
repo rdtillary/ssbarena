@@ -5,7 +5,7 @@
 //   chapter score = practice done (0..1) x correctness after negative marking (0..1)
 //   marks secured = chapter score x questions the chapter gets in the paper x marks per question
 // The best score of every chapter is kept, so the bar only ever goes up.
-import { Chapter, ExamKind, PAPERS, PaperKind, chaptersOf, papersOf } from '@/lib/chapters';
+import { CHAPTERS, Chapter, PAPERS, PaperKind } from '@/lib/chapters';
 
 /** What is remembered about one question: latest answer wrong, right only after seeing the answer, right first time, or shown but never answered. */
 export const WRONG = 0, FIXED = 1, RIGHT = 2, SHOWN = 3;
@@ -47,11 +47,13 @@ export function nextState(before: number | undefined, answer: number | null | un
   return before === undefined || before === RIGHT ? RIGHT : FIXED;
 }
 
+const chaptersIn = (papers: PaperKind[]) => CHAPTERS.filter((c) => papers.includes(c.paper));
+
 /** Expected questions per paper for every chapter: previous year average, scaled to the paper's size. */
-export function chapterWeights(exam: ExamKind, stats: ChapterStats): Record<string, number> {
+export function chapterWeights(papers: PaperKind[], stats: ChapterStats): Record<string, number> {
   const out: Record<string, number> = {};
-  for (const kind of papersOf(exam)) {
-    const list = chaptersOf(exam).filter((c) => c.paper === kind);
+  for (const kind of papers) {
+    const list = chaptersIn(papers).filter((c) => c.paper === kind);
     const raw = (c: Chapter) => (stats.papers[kind] ? stats.pyqAvg[c.code] || 0 : (c.min + c.max) / 2);
     const total = list.reduce((a, c) => a + raw(c), 0) || 1;
     list.forEach((c) => (out[c.code] = (raw(c) / total) * PAPERS[kind].questions));
@@ -69,10 +71,10 @@ const targetOf = (weight: number, bank: number) =>
   Math.max(1, Math.min(bank || Infinity, Math.max(MIN_TARGET, Math.round(weight * PAPERS_WORTH))));
 
 /** The best score per chapter after this practice. Never lower than `best`. */
-export function raiseBest(exam: ExamKind, seen: Seen, best: Best, stats: ChapterStats): Best {
-  const weights = chapterWeights(exam, stats);
+export function raiseBest(papers: PaperKind[], seen: Seen, best: Best, stats: ChapterStats): Best {
+  const weights = chapterWeights(papers, stats);
   const out: Best = { ...best };
-  for (const c of chaptersOf(exam)) {
+  for (const c of chaptersIn(papers)) {
     const { wrong, fixed, right } = count(seen[c.code]);
     const n = wrong + fixed + right;
     if (!n) continue;
@@ -87,17 +89,17 @@ export function raiseBest(exam: ExamKind, seen: Seen, best: Best, stats: Chapter
 const r1 = (n: number) => Math.round(n * 10) / 10;
 
 /** Everything the bar shows. `floor` is the highest percent already shown, so new weights cannot lower it. */
-export function prepView(exam: ExamKind, seen: Seen, best: Best, stats: ChapterStats, floor = 0): PrepView {
-  const weights = chapterWeights(exam, stats);
-  const full = papersOf(exam).map((kind) => ({ kind, max: PAPERS[kind].questions * PAPERS[kind].marksCorrect }));
+export function prepView(papers: PaperKind[], seen: Seen, best: Best, stats: ChapterStats, floor = 0): PrepView {
+  const weights = chapterWeights(papers, stats);
+  const full = papers.map((kind) => ({ kind, max: PAPERS[kind].questions * PAPERS[kind].marksCorrect }));
   const max = full.reduce((a, p) => a + p.max, 0);
 
-  const chapters = chaptersOf(exam).map((c): PrepChapter & { exact: number } => {
+  const chapters = chaptersIn(papers).map((c): PrepChapter & { exact: number } => {
     const { wrong, fixed, right } = count(seen[c.code]);
     const attempted = wrong + fixed + right;
     const accuracy = attempted ? Math.round(((right + fixed) / attempted) * 100) : null;
     const w = weights[c.code];
-    const mean = PAPERS[c.paper].questions / chaptersOf(exam).filter((x) => x.paper === c.paper).length;
+    const mean = PAPERS[c.paper].questions / chaptersIn(papers).filter((x) => x.paper === c.paper).length;
     const chapterMax = w * PAPERS[c.paper].marksCorrect;
     const exact = chapterMax * (best[c.code] || 0);
     return {

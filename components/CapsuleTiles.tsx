@@ -4,8 +4,8 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { BarChart3, ChevronDown, X } from 'lucide-react';
-import { MockTestInfo, SeriesInfo } from '@/lib/exams';
-import { PAPERS, PaperKind, chapterLabel, examOf, getChapter, papersOf, parseSetTitle, subjectsOf } from '@/lib/chapters';
+import { MockTestInfo, SeriesInfo, capsulePapers } from '@/lib/exams';
+import { PAPERS, PaperKind, chapterLabel, examOf, getChapter, parseSetTitle, subjectsOf } from '@/lib/chapters';
 import type { ChapterStats, PrepChapter, PrepView } from '@/lib/prep';
 import { WeightageChart } from '@/components/WeightageChart';
 
@@ -129,7 +129,7 @@ export function PrepTiles({ s, prep }: { s: SeriesInfo; prep: PrepView | null | 
             <h3 className="text-sm font-black text-white">{next.title}</h3>
             <p className="mt-0.5 text-xs text-slate-400">{next.note}</p>
           </div>
-          <Link href={`/exams/test/${next.id}`} className="shrink-0 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-black">{next.button}</Link>
+          <Link href={`/exams/test/${next.id}?capsule=${s.id}`} className="shrink-0 px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-black">{next.button}</Link>
         </div>
       )}
 
@@ -151,7 +151,7 @@ export function SubjectTiles({ s, prep, row }: { s: SeriesInfo; prep: PrepView |
   const [subject, setSubject] = useState('');
   const [chapter, setChapter] = useState('');
   const sets = parsedSets(s);
-  const subjects = papersOf(examOf(s.id)).flatMap(subjectsOf);
+  const subjects = capsulePapers(s.id).flatMap(subjectsOf);
 
   return (
     <div className="grid grid-cols-2 sm:grid-cols-3 grid-flow-dense gap-3">
@@ -228,7 +228,7 @@ export function SubjectTiles({ s, prep, row }: { s: SeriesInfo; prep: PrepView |
 
 /** Chapter weightage stays closed until its tile is tapped. */
 export function WeightageTile({ seriesId }: { seriesId: string }) {
-  const kinds = papersOf(examOf(seriesId));
+  const kinds = capsulePapers(seriesId);
   const [open, setOpen] = useState(false);
   const [paper, setPaper] = useState<PaperKind>(kinds[0]);
   const [stats, setStats] = useState<ChapterStats | null>(null);

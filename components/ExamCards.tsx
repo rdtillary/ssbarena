@@ -144,6 +144,7 @@ export function SeriesCard({ s, detail = true, openOnly = false, onBought }: { s
         <p className="py-2.5 border-y border-slate-800 text-xs font-semibold text-sky-400 flex items-center gap-2">
           <Languages className="w-4 h-4" /> {s.language}
         </p>
+        {s.note && <p className="pt-3 text-xs font-bold text-amber-300">{s.note}</p>}
         {detail && Boolean(s.prep) && (
           <div className="pt-3 space-y-1">
             <p className="flex justify-between text-xs font-bold text-slate-300"><span>Your preparation</span><span className="text-amber-400">{s.prep}%</span></p>

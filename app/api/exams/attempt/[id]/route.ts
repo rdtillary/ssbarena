@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
-import { attemptViewWithStats, currentUser, finishAttempt } from '@/lib/exam-server';
+import { attemptViewWithStats, currentUser, finishAttempt, viewedCapsule } from '@/lib/exam-server';
 import { syncPrep } from '@/lib/prep-server';
 
 // Network delay allowed after the timer ends.
@@ -38,9 +38,10 @@ export async function POST(req: Request, { params }: { params: { id: string } })
     }
 
     if (body.submit || late) {
-      const view = await attemptViewWithStats(admin, await finishAttempt(admin, attempt, test), test);
+      const capsule = viewedCapsule(body.capsule, test);
+      const view = await attemptViewWithStats(admin, await finishAttempt(admin, attempt, test), test, capsule);
       try {
-        const { prep, before } = await syncPrep(admin, user.id, test.series_id);
+        const { prep, before } = await syncPrep(admin, user.id, capsule);
         view.prep = { before, percent: prep.percent, marks: prep.marks, max: prep.max };
       } catch (e: any) {
         // The result matters more; the capsule page counts this test on the next visit.

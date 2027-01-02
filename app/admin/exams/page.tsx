@@ -130,11 +130,11 @@ export default function AdminExamsPage() {
         </p>
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <select value={copyFrom} onChange={(e) => setCopyFrom(e.target.value)} className="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-slate-200">
-            {EXAM_SERIES.map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
+            {EXAM_SERIES.filter((s) => !s.testsFrom).map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
           </select>
           <span className="text-slate-400">into</span>
           <select value={copyTo} onChange={(e) => setCopyTo(e.target.value)} className="px-2 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-slate-200">
-            {EXAM_SERIES.map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
+            {EXAM_SERIES.filter((s) => !s.testsFrom).map((s) => <option key={s.id} value={s.id}>{s.short}</option>)}
           </select>
           <button type="button" disabled={busy || copyFrom === copyTo} onClick={copyCapsule} className="px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-black disabled:opacity-50">
             Copy and remix

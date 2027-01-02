@@ -1,6 +1,7 @@
 // Keeps each student's preparation record for a capsule (table exam_prep, server only).
 import { createHash } from 'crypto';
 import { PAPERS, examOf, getChapter } from '@/lib/chapters';
+import { capsuleHasTest, capsulePapers, testsSource } from '@/lib/exams';
 import { finishAttempt } from '@/lib/exam-server';
 import { capsuleStats } from '@/lib/capsule-stats';
 import { Best, PrepView, Seen, nextState, prepView, raiseBest } from '@/lib/prep';
@@ -46,7 +47,7 @@ async function addAttempt(admin: any, seen: Seen, attempt: any, test: any) {
  * are closed here with the answers that were saved.
  */
 export async function syncPrep(admin: any, userId: string, seriesId: string): Promise<{ prep: PrepView; before: number }> {
-  const exam = examOf(seriesId);
+  const papers = capsulePapers(seriesId);
   const stats = await capsuleStats(admin, seriesId);
 
   for (let tries = 0; tries < 4; tries++) {
@@ -54,9 +55,9 @@ export async function syncPrep(admin: any, userId: string, seriesId: string): Pr
       admin.from('exam_prep').select('seen, best, counted, percent, version').eq('user_id', userId).eq('series_id', seriesId).maybeSingle(),
       admin
         .from('mock_attempts')
-        .select('id, submitted_at, ends_at, mock_tests!inner(series_id)')
+        .select('id, submitted_at, ends_at, mock_tests!inner(series_id, title, paper)')
         .eq('user_id', userId)
-        .eq('mock_tests.series_id', seriesId)
+        .eq('mock_tests.series_id', testsSource(seriesId))
         .order('id', { ascending: false })
         .limit(1000),
     ]);
@@ -66,11 +67,12 @@ export async function syncPrep(admin: any, userId: string, seriesId: string): Pr
     const before = Number(row?.percent || 0);
     const counted = new Set<number>((row?.counted || []).map(Number));
     const pending = (attempts || [])
+      .filter((a: any) => capsuleHasTest(seriesId, a.mock_tests))
       .filter((a: any) => !counted.has(a.id) && (a.submitted_at || Date.now() > new Date(a.ends_at).getTime() + ABANDONED_MS))
       .map((a: any) => a.id)
       .sort((a: number, b: number) => a - b)
       .slice(0, 50);
-    if (!pending.length) return { prep: prepView(exam, seen, row?.best || {}, stats, before), before };
+    if (!pending.length) return { prep: prepView(papers, seen, row?.best || {}, stats, before), before };
 
     // One at a time: a row carries a whole paper.
     for (const id of pending) {
@@ -83,8 +85,8 @@ export async function syncPrep(admin: any, userId: string, seriesId: string): Pr
       await addAttempt(admin, seen, await finishAttempt(admin, attempt, test), test);
     }
 
-    const best: Best = raiseBest(exam, seen, row?.best || {}, stats);
-    const prep = prepView(exam, seen, best, stats, before);
+    const best: Best = raiseBest(papers, seen, row?.best || {}, stats);
+    const prep = prepView(papers, seen, best, stats, before);
     const next = {
       seen, best, counted: Array.from(counted), percent: prep.percent, attempted: prep.attempted, correct: prep.correct,
       version: (row?.version || 0) + 1, updated_at: new Date().toISOString(),
