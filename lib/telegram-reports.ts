@@ -329,13 +329,13 @@ async function trpilot(c: Ctx) {
   if (last && c.now - last > 3 * HOUR && !j.automationPaused) {
     alerts.push({ key: `trcron:${j.cronStatus.lastRunAt}`, kind: 'failure', body: `⚠️ <b>TR Pilot's automatic run has stopped</b>\nLast run: ${istTime(last)}. Until it runs again, reels are not posted or cleaned up by themselves.` });
   }
-  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now), ...(await missedLalit(j, c.now)), ...deleteToday(j, c.now)], false);
+  await add(c, 'trpilot_alerts', [...alerts, ...missedSlots(j, c.now), ...(await missedLalit(j, c.now)), ...deleteToday(j, c.now), ...lowStock(j, c.now)], false);
   await add(c, 'reel_hits', risingReels(reels));
 }
 
 /**
- * Once a day, from 8 PM: the trial reels to delete by hand, because no app may delete on Instagram.
- * TR Pilot picks them (its lib/trial-limit.ts) and lets new trials wait while 20 are up.
+ * Once a day, from 8 PM: the trial reels that can be deleted by hand, because no app may delete on Instagram.
+ * It is optional since 2 January 2027: with 20 up, new trials wait and the main page goes on.
  */
 export function deleteToday(j: any, now: number): Ev[] {
   const list: { title: string; link: string; why: string }[] = j.toDelete || [];
@@ -344,14 +344,36 @@ export function deleteToday(j: any, now: number): Ev[] {
   return [{
     key: `trdelete:${day}`, kind: 'trial_to_delete',
     body: [
-      `🧹 <b>Delete ${list.length === 1 ? 'this trial reel' : `these ${list.length} trial reels`} today</b>`,
-      `${j.trialsUp} of 20 places are taken. New trials need free places.`,
+      `🧹 <b>If you have a minute: delete ${list.length === 1 ? 'this trial reel' : `these ${list.length} trial reels`}</b>`,
+      `${j.trialsUp} of 20 places are taken. Free places let new reels be tested. If you skip this, the main page still gets its 3 reels a day.`,
       '',
       ...list.map((r, i) => `${i + 1}. <a href="${esc(r.link)}">${esc(r.title)}</a>\n     ${esc(r.why)}`),
       '',
       'Open each one from its link here. If its reel is on the main page, that post must stay.',
     ].join('\n'),
   }];
+}
+
+/** From 9 AM, at most once in 3 days for each kind: it lasts less than 10 days. TR Pilot counts (its supplyOf). */
+export function lowStock(j: any, now: number): Ev[] {
+  const day = istDay(now);
+  if (now < istStart(day) + 9 * HOUR) return [];
+  return (j.supply || [])
+    .filter((s: any) => typeof s.days === 'number' && s.days < 10)
+    .map((s: any) => ({
+      key: `lowstock:${s.key}:${Math.floor(istStart(day) / DAY / 3)}`, kind: 'low_stock',
+      body: lowText(s.label, s.days, s.count),
+    }));
+}
+const lowText = (label: string, days: number, count: number) =>
+  `📉 <b>${esc(label)}: ${count ? `enough for ${days < 1 ? 'less than a day' : plural(days, 'day')}` : 'none left'}</b>\n${count ? `${plural(count, 'reel')} waiting.` : `The next one is due ${days < 1 ? 'now' : `in ${plural(days, 'day')}`}.`} Until new ones come, old hits and tested reels fill the gaps.`;
+
+const GALTI = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/claude/project-thread-jukkgn/galti/queue.json';
+
+/** The same for "5 galtiyan", which has its own queue on GitHub, one reel a day at 1 PM. */
+export function lowGalti(queue: any, now: number): Ev[] {
+  const count = (queue?.reels || []).filter((r: any) => !r.posted).length;
+  return Array.isArray(queue?.reels) ? lowStock({ supply: [{ key: 'galti', label: '5 galtiyan reels', count, days: count }] }, now) : [];
 }
 
 const clock = (t: number) => new Date(t).toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit' });
@@ -379,14 +401,14 @@ export function risingReels(reels: any[]): Ev[] {
   });
 }
 
-/** TR Pilot's main profile times today (6 AM and 7 PM) that passed an hour ago without a post. */
+/** TR Pilot's own main profile times today (6 AM, and 11 AM once Lalit has ended) that passed an hour ago without a post. */
 export function missedSlots(j: any, now: number): Ev[] {
   const plan = j.autoPublishConfig;
   if (!plan?.enabled || j.automationPaused || !(j.reels || []).length) return [];
   const day = istDay(now);
   const slots = (plan.times || []).map((t: string) => new Date(`${day}T${t}:00+05:30`).getTime()).filter((t: number) => t).sort((a: number, b: number) => a - b);
-  // The 3D story has its own alert, missedStory(). Until 26 December 2026 it was counted here.
-  const done = j.reels.filter((r: any) => r.publishedAt && (r.destination !== 'main' || day < '2026-12-27') && new Date(r.publishedAt).getTime() <= now && istDay(new Date(r.publishedAt).getTime()) === day).length;
+  // The 1 PM reel has its own alert, missedStory(). A reel with a job (Pro promo, exam, sponsor) is TR Pilot's own. Until 26 December 2026 it was counted here.
+  const done = j.reels.filter((r: any) => r.publishedAt && (r.destination !== 'main' || r.job || day < '2026-12-27') && new Date(r.publishedAt).getTime() <= now && istDay(new Date(r.publishedAt).getTime()) === day).length;
   const last = new Date(j.cronStatus?.lastRunAt || 0).getTime();
   return slots.flatMap((t: number, i: number) =>
     now < t + HOUR || done > i
@@ -454,16 +476,19 @@ const STORIES = 'https://raw.githubusercontent.com/rdtillary/Voxtoon-factory-/cl
 async function stories(c: Ctx) {
   const { made = {}, posted = {}, other = {} } = await getJson(STORIES);
   await add(c, 'stories', Object.entries<any>(posted).map(([name, p]) => ({ key: `story:${name}`, kind: 'main_post', silent: true, body: `📢 <b>3D story reel posted</b>\n<a href="${esc(p.url)}">${esc(name.replace(/-/g, ' '))}</a>` })), false);
-  await add(c, 'stories_alerts', missedStory(made, posted, c.now, other), false);
+  const reels = await getJson(`${TRPILOT}/api/reels`).catch(() => null);
+  const queue = await getJson(GALTI).catch(() => null);
+  await add(c, 'stories_alerts', [...missedStory(made, posted, c.now, other, reels?.filledToday), ...lowGalti(queue, c.now)], false);
 }
 
 /** `other` holds the days on which a different kind of reel ("5 galtiyan") took the 1 PM place: { "2026-12-29": "galti" }. */
-export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number, other: Record<string, unknown> = {}): Ev[] {
+export function missedStory(made: Record<string, unknown>, posted: Record<string, any>, now: number, other: Record<string, unknown> = {}, filled: { place: string; title: string; at: string }[] = []): Ev[] {
   const day = istDay(now);
   // Due at 1 PM. The factory looks once more at 2:20 PM, so say it only after that.
   if (now < istStart(day) + 14.75 * HOUR || other[day] || Object.values(posted).some((p) => p.date === day)) return [];
   const ready = Object.keys(made).filter((n) => !posted[n]).length;
-  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 1 PM reel did not post</b>\nFinished 3D stories waiting: ${ready}.` }];
+  const instead = filled.find((f) => f.place === '13:00');
+  return [{ key: `nostory:${day}`, kind: 'failure', body: `⏰ <b>The 1 PM reel did not post</b>\n${instead ? `Another reel takes its place: ${esc(instead.title)}.\n` : ''}Finished 3D stories waiting: ${ready}.` }];
 }
 
 // ---------------------------------------------------------------- GitHub (reel factory, website deploys)
