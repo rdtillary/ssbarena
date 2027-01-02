@@ -87,7 +87,6 @@ export async function POST(req: Request) {
         user: JSON.stringify({ transcript: transcript.slice(0, 5000) }),
         models: [process.env.GROQ_LLM_MODEL || 'openai/gpt-oss-120b', 'openai/gpt-oss-20b'],
         temperature: 0,
-        busyMessage: 'The service is busy. Wait a few seconds and press Retry.',
       })
     );
     if (!TAT_CRITERIA.every((c) => Number.isFinite(Number(parsed[c.key])))) {

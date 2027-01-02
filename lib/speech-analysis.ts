@@ -1,5 +1,7 @@
 import type { TranscriptToken } from '@/lib/types';
 import { geminiTranscribe, hasGemini } from '@/lib/gemini-backup';
+import { repairRecording } from '@/lib/webm-time';
+import { busyMessage } from '@/lib/busy-message';
 
 const GROQ = 'https://api.groq.com/openai/v1';
 const STT_MODEL = process.env.GROQ_STT_MODEL || 'whisper-large-v3-turbo';
@@ -34,6 +36,7 @@ export const sttConfigured = () => Boolean(process.env.GROQ_API_KEY) || hasGemin
  * Pass timed: false when only the text matters (no pause or pace marks).
  */
 export async function transcribe(file: File, apiKey: string | undefined, prompt: string = STT_PROMPT, opts: { timed?: boolean } = {}) {
+  file = await repairRecording(file); // never send (and pay for) a one-minute clip that claims hours
   let groqError: any = null;
   if (apiKey) {
     try {
@@ -87,12 +90,7 @@ async function transcribeGroq(file: File, apiKey: string, prompt: string) {
     else break;
   }
   if (shortestWait === Infinity) throw new Error('The speech service could not be reached. Press Retry.');
-  const mins = Math.ceil(shortestWait / 60_000);
-  throw new Error(
-    shortestWait > 90_000
-      ? `Lots of aspirants are practising right now, so the free speech service is full. Your recording is saved: press Retry in about ${mins} minute${mins > 1 ? 's' : ''}.`
-      : 'The free speech service is busy. Wait a few seconds and press Retry.'
-  );
+  throw new Error(busyMessage('transcript', shortestWait));
 }
 
 export function analyseWords(raw: RawWord[]) {

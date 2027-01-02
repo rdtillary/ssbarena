@@ -8,7 +8,7 @@ import { geminiKeys } from '@/lib/gemini-backup';
 //   ASK_AI_BASE_URL  any OpenAI-compatible endpoint. Default: Groq (free, no card).
 //                    Gemini: https://generativelanguage.googleapis.com/v1beta/openai
 //   ASK_AI_MODELS    comma-separated models, tried in order. Default for Groq:
-//                    llama-3.3-70b-versatile, then llama-3.1-8b-instant.
+//                    openai/gpt-oss-120b, then openai/gpt-oss-20b.
 // With no key (or if every call fails) the chat still answers 24/7 from the link list below.
 import { PACKS } from './packs';
 import { EXAM_SERIES } from './exams';
@@ -125,8 +125,8 @@ interface Provider {
 
 // Which free service a key belongs to, from its prefix (unless ASK_AI_BASE_URL is set).
 const PROVIDERS: { test: RegExp; baseUrl: string; models: string[] }[] = [
-  { test: /^gsk_/, baseUrl: 'https://api.groq.com/openai/v1', models: ['llama-3.3-70b-versatile', 'openai/gpt-oss-120b', 'llama-3.1-8b-instant'] },
-  { test: /^AIza/, baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai', models: ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest'] },
+  { test: /^gsk_/, baseUrl: 'https://api.groq.com/openai/v1', models: ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'] },
+  { test: /^(AIza|AQ\.)/, baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai', models: ['gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest'] },
   { test: /^sk-or-/, baseUrl: 'https://openrouter.ai/api/v1', models: ['meta-llama/llama-3.3-70b-instruct:free', 'google/gemini-2.0-flash-exp:free'] },
   { test: /^csk-/, baseUrl: 'https://api.cerebras.ai/v1', models: ['llama-3.3-70b', 'llama3.1-8b'] },
 ];
@@ -182,7 +182,7 @@ async function callModel(p: Provider, model: string, messages: any[]): Promise<s
     const res = await fetch(`${p.baseUrl}/chat/completions`, {
       method: 'POST',
       headers: { 'content-type': 'application/json', authorization: `Bearer ${p.key}` },
-      body: JSON.stringify({ model, messages, temperature: 0.7, max_tokens: 700 }),
+      body: JSON.stringify({ model, messages, temperature: 0.7, max_tokens: 1000, ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}) }),
       signal: ctrl.signal,
     });
     if (!res.ok) throw Object.assign(new Error(`${res.status} ${(await res.text()).slice(0, 300)}`), { status: res.status });

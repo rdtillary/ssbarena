@@ -1,4 +1,6 @@
 import { geminiText, hasGemini } from '@/lib/gemini-backup';
+import { groqJson } from '@/lib/groq-json';
+import { busyMessage } from '@/lib/busy-message';
 
 /**
  * One JSON chat request: Groq models in order first, then the Gemini backup keys.
@@ -9,42 +11,22 @@ export async function groqThenGemini(opts: {
   user: string;
   models: (string | undefined)[];
   temperature?: number;
-  busyMessage?: string;
 }): Promise<string> {
   const key = process.env.GROQ_API_KEY;
   const models = Array.from(new Set(opts.models.filter(Boolean))) as string[];
   let lastStatus = 0;
   if (key) {
     for (const model of models) {
-      let res: Response;
+      let res: Awaited<ReturnType<typeof groqJson>>;
       try {
-        res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-          method: 'POST',
-          headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            model,
-            temperature: opts.temperature ?? 0.2,
-            response_format: { type: 'json_object' },
-            ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
-            messages: [
-              { role: 'system', content: opts.system },
-              { role: 'user', content: opts.user },
-            ],
-          }),
-          signal: AbortSignal.timeout(45_000),
-        });
+        res = await groqJson({ model, system: opts.system, user: opts.user, temperature: opts.temperature ?? 0.2, timeoutMs: 45_000 });
       } catch {
         console.error('Groq LLM unreachable or timed out on', model);
         continue;
       }
-      if (res.ok) {
-        const data = await res.json();
-        const text: string = data?.choices?.[0]?.message?.content || '';
-        if (text.trim()) return text;
-        continue;
-      }
+      if (res.ok) return res.text;
       lastStatus = res.status;
-      console.error('Groq LLM error', model, res.status, (await res.text().catch(() => '')).slice(0, 300));
+      console.error('Groq LLM error', model, res.status, res.body.slice(0, 300));
       if (res.status === 401) break; // bad key: another model will not help
     }
   }
@@ -56,12 +38,8 @@ export async function groqThenGemini(opts: {
     }
   }
   if (!key && !hasGemini()) throw new Error('Assessment is not set up yet. Add GROQ_API_KEY or GEMINI_API_KEYS on the server.');
-  throw new Error(
-    opts.busyMessage ||
-      (lastStatus === 429 || lastStatus === 0
-        ? 'The assessment service is busy. Wait a few seconds and press Retry.'
-        : `Assessment failed (${lastStatus}).`)
-  );
+  console.error('No AI service could grade this, last status', lastStatus);
+  throw new Error(busyMessage('report'));
 }
 
 /** Parses the first {...} block of a model reply. */

@@ -1,4 +1,5 @@
 import { geminiText, hasGemini } from '@/lib/gemini-backup';
+import { groqJson } from '@/lib/groq-json';
 import { OLQS, OlqReport } from '@/lib/olq';
 
 /**
@@ -73,34 +74,14 @@ async function callGroq(system: string, user: string): Promise<string> {
   const models = Array.from(new Set([preferred, ...GROQ_FALLBACKS].filter(Boolean))) as string[];
   let lastError = '';
   for (const model of models) {
-    const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        'content-type': 'application/json',
-        authorization: `Bearer ${process.env.GROQ_API_KEY}`,
-      },
-      body: JSON.stringify({
-        model,
-        temperature: 0.3,
-        response_format: { type: 'json_object' },
-        ...(model.startsWith('openai/gpt-oss') ? { reasoning_effort: 'low' } : {}),
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: user },
-        ],
-      }),
-      signal: AbortSignal.timeout(90_000),
-    }).catch((e) => {
+    const res = await groqJson({ model, system, user, temperature: 0.3, timeoutMs: 90_000 }).catch((e) => {
       lastError = `Assessment request failed (${model}): ${e?.name === 'TimeoutError' ? 'timed out' : 'unreachable'}`;
       return null;
     });
     if (!res) continue;
-    if (res.ok) {
-      const data = await res.json();
-      return data?.choices?.[0]?.message?.content || '';
-    }
-    lastError = `Assessment request failed (${model}, ${res.status}): ${await res.text()}`;
-    console.error(lastError);
+    if (res.ok) return res.text;
+    lastError = `Assessment request failed (${model}, ${res.status}): ${res.body}`;
+    console.error(lastError.slice(0, 400));
     if (res.status === 401) break; // bad key: another model will not help
   }
   throw new Error(lastError);

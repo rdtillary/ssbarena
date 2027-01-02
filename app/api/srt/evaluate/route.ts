@@ -48,9 +48,8 @@ export async function POST(req: Request) {
     return NextResponse.json({ ...base, report });
   } catch (err: any) {
     console.error('SRT evaluate failed', err);
-    const busy = /429|rate/i.test(String(err?.message));
     return NextResponse.json(
-      { error: busy ? 'The AI psychologist is busy. Wait a few seconds and press Retry.' : 'Could not prepare the feedback. Press Retry.' },
+      { error: 'Your reactions are saved. The report is taking longer than usual: press Retry, or open it from your Vault in about 15 minutes.' },
       { status: 502 }
     );
   }
