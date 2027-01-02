@@ -59,7 +59,7 @@ function Calendar({ value, onPick }: { value: string; onPick: (v: string) => voi
 
 interface Props {
   userId: string;
-  onDone: () => void;
+  onDone: (answers: { who: string; entry: string }) => void;
 }
 
 export function OnboardingQuiz({ userId, onDone }: Props) {
@@ -99,7 +99,7 @@ export function OnboardingQuiz({ userId, onDone }: Props) {
         localStorage.setItem('ssb_arena_target', JSON.stringify({ centre: a.ssb, date: a.date }));
       } catch {}
     }
-    onDone();
+    onDone({ who: a.who, entry: a.entry });
   };
 
   const after = (fn: () => void) => {

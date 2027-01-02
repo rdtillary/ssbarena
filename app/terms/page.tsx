@@ -1,5 +1,5 @@
 import { GovDisclaimer } from '@/components/GovDisclaimer';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
+import { LIFETIME_PRICE_INR, PASS_MONTHS, PASS_PRICE_INR, PRO_PERIOD_DAYS, PRO_PRICE_INR } from '@/lib/pricing';
 
 export default function TermsPage() {
   return (
@@ -15,6 +15,12 @@ export default function TermsPage() {
         you cancel. It grants personal, non-transferable digital access for each paid month. You
         can cancel at any time from the Pro screen; access continues until the end of the paid
         month. Sharing accounts or scraping test content is prohibited.
+      </p>
+      <p>
+        The {PASS_MONTHS}-month pass is a one-time payment of ₹{PASS_PRICE_INR} for{' '}
+        {PASS_MONTHS * PRO_PERIOD_DAYS} days of personal, non-transferable Pro access. It does not
+        renew and there is no autopay. If you buy it while monthly autopay is on, we stop that autopay
+        and add the pass after the time you have already paid for.
       </p>
       <p>
         The Lifetime Pass is a one-time payment of ₹{LIFETIME_PRICE_INR}. It grants personal,

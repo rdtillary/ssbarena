@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { opsKeyOk } from '@/lib/ops-key';
 import { shopTick } from '@/lib/shop-server';
+import { reminderTick } from '@/lib/reminders';
 import { previewKeyword, previewReports, runReports } from '@/lib/telegram-reports';
 
 export const runtime = 'nodejs';
@@ -22,6 +23,7 @@ export async function GET(req: Request) {
     }
   }
   void shopTick(); // T-shirt orders: sends waiting ones to Qikink and reads delivery status
+  void reminderTick(); // WhatsApp: renewal in 3 days, capsule payment not finished
   const job = runReports();
   return q.get('wait') ? NextResponse.json(await job) : NextResponse.json({ status: 'started' }, { status: 202 });
 }

@@ -4,7 +4,8 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { ArrowLeft, Lock, LockOpen } from 'lucide-react';
-import { SeriesCard, canBuySeries, useBuySeries, useSeries } from '@/components/ExamCards';
+import { ProInstead, SeriesCard, canBuySeries, useBuySeries, useSeries } from '@/components/ExamCards';
+import { CapsuleOffer } from '@/components/CapsuleOffer';
 import { MockTestInfo, SeriesInfo, isPyqTest } from '@/lib/exams';
 import { PrepTiles, SubjectTiles, WeightageTile, usePrep } from '@/components/CapsuleTiles';
 import { isChapterTest } from '@/lib/chapters';
@@ -16,7 +17,7 @@ const byYearDesc = (a: MockTestInfo, b: MockTestInfo) => yearOf(b) - yearOf(a) |
 
 /** Stays at the top while scrolling: back, the capsule's name, and Unlock at the right. */
 function TopBar({ s, reload }: { s: SeriesInfo; reload: () => void | Promise<void> }) {
-  const { buy, busy, message } = useBuySeries(s, reload);
+  const { buy, busy, message, closed } = useBuySeries(s, reload);
   return (
     <div className="sticky top-0 z-30 -mx-4 px-4 py-3 bg-[#090D16]/95 backdrop-blur border-b border-slate-800">
       <div className="flex items-center justify-between gap-3">
@@ -30,6 +31,7 @@ function TopBar({ s, reload }: { s: SeriesInfo; reload: () => void | Promise<voi
         {s.owned && <span className="shrink-0 px-3 py-1.5 rounded-xl bg-emerald-500/15 text-xs font-black text-emerald-400">Unlocked</span>}
       </div>
       {message && <p role="status" className="mt-2 text-xs font-bold text-amber-300">{message}</p>}
+      {closed && canBuySeries(s) && <ProInstead />}
     </div>
   );
 }
@@ -83,6 +85,7 @@ export default function SeriesPage() {
         <>
           <TopBar s={s} reload={reload} />
           <PrepTiles s={s} prep={prep} />
+          <CapsuleOffer s={s} onBought={reload} />
           {(() => {
             const chapter = s.tests.filter(isChapterTest);
             const full = s.tests.filter((t) => !isChapterTest(t));

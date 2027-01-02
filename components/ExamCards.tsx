@@ -11,6 +11,8 @@ import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { isPhoneLogin } from '@/lib/login-id';
 import { utmNotes } from '@/lib/utm';
+import { PRO_PRICE_INR } from '@/lib/pricing';
+import { UnpaidCapsule } from '@/components/UnpaidCapsule';
 
 const examDay = (d: string) =>
   new Date(`${d}T00:00:00+05:30`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
@@ -29,6 +31,7 @@ const loadRazorpay = () =>
 export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>) {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
+  const [closed, setClosed] = useState(false); // closed the checkout without paying
 
   const buy = async () => {
     setBusy(true);
@@ -59,8 +62,9 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
         prefill: !email ? {} : isPhoneLogin(email) ? { contact: email.split('@')[0] } : { email },
         theme: { color: '#F59E0B' },
         notes: utmNotes(),
-        modal: { ondismiss: () => setBusy(false) },
+        modal: { ondismiss: () => { setBusy(false); setClosed(true); } },
         handler: async (response: any) => {
+          setClosed(false);
           const v = await fetch('/api/razorpay/verify', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -82,7 +86,17 @@ export function useBuySeries(s: SeriesInfo, onBought: () => void | Promise<void>
     }
   };
 
-  return { buy, busy, message };
+  return { buy, busy, message, closed };
+}
+
+/** Shown after someone closes a capsule's checkout: Pro is the smaller way in. */
+export function ProInstead() {
+  return (
+    <p className="mt-3 rounded-lg border border-amber-500/40 bg-amber-500/10 p-2.5 text-xs text-slate-200">
+      Want to start smaller? <Link href="/?buy=pro" className="font-black text-amber-400 underline">Pro at ₹{PRO_PRICE_INR} a month</Link> opens
+      every capsule and all SSB tests while it is active.
+    </p>
+  );
 }
 
 export const canBuySeries = (s: SeriesInfo) => !s.owned && seriesOpen(s) && s.tests.some((t) => !t.is_free);
@@ -90,7 +104,7 @@ export const canBuySeries = (s: SeriesInfo) => !s.owned && seriesOpen(s) && s.te
 /** `openOnly`: the card only opens the capsule; buying happens inside it. */
 export function SeriesCard({ s, detail = true, openOnly = false, onBought }: { s: SeriesInfo; detail?: boolean; openOnly?: boolean; onBought?: () => void | Promise<void> }) {
   const [more, setMore] = useState(false);
-  const { buy, busy, message } = useBuySeries(s, onBought || (() => {}));
+  const { buy, busy, message, closed } = useBuySeries(s, onBought || (() => {}));
   // Chapter-wise sets are counted on their own line, not as full mock tests.
   const full = s.tests.filter((t) => !isChapterTest(t));
   const chapterSets = s.tests.length - full.length;
@@ -198,6 +212,8 @@ export function SeriesCard({ s, detail = true, openOnly = false, onBought }: { s
           </p>
         )}
 
+        {closed && canBuy && <ProInstead />}
+
         <div className="mt-3 space-y-2">
           {canBuy && !openOnly && (
             <button
@@ -287,6 +303,7 @@ export function ExamSection() {
 
   return (
     <section className="space-y-3">
+      <UnpaidCapsule series={visible} />
       <div className="flex items-end justify-between gap-3">
         <h2 className="text-lg font-black text-white">Exam Capsules</h2>
         {visible.length > 1 && (

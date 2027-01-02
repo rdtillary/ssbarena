@@ -1,10 +1,11 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import { SignUpScreen } from './SignUpScreen';
 import { OnboardingQuiz } from './OnboardingQuiz';
+import { firstTestPath } from '@/lib/first-test';
 import { rememberAccount } from '@/lib/auth-form';
 import { SEO_PATHS } from '@/lib/seo-pages';
 import { NDA2_GUIDE_PATH } from '@/lib/nda2-guide-path';
@@ -24,7 +25,9 @@ const CAPSULE_PATH = /^\/exams\/(nda|cds|afcat)-[^/]+$/;
 /** Login is compulsory: sign up -> quiz (once per account) -> website. */
 export function AuthGate({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const { brandName } = useBrand();
+  const router = useRouter();
+  const { brandName, brand, ready: brandReady } = useBrand();
+  const [opening, setOpening] = useState(false); // on the way from the quiz to the first test
   const [userId, setUserId] = useState<string | null | undefined>(undefined); // undefined = still checking
   const [quizFor, setQuizFor] = useState<{ userId: string; needed: boolean } | null>(null);
 
@@ -37,6 +40,10 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     });
     return () => data.subscription.unsubscribe();
   }, []);
+
+  useEffect(() => {
+    if (pathname !== '/') setOpening(false);
+  }, [pathname]);
 
   useEffect(() => {
     if (!userId) {
@@ -61,8 +68,24 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
 
   if (PUBLIC_PATHS.includes(pathname) || pathname.startsWith('/academy/') || pathname.startsWith('/packs/') || pathname === '/shop' || pathname.startsWith('/shop/') || CAPSULE_PATH.test(pathname)) return <>{children}</>;
 
+  // A new account goes straight to one short free test, unless it came for something specific
+  // (a checkout or tab link, or a page other than home) or belongs to a coaching institute.
+  const quizDone = async (a: { who: string; entry: string }) => {
+    let wants = pathname !== '/' || /[?&](buy|tab|pay)=/.test(window.location.search);
+    try {
+      wants ||= Boolean(sessionStorage.getItem('ssb_buy'));
+    } catch {}
+    if (!wants && brandReady && !brand) {
+      setOpening(true);
+      setQuizFor({ userId: userId!, needed: false });
+      router.replace(await firstTestPath(a));
+      return;
+    }
+    setQuizFor({ userId: userId!, needed: false });
+  };
+
   if (userId === null) return <SignUpScreen />;
-  if (!userId || quizFor?.userId !== userId) {
+  if (!userId || quizFor?.userId !== userId || (opening && pathname === '/')) {
     return (
       <main className="ob">
         <p className="ob-sub" role="status">Loading {brandName}…</p>
@@ -70,7 +93,7 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     );
   }
   if (quizFor.needed) {
-    return <OnboardingQuiz userId={userId} onDone={() => setQuizFor({ userId, needed: false })} />;
+    return <OnboardingQuiz userId={userId} onDone={quizDone} />;
   }
   return <>{children}</>;
 }

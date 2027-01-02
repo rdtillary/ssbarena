@@ -1,4 +1,4 @@
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
+import { PASS_MONTHS, PASS_PRICE_INR, PRO_PERIOD_DAYS, PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
 import { EXAM_SERIES } from '@/lib/exams';
 import { PACKS } from '@/lib/packs';
 
@@ -19,6 +19,13 @@ export default function PricingPage() {
             Lecturette practice. Billed every month via UPI AutoPay or card
             until you cancel. Cancel any time from the Pro screen on the website; you keep access
             until the end of the month you have paid for.
+          </p>
+        </div>
+        <div className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">
+          <h2 className="text-lg font-bold text-amber-400">{PASS_MONTHS}-Month Pass — ₹{PASS_PRICE_INR} one-time</h2>
+          <p className="text-xs text-slate-300">
+            Everything in the Pro Subscription for {PASS_MONTHS * PRO_PERIOD_DAYS} days, paid once. No autopay and no
+            renewal. If you already have autopay, it is stopped when you buy the pass.
           </p>
         </div>
         <div className="p-5 rounded-2xl bg-slate-900 border border-amber-500/50 space-y-2">

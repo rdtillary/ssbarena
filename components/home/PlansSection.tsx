@@ -1,12 +1,13 @@
 'use client';
 
 import React from 'react';
-import { Check, Crown, Gift, Mic, GraduationCap, Sparkles } from 'lucide-react';
+import { CalendarCheck, Check, Crown, Gift, Mic, GraduationCap, Sparkles } from 'lucide-react';
 import { giftOffer, useGift } from '@/components/shop/useGift';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR, CAPSULE_FROM_PRICE_INR } from '@/lib/pricing';
+import { PASS_MONTHS, PASS_PRICE_INR, PRO_PRICE_INR, LIFETIME_PRICE_INR, CAPSULE_FROM_PRICE_INR } from '@/lib/pricing';
 
 interface Props {
   onMonthly: () => void;
+  onPass: () => void;
   onLifetime: () => void;
   onCapsules: () => void;
 }
@@ -23,8 +24,8 @@ type Plan = {
   featured?: boolean;
 };
 
-/** Three plans side by side. Shown on the home page to users without Pro. */
-export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
+/** The plans side by side. Shown on the home page to users without Pro. */
+export function PlansSection({ onMonthly, onPass, onLifetime, onCapsules }: Props) {
   const giftLeft = useGift()?.left || 0;
   const plans: Plan[] = [
     {
@@ -43,6 +44,21 @@ export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
       cta: 'Start SSB Pack',
       onClick: onMonthly,
       featured: true,
+    },
+    {
+      key: 'pass',
+      icon: <CalendarCheck className="w-5 h-5" />,
+      name: `${PASS_MONTHS}-Month Pass`,
+      price: `₹${PASS_PRICE_INR}`,
+      per: `for ${PASS_MONTHS} months`,
+      points: [
+        'Everything in the SSB Pack',
+        'Every exam capsule for those months',
+        'Pay once, no autopay',
+        'Made for an SSB in the next 3 months',
+      ],
+      cta: `Get ${PASS_MONTHS} months`,
+      onClick: onPass,
     },
     {
       key: 'lifetime',
@@ -88,13 +104,13 @@ export function PlansSection({ onMonthly, onLifetime, onCapsules }: Props) {
         </p>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-5 md:gap-4 items-stretch pt-3">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-4 items-stretch pt-3">
         {plans.map((p) => (
           <article
             key={p.key}
             className={`plan-card relative flex flex-col rounded-2xl p-5 border ${
               p.featured
-                ? 'plan-card--featured border-amber-500/60 md:-translate-y-2'
+                ? 'plan-card--featured border-amber-500/60 lg:-translate-y-2'
                 : 'border-slate-800 bg-slate-900'
             }`}
           >

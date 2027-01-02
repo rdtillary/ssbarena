@@ -3,7 +3,7 @@ import Razorpay from 'razorpay';
 import { createServerSupabase } from '@/lib/supabase/server';
 import { createAdminSupabase } from '@/lib/supabase/admin';
 import { LIFETIME_PRICE_INR } from '@/lib/config';
-import { ONE_TIME_MONTHS, PRO_PRICE_INR } from '@/lib/pricing';
+import { ONE_TIME_MONTHS, oneTimePrice } from '@/lib/pricing';
 
 const MIN_AMOUNT_PAISE = 100;
 
@@ -29,7 +29,7 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Payments are not configured on the server.' }, { status: 500 });
   }
 
-  const amountPaise = Math.round((months ? months * PRO_PRICE_INR : LIFETIME_PRICE_INR) * 100);
+  const amountPaise = Math.round((months ? oneTimePrice(months) : LIFETIME_PRICE_INR) * 100);
   if (!Number.isFinite(amountPaise) || amountPaise < MIN_AMOUNT_PAISE) {
     return NextResponse.json({ error: 'Invalid amount (minimum is 100 paise).' }, { status: 400 });
   }

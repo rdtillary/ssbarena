@@ -21,7 +21,7 @@ import { createClient } from '@/lib/supabase/client';
 import { shufflePreviews } from '@/lib/ppdt-preview';
 import { DEFAULT_PPDT_SCENARIOS, DEFAULT_OIR_SETS } from '@/lib/seed-data';
 import { OIR_MOCK_TESTS } from '@/lib/oir-mock';
-import { PRO_PRICE_INR } from '@/lib/pricing';
+import { PRO_PRICE_INR, type ProPlan } from '@/lib/pricing';
 import { getCentre } from '@/lib/ssb-centres';
 import { PPDTScenario, RecommendedCandidate, UserAttempt } from '@/lib/types';
 import { Logo } from '@/components/Logo';
@@ -87,7 +87,7 @@ export default function HomePage() {
   const [dbOirSets, setDbOirSets] = useState<{ id: number; title: string; is_free: boolean }[]>([]);
   const [authOpen, setAuthOpen] = useState(false);
   const [proOpen, setProOpen] = useState(false);
-  const [proPlan, setProPlan] = useState<'monthly' | 'lifetime'>('monthly');
+  const [proPlan, setProPlan] = useState<ProPlan>('monthly');
   // False until the profile has loaded, so Pro users never see a flash of upsell.
   const [loaded, setLoaded] = useState(false);
 
@@ -181,14 +181,14 @@ export default function HomePage() {
     } catch {}
     const wanted = new URLSearchParams(window.location.search).get('tab');
     if (wanted === 'exam' || wanted === 'ssb' || wanted === 'packs') setActiveTab(wanted);
-    // ?buy=pro (or ?buy=lifetime) opens Pro checkout straight away, for reel DM links.
+    // ?buy=pro (or ?buy=pass, ?buy=lifetime) opens Pro checkout straight away, for reel DM links.
     let buy = new URLSearchParams(window.location.search).get('buy');
     try {
       buy ||= sessionStorage.getItem('ssb_buy');
       sessionStorage.removeItem('ssb_buy');
     } catch {}
-    if (buy === 'pro' || buy === 'lifetime') {
-      setProPlan(buy === 'lifetime' ? 'lifetime' : 'monthly');
+    if (buy === 'pro' || buy === 'pass' || buy === 'lifetime') {
+      setProPlan(buy === 'pro' ? 'monthly' : buy);
       setProOpen(true);
     }
     loadData();
@@ -199,7 +199,7 @@ export default function HomePage() {
     attempts.filter((a) => a.attempt_type === 'PPDT').map((a) => Number(a.scenario_id))
   );
 
-  const openCheckout = (plan: 'monthly' | 'lifetime' = 'monthly') => {
+  const openCheckout = (plan: ProPlan = 'monthly') => {
     setProPlan(plan);
     setProOpen(true);
   };
@@ -459,6 +459,7 @@ export default function HomePage() {
             {showUpsell && (
               <PlansSection
                 onMonthly={() => openCheckout('monthly')}
+                onPass={() => openCheckout('pass')}
                 onLifetime={() => openCheckout('lifetime')}
                 onCapsules={() => openTab('exam')}
               />

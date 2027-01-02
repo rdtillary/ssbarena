@@ -57,12 +57,25 @@ export async function GET() {
     }
 
     const access = user && !isAdminUser(user.email) ? await ownedSeries(admin, user.id) : null;
+    // Capsules this person started to pay for in the last 14 days (the card on the home page).
+    const unpaid = new Set<string>();
+    if (user && access && !access.all) {
+      const { data: orders } = await admin
+        .from('payment_orders')
+        .select('plan')
+        .eq('user_id', user.id)
+        .eq('status', 'created')
+        .like('plan', 'exam:%')
+        .gte('created_at', new Date(Date.now() - 14 * 86400_000).toISOString());
+      (orders || []).forEach((o: any) => unpaid.add(String(o.plan).slice('exam:'.length)));
+    }
     const series = [];
     for (const s of EXAM_SERIES) {
       const owned = user ? !access || access.all || access.series.has(s.id) : false;
       series.push({
         ...s,
         owned,
+        unpaid: !owned && unpaid.has(s.id),
         prep: prep.get(s.id) || 0,
         tests: (tests || [])
           .filter((t: any) => capsuleHasTest(s.id, t))

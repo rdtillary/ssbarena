@@ -1,6 +1,6 @@
 import { GovDisclaimer } from '@/components/GovDisclaimer';
 import { SHOP_LIVE } from '@/lib/shop';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/pricing';
+import { LIFETIME_PRICE_INR, PASS_MONTHS, PASS_PRICE_INR, PRO_PERIOD_DAYS, PRO_PRICE_INR } from '@/lib/pricing';
 
 export default function RefundPolicyPage() {
   return (
@@ -14,6 +14,11 @@ export default function RefundPolicyPage() {
         You can cancel autopay at any time from the Pro screen on the website. Cancelling stops
         future charges; you keep access until the end of the month you have already paid for. To
         avoid the next charge, cancel before your renewal date.
+      </p>
+      <p>
+        The ₹{PASS_PRICE_INR} {PASS_MONTHS}-month pass is a one-time payment for{' '}
+        {PASS_MONTHS * PRO_PERIOD_DAYS} days of Pro. It never renews, so there is nothing to cancel, and
+        it is generally non-refundable once activated.
       </p>
       <p>
         The ₹{LIFETIME_PRICE_INR} Lifetime Pass is a one-time payment and is generally

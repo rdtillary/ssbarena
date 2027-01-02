@@ -2,6 +2,7 @@ import { createServerSupabase } from '@/lib/supabase/server';
 import { setProUntil } from '@/lib/pro';
 import { hasInstituteAccess } from '@/lib/institute-server';
 import { capsuleHasTest, capsulesOpenedBy, getSeries, testsSource } from '@/lib/exams';
+import { PRO_PERIOD_DAYS } from '@/lib/pricing';
 
 /** Makes the site read the published test list and chapter counts again (after the admin changes tests). */
 export const forgetExamTests = () => {
@@ -47,13 +48,46 @@ export async function hasProSubscription(admin: any, userId: string) {
 }
 
 /**
- * Every capsule the user can open, read in one go (4 small reads instead of 4 per capsule).
+ * Pro paid once for some months (the ₹249 pass) opens every capsule too, until those months end.
+ * The end is worked out from the orders, not read from profiles.pro_expires_at, because a capsule
+ * purchase also moves that date and must not open the other capsules.
+ */
+export async function hasProPass(admin: any, userId: string) {
+  const { data: orders, error } = await admin
+    .from('payment_orders')
+    .select('plan, created_at')
+    .eq('user_id', userId)
+    .eq('status', 'paid')
+    .like('plan', 'months:%')
+    .order('created_at', { ascending: true });
+  if (error || !orders?.length) return false;
+  const [{ data: subs }, { data: p }] = await Promise.all([
+    admin.from('subscriptions').select('current_end').eq('user_id', userId).not('current_end', 'is', null).order('current_end', { ascending: false }).limit(1),
+    admin.from('profiles').select('is_pro, pro_expires_at').eq('id', userId).maybeSingle(),
+  ]);
+  const proEnd = p?.is_pro && p.pro_expires_at ? new Date(p.pro_expires_at).getTime() : 0;
+  return Math.min(passEnd(orders, subs?.[0]?.current_end), proEnd) > Date.now();
+}
+
+/** When paid-once months end: each order starts when the earlier order or paid autopay month ends. */
+export function passEnd(orders: { plan: string; created_at: string }[], autopayEnd?: string | null) {
+  const DAY = 24 * 60 * 60 * 1000;
+  let end = autopayEnd ? new Date(autopayEnd).getTime() + 2 * DAY : 0; // same grace as lib/pro.ts
+  for (const o of orders) {
+    end = Math.max(end, new Date(o.created_at).getTime()) + Number(o.plan.slice('months:'.length)) * PRO_PERIOD_DAYS * DAY;
+  }
+  return end;
+}
+
+/**
+ * Every capsule the user can open, read in one go instead of once per capsule.
  * Same rules as ownsSeries below.
  */
 export async function ownedSeries(admin: any, userId: string): Promise<{ all: boolean; series: Set<string> }> {
-  const [life, sub, inst, buys] = await Promise.all([
+  const [life, sub, pass, inst, buys] = await Promise.all([
     hasLifetime(admin, userId),
     hasProSubscription(admin, userId),
+    hasProPass(admin, userId),
     hasInstituteAccess(admin, userId),
     admin.from('exam_purchases').select('series_id, expires_at').eq('user_id', userId),
   ]);
@@ -62,12 +96,13 @@ export async function ownedSeries(admin: any, userId: string): Promise<{ all: bo
   const series = new Set<string>(
     (buys.data || []).filter((b: any) => new Date(b.expires_at) > now).flatMap((b: any) => capsulesOpenedBy(String(b.series_id)))
   );
-  return { all: life || sub || inst, series };
+  return { all: life || sub || pass || inst, series };
 }
 
 export async function ownsSeries(admin: any, userId: string, seriesId: string) {
   if (await hasLifetime(admin, userId)) return true;
   if (await hasProSubscription(admin, userId)) return true;
+  if (await hasProPass(admin, userId)) return true;
   // A running coaching batch includes every capsule.
   if (await hasInstituteAccess(admin, userId)) return true;
   const { data, error } = await admin

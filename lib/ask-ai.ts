@@ -13,7 +13,7 @@ import { geminiKeys } from '@/lib/gemini-backup';
 import { PACKS } from './packs';
 import { EXAM_SERIES } from './exams';
 import { NDA2_GUIDE_PATH, NDA2_GUIDE_PRICE_INR } from './nda2-guide-path';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from './pricing';
+import { PASS_MONTHS, PASS_PRICE_INR, PRO_PRICE_INR, LIFETIME_PRICE_INR } from './pricing';
 import { SITE_URL } from './seo-pages';
 
 export interface AskLink {
@@ -35,7 +35,7 @@ export const ASK_LINKS: AskLink[] = [
   {
     title: 'SSB Arena Pro',
     path: '/pricing',
-    about: `Pro ₹${PRO_PRICE_INR}/month unlocks every SSB test; Lifetime Pass ₹${LIFETIME_PRICE_INR} with a personal mentor`,
+    about: `Pro ₹${PRO_PRICE_INR}/month unlocks every SSB test (autopay, cancel any time); ${PASS_MONTHS} months for ₹${PASS_PRICE_INR} paid once, no autopay; Lifetime Pass ₹${LIFETIME_PRICE_INR} with a personal mentor`,
     keywords: /\bpro\b|price|pricing|plan|subscri|premium|paid|pay|payment|cost|fees?|kitna|rupe|₹|lifetime|mentor|unlock|refund/i,
   },
   ...EXAM_SERIES.map((s) => ({

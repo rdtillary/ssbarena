@@ -3,7 +3,8 @@
 import { isPhoneLogin } from '@/lib/login-id';
 import React, { useEffect, useState } from 'react';
 import { X, CheckCircle2, Gift, ShieldCheck, Sparkles } from 'lucide-react';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
+import { LIFETIME_PRICE_INR, PASS_MONTHS, PASS_PRICE_INR, PRO_PERIOD_DAYS, PRO_PRICE_INR, type ProPlan } from '@/lib/pricing';
+import { payOnce } from '@/lib/pay-once';
 import { createClient } from '@/lib/supabase/client';
 import { razorpayAppOptions } from '@/lib/play-app';
 import { useBrand } from '@/components/institute/BrandProvider';
@@ -27,7 +28,7 @@ interface Props {
   onSuccess: () => void;
   onRequireAuth: () => void;
   /** Plan selected when the modal opens. Defaults to monthly. */
-  initialPlan?: 'monthly' | 'lifetime';
+  initialPlan?: ProPlan;
 }
 
 interface SubInfo {
@@ -53,7 +54,9 @@ export function ProCheckoutModal({
   const [sub, setSub] = useState<SubInfo | null>(null);
   const [cancelling, setCancelling] = useState(false);
   const priceInr = PRO_PRICE_INR;
-  const [plan, setPlan] = useState<'monthly' | 'lifetime'>('monthly');
+  const [plan, setPlan] = useState<ProPlan>('monthly');
+  // True after "Cancel autopay" is tapped: shows the pass once, next to the real cancel button.
+  const [leaving, setLeaving] = useState(false);
   // Set only for people who bought the Lifetime Pass.
   const [mentor, setMentor] = useState<string | null>(null);
 
@@ -96,6 +99,7 @@ export function ProCheckoutModal({
     setError('');
     setNotice('');
     setPlan(initialPlan);
+    setLeaving(false);
     setMentor(null);
     if (userEmail) {
       loadSub();
@@ -271,8 +275,35 @@ export function ProCheckoutModal({
     }
   };
 
+  const handlePass = async () => {
+    if (!userEmail) {
+      onClose();
+      onRequireAuth();
+      return;
+    }
+    setLoading(true);
+    setError('');
+    setNotice('');
+    try {
+      await payOnce({
+        months: PASS_MONTHS,
+        login: userEmail,
+        onPaid: () => {
+          clearAutopayTry();
+          onSuccess();
+          onClose();
+        },
+        onError: setError,
+        onDismiss: () => setError('Payment cancelled. You can try again any time.'),
+      });
+    } catch (err: any) {
+      setError(err.message || 'Payment initialization failed');
+    } finally {
+      setLoading(false);
+    }
+  };
+
   const handleCancel = async () => {
-    if (!confirm('Cancel autopay? You keep Pro until the end of the month you have paid for.')) return;
     setCancelling(true);
     setError('');
     setNotice('');
@@ -281,6 +312,7 @@ export function ProCheckoutModal({
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || 'Could not cancel. Please try again.');
       setNotice('Autopay cancelled. No further charges will be made.');
+      setLeaving(false);
       await loadSub();
     } catch (err: any) {
       setError(err.message || 'Could not cancel. Please try again.');
@@ -296,6 +328,8 @@ export function ProCheckoutModal({
   const showManage = hasSub || isPro;
   const isLifetime = isPro && !proUntil;
   const lifetimeSelected = plan === 'lifetime';
+  // Pro that will end by itself can be extended with the pass. With autopay on, it shows only on the cancel step.
+  const canExtend = showManage && !isLifetime && (proInfoOnly || isCancelling);
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -332,11 +366,12 @@ export function ProCheckoutModal({
         </p>
 
         {!showManage && (
-          <div className="mt-3 grid grid-cols-2 gap-3">
+          <div className="mt-3 grid grid-cols-3 gap-2">
             {(
               [
-                { id: 'monthly', price: priceInr, note: 'per month • autopay' },
-                { id: 'lifetime', price: LIFETIME_PRICE_INR, note: 'Lifetime Pass • one-time' },
+                { id: 'monthly', price: priceInr, name: '1 month', note: 'autopay, cancel any time' },
+                { id: 'pass', price: PASS_PRICE_INR, name: `${PASS_MONTHS} months`, note: 'pay once, no autopay' },
+                { id: 'lifetime', price: LIFETIME_PRICE_INR, name: 'Lifetime', note: 'pay once, with mentor' },
               ] as const
             ).map((o) => (
               <button
@@ -347,12 +382,13 @@ export function ProCheckoutModal({
                   setError('');
                 }}
                 aria-pressed={plan === o.id}
-                className={`p-3 rounded-xl bg-slate-950 border text-left transition ${
+                className={`p-2.5 rounded-xl bg-slate-950 border text-left transition ${
                   plan === o.id ? 'border-amber-500' : 'border-slate-800 hover:border-slate-600'
                 }`}
               >
-                <span className="block text-2xl font-black text-amber-400">₹{o.price}</span>
-                <span className="block text-slate-400 text-xs mt-1">{o.note}</span>
+                <span className="block text-xs font-bold text-white">{o.name}</span>
+                <span className="block text-xl font-black text-amber-400">₹{o.price}</span>
+                <span className="block text-slate-400 text-[11px] leading-tight mt-1">{o.note}</span>
                 {o.id === 'lifetime' && giftLeft > 0 && <span className="block text-emerald-400 text-xs font-bold mt-1">+ free T-shirt</span>}
               </button>
             ))}
@@ -428,16 +464,53 @@ export function ProCheckoutModal({
               One-time payment. Selection is not guaranteed.
             </p>
           </>
-        ) : hasSub ? (
-          !isCancelling && (
+        ) : !showManage && plan === 'pass' ? (
+          <>
             <button
-              onClick={handleCancel}
-              disabled={cancelling}
-              className="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-red-300 font-bold text-sm transition disabled:opacity-50"
+              onClick={handlePass}
+              disabled={loading}
+              className="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-base transition disabled:opacity-50"
             >
-              {cancelling ? 'Cancelling...' : 'Cancel autopay'}
+              {loading ? 'Opening Razorpay...' : `Get ${PASS_MONTHS} months for ₹${PASS_PRICE_INR}`}
             </button>
-          )
+            <p className="text-[11px] text-slate-500 text-center mt-2">
+              One payment for {PASS_MONTHS * PRO_PERIOD_DAYS} days. No autopay, nothing is charged later.
+            </p>
+          </>
+        ) : hasSub ? (
+          !isCancelling && (leaving ? (
+            <div className="rounded-xl border border-slate-700 bg-slate-950 p-4 space-y-3">
+              <p className="text-sm font-black text-white">Only need Pro till your SSB?</p>
+              <p className="text-[13px] text-slate-300">
+                Pay ₹{PASS_PRICE_INR} once and get {PASS_MONTHS} more months after the month you have paid for. Autopay
+                stops, and nothing is charged later.
+              </p>
+              <button
+                onClick={handlePass}
+                disabled={loading || cancelling}
+                className="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm transition disabled:opacity-50"
+              >
+                {loading ? 'Opening Razorpay...' : `Switch to ${PASS_MONTHS} months for ₹${PASS_PRICE_INR}`}
+              </button>
+              <button
+                onClick={handleCancel}
+                disabled={loading || cancelling}
+                className="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-red-300 font-bold text-sm transition disabled:opacity-50"
+              >
+                {cancelling ? 'Cancelling...' : 'Just cancel autopay'}
+              </button>
+              <p className="text-[11px] text-slate-500 text-center">
+                If you cancel, Pro stays active till the end of the month you have paid for.
+              </p>
+            </div>
+          ) : (
+            <button
+              onClick={() => setLeaving(true)}
+              className="w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-red-300 font-bold text-sm transition"
+            >
+              Cancel autopay
+            </button>
+          ))
         ) : (
           <>
             <button
@@ -453,7 +526,17 @@ export function ProCheckoutModal({
           </>
         )}
 
-        {showManage && !isLifetime && (
+        {canExtend && (
+          <button
+            onClick={handlePass}
+            disabled={loading}
+            className="w-full mt-3 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-amber-500/40 text-amber-300 font-black text-sm transition disabled:opacity-50"
+          >
+            {loading ? 'Opening Razorpay...' : `Add ${PASS_MONTHS} months for ₹${PASS_PRICE_INR}, no autopay`}
+          </button>
+        )}
+
+        {showManage && !isLifetime && !leaving && (
           <>
             <button
               onClick={handleLifetime}

@@ -18,7 +18,7 @@ async function readPro(admin: any, userId: string) {
   };
 }
 
-/** Adds one paid period of Pro (one-time orders). Never shortens a no-expiry pass. */
+/** Adds a paid-once period of Pro and stops any autopay. Never shortens a no-expiry pass. */
 export async function grantProPeriod(admin: any, userId: string, months = 1) {
   const cur = await readPro(admin, userId);
   if (cur.lifetime) return;
@@ -27,6 +27,7 @@ export async function grantProPeriod(admin: any, userId: string, months = 1) {
   await admin.from('profiles').update({ is_pro: true, pro_expires_at: newEnd })
     .eq('id', userId)
     .or('is_pro.is.null,is_pro.eq.false,pro_expires_at.not.is.null');
+  await stopAutopay(admin, userId);
 }
 
 /** Pro until the end of the paid cycle (plus a short grace). Never shortens existing access. */
@@ -37,6 +38,27 @@ export async function setProUntil(admin: any, userId: string, until: Date) {
   await admin.from('profiles').update({ is_pro: true, pro_expires_at: end })
     .eq('id', userId)
     .or('is_pro.is.null,is_pro.eq.false,pro_expires_at.not.is.null');
+}
+
+/** Stops every autopay of the user right away, so nothing more is charged. Pro already paid for stays. */
+export async function stopAutopay(admin: any, userId: string) {
+  const { data: subs } = await admin
+    .from('subscriptions')
+    .select('razorpay_subscription_id')
+    .eq('user_id', userId)
+    .in('status', ['created', 'authenticated', 'active', 'pending', 'halted', 'paused', 'cancelling']);
+  for (const s of subs || []) {
+    try {
+      await getRazorpay().subscriptions.cancel(s.razorpay_subscription_id, false); // false = right away
+      await admin
+        .from('subscriptions')
+        .update({ status: 'cancelled' })
+        .eq('razorpay_subscription_id', s.razorpay_subscription_id);
+    } catch (err: any) {
+      // The user can still cancel from the Pro screen.
+      console.error('Could not cancel autopay after a one-time purchase', s.razorpay_subscription_id, err?.error || err);
+    }
+  }
 }
 
 /**
@@ -62,23 +84,7 @@ export async function grantLifetime(admin: any, userId: string, orderId: string)
   // The free T-shirt must never hold up the pass itself; the claim page tries again.
   await reserveGift(admin, userId, orderId).catch((e) => console.error('Could not keep the free T-shirt', orderId, e?.message));
 
-  const { data: subs } = await admin
-    .from('subscriptions')
-    .select('razorpay_subscription_id')
-    .eq('user_id', userId)
-    .in('status', ['created', 'authenticated', 'active', 'pending', 'halted', 'paused', 'cancelling']);
-  for (const s of subs || []) {
-    try {
-      await getRazorpay().subscriptions.cancel(s.razorpay_subscription_id, false); // false = right away
-      await admin
-        .from('subscriptions')
-        .update({ status: 'cancelled' })
-        .eq('razorpay_subscription_id', s.razorpay_subscription_id);
-    } catch (err: any) {
-      // The user can still cancel from the Pro screen.
-      console.error('Could not cancel autopay after lifetime purchase', s.razorpay_subscription_id, err?.error || err);
-    }
-  }
+  await stopAutopay(admin, userId);
 
   await admin
     .from('payment_orders')

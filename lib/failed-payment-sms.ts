@@ -17,7 +17,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 const DEFAULT_MESSAGE =
   'Hi {name}, your SSB Arena payment of Rs {amount} did not go through. No money was taken. Retry here: {link}';
 
-function tenDigits(contact: unknown): string | null {
+export function tenDigits(contact: unknown): string | null {
   const d = String(contact || '').replace(/\D/g, '');
   const n = d.length > 10 && d.startsWith('91') ? d.slice(-10) : d;
   return /^[6-9]\d{9}$/.test(n) ? n : null;

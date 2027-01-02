@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
+import { ReportUnlock } from '@/components/ReportUnlock';
 import type { WatReport, WatResponse } from '@/lib/wat-ai';
 
 const LABEL = { good: 'Strong', ok: 'Average', weak: 'Weak' } as const;
@@ -9,6 +10,7 @@ const LABEL = { good: 'Strong', ok: 'Average', weak: 'Weak' } as const;
 export default function WatAiReport({ attemptId, onLoaded }: { attemptId: string | number; onLoaded?: (title: string) => void }) {
   const [report, setReport] = useState<WatReport | null>(null);
   const [responses, setResponses] = useState<WatResponse[]>([]);
+  const [locked, setLocked] = useState(0); // sentences whose feedback needs Pro
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(true);
 
@@ -24,6 +26,7 @@ export default function WatAiReport({ attemptId, onLoaded }: { attemptId: string
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.report) throw new Error(data.error || 'Could not prepare the feedback. Press Retry.');
       setReport(data.report);
+      setLocked(Number(data.locked) || 0);
       setResponses(Array.isArray(data.responses) ? data.responses : []);
       onLoaded?.(data.title || '');
     } catch (e: any) {
@@ -55,6 +58,8 @@ export default function WatAiReport({ attemptId, onLoaded }: { attemptId: string
   }
 
   const byN = new Map(report.items.map((it) => [it.n, it]));
+  const openItems = report.items.length - locked;
+  const openNs = new Set(report.items.slice(0, openItems).map((it) => it.n));
   const count = (r: string) => report.items.filter((it) => it.rating === r).length;
   return (
     <>
@@ -88,10 +93,11 @@ export default function WatAiReport({ attemptId, onLoaded }: { attemptId: string
             <ul className="sr-points">{report.improve.map((s) => <li key={s}>{s}</li>)}</ul>
           </>
         )}
-        {report.total > report.answered && (
+        {report.total > report.answered && report.total >= 60 && (
           <p className="sr-lead">In the real WAT, try to answer all 60 words. A blank costs more than a plain sentence.</p>
         )}
       </div>
+      {locked > 0 && <ReportUnlock locked={locked} />}
       <ol className="sr-sheet sr-list">
         {responses.map((r, i) => {
           const it = byN.get(i + 1);
@@ -104,7 +110,7 @@ export default function WatAiReport({ attemptId, onLoaded }: { attemptId: string
                 <p className={`sr-ans ${ans ? '' : 'none'}`}>{ans || 'Not answered'}</p>
                 {it && (
                   <p className={`sr-tip ${it.rating}`}>
-                    <b>{LABEL[it.rating]}</b> {it.tip}
+                    <b>{LABEL[it.rating]}</b> {openNs.has(it.n) ? it.tip : (it.rating === 'good' ? '🔒 The reason is in the full report' : '🔒 Reason and a stronger sentence are in the full report')}
                   </p>
                 )}
                 {it?.better && <p className="sr-tip"><b>Try</b> {it.better}</p>}

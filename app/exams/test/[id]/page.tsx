@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { PrepMeter } from '@/components/PrepBar';
+import { CapsuleOfferFor } from '@/components/CapsuleOffer';
 import { RichText } from '@/components/RichText';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -22,6 +23,8 @@ export default function MockTestPage() {
   const [view, setView] = useState<any>(null);
   const [error, setError] = useState('');
   const [started, setStarted] = useState(false);
+  const [first, setFirst] = useState(false); // opened straight after sign-up (lib/first-test.ts)
+  useEffect(() => setFirst(new URLSearchParams(window.location.search).has('first')), []);
   const [idx, setIdx] = useState(0);
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [marked, setMarked] = useState<Record<number, boolean>>({});
@@ -121,15 +124,16 @@ export default function MockTestPage() {
   if (!started) {
     return (
       <main className="max-w-md mx-auto px-4 py-16 text-center space-y-4">
-        <h1 className="text-xl font-black text-white">Mock Test</h1>
+        <h1 className="text-xl font-black text-white">{first ? 'Start with one free test' : 'Mock Test'}</h1>
+        {first && <p className="text-sm text-slate-300">It is short. You get your score, your rank and every answer explained.</p>}
         <p className="text-xs text-slate-400">
           The timer starts when you begin and keeps running if you leave. Wrong answers carry negative marks.
         </p>
         {error && <p className="text-xs font-bold text-red-300">{error}</p>}
         <button type="button" onClick={() => start()} className="w-full py-3.5 rounded-xl bg-amber-500 text-slate-950 font-black">
-          Begin / Resume Test
+          {first ? 'Begin' : 'Begin / Resume Test'}
         </button>
-        <Link href="/?tab=exam" className="inline-block text-xs text-slate-400 underline">Back to exams</Link>
+        <Link href={first ? '/' : '/?tab=exam'} className="inline-block text-xs text-slate-400 underline">{first ? 'Skip for now' : 'Back to exams'}</Link>
       </main>
     );
   }
@@ -204,6 +208,8 @@ export default function MockTestPage() {
                 </button>
                 {error && <p className="text-xs text-red-300">{error}</p>}
               </section>
+
+              <CapsuleOfferFor seriesId={test.series_id} />
 
               {view.prep && (
                 <section className="p-4 rounded-2xl bg-slate-900 border border-amber-500/40 space-y-2">

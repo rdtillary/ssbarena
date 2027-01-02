@@ -6,7 +6,7 @@ import React, { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { X, Sparkles } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import { PRO_PRICE_INR, LIFETIME_PRICE_INR } from '@/lib/config';
+import { LIFETIME_PRICE_INR, PASS_MONTHS, PASS_PRICE_INR, PRO_PRICE_INR, type ProPlan } from '@/lib/pricing';
 import { useGift } from '@/components/shop/useGift';
 import { ProCheckoutModal } from '@/components/ProCheckoutModal';
 import { AuthModal } from '@/components/AuthModal';
@@ -38,7 +38,7 @@ function UpsellPopup({ show }: { show: boolean }) {
   const [dismissed, setDismissed] = useState(false);
   const [checkoutOpen, setCheckoutOpen] = useState(false);
   const [authOpen, setAuthOpen] = useState(false);
-  const [plan, setPlan] = useState<'monthly' | 'lifetime'>('monthly');
+  const [plan, setPlan] = useState<ProPlan>('monthly');
 
   const load = async () => {
     try {
@@ -96,6 +96,16 @@ function UpsellPopup({ show }: { show: boolean }) {
               className="mt-5 w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-base transition"
             >
               SSB Pack ₹{PRO_PRICE_INR}/month
+            </button>
+            <button
+              onClick={() => {
+                setPlan('pass');
+                setCheckoutOpen(true);
+              }}
+              className="mt-2 w-full py-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-amber-500/40 text-white font-bold text-sm transition"
+            >
+              {PASS_MONTHS} months for ₹{PASS_PRICE_INR}
+              <span className="block text-xs font-medium text-slate-400">Pay once, no autopay</span>
             </button>
             <button
               onClick={() => {
